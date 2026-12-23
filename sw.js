@@ -2,14 +2,20 @@
 /* Conserva l'app sul dispositivo e la tiene aggiornata.
    TESTI: pagine, codice, caratteri e materiali, salvati alla prima visita.
    Incisioni: salvate quando si vedono, e tutte insieme quando l'app è installata. */
-const TESTI = ["./", "app.js", "esercizi.js", "installa.js", "manifest.webmanifest", "dati/c01.json", "dati/c02.json", "dati/c03.json", "dati/c04.json", "dati/c05.json", "dati/c06.json", "dati/c07.json", "dati/c08.json", "dati/c09.json", "dati/c10.json", "dati/c11.json", "dati/c12.json", "dati/c13.json", "dati/c14.json", "dati/c15.json", "dati/c16.json", "dati/c17.json", "dati/c18.json", "dati/c19.json", "dati/c20.json", "dati/c21.json", "dati/c22.json", "dati/c23.json", "dati/c24.json", "dati/c25.json", "dati/c26.json", "dati/c27.json", "dati/c28.json", "dati/c29.json", "dati/c30.json", "dati/c31.json", "dati/c32.json", "dati/c33.json", "dati/c34.json", "dati/fig.json", "dati/gen.json", "dati/immagini.json", "dati/indice.json", "font/alegreya-latin-400-italic.woff2", "font/alegreya-latin-400-normal.woff2", "font/alegreya-latin-700-normal.woff2", "font/alegreya-sans-latin-400-normal.woff2", "font/alegreya-sans-latin-500-normal.woff2", "font/alegreya-sans-latin-700-normal.woff2", "font/bodoni-moda-latin-500-italic.woff2", "font/bodoni-moda-latin-500-normal.woff2", "icone/icona-180.png", "icone/icona-192.png"];
+const TESTI = ["./", "app.js", "esercizi.js", "installa.js", "manifest.webmanifest", "dati/c01.json", "dati/c02.json", "dati/c03.json", "dati/c04.json", "dati/c05.json", "dati/c06.json", "dati/c07.json", "dati/c08.json", "dati/c09.json", "dati/c10.json", "dati/c11.json", "dati/c12.json", "dati/c13.json", "dati/c14.json", "dati/c15.json", "dati/c16.json", "dati/c17.json", "dati/c18.json", "dati/c19.json", "dati/c20.json", "dati/c21.json", "dati/c22.json", "dati/c23.json", "dati/c24.json", "dati/c25.json", "dati/c26.json", "dati/c27.json", "dati/c28.json", "dati/c29.json", "dati/c30.json", "dati/c31.json", "dati/c32.json", "dati/c33.json", "dati/c34.json", "dati/def.json", "dati/fig.json", "dati/gen.json", "dati/immagini.json", "dati/indice.json", "font/alegreya-latin-500-italic.woff2", "font/alegreya-latin-500-normal.woff2", "font/alegreya-latin-700-normal.woff2", "font/alegreya-sans-latin-500-normal.woff2", "font/alegreya-sans-latin-700-normal.woff2", "font/bodoni-moda-latin-500-italic.woff2", "font/bodoni-moda-latin-600-normal.woff2", "icone/icona-180.png", "icone/icona-192.png"];
 const C = 'dante-testi', G = 'dante-incisioni', BASE = new URL('./', location).href, url = f => new URL(f, BASE).href;
 const VIVI = TESTI.filter(f => !/\.(woff2|png)$/.test(f));
 
+let cera = false;
 addEventListener('install', e => e.waitUntil((async () => {
-  const c = await caches.open(C); await c.addAll(TESTI.map(f => new Request(url(f), { cache: 'no-cache' }))); await skipWaiting();
+  const c = await caches.open(C); cera = !!await c.match(BASE); await c.addAll(TESTI.map(f => new Request(url(f), { cache: 'no-cache' }))); await skipWaiting();
 })()));
-addEventListener('activate', e => e.waitUntil(clients.claim()));
+/* dopo una versione nuova si tolgono i file che non servono più e si avvisano le pagine aperte */
+addEventListener('activate', e => e.waitUntil((async () => {
+  const c = await caches.open(C), si = new Set(TESTI.map(url));
+  for (const r of await c.keys()) if (!si.has(r.url)) await c.delete(r);
+  await clients.claim(); if (cera) for (const p of await clients.matchAll({ type: 'window' })) p.postMessage({ t: 'nuovo' });
+})()));
 
 addEventListener('fetch', e => {
   const r = e.request, u = r.url.split(/[?#]/)[0];

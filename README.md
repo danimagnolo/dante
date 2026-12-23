@@ -17,9 +17,10 @@ Dopo qualche minuto la modifica è in rete. Le app già installate la scaricano 
 | --- | --- |
 | `dati/c01.json` … `dati/c34.json` | un canto per file |
 | `dati/gen.json` | le cinque sezioni «Le basi» |
-| `dati/fig.json` | la raccolta delle figure retoriche |
+| `dati/def.json` | le definizioni delle figure retoriche |
+| `dati/fig.json` | la raccolta degli esempi per ogni figura |
 | `dati/indice.json` | titoli dei canti e conteggi della pagina iniziale |
-| `img` | incisioni di Gustave Doré |
+| `img` | incisioni di Gustave Doré, più tre disegni (`s16`, `s20`, `s27`) |
 
 Dentro il file di un canto
 
@@ -27,9 +28,12 @@ Dentro il file di un canto
 | --- | --- |
 | `t` | titolo |
 | `br`, `pt` | riassunto e punti del livello base |
-| `parti` | lettura guidata, con parafrasi (`p`) e commento (`c`) |
+| `parti` | lettura guidata, con il commento (`c`) |
+| `ter` | parafrasi, una voce per terzina |
+| `pers` | schede dei personaggi, con chi sono (`chi`), origine (`ori`), scelta di Dante (`dan`), approfondimento (`av`) e fonti (`fo`) |
+| `qa` | domande già risolte della sezione «Chiedi», con risposta base (`b`) e più ampia (`m`) |
 | `gd` | domanda principale con risposta base (`b`), media (`m`) e avanzata (`a`) |
 | `dom` | altre domande aperte (`q`) con risposta (`r`) |
-| `fig` | figure retoriche |
+| `fig` | figure retoriche, con i versi e la spiegazione dell’effetto |
 | `es` | esercizi. `q` è la domanda, `o` le opzioni, `a` la risposta giusta contando da zero, `s` la spiegazione, `l` il livello |
 | `lk` | link alle letture di Gassman (`g`) e di Benigni (`b`) |

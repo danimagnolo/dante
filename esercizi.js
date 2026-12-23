@@ -1,9 +1,10 @@
 'use strict';
 /* Motore degli esercizi: ogni tipo restituisce { controlla() -> quota 0..1, svela() } */
 const Es = (() => {
+  const chi = k => k[0] === 's' ? 'Disegno' : 'Incisione di Gustave Doré';
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
-  const evi = s => fmt(s).replace(/_([^_]+)_/g, '<mark>$1</mark>');
+  const evi = s => fmt(s).replace(/~/g, '').replace(/_([^_]+)_/g, '<mark>$1</mark>');
   const ver = s => evi(s).replace(/ \/ /g, '<br>');
   const nz = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘`]/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
   const mix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -145,15 +146,17 @@ const Es = (() => {
       return { controlla() { const s = [...h.querySelectorAll('.slot')], v = x => x.querySelector('.chip')?.textContent; if (!s.some(v)) return null; let g = 0; s.forEach((x, i) => { const ok = v(x) === e.r[i][1]; g += ok; x.classList.add(ok ? 'ok' : 'ko'); if (!ok) x.insertAdjacentHTML('beforeend', `<span class="giu">${esc(e.r[i][1])}</span>`); }); return g / n; } };
     },
     et(e, h) {
-      const c = e.z.map(z => [(z[1] + z[3]) / 2, (z[2] + z[4]) / 2].map(v => Math.max(12, Math.min(88, v))));
-      h.innerHTML = `<div class="tela"><div class="inc"><img src="img/${e.im}.jpg" alt="Incisione di Gustave Doré con ${e.z.length} punti da etichettare"></div>${e.z.map((z, i) => `<span class="slot" role="button" tabindex="0" data-s="${i}" aria-label="punto ${i + 1}" style="left:${c[i][0]}%;top:${c[i][1]}%">${i + 1}</span>`).join('')}</div>${banca(mix(e.z.map(z => z[0])).map((t, i) => chip(esc(t), i)))}`;
+      const c = e.p || e.z.map(z => [(z[1] + z[3]) / 2, (z[2] + z[4]) / 2].map(v => Math.max(12, Math.min(88, v)))), str = innerWidth < 760;
+      const img = `<div class="inc"><img src="img/${e.im}.jpg" alt="${chi(e.im)} con ${e.z.length} punti da etichettare"></div>`;
+      h.innerHTML = (str ? `<p class="att">Metti ogni nome accanto al suo numero.</p><div class="tela">${img}${e.z.map((z, i) => `<span class="pt" style="left:${c[i][0]}%;top:${c[i][1]}%">${i + 1}</span>`).join('')}</div><ol class="pun">${e.z.map((z, i) => `<li><b>${i + 1}</b>${slot(i, 'punto ' + (i + 1))}</li>`).join('')}</ol>`
+        : `<div class="tela">${img}${e.z.map((z, i) => `<span class="slot" role="button" tabindex="0" data-s="${i}" aria-label="punto ${i + 1}" style="left:${c[i][0]}%;top:${c[i][1]}%">${i + 1}</span>`).join('')}</div>`) + banca(mix(e.z.map(z => z[0])).map((t, i) => chip(esc(t), i)));
       trascina(h);
-      const num = () => h.querySelectorAll('.tela .slot').forEach((s, i) => { const ch = s.querySelector('.chip'); [...s.childNodes].forEach(x => x.nodeType === 3 && x.remove()); if (!ch) s.prepend(String(i + 1)); });
-      h.addEventListener('mosso', num);
-      return { controlla() { const s = [...h.querySelectorAll('.tela .slot')], v = x => x.querySelector('.chip')?.textContent; if (!s.some(v)) return null; let g = 0; const no = []; s.forEach((x, i) => { const ok = v(x) === e.z[i][0]; g += ok; x.classList.add(ok ? 'ok' : 'ko'); if (!ok) no.push(`Al punto ${i + 1} va «${e.z[i][0]}».`); }); h.dataset.nota = no.join(' '); return g / s.length; } };
+      const S = () => [...h.querySelectorAll('.slot')];
+      if (!str) h.addEventListener('mosso', () => S().forEach((s, i) => { const ch = s.querySelector('.chip'); [...s.childNodes].forEach(x => x.nodeType === 3 && x.remove()); if (!ch) s.prepend(String(i + 1)); }));
+      return { controlla() { const s = S(), v = x => x.querySelector('.chip')?.textContent; if (!s.some(v)) return null; let g = 0; const no = []; s.forEach((x, i) => { const ok = v(x) === e.z[i][0]; g += ok; x.classList.add(ok ? 'ok' : 'ko'); if (!ok) no.push(`Al punto ${i + 1} va «${e.z[i][0]}».`); }); h.dataset.nota = no.join(' '); return g / s.length; } };
     },
     seg(e, h) {
-      h.innerHTML = `<div class="tela seg" tabindex="0" role="application" aria-label="Incisione. Tocca il punto richiesto, oppure sposta il segnaposto con le frecce"><div class="inc"><img src="img/${e.im}.jpg" alt="Incisione di Gustave Doré"></div></div><p class="att" style="margin-top:12px">Tocca l’immagine per mettere il segnaposto. Puoi spostarlo toccando un altro punto.</p>`;
+      h.innerHTML = `<div class="tela seg" tabindex="0" role="application" aria-label="${chi(e.im)}. Tocca il punto richiesto, oppure sposta il segnaposto con le frecce"><div class="inc"><img src="img/${e.im}.jpg" alt="${chi(e.im)}"></div></div><p class="att" style="margin-top:12px">Tocca l’immagine per mettere il segnaposto. Puoi spostarlo toccando un altro punto.</p>`;
       const t = h.firstElementChild; let p = null;
       const metti = (x, y) => { p = [Math.max(0, Math.min(100, x)), Math.max(0, Math.min(100, y))]; let s = t.querySelector('.pin'); if (!s) t.append(s = el('<span class="pin"></span>')); s.style.left = p[0] + '%'; s.style.top = p[1] + '%'; };
       t.addEventListener('click', ev => { if (h.dataset.fermo) return; const r = t.getBoundingClientRect(); metti((ev.clientX - r.left) / r.width * 100, (ev.clientY - r.top) / r.height * 100); });
@@ -167,15 +170,15 @@ const Es = (() => {
       return { controlla() { const s = [...h.querySelectorAll('.slot')], v = x => x.querySelector('.chip')?.textContent; if (!s.some(v)) return null; let g = 0; s.forEach(x => { const w = e.c[x.dataset.s][1], ok = v(x) === w; g += ok; segnaSlot(x, ok, esc(w)); }); return g / s.length; } };
     },
     ev(e, h) {
-      let n = 0; const giuste = new Set();
-      h.innerHTML = `<p class="att">Tocca le parole per evidenziarle.</p><p class="evd">${e.v.map(l => { let on = false; return l.split(/(_|\s+)/).filter(x => x && x.trim()).map(t => { if (t === '_') { on = !on; return ''; } if (/^[^A-Za-zÀ-ÿ]+$/.test(t)) return esc(t); const i = n++; if (on) giuste.add(i); return `<button type="button" aria-pressed="false" data-w="${i}">${esc(t)}</button>`; }).join(' '); }).join('<br>')}</p>`;
+      let n = 0; const giuste = new Set(), libere = new Set();
+      h.innerHTML = `<p class="att">Tocca le parole per evidenziarle.</p><p class="evd">${e.v.map(l => { let on = false, fac = false; return l.split(/(_|~|\s+)/).filter(x => x && x.trim()).map(t => { if (t === '_') { on = !on; return ''; } if (t === '~') { fac = !fac; return ''; } if (/^[^A-Za-zÀ-ÿ]+$/.test(t)) return esc(t); const i = n++; if (on) giuste.add(i); if (fac) libere.add(i); return `<button type="button" aria-pressed="false" data-w="${i}">${esc(t)}</button>`; }).join(' '); }).join('<br>')}</p>`;
       h.addEventListener('click', ev => { const b = ev.target.closest('[data-w]'); if (b && !h.dataset.fermo) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); });
-      return { controlla() { const b = [...h.querySelectorAll('[data-w]')], s = b.filter(x => x.getAttribute('aria-pressed') === 'true'); if (!s.length) return null; let g = 0; b.forEach((x, i) => { const on = s.includes(x), v = giuste.has(i); x.setAttribute('aria-pressed', 'false'); if (on && v) { g++; x.classList.add('ok'); } else if (on) { g -= .5; x.classList.add('ko'); } else if (v) x.classList.add('man'); }); return Math.max(0, g / giuste.size); } };
+      return { controlla() { const b = [...h.querySelectorAll('[data-w]')], s = b.filter(x => x.getAttribute('aria-pressed') === 'true'); if (!s.length) return null; let g = 0; b.forEach((x, i) => { const on = s.includes(x), v = giuste.has(i); x.setAttribute('aria-pressed', 'false'); if (on && v) { g++; x.classList.add('ok'); } else if (on && libere.has(i)) x.classList.add('ok'); else if (on) { g -= .5; x.classList.add('ko'); } else if (v) x.classList.add('man'); }); return Math.max(0, g / giuste.size); } };
     },
     cru(e, h) {
       const G = e.g, C = {}, P = G.p; P.forEach(([num, w, , x, y, d], k) => [...w].forEach((ch, i) => { const c = (d === 'o' ? x + i : x) + ',' + (d === 'o' ? y : y + i); (C[c] ||= { ch, p: [] }).p.push(k); if (!i) C[c].n = num; }));
       const lista = d => P.map((p, k) => p[5] === d ? `<button type="button" data-p="${k}"><b>${p[0]}.</b> ${esc(p[2])} <span class="att">(${p[1].length})</span></button>` : '').join('');
-      h.innerHTML = `<div class="cru"><div class="gri" style="grid-template-columns:repeat(${G.w},minmax(0,1fr));width:min(100%,${G.w * 40}px)">${[...Array(G.h)].flatMap((_, y) => [...Array(G.w)].map((_, x) => { const c = C[x + ',' + y]; return c ? `<div>${c.n ? `<small>${c.n}</small>` : ''}<input data-c="${x},${y}" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="colonna ${x + 1}, riga ${y + 1}"></div>` : '<div></div>'; })).join('')}</div><div class="def"><h3>Orizzontali</h3>${lista('o')}<h3>Verticali</h3>${lista('v')}</div></div>`;
+      h.innerHTML = `<div class="cru"><div class="gri" style="grid-template-columns:repeat(${G.w},minmax(0,1fr));width:min(100%,${G.w * 40}px)">${[...Array(G.h)].flatMap((_, y) => [...Array(G.w)].map((_, x) => { const c = C[x + ',' + y]; return c ? `<div>${c.n ? `<small>${c.n}</small>` : ''}<input data-c="${x},${y}" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="colonna ${x + 1}, riga ${y + 1}"></div>` : '<div></div>'; })).join('')}</div><div class="def2"><h3>Orizzontali</h3>${lista('o')}<h3>Verticali</h3>${lista('v')}</div></div>`;
       let att = 0; const cella = c => h.querySelector(`[data-c="${c}"]`), celle = k => { const [, w, , x, y, d] = P[k]; return [...w].map((_, i) => (d === 'o' ? x + i : x) + ',' + (d === 'o' ? y : y + i)); };
       const accendi = k => { att = k; h.querySelectorAll('.at').forEach(x => x.classList.remove('at')); celle(k).forEach(c => cella(c).classList.add('at')); h.querySelector(`[data-p="${k}"]`).classList.add('at'); };
       h.addEventListener('click', ev => { const b = ev.target.closest('[data-p]'); if (b) { accendi(+b.dataset.p); (celle(att).map(cella).find(x => !x.value) || cella(celle(att)[0])).focus(); } const i = ev.target.closest('[data-c]'); if (i) { const q = C[i.dataset.c].p; accendi(q.includes(att) && q.length > 1 && document.activeElement === i && i.dataset.g ? q.find(z => z !== att) : q.includes(att) ? att : q[0]); h.querySelectorAll('[data-g]').forEach(z => delete z.dataset.g); i.dataset.g = 1; i.select(); } });
@@ -186,6 +189,8 @@ const Es = (() => {
       return { controlla() { if (![...h.querySelectorAll('[data-c]')].some(x => x.value)) return null; let g = 0; P.forEach((p, k) => { const ok = celle(k).every(c => cella(c).value === C[c].ch); g += ok; const b = h.querySelector(`[data-p="${k}"]`); b.classList.add(ok ? 'ok' : 'ko'); if (!ok) b.insertAdjacentHTML('beforeend', `<span class="giu">${p[1]}</span>`); }); Object.keys(C).forEach(c => { const i = cella(c); i.classList.remove('at'); i.classList.add(i.value === C[c].ch ? 'ok' : 'ko'); i.value = C[c].ch; }); return g / P.length; } };
     }
   };
-  const monta = (e, h, lv) => { const r = T[e.k](e, h, lv); return { giusta: r.giusta, controlla() { const g = r.controlla(); if (g !== null) ferma(h); return g; } }; };
+  const MAX = { ab: [0, 4, 5, 9], ord: [0, 4, 6, 9], imm: [0, 3, 4, 6], imo: [0, 4, 5, 9] };
+  const riduci = (e, lv) => { const m = MAX[e.k]?.[lv], c = e.c || e.it; if (!m || !c || c.length <= m || e.vs) return e; const s = mix(c.map((_, i) => i)).slice(0, m).sort((a, b) => a - b), p = L => L && s.map(i => L[i]); return { ...e, c: p(e.c), it: p(e.it), y: p(e.y) }; };
+  const monta = (e0, h, lv) => { const e = riduci(e0, lv), r = T[e.k](e, h, lv); return { e, giusta: r.giusta, controlla() { const g = r.controlla(); if (g !== null) ferma(h); return g; } }; };
   return { POS, monta, TIPI, nomeTipo, esc, fmt, evi, ver, nz, mix, inc };
 })();
