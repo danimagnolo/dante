@@ -741,7 +741,7 @@
     "par di lungi un molin che ’l vento gira,",
     "veder mi parve _un tal dificio_ allotta;"
    ],
-   "Lucifero è paragonato a un mulino e a una gramola, cioè a due macchine; le anime della Giudecca a una pagliuzza nel vetro e a un arco. Nel canto gli esseri viventi diventano oggetti. La similitudine del v. 80, «com’om che sale», dice invece la verità che Dante non ha ancora capito, perché Virgilio sta davvero salendo."
+   "Lucifero, nella nebbia, sembra un mulino a vento. Il mostro più atteso appare come una macchina."
   ],
   [
    "Paronomasia",
@@ -759,7 +759,7 @@
    [
     "e trasparien _come_ festuca in vetro."
    ],
-   "Lucifero è paragonato a un mulino e a una gramola, cioè a due macchine; le anime della Giudecca a una pagliuzza nel vetro e a un arco. Nel canto gli esseri viventi diventano oggetti. La similitudine del v. 80, «com’om che sale», dice invece la verità che Dante non ha ancora capito, perché Virgilio sta davvero salendo."
+   "I dannati si vedono sotto il ghiaccio come fili di paglia dentro il vetro. Nessuno di loro parla più."
   ],
   [
    "Anafora",
@@ -777,7 +777,7 @@
    [
     "_la creatura ch’ebbe il bel sembiante,_"
    ],
-   "Lucifero è indicato attraverso la bellezza perduta e un titolo che rovescia quello di Dio (Inf. I, 124); Cristo attraverso la sua innocenza; il centro della Terra con la fisica del tempo;."
+   "Un tempo aveva il più bel viso della creazione. Virgilio lo ricorda proprio mentre lo mostra."
   ],
   [
    "Apostrofe",
@@ -795,7 +795,7 @@
    [
     "Io non _mori’_ e non rimasi _vivo;_"
    ],
-   "Dante è sospeso fra la vita e la morte, Lucifero fra la bellezza di prima e la bruttezza di adesso, i due emisferi fra sera e mattino."
+   "Né morto né vivo. Dante non trova la parola, e la chiede a chi legge."
   ],
   [
    "Perifrasi",
@@ -804,7 +804,7 @@
    [
     "_Lo ’mperador del doloroso regno_"
    ],
-   "Lucifero è indicato attraverso la bellezza perduta e un titolo che rovescia quello di Dio (Inf. I, 124); Cristo attraverso la sua innocenza; il centro della Terra con la fisica del tempo;."
+   "Un imperatore, sì, ma del dolore. Il titolo suona solenne e vuoto."
   ],
   [
    "Antitesi",
@@ -813,7 +813,7 @@
    [
     "S’el fu sì _bel_ com’elli è ora _brutto,_"
    ],
-   "Dante è sospeso fra la vita e la morte, Lucifero fra la bellezza di prima e la bruttezza di adesso, i due emisferi fra sera e mattino."
+   "Bello allora, brutto adesso. La caduta è scritta nel suo aspetto."
   ],
   [
    "Metafora",
@@ -822,7 +822,7 @@
    [
     "e contra ’l suo fattore _alzò le ciglia,_"
    ],
-   "Un gesto degli occhi racchiude la superbia della ribellione; il gigante, visto dal mondo, diventa un verme che buca una mela."
+   "Alzò le ciglia contro chi l’aveva creato. La ribellione comincia da uno sguardo."
   ],
   [
    "Iperbole",
@@ -840,7 +840,7 @@
    [
     "un peccatore, _a guisa di_ maciulla,"
    ],
-   "Lucifero è paragonato a un mulino e a una gramola, cioè a due macchine; le anime della Giudecca a una pagliuzza nel vetro e a un arco. Nel canto gli esseri viventi diventano oggetti. La similitudine del v. 80, «com’om che sale», dice invece la verità che Dante non ha ancora capito, perché Virgilio sta davvero salendo."
+   "Le mascelle lavorano come una gramola, lo strumento che schiaccia il lino. Il re del male è un attrezzo."
   ],
   [
    "Metafora",
@@ -849,7 +849,7 @@
    [
     "al pel del _vermo reo che ’l mondo fóra._"
    ],
-   "Un gesto degli occhi racchiude la superbia della ribellione; il gigante, visto dal mondo, diventa un verme che buca una mela."
+   "È un verme che ha bucato il mondo, come una mela. Tutta la grandezza è sparita."
   ],
   [
    "Perifrasi",
@@ -859,7 +859,7 @@
     "quand’io mi volsi, tu passasti _’l punto_",
     "_al qual si traggon d’ogne parte i pesi._"
    ],
-   "Lucifero è indicato attraverso la bellezza perduta e un titolo che rovescia quello di Dio (Inf. I, 124); Cristo attraverso la sua innocenza; il centro della Terra con la fisica del tempo;."
+   "È il centro della Terra. Passato quel punto, scendere vuol dire salire."
   ],
   [
    "Perifrasi",
@@ -868,7 +868,7 @@
    [
     "fu _l’uom che nacque e visse sanza pecca;_"
    ],
-   "Lucifero è indicato attraverso la bellezza perduta e un titolo che rovescia quello di Dio (Inf. I, 124); Cristo attraverso la sua innocenza; il centro della Terra con la fisica del tempo;."
+   "L’uomo nato e vissuto senza peccato è Cristo, che nell’Inferno non viene mai nominato."
   ],
   [
    "Antitesi",
@@ -877,7 +877,7 @@
    [
     "Qui è da _man,_ quando di là è _sera;_"
    ],
-   "Dante è sospeso fra la vita e la morte, Lucifero fra la bellezza di prima e la bruttezza di adesso, i due emisferi fra sera e mattino."
+   "Mattina di qua, sera di là. I due emisferi hanno ore opposte."
   ],
   [
    "Personificazione",
@@ -1227,7 +1227,7 @@
   {
    "id": "c34.26",
    "k": "ord",
-   "l": 1,
+   "l": 0,
    "q": "Metti in ordine i momenti del canto.",
    "it": [
     "Le insegne del re e il mulino nella nebbia",
@@ -1566,31 +1566,31 @@
   {
    "id": "c34.35",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano la similitudine.",
    "v": [
     "e trasparien _come_ festuca in vetro."
    ],
    "a": 12,
-   "s": "Lucifero è paragonato a un mulino e a una gramola, cioè a due macchine; le anime della Giudecca a una pagliuzza nel vetro e a un arco. Nel canto gli esseri viventi diventano oggetti. La similitudine del v. 80, «com’om che sale», dice invece la verità che Dante non ha ancora capito, perché Virgilio sta davvero salendo.",
+   "s": "I dannati si vedono sotto il ghiaccio come fili di paglia dentro il vetro. Nessuno di loro parla più.",
    "f": "Similitudine"
   },
   {
    "id": "c34.36",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano l’antitesi.",
    "v": [
     "Io non _mori’_ e non rimasi _vivo;_"
    ],
    "a": 25,
-   "s": "Dante è sospeso fra la vita e la morte, Lucifero fra la bellezza di prima e la bruttezza di adesso, i due emisferi fra sera e mattino.",
+   "s": "Né morto né vivo. Dante non trova la parola, e la chiede a chi legge.",
    "f": "Antitesi"
   },
   {
    "id": "c34.37",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano la personificazione.",
    "v": [
     "_e la terra,_ che pria di qua si sporse,",
@@ -1633,7 +1633,7 @@
   {
    "id": "c34.39",
    "k": "mc",
-   "l": 1,
+   "l": 0,
    "q": "Quale momento racconta questa incisione di Gustave Doré?",
    "o": [
     "Lucifero confitto nel ghiaccio",
@@ -1648,7 +1648,7 @@
   {
    "id": "c34.40",
    "k": "mc",
-   "l": 1,
+   "l": 0,
    "q": "Quale momento racconta questa incisione di Gustave Doré?",
    "o": [
     "Maometto mostra la ferita",
@@ -1663,7 +1663,7 @@
   {
    "id": "c34.41",
    "k": "et",
-   "l": 1,
+   "l": 0,
    "q": "Trascina ogni nome sul punto giusto dell’incisione.",
    "im": "34-323",
    "z": [
@@ -1694,7 +1694,7 @@
   {
    "id": "c34.42",
    "k": "seg",
-   "l": 1,
+   "l": 0,
    "q": "Tocca «lo ’mperador del doloroso regno».",
    "im": "34-323",
    "z": [
@@ -1710,7 +1710,7 @@
   {
    "id": "c34.43",
    "k": "imm",
-   "l": 1,
+   "l": 0,
    "q": "Abbina ogni incisione al suo momento.",
    "c": [
     [
@@ -1826,6 +1826,1217 @@
      ]
     ]
    }
+  },
+  {
+   "id": "c34.101",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni nome alla sua descrizione.",
+   "c": [
+    [
+     "Lucifero",
+     "L’angelo ribelle confitto al centro della Terra"
+    ],
+    [
+     "Giuda",
+     "Il traditore di Gesù, nella bocca centrale"
+    ],
+    [
+     "Bruto",
+     "L’uccisore di Cesare, che si torce in silenzio"
+    ],
+    [
+     "Cassio",
+     "Il compagno di Bruto nella congiura"
+    ],
+    [
+     "Virgilio",
+     "La guida che usa Lucifero come una scala"
+    ]
+   ],
+   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+  },
+  {
+   "id": "c34.102",
+   "k": "ab",
+   "l": 0,
+   "q": "Chi pronuncia queste parole?",
+   "c": [
+    [
+     "«Vexilla regis prodeunt inferni» (v. 1)",
+     "Virgilio"
+    ],
+    [
+     "«Ecco Dite» (v. 20)",
+     "Virgilio"
+    ],
+    [
+     "«Quell’anima là sù c’ha maggior pena» (vv. 61-62)",
+     "Virgilio"
+    ],
+    [
+     "«Attienti ben, ché per cotali scale» (v. 82)",
+     "Virgilio"
+    ],
+    [
+     "«ov’è la ghiaccia? e questi com’ è fitto sì sottosopra» (vv. 103-104)",
+     "Dante"
+    ],
+    [
+     "«Tu imagini ancora d’esser di là dal centro» (vv. 106-107)",
+     "Virgilio"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.103",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni parola di Dante al suo significato nel canto.",
+   "c": [
+    [
+     "annotta (v. 5)",
+     "si fa notte"
+    ],
+    [
+     "festuca (v. 12)",
+     "filo di paglia"
+    ],
+    [
+     "ciglia (v. 35)",
+     "sopracciglia, sguardo"
+    ],
+    [
+     "vispistrello (v. 49)",
+     "pipistrello"
+    ],
+    [
+     "maciulla (v. 56)",
+     "strumento che schiaccia il lino"
+    ],
+    [
+     "membruto (v. 67)",
+     "robusto"
+    ],
+    [
+     "zanche (v. 79)",
+     "gambe"
+    ],
+    [
+     "burella (v. 98)",
+     "passaggio sotterraneo"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.104",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "che i giganti non fan con le sue braccia: / vedi oggimai quant’esser dee quel tutto / ch’a così fatta parte si confaccia.",
+     "che i giganti alle sue braccia: vedi ormai quanto deve essere grande l’intero, se è proporzionato a una parte così fatta."
+    ],
+    [
+     "«Quell’anima là sù c’ha maggior pena», / disse ’l maestro, «è Giuda Scarïotto, / che ’l capo ha dentro e fuor le gambe mena.",
+     "«Quell’anima lassù che ha la pena più grande», disse il maestro, «è Giuda Iscariota, che ha la testa dentro e fuori agita le gambe."
+    ],
+    [
+     "e l’altro è Cassio, che par sì membruto. / Ma la notte risurge, e oramai / è da partir, ché tutto avem veduto».",
+     "e l’altro è Cassio, che sembra così robusto. Ma la notte ritorna, e ormai dobbiamo partire, perché abbiamo visto tutto»."
+    ],
+    [
+     "«Attienti ben, ché per cotali scale», / disse ’l maestro, ansando com’uom lasso, / «conviensi dipartir da tanto male».",
+     "«Tieniti bene, perché con scale come queste», disse il maestro, ansimando come un uomo sfinito, «bisogna andarsene da tanto male»."
+    ],
+    [
+     "e venne a l’emisperio nostro; e forse / per fuggir lui lasciò qui loco vòto / quella ch’appar di qua, e sù ricorse».",
+     "e venne al nostro emisfero; e forse per fuggire da lui quella che appare di qua lasciò il vuoto di questo luogo, e corse verso l’alto»."
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.105",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "e la destra parea tra bianca e gialla; / la sinistra a vedere era tal, quali / vegnon di là onde ’l Nilo s’avvalla.",
+     "e la destra sembrava fra bianca e gialla; la sinistra, a vederla, era del colore di quelli che vengono dal paese in cui il Nilo scende a valle."
+    ],
+    [
+     "volse la testa ov’elli avea le zanche, / e aggrappossi al pel com’om che sale, / sì che ’n inferno i’ credea tornar anche.",
+     "girò la testa dove lui aveva le gambe, e si afferrò al pelo come uno che sale, tanto che credevo di tornare ancora in Inferno."
+    ],
+    [
+     "Poi uscì fuor per lo fóro d’un sasso / e puose me in su l’orlo a sedere; / appresso porse a me l’accorto passo.",
+     "Poi uscì fuori dal buco di una roccia, e mi mise a sedere sull’orlo; dopo mosse verso di me il suo passo prudente."
+    ],
+    [
+     "Di là fosti cotanto quant’ io scesi; / quand’io mi volsi, tu passasti ’l punto / al qual si traggon d’ogne parte i pesi.",
+     "Sei stato di là per tutto il tempo in cui sono sceso; quando mi girai, superasti il punto verso cui da ogni parte sono attirati i pesi."
+    ],
+    [
+     "d’un ruscelletto che quivi discende / per la buca d’un sasso, ch’elli ha roso, / col corso ch’elli avvolge, e poco pende.",
+     "di un ruscelletto, che lì scende attraverso una roccia, nel buco che la sua corrente ha consumato, a spirale e poco ripido."
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.106",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni verso a quello che lo segue.",
+   "c": [
+    [
+     "o quando l’emisperio nostro annotta,",
+     "par di lungi un molin che ’l vento gira,"
+    ],
+    [
+     "d’innanzi mi si tolse e fé restarmi,",
+     "«Ecco Dite», dicendo, «ed ecco il loco"
+    ],
+    [
+     "Com’ io divenni allor gelato e fioco,",
+     "nol dimandar, lettor, ch’i’ non lo scrivo,"
+    ],
+    [
+     "nol dimandar, lettor, ch’i’ non lo scrivo,",
+     "però ch’ogne parlar sarebbe poco."
+    ],
+    [
+     "pensa oggimai per te, s’hai fior d’ingegno,",
+     "qual io divenni, d’uno e d’altro privo."
+    ],
+    [
+     "salimmo sù, el primo e io secondo,",
+     "tanto ch’i’ vidi de le cose belle"
+    ]
+   ],
+   "s": "Leggere i versi a coppie aiuta a ricordarli."
+  },
+  {
+   "id": "c34.107",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni figura all’effetto che produce.",
+   "c": [
+    [
+     "Paronomasia, «metto … metro» (v. 10)",
+     "Il suono quasi uguale di «metto» e «metro» rende fisico lo sforzo di mettere la paura dentro il verso"
+    ],
+    [
+     "Perifrasi, «la creatura ch’ebbe il bel sembiante» (v. 18)",
+     "Un tempo aveva il più bel viso della creazione"
+    ],
+    [
+     "Apostrofe, «lettor» (v. 23)",
+     "Dante chiama in causa il lettore nel momento in cui dichiara che le parole non bastano"
+    ],
+    [
+     "Similitudine, «Come quando … un tal dificio» (vv. 4-7)",
+     "Lucifero, nella nebbia, sembra un mulino a vento"
+    ],
+    [
+     "Anafora, «Altre … altre» (v. 13)",
+     "La ripetizione scandisce una rassegna fredda di corpi deformati, come oggetti in una vetrina"
+    ],
+    [
+     "Antitesi, «bel … brutto» (v. 34)",
+     "Bello allora, brutto adesso"
+    ]
+   ],
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+  },
+  {
+   "id": "c34.108",
+   "k": "ord",
+   "l": 0,
+   "q": "Come escono dall’Inferno? Metti in ordine i passaggi.",
+   "it": [
+    "Dante si stringe al collo di Virgilio",
+    "Scendono aggrappati al pelo di Lucifero",
+    "All’altezza dell’anca Virgilio si capovolge",
+    "Dante vede le gambe di Lucifero in alto",
+    "Seguono il suono di un ruscello",
+    "Escono a rivedere le stelle"
+   ],
+   "y": [
+    "v. 70",
+    "vv. 73-75",
+    "vv. 76-80",
+    "vv. 88-90",
+    "vv. 127-132",
+    "v. 139"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.109",
+   "k": "ord",
+   "l": 0,
+   "q": "In che ordine Dante descrive Lucifero?",
+   "it": [
+    "Da lontano sembra un mulino a vento",
+    "La sua grandezza, paragonata ai giganti",
+    "Le tre facce",
+    "Le sei ali di pipistrello",
+    "Le tre bocche che masticano i traditori"
+   ],
+   "y": [
+    "vv. 4-7",
+    "vv. 28-33",
+    "vv. 37-45",
+    "vv. 46-52",
+    "vv. 55-60"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.110",
+   "k": "ord",
+   "l": 0,
+   "q": "In che ordine compaiono, o vengono nominati, nel canto?",
+   "it": [
+    "Lucifero",
+    "Giuda",
+    "Bruto",
+    "Cassio",
+    "Virgilio"
+   ],
+   "y": [
+    "v. 1",
+    "v. 61",
+    "v. 64",
+    "v. 67",
+    "v. 70"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.111",
+   "k": "ord",
+   "l": 0,
+   "q": "Metti in ordine le battute del canto.",
+   "it": [
+    "Virgilio, «Vexilla regis prodeunt inferni»",
+    "Virgilio, «Ecco Dite»",
+    "Virgilio, «Quell’anima là sù c’ha maggior pena»",
+    "Virgilio, «Attienti ben, ché per cotali scale»",
+    "Dante, «ov’è la ghiaccia? e questi com’ è fitto sì sottosopra»",
+    "Virgilio, «Tu imagini ancora d’esser di là dal centro»"
+   ],
+   "y": [
+    "v. 1",
+    "v. 20",
+    "vv. 61-62",
+    "v. 82",
+    "vv. 103-104",
+    "vv. 106-107"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.112",
+   "k": "ord",
+   "l": 0,
+   "q": "Rimetti in ordine i versi 22-25.",
+   "it": [
+    "Com’ io divenni allor gelato e fioco,",
+    "nol dimandar, lettor, ch’i’ non lo scrivo,",
+    "però ch’ogne parlar sarebbe poco.",
+    "Io non mori’ e non rimasi vivo;"
+   ],
+   "y": [
+    "v. 22",
+    "v. 23",
+    "v. 24",
+    "v. 25"
+   ],
+   "vs": 1,
+   "s": "Segui il senso e le rime."
+  },
+  {
+   "id": "c34.113",
+   "k": "ord",
+   "l": 2,
+   "q": "Rimetti in ordine i versi 16-21.",
+   "it": [
+    "Quando noi fummo fatti tanto avante,",
+    "ch’al mio maestro piacque di mostrarmi",
+    "la creatura ch’ebbe il bel sembiante,",
+    "d’innanzi mi si tolse e fé restarmi,",
+    "«Ecco Dite», dicendo, «ed ecco il loco",
+    "ove convien che di fortezza t’armi»."
+   ],
+   "y": [
+    "v. 16",
+    "v. 17",
+    "v. 18",
+    "v. 19",
+    "v. 20",
+    "v. 21"
+   ],
+   "vs": 1,
+   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+  },
+  {
+   "id": "c34.114",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_Come quando_ una grossa nebbia spira,",
+    "o quando l’emisperio nostro annotta,",
+    "par di lungi un molin che ’l vento gira,",
+    "veder mi parve _un tal dificio_ allotta;"
+   ],
+   "a": 4,
+   "s": "Lucifero, nella nebbia, sembra un mulino a vento. Il mostro più atteso appare come una macchina.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c34.115",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’anafora.",
+   "v": [
+    "_Altre_ sono a giacere; _altre_ stanno erte,"
+   ],
+   "a": 13,
+   "s": "La ripetizione scandisce una rassegna fredda di corpi deformati, come oggetti in una vetrina.",
+   "f": "Anafora"
+  },
+  {
+   "id": "c34.116",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "S’el fu sì _bel_ com’elli è ora _brutto,_"
+   ],
+   "a": 34,
+   "s": "Bello allora, brutto adesso. La caduta è scritta nel suo aspetto.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c34.117",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "e contra ’l suo fattore _alzò le ciglia,_"
+   ],
+   "a": 35,
+   "s": "Alzò le ciglia contro chi l’aveva creato. La ribellione comincia da uno sguardo.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c34.118",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’iperbole.",
+   "v": [
+    "Sotto ciascuna uscivan due grand’ali,",
+    "quanto si convenia a tanto uccello:",
+    "_vele di mar non vid’io mai cotali._"
+   ],
+   "a": 46,
+   "s": "Le ali di Lucifero superano ogni vela vista sul mare; anche la proporzione dei vv. 30-33 è un’iperbole, che lascia al lettore il calcolo.",
+   "f": "Iperbole"
+  },
+  {
+   "id": "c34.119",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "un peccatore, _a guisa di_ maciulla,"
+   ],
+   "a": 56,
+   "s": "Le mascelle lavorano come una gramola, lo strumento che schiaccia il lino. Il re del male è un attrezzo.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c34.120",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "al pel del _vermo reo che ’l mondo fóra._"
+   ],
+   "a": 108,
+   "s": "È un verme che ha bucato il mondo, come una mela. Tutta la grandezza è sparita.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c34.121",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "Qui è da _man,_ quando di là è _sera;_"
+   ],
+   "a": 118,
+   "s": "Mattina di qua, sera di là. I due emisferi hanno ore opposte.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c34.122",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "Quando noi fummo fatti tanto avante,",
+    "ch’al mio maestro piacque di mostrarmi",
+    "_la creatura ch’ebbe il bel sembiante,_"
+   ],
+   "a": 16,
+   "s": "Un tempo aveva il più bel viso della creazione. Virgilio lo ricorda proprio mentre lo mostra.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c34.123",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’apostrofe.",
+   "v": [
+    "nol dimandar, _lettor,_ ch’i’ non lo scrivo,"
+   ],
+   "a": 23,
+   "s": "Dante chiama in causa il lettore nel momento in cui dichiara che le parole non bastano.",
+   "f": "Apostrofe"
+  },
+  {
+   "id": "c34.124",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "_Lo ’mperador del doloroso regno_",
+    "da mezzo ’l petto uscia fuor de la ghiaccia;",
+    "e più con un gigante io mi convegno,"
+   ],
+   "a": 28,
+   "s": "Un imperatore, sì, ma del dolore. Il titolo suona solenne e vuoto.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c34.125",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "quand’io mi volsi, tu passasti _’l punto_",
+    "_al qual si traggon d’ogne parte i pesi._"
+   ],
+   "a": 110,
+   "s": "È il centro della Terra. Passato quel punto, scendere vuol dire salire.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c34.126",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la paronomasia.",
+   "v": [
+    "Già era, e con paura il _metto_ in _metro,_"
+   ],
+   "a": 10,
+   "s": "Il suono quasi uguale di «metto» e «metro» rende fisico lo sforzo di mettere la paura dentro il verso.",
+   "f": "Paronomasia"
+  },
+  {
+   "id": "c34.127",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «si fa notte»? Evidenziala.",
+   "v": [
+    "Come quando una grossa nebbia spira,",
+    "o quando l’emisperio nostro _annotta,_",
+    "par di lungi un molin che ’l vento gira,"
+   ],
+   "a": 4,
+   "s": "«annotta», v. 5."
+  },
+  {
+   "id": "c34.128",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «filo di paglia»? Evidenziala.",
+   "v": [
+    "Già era, e con paura il metto in metro,",
+    "là dove l’ombre tutte eran coperte,",
+    "e trasparien come _festuca_ in vetro."
+   ],
+   "a": 10,
+   "s": "«festuca», v. 12."
+  },
+  {
+   "id": "c34.129",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «sopracciglia, sguardo»? Evidenziala.",
+   "v": [
+    "S’el fu sì bel com’elli è ora brutto,",
+    "e contra ’l suo fattore alzò le _ciglia,_",
+    "ben dee da lui procedere ogne lutto."
+   ],
+   "a": 34,
+   "s": "«ciglia», v. 35."
+  },
+  {
+   "id": "c34.130",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «pipistrello»? Evidenziala.",
+   "v": [
+    "Non avean penne, ma di _vispistrello_",
+    "era lor modo; e quelle svolazzava,",
+    "sì che tre venti si movean da ello:"
+   ],
+   "a": 49,
+   "s": "«vispistrello», v. 49."
+  },
+  {
+   "id": "c34.131",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «strumento che schiaccia il lino»? Evidenziala.",
+   "v": [
+    "Da ogne bocca dirompea co’ denti",
+    "un peccatore, a guisa di _maciulla,_",
+    "sì che tre ne facea così dolenti."
+   ],
+   "a": 55,
+   "s": "«maciulla», v. 56."
+  },
+  {
+   "id": "c34.132",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «robusto»? Evidenziala.",
+   "v": [
+    "e l’altro è Cassio, che par sì _membruto._",
+    "Ma la notte risurge, e oramai",
+    "è da partir, ché tutto avem veduto»."
+   ],
+   "a": 67,
+   "s": "«membruto», v. 67."
+  },
+  {
+   "id": "c34.133",
+   "k": "cat",
+   "l": 2,
+   "q": "Quale figura retorica riconosci? Dividi gli esempi.",
+   "g": [
+    "Similitudine",
+    "Antitesi",
+    "Metafora"
+   ],
+   "c": [
+    [
+     "«Come quando … un tal dificio» (vv. 4-7)",
+     0
+    ],
+    [
+     "«come» (v. 12)",
+     0
+    ],
+    [
+     "«a guisa di» (v. 56)",
+     0
+    ],
+    [
+     "«mori’ … vivo» (v. 25)",
+     1
+    ],
+    [
+     "«bel … brutto» (v. 34)",
+     1
+    ],
+    [
+     "«man … sera» (v. 118)",
+     1
+    ],
+    [
+     "«alzò le ciglia» (v. 35)",
+     2
+    ],
+    [
+     "«vermo reo che ’l mondo fóra» (v. 108)",
+     2
+    ]
+   ],
+   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+  },
+  {
+   "id": "c34.134",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "34-323",
+   "z": [
+    [
+     "Lucifero",
+     27,
+     28,
+     54,
+     56
+    ],
+    [
+     "Le ali",
+     0,
+     15,
+     74,
+     50
+    ],
+    [
+     "Dante e Virgilio",
+     62,
+     52,
+     72,
+     79
+    ],
+    [
+     "I traditori nel ghiaccio",
+     40,
+     68,
+     72,
+     94
+    ]
+   ],
+   "s": "Lucifero confitto nel ghiaccio, vv. 28-33.",
+   "p": [
+    [
+     42.8,
+     49.0
+    ],
+    [
+     37.0,
+     32.5
+    ],
+    [
+     67.0,
+     65.5
+    ],
+    [
+     56.0,
+     81.0
+    ]
+   ]
+  },
+  {
+   "id": "c34.135",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "34-329",
+   "z": [
+    [
+     "Virgilio",
+     60,
+     46,
+     71,
+     76
+    ],
+    [
+     "Dante",
+     53,
+     49,
+     62,
+     77
+    ],
+    [
+     "L’uscita verso la luce",
+     12,
+     14,
+     56,
+     56
+    ]
+   ],
+   "s": "Il cammino nascosto verso la luce, vv. 133-135.",
+   "p": [
+    [
+     67.3,
+     53.5
+    ],
+    [
+     57.5,
+     63.0
+    ],
+    [
+     34.0,
+     35.0
+    ]
+   ]
+  },
+  {
+   "id": "c34.136",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "34-331",
+   "z": [
+    [
+     "Virgilio",
+     56,
+     25,
+     67,
+     43
+    ],
+    [
+     "Dante",
+     65,
+     29,
+     76,
+     48
+    ],
+    [
+     "Il cielo stellato",
+     4,
+     0,
+     96,
+     24
+    ]
+   ],
+   "s": "L’uscita, sotto le stelle, vv. 136-139.",
+   "p": [
+    [
+     57.8,
+     31.0
+    ],
+    [
+     70.5,
+     38.5
+    ],
+    [
+     50.0,
+     12
+    ]
+   ]
+  },
+  {
+   "id": "c34.137",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca Lucifero.",
+   "im": "34-323",
+   "z": [
+    [
+     26,
+     26,
+     55,
+     57
+    ]
+   ],
+   "s": "«Da mezzo ’l petto uscia fuor de la ghiaccia», v. 29."
+  },
+  {
+   "id": "c34.138",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca le stelle.",
+   "im": "34-331",
+   "z": [
+    [
+     0,
+     0,
+     100,
+     26
+    ]
+   ],
+   "s": "«E quindi uscimmo a riveder le stelle», v. 139."
+  },
+  {
+   "id": "c34.139",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca l’uscita.",
+   "im": "34-329",
+   "z": [
+    [
+     10,
+     10,
+     60,
+     58
+    ]
+   ],
+   "s": "«Per un pertugio tondo», v. 138."
+  },
+  {
+   "id": "c34.140",
+   "k": "mc",
+   "l": 0,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "im": "34-331",
+   "o": [
+    "L’uscita, sotto le stelle",
+    "Lucifero confitto nel ghiaccio",
+    "Il cammino nascosto verso la luce",
+    "Nembrot e il suo corno"
+   ],
+   "a": 0,
+   "s": "L’uscita, sotto le stelle, vv. 136-139."
+  },
+  {
+   "id": "c34.141",
+   "k": "imm",
+   "l": 0,
+   "q": "A quale canto appartiene ogni incisione?",
+   "c": [
+    [
+     "31-291",
+     "Canto XXXI"
+    ],
+    [
+     "32-309",
+     "Canto XXXII"
+    ],
+    [
+     "33-315",
+     "Canto XXXIII"
+    ],
+    [
+     "34-323",
+     "Canto XXXIV"
+    ]
+   ],
+   "s": "Canto XXXI, nembrot e il suo corno. Canto XXXII, ugolino morde la testa di Ruggieri. Canto XXXIII, gaddo cade ai piedi del padre. Canto XXXIV, lucifero confitto nel ghiaccio."
+  },
+  {
+   "id": "c34.142",
+   "k": "imo",
+   "l": 0,
+   "q": "Metti le incisioni nell’ordine del viaggio.",
+   "it": [
+    [
+     "31-291",
+     "Nembrot e il suo corno",
+     "canto XXXI"
+    ],
+    [
+     "32-309",
+     "Ugolino morde la testa di Ruggieri",
+     "canto XXXII"
+    ],
+    [
+     "33-315",
+     "Gaddo cade ai piedi del padre",
+     "canto XXXIII"
+    ],
+    [
+     "34-323",
+     "Lucifero confitto nel ghiaccio",
+     "canto XXXIV"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.143",
+   "k": "imm",
+   "l": 0,
+   "q": "Abbina ogni incisione al verso che illustra.",
+   "c": [
+    [
+     "34-323",
+     "«Lo ’mperador del doloroso regno»"
+    ],
+    [
+     "34-329",
+     "«Lo duca e io per quel cammino ascoso»"
+    ],
+    [
+     "34-331",
+     "«salimmo sù, el primo e io secondo»"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c34.144",
+   "k": "imo",
+   "l": 0,
+   "q": "Metti le incisioni nell’ordine del canto.",
+   "it": [
+    [
+     "34-323",
+     "Lucifero confitto nel ghiaccio",
+     "vv. 28-33"
+    ],
+    [
+     "34-329",
+     "Il cammino nascosto verso la luce",
+     "vv. 133-135"
+    ],
+    [
+     "34-331",
+     "L’uscita, sotto le stelle",
+     "vv. 136-139"
+    ]
+   ],
+   "s": ""
+  }
+ ],
+ "pers": [
+  {
+   "id": "lucifero",
+   "n": "Lucifero",
+   "k": [
+    "Lucifero",
+    "Dite"
+   ],
+   "g": 0,
+   "ru": "L’angelo ribelle confitto al centro della Terra",
+   "v": [
+    [
+     1,
+     60
+    ],
+    [
+     88,
+     126
+    ]
+   ],
+   "im": [
+    "34-323",
+    "40% 38%",
+    1.9,
+    1.2
+   ],
+   "chi": "Esce dal ghiaccio dal petto in su. Ha tre facce, sei ali da pipistrello, sei occhi che piangono. Con ogni bocca mastica un peccatore, e il vento delle sue ali gela tutto il lago.",
+   "ori": "Il nome in latino vuol dire portatore di luce. Secondo la tradizione cristiana era il più bello degli angeli, si ribellò a Dio per superbia e fu gettato giù dal cielo. Dante lo chiama anche Dite e Belzebù.",
+   "dan": "È una parodia di Dio. Alle tre persone della Trinità rispondono tre facce mostruose. Non parla, non tenta, non comanda. Il re dell’Inferno è una macchina che batte le ali e mastica, prigioniero del gelo che produce lui stesso.",
+   "av": "Cadendo dall’emisfero sud scavò la voragine dell’Inferno. La terra, per paura di lui, si ritirò sotto il mare e risalì dall’altra parte, formando la montagna del Purgatorio. Il male, senza volerlo, ha preparato la strada della salvezza.",
+   "fo": "Isaia, 14, 12-15. Vangelo di Luca, 10, 18."
+  },
+  {
+   "id": "giuda",
+   "n": "Giuda",
+   "k": [
+    "Giuda"
+   ],
+   "g": 1,
+   "ru": "Il traditore di Gesù, nella bocca centrale",
+   "v": [
+    [
+     61,
+     63
+    ]
+   ],
+   "chi": "Ha la testa dentro la bocca di Lucifero e scalcia fuori con le gambe. La schiena è scorticata dagli artigli.",
+   "ori": "È uno dei dodici apostoli. Nei Vangeli consegna Gesù ai sacerdoti per trenta monete d’argento.",
+   "dan": "Ha tradito Dio stesso, e per questo la sua pena è la più grave. Da lui prende il nome la Giudecca, l’ultima zona del Cocito."
+  },
+  {
+   "id": "bruto",
+   "n": "Bruto",
+   "k": [
+    "Bruto"
+   ],
+   "g": 1,
+   "ru": "L’uccisore di Cesare, che si torce in silenzio",
+   "v": [
+    [
+     64,
+     66
+    ]
+   ],
+   "chi": "Pende dalla bocca nera, con la testa in basso. «Vedi come si storce, e non fa motto!».",
+   "ori": "Marco Giunio Bruto partecipò alla congiura contro Giulio Cesare, il 15 marzo del 44 a.C. Molti antichi lo consideravano un difensore della libertà.",
+   "dan": "Per Dante Cesare è il primo imperatore, e l’Impero è voluto da Dio. Chi lo uccise tradì l’ordine del mondo. Il suo silenzio ha comunque una dignità, che il poeta gli riconosce."
+  },
+  {
+   "id": "cassio",
+   "n": "Cassio",
+   "k": [
+    "Cassio"
+   ],
+   "g": 1,
+   "ru": "Il compagno di Bruto nella congiura",
+   "v": [
+    [
+     67,
+     67
+    ]
+   ],
+   "chi": "Virgilio lo indica come «membruto», cioè robusto.",
+   "ori": "Gaio Cassio Longino fu l’altro capo della congiura. Le fonti antiche lo descrivono magro. Dante forse lo ha confuso con un altro Cassio.",
+   "dan": "Con Bruto rappresenta il tradimento verso l’Impero, come Giuda quello verso la Chiesa. Le due autorità in cui Dante crede hanno lo stesso peso."
+  },
+  {
+   "id": "virgilio34",
+   "n": "Virgilio",
+   "k": [
+    "Virgilio"
+   ],
+   "g": 1,
+   "ru": "La guida che usa Lucifero come una scala",
+   "v": [
+    [
+     70,
+     139
+    ]
+   ],
+   "im": [
+    "34-331",
+    "62% 34%",
+    3.0,
+    1.6
+   ],
+   "chi": "Con Dante attaccato al collo si aggrappa al pelo del mostro, scende, a metà si capovolge e risale. Poi cammina per ore verso la luce.",
+   "ori": "Nell’*Eneide* la Sibilla avverte Enea che scendere agli inferi è facile, tornare indietro è la fatica.",
+   "dan": "«Per cotali scale / … conviensi dipartir da tanto male». Per uscire dal male bisogna attraversarlo. La ragione ha compiuto il suo lavoro, e i due escono insieme a rivedere il cielo."
+  }
+ ],
+ "qa": [
+  {
+   "q": "Che cosa succede nel canto XXXIV?",
+   "k": "riassunto trama sintesi breve succede",
+   "v": null,
+   "b": "Nella nebbia gelata appare qualcosa che somiglia a un mulino a vento. È Lucifero, piantato nel ghiaccio, enorme, con tre facce e sei ali di pipistrello che fanno il vento e gelano Cocito. In ogni bocca mastica un traditore, Giuda, Bruto e Cassio. Virgilio, con Dante aggrappato al collo, scende lungo il pelo del mostro, e a metà si capovolge, perché hanno superato il centro della Terra. Per un passaggio nascosto i due risalgono dall’altra parte, «e quindi uscimmo a riveder le stelle».",
+   "m": "Le parti del canto sono dieci. Le insegne del re e il mulino nella nebbia (vv. 1-9), La Giudecca, le ombre sepolte nel ghiaccio (vv. 10-15), «Ecco Dite» e lo smarrimento di Dante (vv. 16-27), Lo ’mperador del doloroso regno (vv. 28-36), Tre facce, sei ali e il vento che gela Cocito (vv. 37-54), Giuda, Bruto e Cassio (vv. 55-69), La discesa lungo il corpo di Lucifero (vv. 70-99), Il centro della Terra e le domande di Dante (vv. 100-120), La caduta di Lucifero e la nascita del Purgatorio (vv. 121-126), Il ruscelletto e le stelle (vv. 127-139)."
+  },
+  {
+   "q": "Com’è fatto Lucifero?",
+   "k": "lucifero aspetto tre facce ali colori descrizione grande",
+   "v": [
+    28,
+    60
+   ],
+   "b": "È gigantesco, immerso nel ghiaccio fino al petto. Ha tre facce, una rossa, una giallastra, una nera, e sei ali da pipistrello.",
+   "m": "Le tre facce sono il contrario della Trinità. Spesso si leggono come odio, impotenza e ignoranza, opposti all’amore, alla potenza e alla sapienza di Dio. Con sei occhi piange, e con tre bocche mastica."
+  },
+  {
+   "q": "Chi sono i peccatori, e come sono puniti?",
+   "k": "peccatori dannati chi punito pena punizione contrappasso colpa",
+   "v": null,
+   "b": "Traditori dei benefattori; nelle tre bocche di Lucifero Giuda, Bruto e Cassio. Interamente coperti dal ghiaccio, in posizioni diverse, visibili «come festuca in vetro»; Giuda, Bruto e Cassio maciullati dai denti e dagli artigli di Lucifero.",
+   "m": "Contrappasso per analogia. I traditori hanno colpito a freddo chi si fidava di loro e si sono chiusi a ogni calore di carità, perciò stanno nel ghiaccio; nella Giudecca, dove il tradimento colpisce l’amore più gratuito, il gelo li copre per intero e li riduce a oggetti muti, chiusi nel ghiaccio come una pagliuzza nel vetro. Lucifero, che volle innalzarsi fino a Dio, sta piantato nel punto più basso e più lontano da lui, e il vento delle sue ali gela il lago che lo imprigiona, sicché è lui stesso a fabbricarsi la prigione. Nelle sue bocche, infine, finiscono i tre uomini che hanno tradito le due autorità volute da Dio per la salvezza e la pace del genere umano, Cristo e l’Impero."
+  },
+  {
+   "q": "Chi sono i tre dannati nelle bocche di Lucifero?",
+   "k": "giuda bruto cassio tre traditori bocche mastica",
+   "v": [
+    55,
+    67
+   ],
+   "b": "Giuda, che tradì Gesù, Bruto e Cassio, che uccisero Giulio Cesare.",
+   "m": "Per Dante la Chiesa e l’Impero vengono da Dio. I tre hanno tradito i fondatori delle due autorità. Per un lettore di oggi, che studia Bruto come nemico della dittatura, la scelta può sorprendere."
+  },
+  {
+   "q": "Perché Lucifero non parla?",
+   "k": "non parla muto silenzio macchina passivo lucifero",
+   "v": [
+    28,
+    60
+   ],
+   "b": "Perché non è un tentatore potente. È un essere sconfitto, quasi una macchina, che non sa più fare altro che masticare e muovere le ali.",
+   "m": "Chi arriva fin qui si aspetta un grande avversario, e trova un mulino. Dante toglie al male ogni fascino. Più ci si allontana da Dio, meno resta di vita, di parola, di pensiero."
+  },
+  {
+   "q": "Perché il Cocito è ghiacciato?",
+   "k": "cocito ghiaccio vento ali perché gelato",
+   "v": [
+    46,
+    52
+   ],
+   "b": "Perché Lucifero batte le ali e produce tre venti, che gelano tutto il lago.",
+   "m": "Più cerca di volare via, più rinforza la propria prigione. Il male si tiene fermo da solo. L’idea risponde anche alla domanda di Dante nel canto XXXIII, quando aveva sentito un vento sul viso."
+  },
+  {
+   "q": "Come escono Dante e Virgilio dall’Inferno?",
+   "k": "uscita uscire centro terra pelo capovolge scala",
+   "v": [
+    70,
+    139
+   ],
+   "b": "Scendono lungo il corpo di Lucifero, passano il centro della Terra, si capovolgono e risalgono per un cunicolo fino all’altro emisfero.",
+   "m": "Il punto difficile è l’anca del mostro. Lì Virgilio si gira con la testa dove prima aveva i piedi, perché la forza di gravità cambia direzione. Dante crede di tornare indietro. Poi seguono al buio il rumore di un ruscello."
+  },
+  {
+   "q": "Perché Dante vede Lucifero a testa in giù?",
+   "k": "sottosopra gambe gravità centro terra emisfero capovolto",
+   "v": [
+    88,
+    120
+   ],
+   "b": "Perché ha superato il centro della Terra, e si trova nell’altro emisfero. Lucifero non si è mosso, è cambiato il punto di vista.",
+   "m": "Virgilio spiega che Lucifero è piantato dove si raccolgono tutti i pesi. Dante sapeva che la Terra è rotonda, come tutte le persone istruite del suo tempo. La scena è una piccola lezione di fisica."
+  },
+  {
+   "q": "Che cosa vuol dire «E quindi uscimmo a riveder le stelle»?",
+   "k": "stelle uscimmo riveder ultimo verso finale significato",
+   "v": [
+    133,
+    139
+   ],
+   "b": "Vuol dire che dopo tanto buio Dante e Virgilio tornano a vedere il cielo.",
+   "m": "Tutte e tre le cantiche finiscono con la parola «stelle». Qui è una liberazione. Sono le stelle dell’alba di Pasqua, e il poeta non aveva visto un cielo dal canto II. Il verso è diventato un modo per dire che un periodo difficile è finito."
+  },
+  {
+   "q": "Che cosa vuol dire «Vexilla regis prodeunt inferni»?",
+   "k": "vexilla regis latino inno bandiere significato virgilio",
+   "v": [
+    1,
+    3
+   ],
+   "b": "Vuol dire «avanzano le insegne del re dell’Inferno». È l’inizio di un inno sacro, con l’aggiunta della parola «inferni».",
+   "m": "L’inno, scritto da Venanzio Fortunato nel VI secolo, parlava della croce di Cristo e si cantava nella settimana santa. Virgilio lo usa per le ali di Lucifero. La parodia prepara un falso re."
+  },
+  {
+   "q": "Perché Dante dice «Io non mori’ e non rimasi vivo»?",
+   "k": "non morii non rimasi vivo gelato fioco paura lettore",
+   "v": [
+    22,
+    27
+   ],
+   "b": "Perché la paura è tale che non si sente né vivo né morto. Chiede a chi legge di immaginarlo.",
+   "m": "Nel punto più atteso il poeta rinuncia a descrivere. «Ogne parlar sarebbe poco». Lascia un vuoto, e affida al lettore il compito di riempirlo con l’ingegno che ha."
+  },
+  {
+   "q": "Come si è formato l’Inferno?",
+   "k": "formazione voragine lucifero caduta terra purgatorio origine",
+   "v": [
+    121,
+    126
+   ],
+   "b": "Lucifero, cacciato dal cielo, precipitò sulla Terra. Le terre fuggirono per non toccarlo, e si aprì una voragine.",
+   "m": "Quelle dell’emisfero sud si coprirono di mare e passarono a nord. La terra spostata dal centro risalì dall’altra parte e diventò la montagna del Purgatorio. È una geografia inventata da Dante, coerente in ogni dettaglio."
+  },
+  {
+   "q": "Che ora è quando escono?",
+   "k": "ora tempo mezza terza mattina sera pasqua",
+   "v": [
+    67,
+    139
+   ],
+   "b": "Passato il centro della Terra sono circa le sette e mezza del mattino. Escono poco prima dell’alba del giorno di Pasqua.",
+   "m": "Nell’emisfero da cui vengono era sera. Le dodici ore di differenza confondono Dante, che chiede come il sole abbia corso così in fretta. La risalita occupa poi quasi un giorno intero."
+  },
+  {
+   "q": "Che cosa resta di Dante dopo questo viaggio?",
+   "k": "fine inferno cambiamento significato viaggio bilancio",
+   "v": [
+    133,
+    139
+   ],
+   "b": "È passato dalla pietà che lo faceva svenire alla fermezza, e ha imparato a guardare il male senza restarne prigioniero.",
+   "m": "Ha attraversato la selva, i cerchi, il ghiaccio. Il cammino finale si fa in due, senza riposo, uno dietro l’altro come all’inizio. La luce si vede prima da un buco piccolo e tondo."
+  },
+  {
+   "q": "Dove si svolge il canto XXXIV, e a che ora del viaggio?",
+   "k": "luogo dove siamo trova cerchio girone bolgia custode guardiano ora tempo quando giorno Traditori dei benefattori; nelle tre bocche di Lucifero Giuda, Bruto e Cassio",
+   "v": null,
+   "b": "IX cerchio, il lago ghiacciato di Cocito: la Giudecca; poi la «natural burella» che porta all’emisfero australe. Sabato 9 aprile 1300, verso le sette di sera; passato il centro della Terra, nell’emisfero australe è «mezza terza», le sette e mezza del mattino.",
+   "m": "Chi lo sorveglia? Lucifero, «lo ’mperador del doloroso regno», confitto nel ghiaccio da mezzo il petto in giù."
   }
  ]
 }

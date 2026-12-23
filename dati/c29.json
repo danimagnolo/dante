@@ -477,7 +477,7 @@
    [
     "avean _le luci mie sì inebrïate,_"
    ],
-   "Gli occhi sono ubriachi di dolore, i lamenti sono frecce. La bolgia è un chiostro, e i dannati ne sono i frati."
+   "Gli occhi sono ubriachi di dolore e hanno voglia di piangere."
   ],
   [
    "Metonimia",
@@ -486,7 +486,7 @@
    [
     "credo ch’un spirto _del mio sangue_ pianga"
    ],
-   "Il sole sta per gli anni, il sangue per la famiglia."
+   "«Del mio sangue» vuol dire della mia famiglia. Il legame passa dal corpo."
   ],
   [
    "Perifrasi",
@@ -505,7 +505,7 @@
     "Quando noi fummo sor _l’ultima chiostra_",
     "di Malebolge, sì che _i suoi conversi_"
    ],
-   "Gli occhi sono ubriachi di dolore, i lamenti sono frecce. La bolgia è un chiostro, e i dannati ne sono i frati."
+   "L’ultima bolgia è un convento chiuso, e i dannati sono i suoi frati. Il paragone è beffardo."
   ],
   [
    "Metafora",
@@ -515,7 +515,7 @@
     "_lamenti saettaron me_ diversi,",
     "che _di pietà ferrati_ avean _li strali;_"
    ],
-   "Gli occhi sono ubriachi di dolore, i lamenti sono frecce. La bolgia è un chiostro, e i dannati ne sono i frati."
+   "I lamenti sono frecce con la punta di pietà. Dante si copre le orecchie come chi si ripara."
   ],
   [
    "Similitudine",
@@ -524,7 +524,7 @@
    [
     "_Qual dolor fora,_ se de li spedali"
    ],
-   "Si comincia con gli ospedali e con il mito, e si finisce in cucina, nella stalla e al mercato del pesce. Il lettore scende insieme ai paragoni."
+   "I malati degli ospedali più insalubri d’Italia, in piena estate, buttati in una fossa sola."
   ],
   [
    "Similitudine",
@@ -533,7 +533,7 @@
    [
     "_tal era quivi,_ e tal puzzo n’usciva"
    ],
-   "Si comincia con gli ospedali e con il mito, e si finisce in cucina, nella stalla e al mercato del pesce. Il lettore scende insieme ai paragoni."
+   "Il paragone si chiude sull’odore, che è peggio di quello che si vede."
   ],
   [
    "Personificazione",
@@ -553,7 +553,7 @@
    [
     "_com’a scaldar si poggia tegghia a tegghia,_"
    ],
-   "Si comincia con gli ospedali e con il mito, e si finisce in cucina, nella stalla e al mercato del pesce. Il lettore scende insieme ai paragoni."
+   "Due teglie appoggiate l’una all’altra vicino al fuoco. L’orrore ha la forma di una cucina."
   ],
   [
    "Similitudine",
@@ -562,7 +562,7 @@
    [
     "_come ciascun menava_ spesso il morso"
    ],
-   "Si comincia con gli ospedali e con il mito, e si finisce in cucina, nella stalla e al mercato del pesce. Il lettore scende insieme ai paragoni."
+   "Lo stalliere che ha fretta striglia il cavallo con quella furia. Così i dannati si grattano."
   ],
   [
    "Allitterazione",
@@ -581,7 +581,7 @@
    [
     "_come coltel di scardova le scaglie_"
    ],
-   "Si comincia con gli ospedali e con il mito, e si finisce in cucina, nella stalla e al mercato del pesce. Il lettore scende insieme ai paragoni."
+   "Le unghie staccano le croste come il coltello stacca le squame a un pesce."
   ],
   [
    "Metafora",
@@ -590,7 +590,7 @@
    [
     "«e che fai d’esse tal volta _tanaglie,_"
    ],
-   "Gli occhi sono ubriachi di dolore, i lamenti sono frecce. La bolgia è un chiostro, e i dannati ne sono i frati."
+   "Le dita sono tenaglie che strappano la pelle maglia dopo maglia, come una corazza."
   ],
   [
    "Ironia",
@@ -600,7 +600,7 @@
     "che son quinc’entro, _se l’unghia ti basti_",
     "_etternalmente_ a cotesto lavoro»."
    ],
-   "Virgilio augura al dannato delle unghie resistenti. Capocchio loda la moderazione di uno spendaccione e il buon senso di uno sciocco."
+   "Virgilio augura al dannato che le unghie gli durino in eterno. È cortese e crudele nello stesso tempo."
   ],
   [
    "Metonimia",
@@ -609,7 +609,7 @@
    [
     "ma s’ella viva _sotto molti soli,_"
    ],
-   "Il sole sta per gli anni, il sangue per la famiglia."
+   "Molti soli sono molti anni. Il tempo della fama si misura in luce."
   ],
   [
    "Antonomasia",
@@ -637,7 +637,7 @@
    [
     "che seppe far _le temperate spese,_"
    ],
-   "Virgilio augura al dannato delle unghie resistenti. Capocchio loda la moderazione di uno spendaccione e il buon senso di uno sciocco."
+   "Le «temperate spese» di Stricca erano follie. Capocchio elogia il contrario di quello che pensa."
   ],
   [
    "Ironia",
@@ -646,7 +646,7 @@
    [
     "e l’Abbagliato _suo senno proferse._"
    ],
-   "Virgilio augura al dannato delle unghie resistenti. Capocchio loda la moderazione di uno spendaccione e il buon senso di uno sciocco."
+   "L’Abbagliato mostrò il suo senno, dice. E intende che non ne aveva."
   ]
  ],
  "es": [
@@ -920,7 +920,7 @@
   {
    "id": "c29.22",
    "k": "ord",
-   "l": 1,
+   "l": 0,
    "q": "Metti in ordine i momenti del canto.",
    "it": [
     "Un parente offeso",
@@ -1260,14 +1260,14 @@
   {
    "id": "c29.31",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano la metafora.",
    "v": [
     "_lamenti saettaron me_ diversi,",
     "che _di pietà ferrati_ avean _li strali;_"
    ],
    "a": 43,
-   "s": "Gli occhi sono ubriachi di dolore, i lamenti sono frecce. La bolgia è un chiostro, e i dannati ne sono i frati.",
+   "s": "I lamenti sono frecce con la punta di pietà. Dante si copre le orecchie come chi si ripara.",
    "f": "Metafora"
   },
   {
@@ -1279,13 +1279,13 @@
     "ma s’ella viva _sotto molti soli,_"
    ],
    "a": 105,
-   "s": "Il sole sta per gli anni, il sangue per la famiglia.",
+   "s": "Molti soli sono molti anni. Il tempo della fama si misura in luce.",
    "f": "Metonimia"
   },
   {
    "id": "c29.33",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano l’allitterazione.",
    "v": [
     "e sì traevan giù l’unghie la _scabbia,_",
@@ -1326,7 +1326,7 @@
   {
    "id": "c29.35",
    "k": "mc",
-   "l": 1,
+   "l": 0,
    "q": "Quale momento racconta questa incisione di Gustave Doré?",
    "o": [
     "Dante afferra Bocca degli Abati per i capelli",
@@ -1341,7 +1341,7 @@
   {
    "id": "c29.36",
    "k": "mc",
-   "l": 1,
+   "l": 0,
    "q": "Quale momento racconta questa incisione di Gustave Doré?",
    "o": [
     "Virgilio e Dante davanti alla fiamma",
@@ -1356,7 +1356,7 @@
   {
    "id": "c29.37",
    "k": "imm",
-   "l": 1,
+   "l": 0,
    "q": "Abbina ogni incisione al suo momento.",
    "c": [
     [
@@ -1372,6 +1372,1265 @@
      "I falsari si grattano le croste"
     ]
    ]
+  },
+  {
+   "id": "c29.101",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni nome alla sua descrizione.",
+   "c": [
+    [
+     "Geri del Bello",
+     "Il parente di Dante che aspetta ancora una vendetta"
+    ],
+    [
+     "Griffolino d’Arezzo",
+     "L’alchimista bruciato per uno scherzo"
+    ],
+    [
+     "Capocchio",
+     "Il falsario che Dante conosceva"
+    ],
+    [
+     "Albero da Siena",
+     "Il giovane ingenuo che voleva volare"
+    ],
+    [
+     "La brigata spendereccia",
+     "I giovani senesi che sperperarono un patrimonio"
+    ],
+    [
+     "Gli abitanti di Egina",
+     "Il popolo nato dalle formiche"
+    ]
+   ],
+   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+  },
+  {
+   "id": "c29.102",
+   "k": "ab",
+   "l": 0,
+   "q": "Chi pronuncia queste parole?",
+   "c": [
+    [
+     "«Che pur guate» (v. 4)",
+     "Virgilio"
+    ],
+    [
+     "«O duca mio, la vïolenta morte che non li è vendicata ancor» (vv. 31-32)",
+     "Dante"
+    ],
+    [
+     "«Latin siam noi, che tu vedi sì guasti» (v. 91)",
+     "Griffolino"
+    ],
+    [
+     "«I’ mi saprei levar per l’aere a volo» (v. 113)",
+     "Griffolino"
+    ],
+    [
+     "«Or fu già mai gente sì vana come la sanese» (vv. 121-122)",
+     "Dante"
+    ],
+    [
+     "«com’io fui di natura buona scimia» (v. 139)",
+     "Capocchio"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.103",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni parola di Dante al suo significato nel canto.",
+   "c": [
+    [
+     "sconcia (v. 107)",
+     "brutta, ripugnante"
+    ],
+    [
+     "cava (v. 18)",
+     "fossa"
+    ],
+    [
+     "spedali (v. 46)",
+     "ospedali"
+    ],
+    [
+     "biche (v. 66)",
+     "mucchi"
+    ],
+    [
+     "schianze (v. 75)",
+     "croste"
+    ],
+    [
+     "stregghia (v. 76)",
+     "striglia per cavalli"
+    ],
+    [
+     "vaghezza (v. 114)",
+     "desiderio, curiosità"
+    ],
+    [
+     "scimia (v. 139)",
+     "scimmia, imitatore"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.104",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "La molta gente e le diverse piaghe / avean le luci mie sì inebrïate, / che de lo stare a piangere eran vaghe.",
+     "Le tante persone e le terribili ferite avevano ubriacato i miei occhi, a tal punto che avevano voglia di fermarsi a piangere."
+    ],
+    [
+     "Tu eri allor sì del tutto impedito / sovra colui che già tenne Altaforte, / che non guardasti in là, sì fu partito».",
+     "In quel momento eri tutto preso da quello che una volta fu signore di Altaforte, e così non hai guardato da quella parte, finché non se n’è andato»."
+    ],
+    [
+     "fece lui disdegnoso; ond’el sen gio / sanza parlarmi, sì com’ïo estimo: / e in ciò m’ha el fatto a sé più pio».",
+     "a renderlo sdegnoso; per questo, credo, se n’è andato senza parlarmi; e così mi ha fatto provare ancora più pietà per lui»."
+    ],
+    [
+     "fossero in una fossa tutti ’nsembre, / tal era quivi, e tal puzzo n’usciva / qual suol venir de le marcite membre.",
+     "fossero tutti insieme in una fossa sola, un dolore uguale c’era lì, e ne veniva la stessa puzza che di solito esce dalle membra marcite."
+    ],
+    [
+     "Ma ne l’ultima bolgia de le diece / me per l’alchìmia che nel mondo usai / dannò Minòs, a cui fallar non lece».",
+     "Ma nell’ultima delle dieci bolge mi condannò Minosse, a cui non è permesso sbagliare, per l’alchimia che praticai nel mondo»."
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.105",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Ma Virgilio mi disse: «Che pur guate? / perché la vista tua pur si soffolge / là giù tra l’ombre triste smozzicate?",
+     "Ma Virgilio mi disse: «Che cosa continui a guardare? Perché la tua vista resta appoggiata laggiù, fra le tristi ombre mutilate?"
+    ],
+    [
+     "Tu non hai fatto sì a l’altre bolge; / pensa, se tu annoverar le credi, / che miglia ventidue la valle volge.",
+     "Nelle altre bolge non hai fatto così; se credi di contarle, pensa che la valle gira per ventidue miglia."
+    ],
+    [
+     "E già la luna è sotto i nostri piedi; / lo tempo è poco omai che n’è concesso, / e altro è da veder che tu non vedi».",
+     "E ormai abbiamo la luna sotto i piedi; ci resta poco del tempo concesso, e da vedere c’è altro, oltre a quello che vedi»."
+    ],
+    [
+     "lamenti saettaron me diversi, / che di pietà ferrati avean li strali; / ond’io li orecchi con le man copersi.",
+     "mi colpirono lamenti strani, come frecce con la punta di pietà; e così mi coprii le orecchie con le mani."
+    ],
+    [
+     "Passo passo andavam sanza sermone, / guardando e ascoltando li ammalati, / che non potean levar le lor persone.",
+     "Andavamo un passo dopo l’altro, senza parlare, guardando e ascoltando gli ammalati, che non potevano alzarsi."
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.106",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni verso a quello che lo segue.",
+   "c": [
+    [
+     "pensa, se tu annoverar le credi,",
+     "che miglia ventidue la valle volge."
+    ],
+    [
+     "lo tuo pensier da qui innanzi sovr’ello.",
+     "Attendi ad altro, ed ei là si rimanga;"
+    ],
+    [
+     "«O duca mio, la vïolenta morte",
+     "che non li è vendicata ancor», diss’io,"
+    ],
+    [
+     "e non vidi già mai menare stregghia",
+     "a ragazzo aspettato dal segnorso,"
+    ],
+    [
+     "rispuose l’un, «mi fé mettere al foco;",
+     "ma quel per ch’io mori’ qui non mi mena."
+    ],
+    [
+     "volle ch’i’ li mostrassi l’arte; e solo",
+     "perch’io nol feci Dedalo, mi fece"
+    ]
+   ],
+   "s": "Leggere i versi a coppie aiuta a ricordarli."
+  },
+  {
+   "id": "c29.107",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni figura all’effetto che produce.",
+   "c": [
+    [
+     "Metonimia, «del mio sangue» (v. 20)",
+     "«Del mio sangue» vuol dire della mia famiglia"
+    ],
+    [
+     "Antonomasia, «nol feci Dedalo» (v. 116)",
+     "Dedalo è l’inventore delle ali, e il suo nome vale per chiunque sappia volare"
+    ],
+    [
+     "Perifrasi, «colui che già tenne Altaforte» (v. 29)",
+     "Bertran de Born viene indicato con il nome del suo castello"
+    ],
+    [
+     "Ironia, «se l’unghia ti basti … etternalmente» (vv. 89-90)",
+     "Virgilio augura al dannato che le unghie gli durino in eterno"
+    ],
+    [
+     "Metafora, «le luci mie sì inebrïate» (v. 2)",
+     "Gli occhi sono ubriachi di dolore e hanno voglia di piangere"
+    ],
+    [
+     "Similitudine, «Qual dolor fora» (v. 46)",
+     "I malati degli ospedali più insalubri d’Italia, in piena estate, buttati in una fossa sola"
+    ]
+   ],
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+  },
+  {
+   "id": "c29.108",
+   "k": "ord",
+   "l": 0,
+   "q": "Che cosa succede nel canto? Metti in ordine i fatti.",
+   "it": [
+    "Dante cerca un parente fra le ombre",
+    "Virgilio gli dice di averlo visto andar via",
+    "Dall’ultima bolgia arrivano lamenti e puzza",
+    "Due dannati si grattano schiena contro schiena",
+    "Griffolino racconta la sua storia",
+    "Capocchio prende in giro i Senesi"
+   ],
+   "y": [
+    "vv. 13-21",
+    "vv. 22-30",
+    "vv. 40-51",
+    "vv. 73-84",
+    "vv. 109-120",
+    "vv. 124-139"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.109",
+   "k": "ord",
+   "l": 0,
+   "q": "La storia di Griffolino. Metti in ordine i fatti.",
+   "it": [
+    "Dice per scherzo di saper volare",
+    "Albero vuole imparare",
+    "Griffolino non riesce a farlo volare",
+    "Viene condannato al rogo",
+    "Minosse lo manda fra i falsari"
+   ],
+   "y": [
+    "vv. 112-113",
+    "vv. 114-115",
+    "vv. 115-116",
+    "vv. 116-117",
+    "vv. 118-120"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.110",
+   "k": "ord",
+   "l": 0,
+   "q": "In che ordine compaiono, o vengono nominati, nel canto?",
+   "it": [
+    "Geri del Bello",
+    "Gli abitanti di Egina",
+    "Griffolino d’Arezzo",
+    "Albero da Siena",
+    "Capocchio",
+    "La brigata spendereccia"
+   ],
+   "y": [
+    "v. 13",
+    "v. 58",
+    "v. 73",
+    "v. 109",
+    "v. 124",
+    "v. 125"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.111",
+   "k": "ord",
+   "l": 0,
+   "q": "Metti in ordine le battute del canto.",
+   "it": [
+    "Virgilio, «Che pur guate»",
+    "Dante, «O duca mio, la vïolenta morte che non li è vendicata ancor»",
+    "Griffolino, «Latin siam noi, che tu vedi sì guasti»",
+    "Griffolino, «I’ mi saprei levar per l’aere a volo»",
+    "Dante, «Or fu già mai gente sì vana come la sanese»",
+    "Capocchio, «com’io fui di natura buona scimia»"
+   ],
+   "y": [
+    "v. 4",
+    "vv. 31-32",
+    "v. 91",
+    "v. 113",
+    "vv. 121-122",
+    "v. 139"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.112",
+   "k": "ord",
+   "l": 0,
+   "q": "Rimetti in ordine i versi 22-25.",
+   "it": [
+    "Allor disse ’l maestro: «Non si franga",
+    "lo tuo pensier da qui innanzi sovr’ello.",
+    "Attendi ad altro, ed ei là si rimanga;",
+    "ch’io vidi lui a piè del ponticello"
+   ],
+   "y": [
+    "v. 22",
+    "v. 23",
+    "v. 24",
+    "v. 25"
+   ],
+   "vs": 1,
+   "s": "Segui il senso e le rime."
+  },
+  {
+   "id": "c29.113",
+   "k": "ord",
+   "l": 2,
+   "q": "Rimetti in ordine i versi 73-78.",
+   "it": [
+    "Io vidi due sedere a sé poggiati,",
+    "com’a scaldar si poggia tegghia a tegghia,",
+    "dal capo al piè di schianze macolati;",
+    "e non vidi già mai menare stregghia",
+    "a ragazzo aspettato dal segnorso,",
+    "né a colui che mal volontier vegghia,"
+   ],
+   "y": [
+    "v. 73",
+    "v. 74",
+    "v. 75",
+    "v. 76",
+    "v. 77",
+    "v. 78"
+   ],
+   "vs": 1,
+   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+  },
+  {
+   "id": "c29.114",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "avean _le luci mie sì inebrïate,_"
+   ],
+   "a": 2,
+   "s": "Gli occhi sono ubriachi di dolore e hanno voglia di piangere.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c29.115",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "Quando noi fummo sor _l’ultima chiostra_",
+    "di Malebolge, sì che _i suoi conversi_"
+   ],
+   "a": 40,
+   "s": "L’ultima bolgia è un convento chiuso, e i dannati sono i suoi frati. Il paragone è beffardo.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c29.116",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_Qual dolor fora,_ se de li spedali"
+   ],
+   "a": 46,
+   "s": "I malati degli ospedali più insalubri d’Italia, in piena estate, buttati in una fossa sola.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c29.117",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_tal era quivi,_ e tal puzzo n’usciva"
+   ],
+   "a": 50,
+   "s": "Il paragone si chiude sull’odore, che è peggio di quello che si vede.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c29.118",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la personificazione.",
+   "v": [
+    "giù ver’ lo fondo, là ’ve _la ministra_",
+    "de l’alto Sire _infallibil giustizia_",
+    "_punisce_ i falsador che qui _registra._"
+   ],
+   "a": 55,
+   "s": "La giustizia tiene il registro, come un’impiegata che non sbaglia mai.",
+   "f": "Personificazione"
+  },
+  {
+   "id": "c29.119",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "Io vidi due sedere a sé poggiati,",
+    "_com’a scaldar si poggia tegghia a tegghia,_",
+    "dal capo al piè di schianze macolati;"
+   ],
+   "a": 73,
+   "s": "Due teglie appoggiate l’una all’altra vicino al fuoco. L’orrore ha la forma di una cucina.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c29.120",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "«e che fai d’esse tal volta _tanaglie,_"
+   ],
+   "a": 87,
+   "s": "Le dita sono tenaglie che strappano la pelle maglia dopo maglia, come una corazza.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c29.121",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la domanda retorica.",
+   "v": [
+    "E io dissi al poeta: «Or _fu già mai_",
+    "_gente sì vana come la sanese?_"
+   ],
+   "a": 121,
+   "s": "Dante non chiede un parere a Virgilio. Sta facendo una battuta sui Senesi.",
+   "f": "Domanda retorica"
+  },
+  {
+   "id": "c29.122",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "sovra _colui che già tenne Altaforte,_"
+   ],
+   "a": 29,
+   "s": "Bertran de Born viene indicato con il nome del suo castello.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c29.123",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’ironia.",
+   "v": [
+    "che son quinc’entro, _se l’unghia ti basti_",
+    "_etternalmente_ a cotesto lavoro»."
+   ],
+   "a": 89,
+   "s": "Virgilio augura al dannato che le unghie gli durino in eterno. È cortese e crudele nello stesso tempo.",
+   "f": "Ironia"
+  },
+  {
+   "id": "c29.124",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’ironia.",
+   "v": [
+    "che seppe far _le temperate spese,_"
+   ],
+   "a": 126,
+   "s": "Le «temperate spese» di Stricca erano follie. Capocchio elogia il contrario di quello che pensa.",
+   "f": "Ironia"
+  },
+  {
+   "id": "c29.125",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’ironia.",
+   "v": [
+    "e l’Abbagliato _suo senno proferse._"
+   ],
+   "a": 132,
+   "s": "L’Abbagliato mostrò il suo senno, dice. E intende che non ne aveva.",
+   "f": "Ironia"
+  },
+  {
+   "id": "c29.126",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la metonimia.",
+   "v": [
+    "credo ch’un spirto _del mio sangue_ pianga"
+   ],
+   "a": 20,
+   "s": "«Del mio sangue» vuol dire della mia famiglia. Il legame passa dal corpo.",
+   "f": "Metonimia"
+  },
+  {
+   "id": "c29.127",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano l’antonomasia.",
+   "v": [
+    "perch’io _nol feci Dedalo,_ mi fece"
+   ],
+   "a": 116,
+   "s": "Dedalo è l’inventore delle ali, e il suo nome vale per chiunque sappia volare.",
+   "f": "Antonomasia"
+  },
+  {
+   "id": "c29.128",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «brutta, ripugnante»? Evidenziala.",
+   "v": [
+    "ditemi chi voi siete e di che genti;",
+    "la vostra _sconcia_ e fastidiosa pena",
+    "di palesarvi a me non vi spaventi»."
+   ],
+   "a": 106,
+   "s": "«sconcia», v. 107."
+  },
+  {
+   "id": "c29.129",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «fossa»? Evidenziala.",
+   "v": [
+    "Parte sen giva, e io retro li andava,",
+    "lo duca, già faccendo la risposta,",
+    "e soggiugnendo: «Dentro a quella _cava_"
+   ],
+   "a": 16,
+   "s": "«cava», v. 18."
+  },
+  {
+   "id": "c29.130",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «ospedali»? Evidenziala.",
+   "v": [
+    "Qual dolor fora, se de li _spedali_",
+    "di Valdichiana tra ’l luglio e ’l settembre",
+    "e di Maremma e di Sardigna i mali"
+   ],
+   "a": 46,
+   "s": "«spedali», v. 46."
+  },
+  {
+   "id": "c29.131",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «mucchi»? Evidenziala.",
+   "v": [
+    "si ristorar di seme di formiche;",
+    "ch’era a veder per quella oscura valle",
+    "languir li spirti per diverse _biche._"
+   ],
+   "a": 64,
+   "s": "«biche», v. 66."
+  },
+  {
+   "id": "c29.132",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «croste»? Evidenziala.",
+   "v": [
+    "Io vidi due sedere a sé poggiati,",
+    "com’a scaldar si poggia tegghia a tegghia,",
+    "dal capo al piè di _schianze_ macolati;"
+   ],
+   "a": 73,
+   "s": "«schianze», v. 75."
+  },
+  {
+   "id": "c29.133",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «striglia per cavalli»? Evidenziala.",
+   "v": [
+    "e non vidi già mai menare _stregghia_",
+    "a ragazzo aspettato dal segnorso,",
+    "né a colui che mal volontier vegghia,"
+   ],
+   "a": 76,
+   "s": "«stregghia», v. 76."
+  },
+  {
+   "id": "c29.134",
+   "k": "cat",
+   "l": 2,
+   "q": "Quale figura retorica riconosci? Dividi gli esempi.",
+   "g": [
+    "Similitudine",
+    "Metafora",
+    "Ironia"
+   ],
+   "c": [
+    [
+     "«Qual dolor fora» (v. 46)",
+     0
+    ],
+    [
+     "«tal era quivi» (v. 50)",
+     0
+    ],
+    [
+     "«com’a scaldar si poggia tegghia a tegghia» (v. 74)",
+     0
+    ],
+    [
+     "«le luci mie sì inebrïate» (v. 2)",
+     1
+    ],
+    [
+     "«l’ultima chiostra … i suoi conversi» (vv. 40-41)",
+     1
+    ],
+    [
+     "«lamenti saettaron me … di pietà ferrati … li strali» (vv. 43-44)",
+     1
+    ],
+    [
+     "«se l’unghia ti basti … etternalmente» (vv. 89-90)",
+     2
+    ],
+    [
+     "«le temperate spese» (v. 126)",
+     2
+    ],
+    [
+     "«suo senno proferse» (v. 132)",
+     2
+    ]
+   ],
+   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+  },
+  {
+   "id": "c29.135",
+   "k": "cat",
+   "l": 0,
+   "q": "Chi dice queste parole? Dividi le battute.",
+   "g": [
+    "Dante",
+    "Griffolino"
+   ],
+   "c": [
+    [
+     "«O duca mio, la vïolenta morte che non li è vendicata ancor»",
+     0
+    ],
+    [
+     "«Or fu già mai gente sì vana come la sanese»",
+     0
+    ],
+    [
+     "«Latin siam noi, che tu vedi sì guasti»",
+     1
+    ],
+    [
+     "«I’ mi saprei levar per l’aere a volo»",
+     1
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.136",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "29-275",
+   "z": [
+    [
+     "I due che si grattano",
+     51,
+     44,
+     80,
+     86
+    ],
+    [
+     "Virgilio",
+     39,
+     33,
+     54,
+     88
+    ],
+    [
+     "Dante",
+     32,
+     36,
+     43,
+     88
+    ],
+    [
+     "I malati ammucchiati",
+     0,
+     14,
+     34,
+     72
+    ]
+   ],
+   "s": "I falsari si grattano le croste, vv. 82-84.",
+   "p": [
+    [
+     65.5,
+     65.0
+    ],
+    [
+     50.2,
+     60.5
+    ],
+    [
+     37.5,
+     62.0
+    ],
+    [
+     17.0,
+     43.0
+    ]
+   ]
+  },
+  {
+   "id": "c29.137",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "29-273",
+   "z": [
+    [
+     "Dante e Virgilio",
+     43,
+     23,
+     53,
+     34
+    ],
+    [
+     "Il ponte di roccia",
+     26,
+     28,
+     84,
+     36
+    ],
+    [
+     "Gli ammalati",
+     0,
+     72,
+     96,
+     98
+    ]
+   ],
+   "s": "L’ultima bolgia, vista dall’alto, vv. 40-45.",
+   "p": [
+    [
+     43.8,
+     23.9
+    ],
+    [
+     55.0,
+     32.7
+    ],
+    [
+     48.0,
+     85.0
+    ]
+   ]
+  },
+  {
+   "id": "c29.138",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "29-269",
+   "z": [
+    [
+     "Virgilio",
+     55,
+     18,
+     72,
+     48
+    ],
+    [
+     "Dante",
+     67,
+     18,
+     78,
+     45
+    ],
+    [
+     "Un’anima ferita",
+     30,
+     55,
+     60,
+     86
+    ]
+   ],
+   "s": "Dante guarda indietro, cercando un parente, vv. 1-6.",
+   "p": [
+    [
+     56.4,
+     35.5
+    ],
+    [
+     72.5,
+     31.5
+    ],
+    [
+     45.0,
+     70.5
+    ]
+   ]
+  },
+  {
+   "id": "c29.139",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca i due che si grattano.",
+   "im": "29-275",
+   "z": [
+    [
+     50,
+     43,
+     81,
+     87
+    ]
+   ],
+   "s": "«A sé poggiati, / com’a scaldar si poggia tegghia a tegghia», vv. 73-74."
+  },
+  {
+   "id": "c29.140",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca i due viaggiatori.",
+   "im": "29-273",
+   "z": [
+    [
+     42,
+     22,
+     54,
+     35
+    ]
+   ],
+   "s": "Dall’alto l’ultima bolgia sembra ancora più profonda."
+  },
+  {
+   "id": "c29.141",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca Dante, che guarda indietro.",
+   "im": "29-269",
+   "z": [
+    [
+     66,
+     17,
+     79,
+     46
+    ],
+    [
+     54,
+     17,
+     73,
+     49
+    ]
+   ],
+   "s": "«Che pur guate?», gli chiede Virgilio al v. 4."
+  },
+  {
+   "id": "c29.142",
+   "k": "mc",
+   "l": 0,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "im": "29-275",
+   "o": [
+    "I falsari si grattano le croste",
+    "Dante guarda indietro, cercando un parente",
+    "L’ultima bolgia, vista dall’alto",
+    "Ugolino morde la testa di Ruggieri"
+   ],
+   "a": 0,
+   "s": "I falsari si grattano le croste, vv. 82-84."
+  },
+  {
+   "id": "c29.143",
+   "k": "imm",
+   "l": 0,
+   "q": "A quale canto appartiene ogni incisione?",
+   "c": [
+    [
+     "28-265",
+     "Canto XXVIII"
+    ],
+    [
+     "29-269",
+     "Canto XXIX"
+    ],
+    [
+     "30-281",
+     "Canto XXX"
+    ],
+    [
+     "31-293",
+     "Canto XXXI"
+    ],
+    [
+     "32-309",
+     "Canto XXXII"
+    ]
+   ],
+   "s": "Canto XXVIII, bertran de Born con la testa in mano. Canto XXIX, dante guarda indietro, cercando un parente. Canto XXX, gianni Schicchi addenta Capocchio. Canto XXXI, fialte incatenato. Canto XXXII, ugolino morde la testa di Ruggieri."
+  },
+  {
+   "id": "c29.144",
+   "k": "imo",
+   "l": 0,
+   "q": "Metti le incisioni nell’ordine del viaggio.",
+   "it": [
+    [
+     "28-265",
+     "Bertran de Born con la testa in mano",
+     "canto XXVIII"
+    ],
+    [
+     "29-269",
+     "Dante guarda indietro, cercando un parente",
+     "canto XXIX"
+    ],
+    [
+     "30-281",
+     "Gianni Schicchi addenta Capocchio",
+     "canto XXX"
+    ],
+    [
+     "31-293",
+     "Fialte incatenato",
+     "canto XXXI"
+    ],
+    [
+     "32-309",
+     "Ugolino morde la testa di Ruggieri",
+     "canto XXXII"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.145",
+   "k": "imm",
+   "l": 0,
+   "q": "Abbina ogni incisione al verso che illustra.",
+   "c": [
+    [
+     "29-269",
+     "«La molta gente e le diverse piaghe»"
+    ],
+    [
+     "29-273",
+     "«Quando noi fummo sor l’ultima chiostra»"
+    ],
+    [
+     "29-275",
+     "«e sì traevan giù l’unghie la scabbia»"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c29.146",
+   "k": "imo",
+   "l": 0,
+   "q": "Metti le incisioni nell’ordine del canto.",
+   "it": [
+    [
+     "29-269",
+     "Dante guarda indietro, cercando un parente",
+     "vv. 1-6"
+    ],
+    [
+     "29-273",
+     "L’ultima bolgia, vista dall’alto",
+     "vv. 40-45"
+    ],
+    [
+     "29-275",
+     "I falsari si grattano le croste",
+     "vv. 82-84"
+    ]
+   ],
+   "s": ""
+  }
+ ],
+ "pers": [
+  {
+   "id": "geri",
+   "n": "Geri del Bello",
+   "k": [
+    "Geri del Bello",
+    "Geri"
+   ],
+   "g": 1,
+   "ru": "Il parente di Dante che aspetta ancora una vendetta",
+   "v": [
+    [
+     13,
+     36
+    ]
+   ],
+   "chi": "Dante lo cerca con gli occhi fra i seminatori di discordia. Virgilio lo ha visto minacciare con il dito e andarsene senza parlare.",
+   "ori": "Era cugino del padre di Dante. Fu ucciso da un membro della famiglia Sacchetti, dopo aver acceso una lite. I parenti lo vendicarono molti anni più tardi, e le due famiglie fecero pace nel 1342.",
+   "dan": "Nella Firenze del Duecento vendicare un parente era un dovere, riconosciuto anche dalle leggi. Dante sente il richiamo della famiglia, prova pietà, e non promette nulla.",
+   "av": "È un punto raro in cui il poeta parla della propria casa. Il codice della vendetta e quello del Vangelo si scontrano in silenzio.",
+   "fo": "M. Santagata, «Geri del Bello, un’offesa vendicata», in *Nuova Rivista di Letteratura Italiana*, XIII, 2010."
+  },
+  {
+   "id": "griffolino",
+   "n": "Griffolino d’Arezzo",
+   "k": [
+    "Griffolino"
+   ],
+   "g": 1,
+   "ru": "L’alchimista bruciato per uno scherzo",
+   "v": [
+    [
+     73,
+     120
+    ]
+   ],
+   "im": [
+    "29-275",
+    "62% 66%",
+    2.6,
+    1.5
+   ],
+   "chi": "Sta seduto schiena contro schiena con un compagno, e si gratta le croste. Racconta di essere morto per una battuta.",
+   "ori": "Disse per gioco ad Albero, un nobile senese, che sapeva volare. Albero gli chiese di insegnarglielo e, deluso, lo fece condannare come eretico. Morì sul rogo prima del 1272.",
+   "dan": "La sua condanna sulla Terra fu ingiusta, quella dell’Inferno è un’altra. Minosse lo ha giudicato per l’alchimia, «a cui fallar non lece». Dante distingue la giustizia degli uomini da quella di Dio."
+  },
+  {
+   "id": "capocchio",
+   "n": "Capocchio",
+   "k": [
+    "Capocchio"
+   ],
+   "g": 1,
+   "ru": "Il falsario che Dante conosceva",
+   "v": [
+    [
+     124,
+     139
+    ]
+   ],
+   "chi": "È il compagno di Griffolino. Interviene per rincarare la battuta sui Senesi, poi chiede a Dante di riconoscerlo.",
+   "ori": "Fu bruciato a Siena nel 1293 per alchimia. Alcuni commentatori dicono che avesse studiato con Dante e che sapesse imitare chiunque.",
+   "dan": "Si definisce «di natura buona scimia», cioè un bravo imitatore della natura. L’imitazione è un’arte, e diventa colpa quando serve a ingannare."
+  },
+  {
+   "id": "albero",
+   "n": "Albero da Siena",
+   "k": [
+    "Albero da Siena",
+    "Albero"
+   ],
+   "g": 2,
+   "ru": "Il giovane ingenuo che voleva volare",
+   "v": [
+    [
+     109,
+     117
+    ]
+   ],
+   "chi": "Aveva «vaghezza e senno poco», molta curiosità e poco giudizio.",
+   "ori": "Era figlio, o protetto, del vescovo di Siena.",
+   "dan": "La sua sciocchezza costa la vita a un altro. Griffolino lo racconta senza odio, con ironia."
+  },
+  {
+   "id": "brigata",
+   "n": "La brigata spendereccia",
+   "k": [
+    "brigata spendereccia",
+    "Stricca",
+    "Abbagliato"
+   ],
+   "g": 2,
+   "ru": "I giovani senesi che sperperarono un patrimonio",
+   "v": [
+    [
+     125,
+     132
+    ]
+   ],
+   "chi": "Capocchio li elenca come eccezioni alla stupidità dei Senesi, e intende il contrario.",
+   "ori": "Erano dodici giovani ricchi che in pochi mesi consumarono una fortuna in cene e feste. Niccolò avrebbe inventato un piatto costoso profumato con i chiodi di garofano.",
+   "dan": "Ne faceva parte anche Lano, incontrato nel canto XIII. La satira di costume alleggerisce per un momento un canto pieno di malattia."
+  },
+  {
+   "id": "mirmidoni",
+   "n": "Gli abitanti di Egina",
+   "k": [
+    "Egina",
+    "Mirmidoni"
+   ],
+   "g": 2,
+   "ru": "Il popolo nato dalle formiche",
+   "v": [
+    [
+     58,
+     66
+    ]
+   ],
+   "chi": "Dante li ricorda per far immaginare la folla dei malati.",
+   "ori": "Una pestilenza mandata da Giunone uccise tutti gli abitanti dell’isola. Giove trasformò le formiche in uomini, i Mirmidoni. Lo racconta Ovidio nelle *Metamorfosi* (libro VII).",
+   "dan": "Nemmeno quella strage, dice, era più triste di questa bolgia."
+  }
+ ],
+ "qa": [
+  {
+   "q": "Che cosa succede nel canto XXIX?",
+   "k": "riassunto trama sintesi breve succede",
+   "v": null,
+   "b": "Dante non riesce a staccarsi dalla nona bolgia, perché cerca un parente, Geri del Bello, ucciso e mai vendicato. Virgilio lo ha visto minacciarlo con il dito. Nella decima bolgia c’è un odore di ospedale in estate. I falsari di metalli sono coperti di croste e si grattano con le unghie come chi squama un pesce. Griffolino d’Arezzo racconta che fu bruciato perché aveva scherzato con un senese dicendogli di saper volare. Capocchio, un altro alchimista, prende in giro i Senesi vanitosi.",
+   "m": "Le parti del canto sono cinque. Un parente offeso (vv. 1-36), L’ultimo chiostro (vv. 37-72), Le unghie (vv. 73-108), L’uomo che voleva imparare a volare (vv. 109-120), I Senesi e la scimmia (vv. 121-139)."
+  },
+  {
+   "q": "Chi è Geri del Bello?",
+   "k": "geri del bello parente cugino vendetta dante",
+   "v": [
+    13,
+    36
+   ],
+   "b": "È un cugino del padre di Dante, ucciso in una faida e non ancora vendicato.",
+   "m": "Ha minacciato Dante con il dito e si è allontanato in silenzio. Il poeta capisce la sua rabbia e ne prova compassione. Nella Firenze di allora la vendetta era un obbligo di famiglia. Dante lo racconta, e non dice se intende compierla."
+  },
+  {
+   "q": "Chi è punito nella decima bolgia?",
+   "k": "decima bolgia falsari alchimisti malattie lebbra scabbia pena",
+   "v": [
+    40,
+    84
+   ],
+   "b": "I falsari. In questo canto ci sono i falsi alchimisti, malati di scabbia e di lebbra.",
+   "m": "Hanno alterato i metalli, e adesso i loro corpi sono alterati dalla malattia. La bolgia somiglia a un ospedale senza cure. Gli altri falsari arriveranno nel canto XXX."
+  },
+  {
+   "q": "Che cos’è l’alchimia?",
+   "k": "alchimia metalli oro falsare pietra filosofale",
+   "v": [
+    118,
+    120
+   ],
+   "b": "Era l’arte di trasformare i metalli comuni in oro. Mescolava esperimenti veri, filosofia e molte truffe.",
+   "m": "Dante non condanna ogni alchimia. Tommaso d’Aquino la considerava lecita, se fosse riuscita davvero. Qui sono punite le monete e i metalli falsificati per ingannare."
+  },
+  {
+   "q": "Perché Griffolino fu bruciato?",
+   "k": "griffolino bruciato rogo volare dedalo albero scherzo",
+   "v": [
+    109,
+    120
+   ],
+   "b": "Perché aveva scherzato dicendo di saper volare. Albero da Siena ci credette, e poi si vendicò facendolo condannare.",
+   "m": "Griffolino dice «nol feci Dedalo», cioè che non lo fece volare. La morte fu ingiusta. Minosse lo ha condannato per un’altra colpa, che nessun tribunale aveva visto."
+  },
+  {
+   "q": "Che cosa dice Dante dei Senesi?",
+   "k": "siena senesi vani brigata spendereccia battuta",
+   "v": [
+    121,
+    132
+   ],
+   "b": "Che sono la gente più vanitosa del mondo, peggio dei Francesi.",
+   "m": "È una battuta da vicino di casa, perché Firenze e Siena erano rivali. Capocchio rincara la dose con finti elogi. Parla di giovani che consumarono tutto in banchetti e cibi speziati."
+  },
+  {
+   "q": "Perché Dante guarda indietro all’inizio?",
+   "k": "guarda indietro nona bolgia piangere virgilio rimprovero tempo",
+   "v": [
+    1,
+    21
+   ],
+   "b": "Perché è ubriaco di dolore e cerca fra le ombre un suo parente.",
+   "m": "Virgilio lo rimprovera, il tempo è poco e la bolgia è lunga ventidue miglia. Dante questa volta risponde con fermezza. Se avesse capito il motivo, gli dice, forse gli avrebbe permesso di fermarsi."
+  },
+  {
+   "q": "Che ora è?",
+   "k": "ora tempo luna sotto piedi pomeriggio",
+   "v": [
+    10,
+    12
+   ],
+   "b": "È circa l’una del pomeriggio del sabato santo. La luna è sotto i loro piedi.",
+   "m": "Con la luna quasi piena, vuol dire che il sole è alto sopra Gerusalemme. Restano poche ore. Il viaggio nell’Inferno dura in tutto circa ventiquattro ore."
+  },
+  {
+   "q": "Perché ci sono tanti paragoni con la vita quotidiana?",
+   "k": "paragoni teglie pesce striglia stalla cucina quotidiano",
+   "v": [
+    73,
+    84
+   ],
+   "b": "Perché la malattia va vista da vicino. Teglie, pesci squamati, cavalli strigliati sono cose che ogni lettore conosceva.",
+   "m": "Il tono è basso e preciso. L’effetto è insieme disgustoso e quasi comico. Dante descrive con la stessa cura un angelo e una crosta."
+  },
+  {
+   "q": "Che cosa vuol dire «di natura buona scimia»?",
+   "k": "scimia capocchio imitatore natura significato",
+   "v": [
+    133,
+    139
+   ],
+   "b": "Capocchio dice di essere stato bravo a imitare la natura, come una scimmia imita gli uomini.",
+   "m": "Un commentatore racconta che un Venerdì santo si dipinse sulle unghie la Passione di Cristo, e che la cancellò appena arrivò Dante. L’aneddoto è incerto, e dice che fama aveva. L’arte che imita la natura è lodata nel canto XI, qui è usata per falsificare."
+  },
+  {
+   "q": "A chi appartiene la «infallibil giustizia»?",
+   "k": "giustizia ministra infallibile sire registra",
+   "v": [
+    54,
+    57
+   ],
+   "b": "A Dio. È descritta come una ministra che punisce i falsari e ne tiene il registro.",
+   "m": "I falsari hanno alterato i conti del mondo. C’è però un registro che nessuno può correggere. L’idea torna nel verso su Minosse, che non può sbagliare."
+  },
+  {
+   "q": "Dove si svolge il canto XXIX, e a che ora del viaggio?",
+   "k": "luogo dove siamo trova cerchio girone bolgia custode guardiano ora tempo quando giorno Falsari di metalli, cioè falsi alchimisti",
+   "v": null,
+   "b": "Cerchio VIII (Malebolge), dal ponte sulla nona bolgia alla decima e ultima bolgia. Sabato 9 aprile 1300, fra l’una e le due del pomeriggio.",
+   "m": "Questo luogo non ha custodi."
   }
  ]
 }

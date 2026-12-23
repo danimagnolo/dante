@@ -684,7 +684,7 @@
     "Ma se le mie parole esser dien _seme_",
     "che _frutti_ infamia al traditor ch’i’ rodo,"
    ],
-   "Le parole sono un seme da cui nascerà l’infamia del traditore; il sogno strappa il velo che nasconde il futuro."
+   "Le parole sono un seme, e il frutto dev’essere la vergogna del nemico. Ugolino parla per vendetta."
   ],
   [
    "Metafora",
@@ -693,7 +693,7 @@
    [
     "che del futuro mi _squarciò ’l velame._"
    ],
-   "Le parole sono un seme da cui nascerà l’infamia del traditore; il sogno strappa il velo che nasconde il futuro."
+   "Il sogno strappa il velo che copriva il futuro."
   ],
   [
    "Domanda retorica",
@@ -743,7 +743,7 @@
    [
     "_ahi dura terra,_ perché non t’apristi?"
    ],
-   "Ugolino chiede alla terra di aprirsi e di inghiottirli; Dante si rivolge con sdegno a due città intere. Tutte e tre le apostrofi cominciano con «ahi», l’interiezione del lamento."
+   "Ugolino chiede alla terra di inghiottirlo. Nessun uomo poteva più aiutarlo."
   ],
   [
    "Personificazione",
@@ -761,7 +761,7 @@
    [
     "_Poscia, più_ che ’l _dolor, poté_ ’l _digiuno»._"
    ],
-   "La «p» e la «d» ritornano e mettono di fronte le due forze, «dolor» e «digiuno»; le virgole spezzano il verso e lo rendono lento."
+   "Le «p» e le «d» fanno battere il verso come un cuore che si ferma. Il suono resta oscuro come il senso."
   ],
   [
    "Similitudine",
@@ -770,7 +770,7 @@
    [
     "che furo a l’osso, _come_ d’un can, forti."
    ],
-   "Ugolino addenta il cranio di Ruggieri come un affamato il pane, e i suoi denti sono forti come quelli di un cane. Le due immagini legano il pasto eterno alla fame della torre."
+   "I denti sono quelli di un cane. Finito il racconto, il padre ridiventa bestia."
   ],
   [
    "Apostrofe",
@@ -779,7 +779,7 @@
    [
     "_Ahi Pisa,_ vituperio de le genti"
    ],
-   "Ugolino chiede alla terra di aprirsi e di inghiottirli; Dante si rivolge con sdegno a due città intere. Tutte e tre le apostrofi cominciano con «ahi», l’interiezione del lamento."
+   "Dante grida il nome della città. La vergogna ricade su tutta l’Italia."
   ],
   [
    "Perifrasi",
@@ -788,7 +788,7 @@
    [
     "_del bel paese là dove ’l sì suona,_"
    ],
-   "L’Italia è indicata attraverso la sua lingua, quella del «sì»; «prima che Atropo, la Parca che taglia il filo della vita, le dia la spinta» vuol dire prima di morire."
+   "Il paese dove si dice «sì» è l’Italia, riconosciuta dalla lingua prima che da un confine."
   ],
   [
    "Anadiplosi",
@@ -835,7 +835,7 @@
    [
     "_innanzi ch’Atropòs mossa le dea._"
    ],
-   "L’Italia è indicata attraverso la sua lingua, quella del «sì»; «prima che Atropo, la Parca che taglia il filo della vita, le dia la spinta» vuol dire prima di morire."
+   "Atropo è la dea che taglia il filo della vita. L’anima arriva qui prima che lei si muova."
   ],
   [
    "Polisindeto",
@@ -862,7 +862,7 @@
    [
     "_Ahi Genovesi,_ uomini diversi"
    ],
-   "Ugolino chiede alla terra di aprirsi e di inghiottirli; Dante si rivolge con sdegno a due città intere. Tutte e tre le apostrofi cominciano con «ahi», l’interiezione del lamento."
+   "Dopo Pisa, Genova. Le due città rivali ricevono la stessa maledizione."
   ],
   [
    "Domanda retorica",
@@ -1203,7 +1203,7 @@
   {
    "id": "c33.26",
    "k": "ord",
-   "l": 1,
+   "l": 0,
    "q": "Metti in ordine i momenti del canto.",
    "it": [
     "Ugolino si presenta (Inf. XXXIII, vv. 1-21)",
@@ -1426,14 +1426,14 @@
   {
    "id": "c33.32",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano la metafora.",
    "v": [
     "Ma se le mie parole esser dien _seme_",
     "che _frutti_ infamia al traditor ch’i’ rodo,"
    ],
    "a": 7,
-   "s": "Le parole sono un seme da cui nascerà l’infamia del traditore; il sogno strappa il velo che nasconde il futuro.",
+   "s": "Le parole sono un seme, e il frutto dev’essere la vergogna del nemico. Ugolino parla per vendetta.",
    "f": "Metafora"
   },
   {
@@ -1451,7 +1451,7 @@
   {
    "id": "c33.34",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano la domanda retorica.",
    "v": [
     "_Ben se’ crudel,_ se tu già non ti duoli",
@@ -1521,7 +1521,7 @@
   {
    "id": "c33.37",
    "k": "mc",
-   "l": 1,
+   "l": 0,
    "q": "Quale momento racconta questa incisione di Gustave Doré?",
    "o": [
     "Lucifero confitto nel ghiaccio",
@@ -1536,7 +1536,7 @@
   {
    "id": "c33.38",
    "k": "mc",
-   "l": 1,
+   "l": 0,
    "q": "Quale momento racconta questa incisione di Gustave Doré?",
    "o": [
     "Gaddo cade ai piedi del padre",
@@ -1551,7 +1551,7 @@
   {
    "id": "c33.39",
    "k": "imm",
-   "l": 1,
+   "l": 0,
    "q": "Abbina ogni incisione al suo momento.",
    "c": [
     [
@@ -1567,6 +1567,1289 @@
      "Ugolino brancola sui figli morti"
     ]
    ]
+  },
+  {
+   "id": "c33.101",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni nome alla sua descrizione.",
+   "c": [
+    [
+     "Il conte Ugolino",
+     "Il padre chiuso nella torre con i figli"
+    ],
+    [
+     "L’arcivescovo Ruggieri",
+     "Il nemico che Ugolino morde in eterno"
+    ],
+    [
+     "I figli di Ugolino",
+     "I quattro innocenti chiusi nella torre"
+    ],
+    [
+     "Frate Alberigo",
+     "Il frate che fece uccidere gli ospiti alla frutta"
+    ],
+    [
+     "Branca Doria",
+     "Il genovese che mangia, beve e dorme senza più anima"
+    ],
+    [
+     "Pisa",
+     "La città maledetta come una nuova Tebe"
+    ]
+   ],
+   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+  },
+  {
+   "id": "c33.102",
+   "k": "ab",
+   "l": 0,
+   "q": "Chi pronuncia queste parole?",
+   "c": [
+    [
+     "«Tu dei saper ch’i’ fui conte Ugolino» (v. 13)",
+     "Ugolino"
+    ],
+    [
+     "«Tu guardi sì, padre! che hai» (v. 51)",
+     "Anselmuccio"
+    ],
+    [
+     "«Padre mio, ché non m’aiuti» (v. 69)",
+     "Gaddo"
+    ],
+    [
+     "«Poscia, più che ’l dolor, poté ’l digiuno» (v. 75)",
+     "Ugolino"
+    ],
+    [
+     "«I’ son frate Alberigo» (v. 118)",
+     "Frate Alberigo"
+    ],
+    [
+     "«or se’ tu ancor morto» (v. 121)",
+     "Dante"
+    ],
+    [
+     "«ché Branca Doria non morì unquanche» (vv. 139-140)",
+     "Dante"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.103",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni parola di Dante al suo significato nel canto.",
+   "c": [
+    [
+     "pertugio (v. 22)",
+     "piccola apertura"
+    ],
+    [
+     "velame (v. 27)",
+     "velo"
+    ],
+    [
+     "donno (v. 28)",
+     "signore"
+    ],
+    [
+     "scane (v. 35)",
+     "zanne"
+    ],
+    [
+     "dimane (v. 37)",
+     "mattino"
+    ],
+    [
+     "manicar (v. 60)",
+     "mangiare"
+    ],
+    [
+     "groppo (v. 97)",
+     "nodo, blocco"
+    ],
+    [
+     "vituperio (v. 79)",
+     "vergogna"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.104",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Con cagne magre, studïose e conte / Gualandi con Sismondi e con Lanfranchi / s’avea messi dinanzi da la fronte.",
+     "Con cagne magre, bramose e addestrate, aveva mandato davanti a sé i Gualandi, i Sismondi e i Lanfranchi."
+    ],
+    [
+     "Quando fui desto innanzi la dimane, / pianger senti’ fra ’l sonno i miei figliuoli / ch’eran con meco, e dimandar del pane.",
+     "Quando mi svegliai, prima del mattino, sentii i miei figli, che erano con me, piangere nel sonno e chiedere pane."
+    ],
+    [
+     "Cotal vantaggio ha questa Tolomea, / che spesse volte l’anima ci cade / innanzi ch’Atropòs mossa le dea.",
+     "Questa Tolomea ha questo privilegio, che spesso l’anima ci cade prima che Atropo le dia la spinta."
+    ],
+    [
+     "Ma distendi oggimai in qua la mano; / aprimi li occhi». E io non gliel’apersi; / e cortesia fu lui esser villano.",
+     "Ma ormai allunga qui la mano; aprimi gli occhi». E io non glieli aprii; e fu cortesia essere scortese con lui."
+    ],
+    [
+     "Ahi Genovesi, uomini diversi / d’ogne costume e pien d’ogne magagna, / perché non siete voi del mondo spersi?",
+     "Ahi Genovesi, uomini lontani da ogni buona usanza e pieni di ogni vizio, perché non siete dispersi via dal mondo?"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.105",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Queta’mi allor per non farli più tristi; / lo dì e l’altro stemmo tutti muti; / ahi dura terra, perché non t’apristi?",
+     "Allora mi calmai per non renderli più tristi; quel giorno e l’altro restammo tutti muti; ahi terra dura, perché non ti sei aperta?"
+    ],
+    [
+     "Quand’ ebbe detto ciò, con li occhi torti / riprese ’l teschio misero co’ denti, / che furo a l’osso, come d’un can, forti.",
+     "Detto questo, con gli occhi storti riprese con i denti il povero teschio, e i denti furono forti sull’osso come quelli di un cane."
+    ],
+    [
+     "muovasi la Capraia e la Gorgona, / e faccian siepe ad Arno in su la foce, / sì ch’elli annieghi in te ogne persona!",
+     "si muovano le isole di Capraia e Gorgona, e facciano barriera all’Arno sulla foce, così che anneghi dentro di te ogni persona!"
+    ],
+    [
+     "Per ch’io a lui: «Se vuo’ ch’i’ ti sovvegna, / dimmi chi se’, e s’io non ti disbrigo, / al fondo de la ghiaccia ir mi convegna».",
+     "E io a lui: «Se vuoi che ti aiuti, dimmi chi sei, e se non ti libero gli occhi, che io debba andare al fondo del ghiaccio»."
+    ],
+    [
+     "Ella ruina in sì fatta cisterna; / e forse pare ancor lo corpo suso / de l’ombra che di qua dietro mi verna.",
+     "Lei precipita in questo pozzo; e forse si vede ancora sulla Terra il corpo dell’ombra che passa l’inverno qui dietro a me."
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.106",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni verso a quello che lo segue.",
+   "c": [
+    [
+     "Ma se le mie parole esser dien seme",
+     "che frutti infamia al traditor ch’i’ rodo,"
+    ],
+    [
+     "Tu dei saper ch’i’ fui conte Ugolino,",
+     "e questi è l’arcivescovo Ruggieri:"
+    ],
+    [
+     "e questi è l’arcivescovo Ruggieri:",
+     "or ti dirò perché i son tal vicino."
+    ],
+    [
+     "però quel che non puoi avere inteso,",
+     "cioè come la morte mia fu cruda,"
+    ],
+    [
+     "ambo le man per lo dolor mi morsi;",
+     "ed ei, pensando ch’io ’l fessi per voglia"
+    ],
+    [
+     "e disser: ‘Padre, assai ci fia men doglia",
+     "se tu mangi di noi: tu ne vestisti"
+    ]
+   ],
+   "s": "Leggere i versi a coppie aiuta a ricordarli."
+  },
+  {
+   "id": "c33.107",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni figura all’effetto che produce.",
+   "c": [
+    [
+     "Figura etimologica, «pianto … pianger» (v. 94)",
+     "Il pianto impedisce di piangere, perché le prime lacrime gelano e chiudono gli occhi; il dolore resta dentro e cresce"
+    ],
+    [
+     "Chiasmo, «Io non piangëa … piangevan elli» (vv. 49-50)",
+     "Padre e figli messi a specchio"
+    ],
+    [
+     "Enjambement, «voglia … di manicar» (vv. 59-60)",
+     "«Di manicar», staccato da «voglia», apre il verso e mette in evidenza la parola della fame"
+    ],
+    [
+     "Apostrofe, «ahi dura terra» (v. 66)",
+     "Ugolino chiede alla terra di inghiottirlo"
+    ],
+    [
+     "Perifrasi, «del bel paese là dove ’l sì suona» (v. 80)",
+     "Il paese dove si dice «sì» è l’Italia, riconosciuta dalla lingua prima che da un confine"
+    ],
+    [
+     "Polisindeto, «e mangia e bee e dorme e veste panni» (v. 141)",
+     "La vita meccanica di un corpo senza anima"
+    ]
+   ],
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+  },
+  {
+   "id": "c33.108",
+   "k": "ord",
+   "l": 0,
+   "q": "Il racconto di Ugolino. Metti in ordine i fatti.",
+   "it": [
+    "Fa un sogno di lupi e di cani",
+    "Sente inchiodare la porta della torre",
+    "Si morde le mani per il dolore",
+    "I figli gli offrono la propria carne",
+    "Gaddo muore ai suoi piedi",
+    "Resta solo e chiama i figli già morti"
+   ],
+   "y": [
+    "vv. 26-36",
+    "vv. 46-47",
+    "v. 58",
+    "vv. 59-63",
+    "vv. 67-70",
+    "vv. 73-74"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.109",
+   "k": "ord",
+   "l": 0,
+   "q": "Che cosa succede nel canto? Metti in ordine i fatti.",
+   "it": [
+    "Ugolino smette di mordere e comincia a parlare",
+    "Racconta la morte nella torre",
+    "Riprende a mordere il teschio",
+    "Dante maledice Pisa",
+    "Frate Alberigo chiede che gli liberino gli occhi",
+    "Dante non mantiene la promessa"
+   ],
+   "y": [
+    "vv. 1-3",
+    "vv. 22-75",
+    "vv. 76-78",
+    "vv. 79-90",
+    "vv. 109-114",
+    "vv. 148-150"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.110",
+   "k": "ord",
+   "l": 0,
+   "q": "In che ordine compaiono, o vengono nominati, nel canto?",
+   "it": [
+    "Il conte Ugolino",
+    "L’arcivescovo Ruggieri",
+    "I figli di Ugolino",
+    "Pisa",
+    "Frate Alberigo",
+    "Branca Doria"
+   ],
+   "y": [
+    "v. 1",
+    "v. 13",
+    "v. 37",
+    "v. 79",
+    "v. 109",
+    "v. 136"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.111",
+   "k": "ord",
+   "l": 0,
+   "q": "Metti in ordine le battute del canto.",
+   "it": [
+    "Ugolino, «Tu dei saper ch’i’ fui conte Ugolino»",
+    "Anselmuccio, «Tu guardi sì, padre! che hai»",
+    "Gaddo, «Padre mio, ché non m’aiuti»",
+    "Ugolino, «Poscia, più che ’l dolor, poté ’l digiuno»",
+    "Frate Alberigo, «I’ son frate Alberigo»",
+    "Dante, «or se’ tu ancor morto»"
+   ],
+   "y": [
+    "v. 13",
+    "v. 51",
+    "v. 69",
+    "v. 75",
+    "v. 118",
+    "v. 121"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.112",
+   "k": "ord",
+   "l": 0,
+   "q": "Rimetti in ordine i versi 4-7.",
+   "it": [
+    "Poi cominciò: «Tu vuo’ ch’io rinovelli",
+    "disperato dolor che ’l cor mi preme",
+    "già pur pensando, pria ch’io ne favelli.",
+    "Ma se le mie parole esser dien seme"
+   ],
+   "y": [
+    "v. 4",
+    "v. 5",
+    "v. 6",
+    "v. 7"
+   ],
+   "vs": 1,
+   "s": "Segui il senso e le rime."
+  },
+  {
+   "id": "c33.113",
+   "k": "ord",
+   "l": 2,
+   "q": "Rimetti in ordine i versi 16-21.",
+   "it": [
+    "Che per l’effetto de’ suo’ mai pensieri,",
+    "fidandomi di lui, io fossi preso",
+    "e poscia morto, dir non è mestieri;",
+    "però quel che non puoi avere inteso,",
+    "cioè come la morte mia fu cruda,",
+    "udirai, e saprai s’e’ m’ha offeso."
+   ],
+   "y": [
+    "v. 16",
+    "v. 17",
+    "v. 18",
+    "v. 19",
+    "v. 20",
+    "v. 21"
+   ],
+   "vs": 1,
+   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+  },
+  {
+   "id": "c33.114",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "che del futuro mi _squarciò ’l velame._"
+   ],
+   "a": 27,
+   "s": "Il sogno strappa il velo che copriva il futuro.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c33.115",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "se tu mangi di noi: _tu ne vestisti_",
+    "_queste misere carni, e tu le spoglia’._"
+   ],
+   "a": 62,
+   "s": "La carne come una veste che il padre può togliere.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c33.116",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la personificazione.",
+   "v": [
+    "Queta’mi allor per non farli più tristi;",
+    "lo dì e l’altro stemmo tutti muti;",
+    "_ahi dura terra, perché non t’apristi?_"
+   ],
+   "a": 64,
+   "s": "Il desiderio di sparire.",
+   "f": "Personificazione"
+  },
+  {
+   "id": "c33.117",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’allitterazione.",
+   "v": [
+    "_Poscia, più_ che ’l _dolor, poté_ ’l _digiuno»._"
+   ],
+   "a": 75,
+   "s": "Le «p» e le «d» fanno battere il verso come un cuore che si ferma. Il suono resta oscuro come il senso.",
+   "f": "Allitterazione"
+  },
+  {
+   "id": "c33.118",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "che furo a l’osso, _come_ d’un can, forti."
+   ],
+   "a": 78,
+   "s": "I denti sono quelli di un cane. Finito il racconto, il padre ridiventa bestia.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c33.119",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "e _sì come visiere di cristallo,_"
+   ],
+   "a": 98,
+   "s": "Le lacrime come un elmo di ghiaccio.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c33.120",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "e _cortesia_ fu lui esser _villano._"
+   ],
+   "a": 150,
+   "s": "Cortesia e villania sono i due poli del comportamento nobile, e qui si scambiano di posto. Verso un traditore la scortesia diventa un atto giusto.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c33.121",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la domanda retorica.",
+   "v": [
+    "_Ahi Genovesi,_ uomini diversi",
+    "d’ogne costume e pien d’ogne magagna,",
+    "_perché non siete voi del mondo spersi?_"
+   ],
+   "a": 151,
+   "s": "La seconda invettiva, simmetrica alla prima.",
+   "f": "Domanda retorica"
+  },
+  {
+   "id": "c33.122",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano il chiasmo.",
+   "v": [
+    "_Io non piangëa,_ sì dentro impetrai:",
+    "_piangevan elli;_ e Anselmuccio mio"
+   ],
+   "a": 49,
+   "s": "Padre e figli messi a specchio.",
+   "f": "Chiasmo"
+  },
+  {
+   "id": "c33.123",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’enjambement.",
+   "v": [
+    "ed ei, pensando ch’io ’l fessi per _voglia_",
+    "_di manicar,_ di sùbito levorsi"
+   ],
+   "a": 59,
+   "s": "«Di manicar», staccato da «voglia», apre il verso e mette in evidenza la parola della fame.",
+   "f": "Enjambement"
+  },
+  {
+   "id": "c33.124",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’apostrofe.",
+   "v": [
+    "_ahi dura terra,_ perché non t’apristi?"
+   ],
+   "a": 66,
+   "s": "Ugolino chiede alla terra di inghiottirlo. Nessun uomo poteva più aiutarlo.",
+   "f": "Apostrofe"
+  },
+  {
+   "id": "c33.125",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’apostrofe.",
+   "v": [
+    "_Ahi Pisa,_ vituperio de le genti"
+   ],
+   "a": 79,
+   "s": "Dante grida il nome della città. La vergogna ricade su tutta l’Italia.",
+   "f": "Apostrofe"
+  },
+  {
+   "id": "c33.126",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "Ahi Pisa, vituperio de le genti",
+    "_del bel paese là dove ’l sì suona,_",
+    "poi che i vicini a te punir son lenti,"
+   ],
+   "a": 79,
+   "s": "Il paese dove si dice «sì» è l’Italia, riconosciuta dalla lingua prima che da un confine.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c33.127",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano l’anadiplosi.",
+   "v": [
+    "Innocenti facea l’età _novella,_",
+    "_novella_ Tebe, Uguiccione e ’l Brigata"
+   ],
+   "a": 88,
+   "s": "«Novella» cambia senso nel passaggio da un verso all’altro; prima indica la giovane età dei ragazzi, poi fa di Pisa una nuova Tebe, e la ripetizione mette di fronte l’innocenza delle vittime e la ferocia della città.",
+   "f": "Anadiplosi"
+  },
+  {
+   "id": "c33.128",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «piccola apertura»? Evidenziala.",
+   "v": [
+    "Breve _pertugio_ dentro da la Muda,",
+    "la qual per me ha ’l titol de la fame,",
+    "e che conviene ancor ch’altrui si chiuda,"
+   ],
+   "a": 22,
+   "s": "«pertugio», v. 22."
+  },
+  {
+   "id": "c33.129",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «velo»? Evidenziala.",
+   "v": [
+    "m’avea mostrato per lo suo forame",
+    "più lune già, quand’io feci ’l mal sonno",
+    "che del futuro mi squarciò ’l _velame._"
+   ],
+   "a": 25,
+   "s": "«velame», v. 27."
+  },
+  {
+   "id": "c33.130",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «signore»? Evidenziala.",
+   "v": [
+    "Questi pareva a me maestro e _donno,_",
+    "cacciando il lupo e’ lupicini al monte",
+    "per che i Pisan veder Lucca non ponno."
+   ],
+   "a": 28,
+   "s": "«donno», v. 28."
+  },
+  {
+   "id": "c33.131",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «zanne»? Evidenziala.",
+   "v": [
+    "In picciol corso mi parieno stanchi",
+    "lo padre e ’ figli, e con l’agute _scane_",
+    "mi parea lor veder fender li fianchi."
+   ],
+   "a": 34,
+   "s": "«scane», v. 35."
+  },
+  {
+   "id": "c33.132",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «mattino»? Evidenziala.",
+   "v": [
+    "Quando fui desto innanzi la _dimane,_",
+    "pianger senti’ fra ’l sonno i miei figliuoli",
+    "ch’eran con meco, e dimandar del pane."
+   ],
+   "a": 37,
+   "s": "«dimane», v. 37."
+  },
+  {
+   "id": "c33.133",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «mangiare»? Evidenziala.",
+   "v": [
+    "ambo le man per lo dolor mi morsi;",
+    "ed ei, pensando ch’io ’l fessi per voglia",
+    "di _manicar,_ di sùbito levorsi"
+   ],
+   "a": 58,
+   "s": "«manicar», v. 60."
+  },
+  {
+   "id": "c33.134",
+   "k": "cat",
+   "l": 2,
+   "q": "Quale figura retorica riconosci? Dividi gli esempi.",
+   "g": [
+    "Metafora",
+    "Domanda retorica",
+    "Similitudine"
+   ],
+   "c": [
+    [
+     "«seme … frutti» (vv. 7-8)",
+     0
+    ],
+    [
+     "«squarciò ’l velame» (v. 27)",
+     0
+    ],
+    [
+     "«tu ne vestisti … queste misere carni, e tu le spoglia’» (vv. 62-63)",
+     0
+    ],
+    [
+     "«Ben se’ crudel … di che pianger suoli?» (vv. 40-42)",
+     1
+    ],
+    [
+     "«Ahi Genovesi … perché non siete voi del mondo spersi?» (vv. 151-153)",
+     1
+    ],
+    [
+     "«come» (v. 78)",
+     2
+    ],
+    [
+     "«sì come visiere di cristallo» (v. 98)",
+     2
+    ]
+   ],
+   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+  },
+  {
+   "id": "c33.135",
+   "k": "cat",
+   "l": 0,
+   "q": "Chi dice queste parole? Dividi le battute.",
+   "g": [
+    "Ugolino",
+    "Dante"
+   ],
+   "c": [
+    [
+     "«Tu dei saper ch’i’ fui conte Ugolino»",
+     0
+    ],
+    [
+     "«Poscia, più che ’l dolor, poté ’l digiuno»",
+     0
+    ],
+    [
+     "«or se’ tu ancor morto»",
+     1
+    ],
+    [
+     "«ché Branca Doria non morì unquanche»",
+     1
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.136",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "33-313",
+   "z": [
+    [
+     "Ugolino",
+     46,
+     41,
+     60,
+     66
+    ],
+    [
+     "Un figlio che lo guarda",
+     30,
+     52,
+     45,
+     76
+    ],
+    [
+     "La finestra della torre",
+     20,
+     1,
+     27,
+     18
+    ]
+   ],
+   "s": "Ugolino nella torre, con i figli, vv. 64-66."
+  },
+  {
+   "id": "c33.137",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "33-315",
+   "z": [
+    [
+     "Ugolino",
+     57,
+     32,
+     72,
+     58
+    ],
+    [
+     "Un figlio abbracciato al padre",
+     48,
+     41,
+     61,
+     72
+    ],
+    [
+     "Il ragazzo a terra",
+     8,
+     76,
+     56,
+     98
+    ]
+   ],
+   "s": "Gaddo cade ai piedi del padre, vv. 67-69."
+  },
+  {
+   "id": "c33.138",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "33-317",
+   "z": [
+    [
+     "Ugolino",
+     48,
+     39,
+     80,
+     90
+    ],
+    [
+     "I figli morti",
+     0,
+     60,
+     52,
+     96
+    ],
+    [
+     "La luce dalla finestra",
+     54,
+     12,
+     62,
+     42
+    ]
+   ],
+   "s": "Ugolino brancola sui figli morti, vv. 73-75."
+  },
+  {
+   "id": "c33.139",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca la finestra da cui entra la luce.",
+   "im": "33-317",
+   "z": [
+    [
+     52,
+     10,
+     63,
+     43
+    ]
+   ],
+   "s": "«Breve pertugio dentro da la Muda», v. 22."
+  },
+  {
+   "id": "c33.140",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca Ugolino.",
+   "im": "33-315",
+   "z": [
+    [
+     56,
+     31,
+     73,
+     60
+    ]
+   ],
+   "s": "Guarda nel vuoto. «Io non piangëa, sì dentro impetrai», v. 49."
+  },
+  {
+   "id": "c33.141",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca il figlio che guarda il padre.",
+   "im": "33-313",
+   "z": [
+    [
+     29,
+     51,
+     46,
+     90
+    ]
+   ],
+   "s": "«Tu guardi sì, padre! che hai?», v. 51."
+  },
+  {
+   "id": "c33.142",
+   "k": "mc",
+   "l": 0,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "im": "33-317",
+   "o": [
+    "Ugolino brancola sui figli morti",
+    "Ugolino nella torre, con i figli",
+    "Gaddo cade ai piedi del padre",
+    "Il cammino nascosto verso la luce"
+   ],
+   "a": 0,
+   "s": "Ugolino brancola sui figli morti, vv. 73-75."
+  },
+  {
+   "id": "c33.143",
+   "k": "imm",
+   "l": 0,
+   "q": "A quale canto appartiene ogni incisione?",
+   "c": [
+    [
+     "30-283",
+     "Canto XXX"
+    ],
+    [
+     "31-293",
+     "Canto XXXI"
+    ],
+    [
+     "32-305",
+     "Canto XXXII"
+    ],
+    [
+     "33-313",
+     "Canto XXXIII"
+    ],
+    [
+     "34-329",
+     "Canto XXXIV"
+    ]
+   ],
+   "s": "Canto XXX, mirra. Canto XXXI, fialte incatenato. Canto XXXII, dante afferra Bocca degli Abati per i capelli. Canto XXXIII, ugolino nella torre, con i figli. Canto XXXIV, il cammino nascosto verso la luce."
+  },
+  {
+   "id": "c33.144",
+   "k": "imo",
+   "l": 0,
+   "q": "Metti le incisioni nell’ordine del viaggio.",
+   "it": [
+    [
+     "30-283",
+     "Mirra",
+     "canto XXX"
+    ],
+    [
+     "31-293",
+     "Fialte incatenato",
+     "canto XXXI"
+    ],
+    [
+     "32-305",
+     "Dante afferra Bocca degli Abati per i capelli",
+     "canto XXXII"
+    ],
+    [
+     "33-313",
+     "Ugolino nella torre, con i figli",
+     "canto XXXIII"
+    ],
+    [
+     "34-329",
+     "Il cammino nascosto verso la luce",
+     "canto XXXIV"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.145",
+   "k": "imm",
+   "l": 0,
+   "q": "Abbina ogni incisione al verso che illustra.",
+   "c": [
+    [
+     "33-313",
+     "«Queta’mi allor per non farli più tristi»"
+    ],
+    [
+     "33-315",
+     "«Poscia che fummo al quarto dì venuti»"
+    ],
+    [
+     "33-317",
+     "«già cieco, a brancolar sovra ciascuno»"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c33.146",
+   "k": "imo",
+   "l": 0,
+   "q": "Metti le incisioni nell’ordine del canto.",
+   "it": [
+    [
+     "33-313",
+     "Ugolino nella torre, con i figli",
+     "vv. 64-66"
+    ],
+    [
+     "33-315",
+     "Gaddo cade ai piedi del padre",
+     "vv. 67-69"
+    ],
+    [
+     "33-317",
+     "Ugolino brancola sui figli morti",
+     "vv. 73-75"
+    ]
+   ],
+   "s": ""
+  }
+ ],
+ "ter": [
+  "Quel peccatore alzò la bocca dal pasto feroce (*fiero*), pulendola (*forbendola*) sui capelli della testa che aveva rovinato (*guasto*) di dietro.",
+  "Poi cominciò: «Tu vuoi che io rinnovi (*rinovelli*) un dolore disperato, che mi opprime (*preme*) il cuore già solo a pensarci, prima di parlarne (*favelli*).",
+  "Ma se le mie parole devono (*dien*) essere un seme che porti vergogna (*frutti infamia*) al traditore che sto rodendo, mi vedrai parlare e piangere insieme.",
+  "Io non so chi sei né in che modo sei venuto quaggiù; ma quando ti sento parlare mi sembri davvero fiorentino.",
+  "Devi sapere che io fui il conte Ugolino, e questo è l’arcivescovo Ruggieri: adesso ti dirò perché gli sono un vicino di questo tipo (*tal vicino*).",
+  "Che per effetto dei suoi cattivi pensieri (*mai pensieri*), fidandomi di lui, io fui catturato (*preso*) e poi ucciso (*morto*), non c’è bisogno (*mestieri*) di dirlo;",
+  "però ascolterai quello che non puoi aver sentito (*inteso*), cioè come fu crudele (*cruda*) la mia morte, e saprai se mi ha fatto del male (*m’ha offeso*).",
+  "Una piccola finestra (*breve pertugio*) dentro la torre della Muda, che per causa mia si chiama torre della fame, e in cui altri dovranno essere rinchiusi,",
+  "mi aveva già mostrato dalla sua apertura (*forame*) più lune, quando feci il brutto sogno (*’l mal sonno*) che mi strappò il velo (*velame*) del futuro.",
+  "Quest’uomo mi appariva come capo e signore (*maestro e donno*), mentre cacciava il lupo e i lupicini verso il monte che impedisce ai Pisani di vedere Lucca.",
+  "Con cagne magre, bramose (*studïose*) e addestrate (*conte*), aveva mandato davanti a sé i Gualandi, i Sismondi e i Lanfranchi.",
+  "Dopo una breve corsa (*In picciol corso*) il padre e i figli mi sembravano stanchi, e mi pareva di vedere i denti aguzzi (*agute scane*) squarciare i loro fianchi.",
+  "Quando mi svegliai, prima del mattino (*dimane*), sentii i miei figli, che erano con me, piangere nel sonno e chiedere pane.",
+  "Sei davvero crudele, se non provi già dolore (*ti duoli*) pensando a quello che il mio cuore presentiva; e se non piangi per questo, per che cosa piangi di solito (*suoli*)?",
+  "Erano ormai svegli, e si avvicinava l’ora in cui di solito ci portavano (*addotto*) il cibo, e ognuno aveva paura per il proprio sogno;",
+  "e io sentii inchiodare (*chiavar*) la porta di sotto della torre orribile; allora guardai in viso i miei figli senza dire una parola (*sanza far motto*).",
+  "Io non piangevo, tanto ero diventato di pietra dentro (*impetrai*): piangevano loro; e il mio Anselmuccio disse: ’Padre, come guardi! Che cos’hai?’.",
+  "Per questo non piansi e non risposi per tutto quel giorno e per la notte seguente (*appresso*), finché un altro sole non spuntò nel mondo.",
+  "Quando un po’ di luce (*raggio*) entrò nel carcere doloroso, e vidi (*scorsi*) su quattro visi il mio stesso aspetto,",
+  "mi morsi tutte e due le mani per il dolore; e loro, pensando che lo facessi per la voglia di mangiare (*manicar*), si alzarono subito",
+  "e dissero: ’Padre, soffriremo molto meno se mangi noi: tu ci hai vestiti di questa misera carne, e tu puoi toglierla (*le spoglia*)’.",
+  "Allora mi calmai (*Queta’mi*) per non renderli più tristi; quel giorno e l’altro restammo (*stemmo*) tutti muti; ahi terra dura, perché non ti sei aperta?",
+  "Quando arrivammo al quarto giorno, Gaddo mi si gettò disteso ai piedi, dicendo: ’Padre mio, perché non mi aiuti?’.",
+  "Lì morì; e come tu vedi me, io vidi cadere gli altri tre uno dopo l’altro fra il quinto e il sesto giorno; allora mi misi (*mi diedi*),",
+  "ormai cieco, a cercarli a tentoni (*brancolar*) uno per uno, e per due giorni li chiamai, dopo che erano morti. Poi il digiuno poté più del dolore».",
+  "Detto questo, con gli occhi storti riprese con i denti il povero teschio, e i denti furono forti sull’osso come quelli di un cane.",
+  "Ahi Pisa, vergogna (*vituperio*) delle genti del bel paese dove si dice sì, poiché i vicini sono lenti a punirti,",
+  "si muovano le isole di Capraia e Gorgona, e facciano barriera (*siepe*) all’Arno sulla foce, così che anneghi dentro di te ogni persona!",
+  "Perché, se il conte Ugolino aveva fama (*voce*) di averti tradita consegnando i castelli, tu non dovevi mettere i figli a un tale supplizio (*croce*).",
+  "L’età giovanissima (*novella*) rendeva innocenti, o nuova Tebe, Uguccione e il Brigata e gli altri due che il canto ha nominato prima (*suso appella*).",
+  "Passammo oltre, là dove il ghiaccio (*la gelata*) avvolge con durezza altra gente, che non sta con il viso in giù, ma è tutta rovesciata sulla schiena (*riversata*).",
+  "Lì è lo stesso pianto che impedisce di piangere, e il dolore, che trova un ostacolo (*rintoppo*) sugli occhi, torna dentro a far crescere la sofferenza (*ambascia*);",
+  "infatti le prime lacrime fanno un blocco (*groppo*) e, come visiere di cristallo, riempiono sotto le ciglia tutta la cavità dell’occhio (*coppo*).",
+  "E benché (*avvegna che*) per il freddo ogni sensibilità avesse lasciato il mio viso, come succede a una pelle con il callo,",
+  "già mi sembrava di sentire un po’ di vento; così dissi: «Maestro mio, chi lo muove? Quaggiù non è spento ogni vapore?».",
+  "E lui a me: «Presto (*Avaccio*) sarai dove i tuoi occhi ti daranno la risposta, quando vedrai la causa che fa scendere (*piove*) questo soffio (*fiato*)».",
+  "E uno dei disgraziati della crosta fredda ci gridò: «Anime tanto crudeli che vi è stato dato l’ultimo posto (*l’ultima posta*),",
+  "toglietemi dal viso i veli duri, così che io possa sfogare un poco il dolore che mi gonfia (*m’impregna*) il cuore, prima che il pianto si geli di nuovo».",
+  "E io a lui: «Se vuoi che ti aiuti (*ti sovvegna*), dimmi chi sei, e se non ti libero (*disbrigo*) gli occhi, che io debba andare al fondo del ghiaccio».",
+  "Rispose allora: «Io sono frate Alberigo, quello della frutta dell’orto cattivo (*mal orto*), e qui ricevo datteri in cambio di fichi».",
+  "«Oh», gli dissi, «sei già morto?». E lui a me: «Come stia (*stea*) il mio corpo su nel mondo, non ne so nulla.",
+  "Questa Tolomea ha questo privilegio (*vantaggio*), che spesso l’anima ci cade prima che Atropo le dia la spinta (*mossa*).",
+  "E perché tu mi tolga (*rade*) più volentieri dal viso le lacrime diventate vetro (*’nvetrïate*), sappi che, appena l’anima tradisce (*trade*)",
+  "come ho fatto io, il suo corpo le viene tolto da un demonio, che poi lo guida (*governa*) finché non sia passato (*vòlto*) tutto il suo tempo.",
+  "Lei precipita in questo pozzo (*cisterna*); e forse si vede ancora sulla Terra il corpo dell’ombra che passa l’inverno (*verna*) qui dietro a me.",
+  "Tu devi saperlo, se sei arrivato quaggiù soltanto adesso (*pur mo*): lui è ser Branca Doria, e sono passati diversi anni da quando fu chiuso così (*racchiuso*)».",
+  "«Credo», gli dissi, «che tu mi inganni; perché Branca Doria non è mai (*unquanche*) morto, e mangia e beve e dorme e indossa vestiti (*veste panni*)».",
+  "«Nel fosso dei Malebranche, lassù», disse, «dove bolle la pece che si attacca (*tenace*), non era ancora arrivato Michele Zanche,",
+  "quando costui lasciò il diavolo al proprio posto (*in sua vece*) nel suo corpo, e così un suo parente (*prossimano*), che compì con lui il tradimento.",
+  "Ma ormai (*oggimai*) allunga qui la mano; aprimi gli occhi». E io non glieli aprii; e fu cortesia essere scortese (*villano*) con lui.",
+  "Ahi Genovesi, uomini lontani (*diversi*) da ogni buona usanza e pieni di ogni vizio (*magagna*), perché non siete dispersi (*spersi*) via dal mondo?",
+  "Perché insieme al peggiore spirito di Romagna ho trovato uno di voi che, per ciò che ha fatto (*per sua opra*), con l’anima è già immerso nel Cocito,",
+  "e con il corpo sembra ancora vivo, lassù."
+ ],
+ "pers": [
+  {
+   "id": "ugolino",
+   "n": "Il conte Ugolino",
+   "k": [
+    "conte Ugolino",
+    "Ugolino"
+   ],
+   "g": 1,
+   "ru": "Il padre chiuso nella torre con i figli",
+   "v": [
+    [
+     1,
+     78
+    ]
+   ],
+   "im": [
+    "33-313",
+    "52% 54%",
+    2.2,
+    1.3
+   ],
+   "chi": "Smette di mordere, si pulisce la bocca sui capelli dell’altro e racconta. È il discorso più lungo di un dannato in tutto l’Inferno.",
+   "ori": "Ugolino della Gherardesca, conte di Donoratico, governò Pisa dal 1284. Cedette alcuni castelli a Lucca e a Firenze, forse per dividere i nemici, e fu accusato di tradimento. Nel luglio del 1288 l’arcivescovo Ruggieri lo fece arrestare. Morì nel marzo del 1289.",
+   "dan": "È un traditore, e di questo dice pochissimo. Racconta ciò che nessuno può sapere, i giorni nella torre. L’odio lo fa parlare, e il dolore passa attraverso i particolari, il rumore della porta inchiodata, il silenzio, i volti dei figli.",
+   "av": "«Poscia, più che ’l dolor, poté ’l digiuno» (v. 75) si presta a due letture. Per i più vuol dire che morì di fame, dopo che il dolore non lo aveva ucciso. Per altri Dante lascia il sospetto più atroce. Borges ha scritto che l’incertezza fa parte del disegno del poeta.",
+   "fo": "J. L. Borges, «Il falso problema di Ugolino», in *Nove saggi danteschi*. F. De Sanctis, «L’Ugolino di Dante»."
+  },
+  {
+   "id": "ruggieri",
+   "n": "L’arcivescovo Ruggieri",
+   "k": [
+    "arcivescovo Ruggieri",
+    "Ruggieri"
+   ],
+   "g": 1,
+   "ru": "Il nemico che Ugolino morde in eterno",
+   "v": [
+    [
+     13,
+     18
+    ],
+    [
+     28,
+     33
+    ]
+   ],
+   "chi": "Non dice una parola. Nel sogno di Ugolino è il cacciatore che guida la battuta contro il lupo e i lupicini.",
+   "ori": "Ruggieri degli Ubaldini, arcivescovo di Pisa, era nipote del cardinale nominato nel canto X. Alleato delle famiglie ghibelline Gualandi, Sismondi e Lanfranchi, guidò la rivolta contro Ugolino.",
+   "dan": "Un vescovo ha lasciato morire di fame degli innocenti. La sua colpa resta nel silenzio, e lo rende ancora più pesante. I due nemici condividono la stessa buca."
+  },
+  {
+   "id": "figli",
+   "n": "I figli di Ugolino",
+   "k": [
+    "figli di Ugolino",
+    "Anselmuccio",
+    "Gaddo",
+    "Uguccione",
+    "Uguiccione",
+    "Brigata"
+   ],
+   "g": 1,
+   "ru": "I quattro innocenti chiusi nella torre",
+   "v": [
+    [
+     37,
+     74
+    ],
+    [
+     88,
+     90
+    ]
+   ],
+   "im": [
+    "33-317",
+    "38% 68%",
+    2.0,
+    1.3
+   ],
+   "chi": "Chiedono il pane nel sonno, guardano il padre, gli offrono la propria carne. Muoiono uno dopo l’altro, fra il quarto e il sesto giorno.",
+   "ori": "Nella realtà erano due figli, Gaddo e Uguccione, e due nipoti, Nino detto il Brigata e Anselmuccio. Alcuni erano uomini adulti.",
+   "dan": "Dante li fa tutti bambini, per rendere più grande l’ingiustizia. «Innocenti facea l’età novella». Le parole di Gaddo, «Padre mio, ché non m’aiuti?», ricordano quelle di Gesù sulla croce."
+  },
+  {
+   "id": "alberigo",
+   "n": "Frate Alberigo",
+   "k": [
+    "frate Alberigo",
+    "Alberigo"
+   ],
+   "g": 1,
+   "ru": "Il frate che fece uccidere gli ospiti alla frutta",
+   "v": [
+    [
+     109,
+     150
+    ]
+   ],
+   "chi": "Ha gli occhi chiusi dalle lacrime gelate e prega Dante di liberarli. Dante promette in modo ambiguo, e poi non lo fa.",
+   "ori": "Alberigo dei Manfredi, frate gaudente di Faenza, nel 1285 invitò a cena due parenti con cui aveva litigato. Al suo segnale, «vengano le frutta», entrarono i sicari.",
+   "dan": "Nel 1300 è ancora vivo. Spiega che i traditori degli ospiti perdono subito l’anima, e che un demonio ne guida il corpo. «Riprendo dattero per figo», dice, cioè ricevo più di quanto ho dato."
+  },
+  {
+   "id": "branca",
+   "n": "Branca Doria",
+   "k": [
+    "Branca Doria"
+   ],
+   "g": 1,
+   "ru": "Il genovese che mangia, beve e dorme senza più anima",
+   "v": [
+    [
+     136,
+     157
+    ]
+   ],
+   "chi": "Dante protesta, perché lo ha visto vivo. Alberigo risponde che lì sopra c’è soltanto il suo corpo.",
+   "ori": "Nobile genovese, fece uccidere a un banchetto il suocero Michele Zanche per prendere il potere in Sardegna. Visse ancora a lungo, forse fino al 1325.",
+   "dan": "È un’invenzione audace, perché Dante condanna in pubblico un uomo vivo e potente. Il verso «e mangia e bee e dorme e veste panni» descrive un’esistenza ridotta ai gesti."
+  },
+  {
+   "id": "pisa",
+   "n": "Pisa",
+   "k": [
+    "Pisa"
+   ],
+   "g": 2,
+   "ru": "La città maledetta come una nuova Tebe",
+   "v": [
+    [
+     79,
+     90
+    ]
+   ],
+   "chi": "Dante chiede alle isole Capraia e Gorgona di chiudere la foce dell’Arno e di sommergerla.",
+   "ori": "Nel Duecento era una potenza sul mare, rivale di Genova e di Firenze. Perse la battaglia della Meloria nel 1284.",
+   "dan": "Anche se Ugolino era colpevole, i figli non dovevano morire. L’invettiva non assolve il conte, condanna una giustizia che colpisce gli innocenti."
+  }
+ ],
+ "qa": [
+  {
+   "q": "Che cosa succede nel canto XXXIII?",
+   "k": "riassunto trama sintesi breve succede",
+   "v": null,
+   "b": "Il dannato che morde la testa dell’altro è il conte Ugolino, l’altro è l’arcivescovo Ruggieri. Ugolino racconta come fu chiuso in una torre a Pisa con i figli e i nipoti, e come li vide morire di fame uno dopo l’altro. Alla fine «più che ’l dolor, poté ’l digiuno». Dante maledice Pisa, che ha ucciso degli innocenti. Poi passa nella Tolomea, dove le lacrime gelano negli occhi. Frate Alberigo gli spiega che certe anime arrivano lì mentre il corpo, sulla Terra, è abitato da un diavolo.",
+   "m": "Le parti del canto sono otto. Ugolino si presenta (vv. 1-21), La torre e il sogno (vv. 22-36), Il risveglio, l’uscio inchiodato, il silenzio (vv. 37-54), L’offerta dei figli e la morte (vv. 55-75), Il teschio e l’invettiva contro Pisa (vv. 76-90), La Tolomea e le lacrime gelate (vv. 91-108), Frate Alberigo e i corpi abitati dai diavoli (vv. 109-150), L’invettiva contro Genova (vv. 151-157)."
+  },
+  {
+   "q": "Chi è il conte Ugolino?",
+   "k": "ugolino conte pisa della gherardesca chi è traditore",
+   "v": [
+    1,
+    18
+   ],
+   "b": "È un nobile che governò Pisa alla fine del Duecento. Fu accusato di tradimento e lasciato morire di fame in una torre, insieme ai figli.",
+   "m": "Sta nell’Antenora, fra chi ha tradito la patria. Era ghibellino di nascita e si alleò con i guelfi. Dante riporta l’accusa di aver ceduto i castelli senza dire se la creda vera."
+  },
+  {
+   "q": "Che cosa vuol dire «Poscia, più che ’l dolor, poté ’l digiuno»?",
+   "k": "digiuno dolor verso 75 significato mangiato figli morì fame",
+   "v": [
+    70,
+    75
+   ],
+   "b": "Quasi tutti lo spiegano così, il dolore non era bastato a ucciderlo, la fame sì.",
+   "m": "Il verso è ambiguo. Qualcuno vi ha letto che la fame lo spinse a mangiare i corpi dei figli. Dante non lo dice. Le parole dei ragazzi e il morso sul teschio fanno nascere il dubbio, e il testo non lo scioglie. Gli storici non hanno prove di una cosa simile."
+  },
+  {
+   "q": "Perché Ugolino morde Ruggieri?",
+   "k": "morde ruggieri arcivescovo odio teschio perché",
+   "v": [
+    1,
+    21
+   ],
+   "b": "Per odio. L’arcivescovo lo ha ingannato, imprigionato e lasciato morire di fame con i figli.",
+   "m": "Chi è morto di fame per colpa sua adesso si nutre di lui. Il pasto non finisce e non sazia. Per raccontare, Ugolino si interrompe un momento, e appena finito ricomincia."
+  },
+  {
+   "q": "Che cosa sogna Ugolino?",
+   "k": "sogno lupo lupicini cagne caccia monte gualandi",
+   "v": [
+    25,
+    36
+   ],
+   "b": "Sogna una battuta di caccia. Ruggieri guida cani magri contro un lupo e i suoi piccoli, che si stancano e vengono sbranati.",
+   "m": "Il lupo è lui, i lupicini sono i figli. I cani sono le famiglie pisane nemiche. Al risveglio sente i ragazzi chiedere pane nel sonno, e capisce. Anche loro hanno sognato."
+  },
+  {
+   "q": "Perché Ugolino non piange?",
+   "k": "non piange impetrai silenzio figli pietra lagrimai",
+   "v": [
+    46,
+    66
+   ],
+   "b": "Perché si è pietrificato dentro, e perché non vuole rendere i figli ancora più disperati.",
+   "m": "«Io non piangëa, sì dentro impetrai». Il silenzio dura giorni. Molti lettori notano che non dice mai una parola di conforto ai ragazzi. Resta muto, e solo quando sono morti li chiama per nome."
+  },
+  {
+   "q": "Perché Dante maledice Pisa?",
+   "k": "pisa invettiva capraia gorgona arno innocenti tebe",
+   "v": [
+    79,
+    90
+   ],
+   "b": "Perché ha fatto morire degli innocenti. Se anche il padre era colpevole, i figli non c’entravano.",
+   "m": "Chiede alle isole di spostarsi e bloccare la foce dell’Arno, così che la città anneghi. Chiama l’Italia «bel paese là dove ’l sì suona». È uno dei primi modi di riconoscerla attraverso la lingua."
+  },
+  {
+   "q": "Chi è frate Alberigo?",
+   "k": "alberigo frate frutta faenza ospiti cena",
+   "v": [
+    109,
+    135
+   ],
+   "b": "È un nobile di Faenza che fece uccidere due parenti invitati a cena. Il segnale era la richiesta della frutta.",
+   "m": "Sta nella Tolomea, la zona dei traditori degli ospiti. Le lacrime gli si gelano negli occhi e impediscono al dolore di uscire. Chiede a Dante di togliergli quel velo di ghiaccio."
+  },
+  {
+   "q": "Come può un vivo essere già all’Inferno?",
+   "k": "vivo anima corpo demonio tolomea branca doria",
+   "v": [
+    121,
+    157
+   ],
+   "b": "Per i traditori degli ospiti l’anima cade subito nel Cocito, e un demonio prende il posto nel corpo.",
+   "m": "È un’invenzione di Dante, contraria alla dottrina, perché finché si vive ci si può pentire. Serve a colpire uomini ancora vivi, come Branca Doria. Dal di fuori nessuno si accorge che dentro non c’è più nessuno."
+  },
+  {
+   "q": "Perché Dante non mantiene la promessa?",
+   "k": "promessa alberigo occhi villano cortesia inganno",
+   "v": [
+    115,
+    150
+   ],
+   "b": "Perché con un traditore, dice, essere scortese è una forma di cortesia.",
+   "m": "Gli aveva detto «s’io non ti disbrigo, / al fondo de la ghiaccia ir mi convegna», sapendo che in fondo ci sarebbe andato comunque. È un giuramento ambiguo. Dante usa l’inganno contro chi ha ingannato, e la scena mette a disagio molti lettori."
+  },
+  {
+   "q": "I figli di Ugolino erano davvero bambini?",
+   "k": "figli età bambini storia realtà nipoti adulti",
+   "v": [
+    88,
+    90
+   ],
+   "b": "No. Erano due figli già adulti e due nipoti, uno dei quali molto giovane.",
+   "m": "Dante cambia i fatti per rendere più chiara l’ingiustizia. Nella torre c’erano Gaddo, Uguccione, Nino il Brigata e Anselmuccio. Il poeta non fa cronaca, costruisce una tragedia."
+  },
+  {
+   "q": "Qual è la pena nella Tolomea?",
+   "k": "tolomea lacrime ghiaccio occhi visiere supini pena",
+   "v": [
+    91,
+    99
+   ],
+   "b": "I dannati sono sdraiati sulla schiena, e le lacrime si gelano negli occhi come visiere di cristallo.",
+   "m": "«Lo pianto stesso lì pianger non lascia». Il dolore, senza uscita, torna dentro e cresce. In Ugolino il pianto era trattenuto dall’interno, qui è bloccato dal ghiaccio."
+  },
+  {
+   "q": "Dove si svolge il canto XXXIII, e a che ora del viaggio?",
+   "k": "luogo dove siamo trova cerchio girone bolgia custode guardiano ora tempo quando giorno Traditori della patria e del partito (Antenora), traditori degli ospiti (Tolomea)",
+   "v": null,
+   "b": "IX cerchio, il lago ghiacciato di Cocito: fine dell’Antenora (seconda zona) e Tolomea (terza zona). Sabato 9 aprile 1300, verso le sei di sera.",
+   "m": "Chi lo sorveglia? I giganti sull’orlo del pozzo; al centro del lago, Lucifero."
   }
  ]
 }

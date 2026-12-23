@@ -1,0 +1,207 @@
+{
+ "g": {
+  "s": "Figure di significato",
+  "o": "Figure di ordine e di ripetizione",
+  "u": "Figure di suono"
+ },
+ "d": {
+  "Similitudine": {
+   "g": "s",
+   "d": "Un paragone esplicito fra due cose che hanno qualcosa in comune.",
+   "r": "Cerca la parola che regge il paragone, per esempio «come», «quale», «così», «sembra».",
+   "c": "La *metafora* fa lo stesso paragone, ma toglie il «come» e dice direttamente che una cosa è l’altra."
+  },
+  "Metafora": {
+   "g": "s",
+   "d": "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come».",
+   "r": "Presa alla lettera, la frase sembra strana. Chiediti quale somiglianza la rende vera.",
+   "c": "La *similitudine* tiene la parola del paragone. La *metonimia* sostituisce una parola grazie a un legame concreto, per esempio fra autore e opera."
+  },
+  "Antitesi": {
+   "g": "s",
+   "d": "Due idee opposte stanno una vicino all’altra, in parole o in frasi diverse.",
+   "r": "Trova due parole contrarie che si rispondono, spesso nella stessa posizione del verso.",
+   "c": "L’*ossimoro* unisce i due contrari in una sola espressione, come «ghiaccio bollente»."
+  },
+  "Anafora": {
+   "g": "o",
+   "d": "La stessa parola, o lo stesso gruppo di parole, torna all’inizio di più versi o di più frasi.",
+   "r": "Leggi solo l’inizio dei versi, dall’alto in basso.",
+   "c": "La *ripetizione* può stare in qualsiasi punto. L’*anadiplosi* riprende all’inizio la parola con cui finiva il verso prima."
+  },
+  "Personificazione": {
+   "g": "s",
+   "d": "Un animale, un oggetto o un’idea agiscono, parlano o sentono come una persona.",
+   "r": "Il soggetto è una cosa, il verbo è da essere umano.",
+   "c": "L’*allegoria* costruisce una scena intera per rappresentare un’idea, e può contenere più personificazioni."
+  },
+  "Iperbole": {
+   "g": "s",
+   "d": "Un’esagerazione voluta, che ingrandisce o rimpicciolisce una cosa per farla sentire di più.",
+   "r": "Nessuno la prenderebbe come un’informazione esatta.",
+   "c": "La *similitudine* può contenere un’iperbole. Guarda che cosa pesa di più, il paragone o l’esagerazione."
+  },
+  "Enumerazione": {
+   "g": "o",
+   "d": "Un elenco di parole o di espressioni messe in fila.",
+   "r": "Conta almeno tre elementi dello stesso tipo, separati da virgole o legati da «e».",
+   "c": "Nel *climax* gli elementi dell’elenco crescono d’intensità."
+  },
+  "Allitterazione": {
+   "g": "u",
+   "d": "Gli stessi suoni tornano in parole vicine.",
+   "r": "Leggi ad alta voce e ascolta quale consonante, o quale vocale, insiste.",
+   "c": "La *rima* ripete i suoni alla fine dei versi. Nell’*onomatopea* una sola parola imita un rumore."
+  },
+  "Domanda retorica": {
+   "g": "s",
+   "d": "Una domanda che contiene già la risposta e serve ad affermare qualcosa.",
+   "r": "Prova a rispondere. Se la risposta possibile è una sola, la domanda è retorica.",
+   "c": "Una *domanda vera* aspetta un’informazione che chi parla non ha."
+  },
+  "Onomatopea": {
+   "g": "u",
+   "d": "Una parola che imita con il suono la cosa che indica, come «ronzio» o «tuono».",
+   "r": "Pronunciala lentamente e senti se il rumore è già dentro la parola.",
+   "c": "L’*allitterazione* nasce da più parole vicine."
+  },
+  "Perifrasi": {
+   "g": "s",
+   "d": "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+   "r": "Puoi sostituire tutta l’espressione con un solo nome.",
+   "c": "L’*antonomasia* fa il cambio con una parola sola."
+  },
+  "Apostrofe": {
+   "g": "s",
+   "d": "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+   "r": "Cerca un nome chiamato in causa, quasi sempre fra virgole e a volte con «o» davanti.",
+   "c": "Se ci si rivolge a una cosa come se potesse sentire, l’apostrofe si unisce alla *personificazione*."
+  },
+  "Enjambement": {
+   "g": "o",
+   "d": "La frase continua nel verso dopo e separa parole che starebbero unite.",
+   "r": "Fermati in fondo al verso. Se resti a metà fra un nome e il suo aggettivo, o fra il soggetto e il verbo, è un enjambement.",
+   "c": "Nel normale *a capo* il verso finisce insieme a una pausa della frase."
+  },
+  "Ironia": {
+   "g": "s",
+   "d": "Si dice una cosa per farne capire un’altra, di solito opposta.",
+   "r": "Le parole lodano, la situazione condanna.",
+   "c": "Il *sarcasmo* è un’ironia più aspra, fatta per ferire."
+  },
+  "Ripetizione": {
+   "g": "o",
+   "d": "Una parola torna più volte, in qualunque punto della frase.",
+   "r": "La parola resta identica, e ogni volta pesa di più.",
+   "c": "L’*anafora* sta sempre all’inizio. Nel *poliptoto* la parola cambia forma."
+  },
+  "Allegoria": {
+   "g": "s",
+   "d": "Una scena o una figura che ha un senso letterale e, insieme, un secondo senso, morale o religioso.",
+   "r": "Ogni elemento della scena si traduce nel secondo significato.",
+   "c": "La *metafora* riguarda una sola parola o una sola immagine."
+  },
+  "Polisindeto": {
+   "g": "o",
+   "d": "Gli elementi di un elenco sono legati da molte congiunzioni, di solito «e».",
+   "r": "Conta le «e». Sono più di quante ne servirebbero.",
+   "c": "Nell’*asindeto* gli elementi sono separati soltanto da virgole."
+  },
+  "Chiasmo": {
+   "g": "o",
+   "d": "Due coppie di parole si rispondono in ordine incrociato, secondo lo schema A B B A.",
+   "r": "Unisci con una linea le parole dello stesso tipo. Le linee formano una X.",
+   "c": "Nel *parallelismo* l’ordine resta lo stesso, A B A B."
+  },
+  "Ossimoro": {
+   "g": "s",
+   "d": "Due parole di significato contrario sono unite nella stessa espressione, come «silenzio assordante».",
+   "r": "Le due parole si toccano, e una sembra cancellare l’altra.",
+   "c": "Nell’*antitesi* i contrari restano separati, in parole o frasi diverse."
+  },
+  "Climax": {
+   "g": "o",
+   "d": "Una serie di parole che cresce d’intensità, come una scala. Se cala si chiama anticlimax.",
+   "r": "Prova a cambiare l’ordine. Se la frase perde forza, è un climax.",
+   "c": "L’*enumerazione* è un elenco senza gradini."
+  },
+  "Figura etimologica": {
+   "g": "o",
+   "d": "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+   "r": "Cerca il pezzo di parola che resta uguale.",
+   "c": "Nel *poliptoto* torna la stessa parola in un’altra forma, per esempio lo stesso verbo a un altro tempo."
+  },
+  "Metonimia": {
+   "g": "s",
+   "d": "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+   "r": "Chiediti che rapporto c’è fra ciò che è scritto e ciò che si intende. «Bere un bicchiere» vuol dire bere ciò che contiene.",
+   "c": "La *sineddoche* lavora sulla quantità, cioè sulla parte e sul tutto. La *metafora* nasce da una somiglianza."
+  },
+  "Poliptoto": {
+   "g": "o",
+   "d": "La stessa parola torna a breve distanza in una forma diversa, per esempio con un altro tempo del verbo o un altro numero.",
+   "r": "La radice è la stessa, la desinenza cambia.",
+   "c": "Nella *figura etimologica* le parole sono parenti ma diverse, per esempio un verbo e un nome."
+  },
+  "Litote": {
+   "g": "s",
+   "d": "Si afferma una cosa negando il suo contrario, come «non è sciocco» per dire «è intelligente».",
+   "r": "Cerca un «non» davanti a una parola che è l’opposto di ciò che si vuole dire.",
+   "c": "L’*eufemismo* attenua una cosa spiacevole anche senza negazione."
+  },
+  "Sineddoche": {
+   "g": "s",
+   "d": "La parte sta per il tutto, o il tutto per la parte. Vale anche per il singolare al posto del plurale.",
+   "r": "Chiediti se la parola nomina un pezzo della cosa intera, come «una vela» per «una nave».",
+   "c": "La *metonimia* usa altri rapporti concreti, come causa ed effetto o contenitore e contenuto."
+  },
+  "Paronomasia": {
+   "g": "u",
+   "d": "Due parole di suono quasi uguale e di significato diverso stanno vicine.",
+   "r": "Le due parole differiscono per una o due lettere.",
+   "c": "Nella *figura etimologica* le due parole sono davvero imparentate."
+  },
+  "Reticenza": {
+   "g": "s",
+   "d": "Chi parla si ferma, o tace una parte, e lascia capire il resto.",
+   "r": "C’è un vuoto nel racconto, e chi legge lo riempie da solo.",
+   "c": "L’*eufemismo* dice la cosa con parole più dolci. La reticenza la lascia fuori."
+  },
+  "Eufemismo": {
+   "g": "s",
+   "d": "Un’espressione più mite prende il posto di una troppo dura, come «è mancato» per «è morto».",
+   "r": "Prova a dire la stessa cosa in modo brutale. Se la frase cambia di molto, c’era un eufemismo.",
+   "c": "La *litote* attenua per mezzo di una negazione."
+  },
+  "Anastrofe": {
+   "g": "o",
+   "d": "Due parole legate fra loro stanno in ordine rovesciato rispetto all’uso comune.",
+   "r": "Rimetti la frase nell’ordine di tutti i giorni e guarda che cosa si è spostato.",
+   "c": "Nell’*iperbato* fra le due parole se ne infila un’altra."
+  },
+  "Sinestesia": {
+   "g": "s",
+   "d": "Si uniscono parole che appartengono a sensi diversi, come «un colore caldo».",
+   "r": "Chiediti con quale senso percepisci ciascuna delle due parole.",
+   "c": "È un tipo di *metafora*. La si chiama sinestesia quando i due termini vengono da due sensi diversi."
+  },
+  "Anadiplosi": {
+   "g": "o",
+   "d": "La parola che chiude un verso o una frase torna all’inizio di quello dopo.",
+   "r": "Guarda la fine di un verso e l’inizio del successivo.",
+   "c": "Nell’*anafora* le parole uguali stanno tutte all’inizio."
+  },
+  "Endiadi": {
+   "g": "s",
+   "d": "Due parole unite da «e» esprimono una sola idea.",
+   "r": "Prova a trasformare la coppia in un nome con il suo aggettivo. Se il senso regge, è un’endiadi.",
+   "c": "In una *coppia normale* le due parole indicano due cose distinte."
+  },
+  "Antonomasia": {
+   "g": "s",
+   "d": "Un nome proprio vale come nome comune, oppure un titolo indica una sola persona. «Un casanova» è un seduttore, «il Poeta» è Dante.",
+   "r": "Un nome famoso è usato per dire com’è fatto qualcun altro.",
+   "c": "La *perifrasi* usa più parole."
+  }
+ }
+}

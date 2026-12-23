@@ -491,7 +491,7 @@
    [
     "Una medesma _lingua_ pria _mi morse,_"
    ],
-   "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo."
+   "La lingua di Virgilio ha morso Dante. È il rimprovero alla fine del canto XXX."
   ],
   [
    "Metafora",
@@ -500,7 +500,7 @@
    [
     "e poi _la medicina_ mi riporse;"
    ],
-   "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo."
+   "La stessa lingua ha dato la medicina. Le parole possono fare male e curare."
   ],
   [
    "Antitesi",
@@ -509,7 +509,7 @@
    [
     "Quiv’era _men che notte e men che giorno,_"
    ],
-   "La luce sta fra due contrari. Più Dante capisce, più ha paura."
+   "Meno buio della notte, meno chiaro del giorno. È una luce che non appartiene a nessuna ora."
   ],
   [
    "Iperbole",
@@ -518,7 +518,7 @@
    [
     "tanto ch’avrebbe _ogne tuon fatto fioco,_"
    ],
-   "Il corno copre il tuono, e tre uomini altissimi uno sull’altro non arriverebbero ai capelli del gigante."
+   "Il corno avrebbe coperto un tuono. Prima di vedere i giganti se ne sente la voce."
   ],
   [
    "Similitudine",
@@ -527,7 +527,7 @@
    [
     "_Come quando la nebbia_ si dissipa,"
    ],
-   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+   "La nebbia si alza e le cose prendono forma. Così le torri diventano giganti."
   ],
   [
    "Antitesi",
@@ -536,7 +536,7 @@
    [
     "_fuggiemi errore e crescémi paura;_"
    ],
-   "La luce sta fra due contrari. Più Dante capisce, più ha paura."
+   "L’errore scappa e la paura cresce. I due movimenti contrari stanno in un verso."
   ],
   [
    "Similitudine",
@@ -546,7 +546,7 @@
     "però che, _come su la cerchia tonda_",
     "_Montereggion_ di torri si corona,"
    ],
-   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+   "Le mura di Monteriggioni, con le loro torri, si vedono ancora. I giganti spuntano dal pozzo allo stesso modo."
   ],
   [
    "Metafora",
@@ -555,7 +555,7 @@
    [
     "_torreggiavan_ di mezza la persona"
    ],
-   "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo."
+   "I giganti fanno da torri. Dante inventa quasi un verbo per loro."
   ],
   [
    "Similitudine",
@@ -564,7 +564,7 @@
    [
     "_come la pina di San Pietro_ a Roma,"
    ],
-   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+   "La pigna di bronzo, che oggi si trova in un cortile dei Musei Vaticani, misura quasi quattro metri. Il viso di Nembrot è grande così."
   ],
   [
    "Metafora",
@@ -573,7 +573,7 @@
    [
     "sì che la ripa, ch’era _perizoma_"
    ],
-   "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo."
+   "La roccia è un grembiule che copre il gigante dalla vita in giù. Dietro c’è il ricordo di Adamo ed Eva."
   ],
   [
    "Iperbole",
@@ -582,7 +582,7 @@
    [
     "_tre Frison_ s’averien dato mal vanto;"
    ],
-   "Il corno copre il tuono, e tre uomini altissimi uno sull’altro non arriverebbero ai capelli del gigante."
+   "Nemmeno tre uomini altissimi, uno sull’altro, arriverebbero ai suoi capelli."
   ],
   [
    "Ironia",
@@ -601,7 +601,7 @@
     "«O tu che ne _la fortunata valle_",
     "_che fece Scipïon di gloria reda,_"
    ],
-   "Virgilio non dice Zama e non dice giganti. Trova per ogni cosa il nome che può far piacere ad Anteo."
+   "È la valle dove Scipione vinse Annibale. Virgilio parla in grande per convincere Anteo."
   ],
   [
    "Perifrasi",
@@ -610,7 +610,7 @@
    [
     "ch’avrebber vinto _i figli de la terra:_"
    ],
-   "Virgilio non dice Zama e non dice giganti. Trova per ogni cosa il nome che può far piacere ad Anteo."
+   "I figli della Terra sono i giganti. Con Anteo avrebbero forse vinto la guerra contro gli dèi."
   ],
   [
    "Similitudine",
@@ -619,7 +619,7 @@
    [
     "_Qual pare a riguardar la Carisenda_"
    ],
-   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+   "La torre Garisenda sembra cadere quando passa una nuvola. Anteo che si china fa la stessa impressione."
   ],
   [
    "Similitudine",
@@ -628,7 +628,7 @@
    [
     "e _come albero in nave_ si levò."
    ],
-   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+   "Si rialza come un albero di nave. Il gesto è immenso e leggero."
   ]
  ],
  "es": [
@@ -908,7 +908,7 @@
   {
    "id": "c31.22",
    "k": "ord",
-   "l": 1,
+   "l": 0,
    "q": "Metti in ordine i momenti del canto.",
    "it": [
     "Una lingua e un corno",
@@ -1245,25 +1245,25 @@
   {
    "id": "c31.31",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano l’iperbole.",
    "v": [
     "_tre Frison_ s’averien dato mal vanto;"
    ],
    "a": 64,
-   "s": "Il corno copre il tuono, e tre uomini altissimi uno sull’altro non arriverebbero ai capelli del gigante.",
+   "s": "Nemmeno tre uomini altissimi, uno sull’altro, arriverebbero ai suoi capelli.",
    "f": "Iperbole"
   },
   {
    "id": "c31.32",
    "k": "ev",
-   "l": 2,
+   "l": 0,
    "q": "Evidenzia le parole che formano la metafora.",
    "v": [
     "Una medesma _lingua_ pria _mi morse,_"
    ],
    "a": 1,
-   "s": "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo.",
+   "s": "La lingua di Virgilio ha morso Dante. È il rimprovero alla fine del canto XXX.",
    "f": "Metafora"
   },
   {
@@ -1309,7 +1309,7 @@
   {
    "id": "c31.35",
    "k": "mc",
-   "l": 1,
+   "l": 0,
    "q": "Quale momento racconta questa incisione di Gustave Doré?",
    "o": [
     "Nembrot e il suo corno",
@@ -1324,7 +1324,7 @@
   {
    "id": "c31.36",
    "k": "mc",
-   "l": 1,
+   "l": 0,
    "q": "Quale momento racconta questa incisione di Gustave Doré?",
    "o": [
     "Lucifero confitto nel ghiaccio",
@@ -1339,7 +1339,7 @@
   {
    "id": "c31.37",
    "k": "imm",
-   "l": 1,
+   "l": 0,
    "q": "Abbina ogni incisione al suo momento.",
    "c": [
     [
@@ -1355,6 +1355,1179 @@
      "Anteo posa i due viaggiatori sul fondo"
     ]
    ]
+  },
+  {
+   "id": "c31.101",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni nome alla sua descrizione.",
+   "c": [
+    [
+     "Nembrot",
+     "Il gigante della torre di Babele, che nessuno capisce"
+    ],
+    [
+     "Fialte",
+     "Il gigante che voleva scalare il cielo, incatenato"
+    ],
+    [
+     "Anteo",
+     "Il gigante senza catene che posa i poeti sul fondo"
+    ],
+    [
+     "Briareo",
+     "Il gigante che Dante vorrebbe vedere"
+    ],
+    [
+     "Achille",
+     "L’eroe con la lancia che ferisce e guarisce"
+    ],
+    [
+     "Orlando",
+     "Il paladino che suona il corno a Roncisvalle"
+    ]
+   ],
+   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+  },
+  {
+   "id": "c31.102",
+   "k": "ab",
+   "l": 0,
+   "q": "Chi pronuncia queste parole?",
+   "c": [
+    [
+     "«Maestro, dì, che terra è questa» (v. 21)",
+     "Dante"
+    ],
+    [
+     "«sappi che non son torri, ma giganti» (v. 31)",
+     "Virgilio"
+    ],
+    [
+     "«Raphèl maì amècche zabì almi» (v. 67)",
+     "Nembrot"
+    ],
+    [
+     "«Anima sciocca, tienti col corno» (vv. 70-71)",
+     "Virgilio"
+    ],
+    [
+     "«de lo smisurato Brïareo esperïenza avesser li occhi mei» (vv. 98-99)",
+     "Dante"
+    ],
+    [
+     "«Fatti qua, sì ch’io ti prenda» (v. 134)",
+     "Virgilio"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.103",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni parola di Dante al suo significato nel canto.",
+   "c": [
+    [
+     "riporse (v. 3)",
+     "diede di nuovo"
+    ],
+    [
+     "corno (v. 12)",
+     "strumento a fiato"
+    ],
+    [
+     "soga (v. 73)",
+     "corda, cinghia"
+    ],
+    [
+     "doga (v. 75)",
+     "segna come una striscia"
+    ],
+    [
+     "balestro (v. 83)",
+     "balestra"
+    ],
+    [
+     "maggio (v. 84)",
+     "più grande"
+    ],
+    [
+     "dotta (v. 110)",
+     "paura"
+    ],
+    [
+     "reda (v. 116)",
+     "erede"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.104",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Ed elli a me: «Però che tu trascorri / per le tenebre troppo da la lungi, / avvien che poi nel maginare abborri.",
+     "E lui a me: «Siccome corri con gli occhi nel buio da troppo lontano, succede che poi ti confondi nell’immaginare."
+    ],
+    [
+     "sappi che non son torri, ma giganti, / e son nel pozzo intorno da la ripa / da l’umbilico in giuso tutti quanti».",
+     "sappi che non sono torri, ma giganti, e stanno tutti quanti nel pozzo, intorno alla parete, dall’ombelico in giù»."
+    ],
+    [
+     "Poi disse a me: «Elli stessi s’accusa; / questi è Nembrotto per lo cui mal coto / pur un linguaggio nel mondo non s’usa.",
+     "Poi disse a me: «Si accusa da solo: questo è Nembrot, e per il suo pensiero malvagio nel mondo non si usa più una sola lingua."
+    ],
+    [
+     "Così disse ’l maestro; e quelli in fretta / le man distese, e prese ’l duca mio, / ond’ Ercule sentì già grande stretta.",
+     "Così disse il maestro; e quello stese in fretta le mani, di cui Ercole una volta sentì la grande stretta, e prese la mia guida."
+    ],
+    [
+     "tal parve Antëo a me che stava a bada / di vederlo chinare, e fu tal ora / ch’i’ avrei voluto ir per altra strada.",
+     "così sembrò Anteo a me, che stavo attento a vederlo piegarsi, e fu un momento tale che avrei voluto andare per un’altra strada."
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.105",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Tu vedrai ben, se tu là ti congiungi, / quanto ’l senso s’inganna di lontano; / però alquanto più te stesso pungi».",
+     "Vedrai bene, quando sarai arrivato là, quanto i sensi si ingannano da lontano; perciò sprona un po’ di più te stesso»."
+    ],
+    [
+     "Natura certo, quando lasciò l’arte / di sì fatti animali, assai fé bene / per tòrre tali essecutori a Marte.",
+     "Di certo la natura, quando smise di fare animali del genere, fece molto bene, perché tolse a Marte simili soldati."
+    ],
+    [
+     "Lasciànlo stare e non parliamo a vòto; / ché così è a lui ciascun linguaggio / come ’l suo ad altrui, ch’a nullo è noto».",
+     "Lasciamolo stare e non parliamo per niente, perché per lui ogni lingua è come la sua per gli altri: non la conosce nessuno»."
+    ],
+    [
+     "Ond’ ei rispuose: «Tu vedrai Anteo / presso di qui che parla ed è disciolto, / che ne porrà nel fondo d’ogne reo.",
+     "E lui rispose: «Qui vicino vedrai Anteo, che parla ed è slegato, e che ci poserà nel fondo di ogni male."
+    ],
+    [
+     "Virgilio, quando prender si sentio, / disse a me: «Fatti qua, sì ch’io ti prenda»; / poi fece sì ch’un fascio era elli e io.",
+     "Virgilio, quando si sentì afferrare, mi disse: «Vieni qua, che ti prendo»; poi fece in modo che lui e io fossimo un mucchio solo."
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.106",
+   "k": "ab",
+   "l": 0,
+   "q": "Abbina ogni verso a quello che lo segue.",
+   "c": [
+    [
+     "così od’io che solea far la lancia",
+     "d’Achille e del suo padre esser cagione"
+    ],
+    [
+     "Noi demmo il dosso al misero vallone",
+     "su per la ripa che ’l cinge dintorno,"
+    ],
+    [
+     "Quiv’era men che notte e men che giorno,",
+     "sì che ’l viso m’andava innanzi poco;"
+    ],
+    [
+     "Come quando la nebbia si dissipa,",
+     "lo sguardo a poco a poco raffigura"
+    ],
+    [
+     "però che, come su la cerchia tonda",
+     "Montereggion di torri si corona,"
+    ],
+    [
+     "tienti col corno, e con quel ti disfoga",
+     "quand’ira o altra passïon ti tocca!"
+    ]
+   ],
+   "s": "Leggere i versi a coppie aiuta a ricordarli."
+  },
+  {
+   "id": "c31.107",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni figura all’effetto che produce.",
+   "c": [
+    [
+     "Ironia, «più dolci salmi» (v. 69)",
+     "Le urla di Nembrot vengono chiamate salmi, cioè preghiere cantate"
+    ],
+    [
+     "Perifrasi, «la fortunata valle … che fece Scipïon di gloria reda» (vv. 115-116)",
+     "È la valle dove Scipione vinse Annibale"
+    ],
+    [
+     "Metafora, «lingua … mi morse» (v. 1)",
+     "La lingua di Virgilio ha morso Dante"
+    ],
+    [
+     "Antitesi, «men che notte e men che giorno» (v. 10)",
+     "Meno buio della notte, meno chiaro del giorno"
+    ],
+    [
+     "Iperbole, «ogne tuon fatto fioco» (v. 13)",
+     "Il corno avrebbe coperto un tuono"
+    ],
+    [
+     "Similitudine, «Come quando la nebbia» (v. 34)",
+     "La nebbia si alza e le cose prendono forma"
+    ]
+   ],
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+  },
+  {
+   "id": "c31.108",
+   "k": "ord",
+   "l": 0,
+   "q": "Che cosa succede nel canto? Metti in ordine i fatti.",
+   "it": [
+    "Un corno suona nella penombra",
+    "Dante scambia i giganti per torri",
+    "Nembrot grida parole incomprensibili",
+    "Fialte si scuote, incatenato",
+    "Virgilio prega Anteo di portarli giù",
+    "Anteo li posa sul fondo e si rialza"
+   ],
+   "y": [
+    "vv. 10-18",
+    "vv. 19-33",
+    "vv. 67-69",
+    "vv. 106-111",
+    "vv. 115-129",
+    "vv. 142-145"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.109",
+   "k": "ord",
+   "l": 0,
+   "q": "In che ordine compaiono, o vengono nominati, i giganti?",
+   "it": [
+    "Nembrot, con il corno",
+    "Fialte, con le catene",
+    "Briareo, che Dante vorrebbe vedere",
+    "Anteo, libero e capace di parlare"
+   ],
+   "y": [
+    "vv. 46-81",
+    "vv. 82-96",
+    "vv. 97-105",
+    "vv. 112-145"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.110",
+   "k": "ord",
+   "l": 0,
+   "q": "In che ordine compaiono, o vengono nominati, nel canto?",
+   "it": [
+    "Achille",
+    "Orlando",
+    "Nembrot",
+    "Fialte",
+    "Briareo",
+    "Anteo"
+   ],
+   "y": [
+    "v. 4",
+    "v. 16",
+    "v. 46",
+    "v. 82",
+    "v. 97",
+    "v. 100"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.111",
+   "k": "ord",
+   "l": 0,
+   "q": "Metti in ordine le battute del canto.",
+   "it": [
+    "Dante, «Maestro, dì, che terra è questa»",
+    "Virgilio, «sappi che non son torri, ma giganti»",
+    "Nembrot, «Raphèl maì amècche zabì almi»",
+    "Virgilio, «Anima sciocca, tienti col corno»",
+    "Dante, «de lo smisurato Brïareo esperïenza avesser li occhi mei»",
+    "Virgilio, «Fatti qua, sì ch’io ti prenda»"
+   ],
+   "y": [
+    "v. 21",
+    "v. 31",
+    "v. 67",
+    "vv. 70-71",
+    "vv. 98-99",
+    "v. 134"
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.112",
+   "k": "ord",
+   "l": 0,
+   "q": "Rimetti in ordine i versi 34-37.",
+   "it": [
+    "Come quando la nebbia si dissipa,",
+    "lo sguardo a poco a poco raffigura",
+    "ciò che cela ’l vapor che l’aere stipa,",
+    "così forando l’aura grossa e scura,"
+   ],
+   "y": [
+    "v. 34",
+    "v. 35",
+    "v. 36",
+    "v. 37"
+   ],
+   "vs": 1,
+   "s": "Segui il senso e le rime."
+  },
+  {
+   "id": "c31.113",
+   "k": "ord",
+   "l": 2,
+   "q": "Rimetti in ordine i versi 7-12.",
+   "it": [
+    "Noi demmo il dosso al misero vallone",
+    "su per la ripa che ’l cinge dintorno,",
+    "attraversando sanza alcun sermone.",
+    "Quiv’era men che notte e men che giorno,",
+    "sì che ’l viso m’andava innanzi poco;",
+    "ma io senti’ sonare un alto corno,"
+   ],
+   "y": [
+    "v. 7",
+    "v. 8",
+    "v. 9",
+    "v. 10",
+    "v. 11",
+    "v. 12"
+   ],
+   "vs": 1,
+   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+  },
+  {
+   "id": "c31.114",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "e poi _la medicina_ mi riporse;"
+   ],
+   "a": 3,
+   "s": "La stessa lingua ha dato la medicina. Le parole possono fare male e curare.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c31.115",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "Quiv’era _men che notte e men che giorno,_"
+   ],
+   "a": 10,
+   "s": "Meno buio della notte, meno chiaro del giorno. È una luce che non appartiene a nessuna ora.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c31.116",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’iperbole.",
+   "v": [
+    "tanto ch’avrebbe _ogne tuon fatto fioco,_"
+   ],
+   "a": 13,
+   "s": "Il corno avrebbe coperto un tuono. Prima di vedere i giganti se ne sente la voce.",
+   "f": "Iperbole"
+  },
+  {
+   "id": "c31.117",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_Come quando la nebbia_ si dissipa,"
+   ],
+   "a": 34,
+   "s": "La nebbia si alza e le cose prendono forma. Così le torri diventano giganti.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c31.118",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "così forando l’aura grossa e scura,",
+    "più e più appressando ver’ la sponda,",
+    "_fuggiemi errore e crescémi paura;_"
+   ],
+   "a": 37,
+   "s": "L’errore scappa e la paura cresce. I due movimenti contrari stanno in un verso.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c31.119",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "però che, _come su la cerchia tonda_",
+    "_Montereggion_ di torri si corona,"
+   ],
+   "a": 40,
+   "s": "Le mura di Monteriggioni, con le loro torri, si vedono ancora. I giganti spuntano dal pozzo allo stesso modo.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c31.120",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "_torreggiavan_ di mezza la persona"
+   ],
+   "a": 43,
+   "s": "I giganti fanno da torri. Dante inventa quasi un verbo per loro.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c31.121",
+   "k": "ev",
+   "l": 0,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_come la pina di San Pietro_ a Roma,"
+   ],
+   "a": 59,
+   "s": "La pigna di bronzo, che oggi si trova in un cortile dei Musei Vaticani, misura quasi quattro metri. Il viso di Nembrot è grande così.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c31.122",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "«O tu che ne _la fortunata valle_",
+    "_che fece Scipïon di gloria reda,_"
+   ],
+   "a": 115,
+   "s": "È la valle dove Scipione vinse Annibale. Virgilio parla in grande per convincere Anteo.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c31.123",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "ch’avrebber vinto _i figli de la terra:_"
+   ],
+   "a": 121,
+   "s": "I figli della Terra sono i giganti. Con Anteo avrebbero forse vinto la guerra contro gli dèi.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c31.124",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «diede di nuovo»? Evidenziala.",
+   "v": [
+    "Una medesma lingua pria mi morse,",
+    "sì che mi tinse l’una e l’altra guancia,",
+    "e poi la medicina mi _riporse;_"
+   ],
+   "a": 1,
+   "s": "«riporse», v. 3."
+  },
+  {
+   "id": "c31.125",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «strumento a fiato»? Evidenziala.",
+   "v": [
+    "Quiv’era men che notte e men che giorno,",
+    "sì che ’l viso m’andava innanzi poco;",
+    "ma io senti’ sonare un alto _corno,_"
+   ],
+   "a": 10,
+   "s": "«corno», v. 12."
+  },
+  {
+   "id": "c31.126",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «corda, cinghia»? Evidenziala.",
+   "v": [
+    "Cércati al collo, e troverai la _soga_",
+    "che ’l tien legato, o anima confusa,",
+    "e vedi lui che ’l gran petto ti doga»."
+   ],
+   "a": 73,
+   "s": "«soga», v. 73."
+  },
+  {
+   "id": "c31.127",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «segna come una striscia»? Evidenziala.",
+   "v": [
+    "Cércati al collo, e troverai la soga",
+    "che ’l tien legato, o anima confusa,",
+    "e vedi lui che ’l gran petto ti _doga»._"
+   ],
+   "a": 73,
+   "s": "«doga», v. 75."
+  },
+  {
+   "id": "c31.128",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «balestra»? Evidenziala.",
+   "v": [
+    "Facemmo adunque più lungo vïaggio,",
+    "vòlti a sinistra; e al trar d’un _balestro_",
+    "trovammo l’altro assai più fero e maggio."
+   ],
+   "a": 82,
+   "s": "«balestro», v. 83."
+  },
+  {
+   "id": "c31.129",
+   "k": "ev",
+   "l": 0,
+   "q": "Quale parola vuol dire «più grande»? Evidenziala.",
+   "v": [
+    "Facemmo adunque più lungo vïaggio,",
+    "vòlti a sinistra; e al trar d’un balestro",
+    "trovammo l’altro assai più fero e _maggio._"
+   ],
+   "a": 82,
+   "s": "«maggio», v. 84."
+  },
+  {
+   "id": "c31.130",
+   "k": "cat",
+   "l": 2,
+   "q": "Quale figura retorica riconosci? Dividi gli esempi.",
+   "g": [
+    "Similitudine",
+    "Metafora",
+    "Antitesi"
+   ],
+   "c": [
+    [
+     "«Come quando la nebbia» (v. 34)",
+     0
+    ],
+    [
+     "«come su la cerchia tonda … Montereggion» (vv. 40-41)",
+     0
+    ],
+    [
+     "«come la pina di San Pietro» (v. 59)",
+     0
+    ],
+    [
+     "«lingua … mi morse» (v. 1)",
+     1
+    ],
+    [
+     "«la medicina» (v. 3)",
+     1
+    ],
+    [
+     "«torreggiavan» (v. 43)",
+     1
+    ],
+    [
+     "«men che notte e men che giorno» (v. 10)",
+     2
+    ],
+    [
+     "«fuggiemi errore e crescémi paura» (v. 39)",
+     2
+    ]
+   ],
+   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+  },
+  {
+   "id": "c31.131",
+   "k": "cat",
+   "l": 0,
+   "q": "Chi dice queste parole? Dividi le battute.",
+   "g": [
+    "Dante",
+    "Virgilio"
+   ],
+   "c": [
+    [
+     "«Maestro, dì, che terra è questa»",
+     0
+    ],
+    [
+     "«de lo smisurato Brïareo esperïenza avesser li occhi mei»",
+     0
+    ],
+    [
+     "«sappi che non son torri, ma giganti»",
+     1
+    ],
+    [
+     "«Anima sciocca, tienti col corno»",
+     1
+    ],
+    [
+     "«Fatti qua, sì ch’io ti prenda»",
+     1
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.132",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "31-291",
+   "z": [
+    [
+     "Il viso di Nembrot",
+     64,
+     8,
+     97,
+     38
+    ],
+    [
+     "Il corno",
+     0,
+     5,
+     32,
+     30
+    ],
+    [
+     "Dante e Virgilio",
+     79,
+     42,
+     93,
+     68
+    ]
+   ],
+   "s": "Nembrot e il suo corno, vv. 70-75."
+  },
+  {
+   "id": "c31.133",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "31-293",
+   "z": [
+    [
+     "Fialte",
+     15,
+     5,
+     48,
+     66
+    ],
+    [
+     "La catena",
+     18,
+     50,
+     50,
+     74
+    ],
+    [
+     "Dante e Virgilio",
+     65,
+     73,
+     74,
+     92
+    ]
+   ],
+   "s": "Fialte incatenato, vv. 86-90."
+  },
+  {
+   "id": "c31.134",
+   "k": "et",
+   "l": 0,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "31-297",
+   "z": [
+    [
+     "Anteo",
+     17,
+     29,
+     84,
+     94
+    ],
+    [
+     "Il viso di Anteo",
+     58,
+     38,
+     74,
+     52
+    ],
+    [
+     "I due poeti",
+     58,
+     67,
+     72,
+     98
+    ]
+   ],
+   "s": "Anteo posa i due viaggiatori sul fondo, vv. 142-145."
+  },
+  {
+   "id": "c31.135",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca la catena di Fialte.",
+   "im": "31-293",
+   "z": [
+    [
+     18,
+     50,
+     52,
+     75
+    ]
+   ],
+   "s": "Lo avvolge cinque volte, vv. 86-90."
+  },
+  {
+   "id": "c31.136",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca il corno di Nembrot.",
+   "im": "31-291",
+   "z": [
+    [
+     0,
+     4,
+     34,
+     32
+    ]
+   ],
+   "s": "«Tienti col corno, e con quel ti disfoga», v. 71."
+  },
+  {
+   "id": "c31.137",
+   "k": "seg",
+   "l": 0,
+   "q": "Tocca Dante e Virgilio.",
+   "im": "31-297",
+   "z": [
+    [
+     57,
+     66,
+     73,
+     98
+    ]
+   ],
+   "s": "«Ma lievemente al fondo … ci sposò», vv. 142-143."
+  },
+  {
+   "id": "c31.138",
+   "k": "mc",
+   "l": 0,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "im": "31-297",
+   "o": [
+    "Anteo posa i due viaggiatori sul fondo",
+    "Nembrot e il suo corno",
+    "Fialte incatenato",
+    "Gianni Schicchi addenta Capocchio"
+   ],
+   "a": 0,
+   "s": "Anteo posa i due viaggiatori sul fondo, vv. 142-145."
+  },
+  {
+   "id": "c31.139",
+   "k": "imm",
+   "l": 0,
+   "q": "A quale canto appartiene ogni incisione?",
+   "c": [
+    [
+     "28-265",
+     "Canto XXVIII"
+    ],
+    [
+     "30-281",
+     "Canto XXX"
+    ],
+    [
+     "31-291",
+     "Canto XXXI"
+    ],
+    [
+     "33-313",
+     "Canto XXXIII"
+    ],
+    [
+     "34-323",
+     "Canto XXXIV"
+    ]
+   ],
+   "s": "Canto XXVIII, bertran de Born con la testa in mano. Canto XXX, gianni Schicchi addenta Capocchio. Canto XXXI, nembrot e il suo corno. Canto XXXIII, ugolino nella torre, con i figli. Canto XXXIV, lucifero confitto nel ghiaccio."
+  },
+  {
+   "id": "c31.140",
+   "k": "imo",
+   "l": 0,
+   "q": "Metti le incisioni nell’ordine del viaggio.",
+   "it": [
+    [
+     "28-265",
+     "Bertran de Born con la testa in mano",
+     "canto XXVIII"
+    ],
+    [
+     "30-281",
+     "Gianni Schicchi addenta Capocchio",
+     "canto XXX"
+    ],
+    [
+     "31-291",
+     "Nembrot e il suo corno",
+     "canto XXXI"
+    ],
+    [
+     "33-313",
+     "Ugolino nella torre, con i figli",
+     "canto XXXIII"
+    ],
+    [
+     "34-323",
+     "Lucifero confitto nel ghiaccio",
+     "canto XXXIV"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.141",
+   "k": "imm",
+   "l": 0,
+   "q": "Abbina ogni incisione al verso che illustra.",
+   "c": [
+    [
+     "31-291",
+     "«E ’l duca mio ver’ lui: «Anima sciocca»"
+    ],
+    [
+     "31-293",
+     "«non so io dir, ma el tenea soccinto»"
+    ],
+    [
+     "31-297",
+     "«Ma lievemente al fondo che divora»"
+    ]
+   ],
+   "s": ""
+  },
+  {
+   "id": "c31.142",
+   "k": "imo",
+   "l": 0,
+   "q": "Metti le incisioni nell’ordine del canto.",
+   "it": [
+    [
+     "31-291",
+     "Nembrot e il suo corno",
+     "vv. 70-75"
+    ],
+    [
+     "31-293",
+     "Fialte incatenato",
+     "vv. 86-90"
+    ],
+    [
+     "31-297",
+     "Anteo posa i due viaggiatori sul fondo",
+     "vv. 142-145"
+    ]
+   ],
+   "s": ""
+  }
+ ],
+ "pers": [
+  {
+   "id": "nembrot",
+   "n": "Nembrot",
+   "k": [
+    "Nembrot",
+    "Nembrotto"
+   ],
+   "g": 0,
+   "ru": "Il gigante della torre di Babele, che nessuno capisce",
+   "v": [
+    [
+     46,
+     81
+    ]
+   ],
+   "im": [
+    "31-291",
+    "96% 12%",
+    1.7,
+    1.2
+   ],
+   "chi": "Ha il viso grande come la pigna di bronzo di San Pietro e un corno appeso al collo. Grida parole che non esistono in nessuna lingua.",
+   "ori": "Nella Genesi (10, 8-9) è un potente cacciatore e un re di Babele. La tradizione cristiana gli attribuì l’idea della torre costruita per arrivare al cielo. Dio punì gli uomini confondendo le lingue.",
+   "dan": "Ha perduto ogni possibilità di parlare e di capire. Virgilio lo tratta da sciocco e gli consiglia di sfogarsi con il corno. Chi ha rotto la comunicazione fra gli uomini ne resta escluso per sempre.",
+   "av": "«Raphèl maì amècche zabì almi» non ha un significato conosciuto. Molti hanno cercato di tradurlo dall’ebraico o dall’arabo. Dante avverte che quella lingua «a nullo è noto»."
+  },
+  {
+   "id": "fialte",
+   "n": "Fialte",
+   "k": [
+    "Fialte",
+    "Fïalte"
+   ],
+   "g": 1,
+   "ru": "Il gigante che voleva scalare il cielo, incatenato",
+   "v": [
+    [
+     82,
+     111
+    ]
+   ],
+   "im": [
+    "31-293",
+    "31% 32%",
+    1.6,
+    1.1
+   ],
+   "chi": "Una catena lo avvolge cinque volte, con un braccio davanti e uno dietro. Quando sente parlare di Briareo si scuote come una torre in un terremoto.",
+   "ori": "Con il fratello Oto cercò di raggiungere l’Olimpo mettendo una montagna sopra l’altra. Furono uccisi da Apollo.",
+   "dan": "Le braccia che minacciarono gli dèi non si muovono più. È l’immagine della superbia ridotta all’impotenza."
+  },
+  {
+   "id": "anteo",
+   "n": "Anteo",
+   "k": [
+    "Anteo"
+   ],
+   "g": 0,
+   "ru": "Il gigante senza catene che posa i poeti sul fondo",
+   "v": [
+    [
+     100,
+     145
+    ]
+   ],
+   "im": [
+    "31-297",
+    "60% 48%",
+    1.6,
+    1.1
+   ],
+   "chi": "È libero, parla e capisce. Virgilio lo lusinga ricordandogli le sue cacce ai leoni, e lui prende i due viaggiatori in mano e li depone sul ghiaccio.",
+   "ori": "Figlio della Terra, viveva in Libia. Ritrovava le forze ogni volta che toccava il suolo, ed Ercole lo vinse sollevandolo. Dante ne leggeva la storia nella *Farsaglia* di Lucano (libro IV).",
+   "dan": "Non partecipò alla guerra contro gli dèi, e per questo non è incatenato. È il terzo mezzo di trasporto mostruoso, dopo Gerione e prima di Lucifero."
+  },
+  {
+   "id": "briareo",
+   "n": "Briareo",
+   "k": [
+    "Briareo",
+    "Brïareo"
+   ],
+   "g": 2,
+   "ru": "Il gigante che Dante vorrebbe vedere",
+   "v": [
+    [
+     97,
+     105
+    ]
+   ],
+   "chi": "Virgilio gli spiega che è lontano, legato, e fatto come gli altri, solo più feroce.",
+   "ori": "Virgilio nell’*Eneide* (libro X) gli aveva dato cento braccia e cinquanta teste.",
+   "dan": "Il Virgilio di Dante smentisce la propria descrizione. La *Commedia* corregge con discrezione i poeti antichi."
+  },
+  {
+   "id": "achille31",
+   "n": "Achille",
+   "k": [
+    "Achille"
+   ],
+   "g": 2,
+   "ru": "L’eroe con la lancia che ferisce e guarisce",
+   "v": [
+    [
+     4,
+     6
+    ]
+   ],
+   "chi": "Serve a spiegare l’effetto delle parole di Virgilio, che prima feriscono e poi curano.",
+   "ori": "La lancia veniva dal padre Peleo. Si diceva che solo un secondo colpo potesse guarire la ferita del primo.",
+   "dan": "I poeti medievali usavano spesso il paragone per gli occhi della donna amata. Dante lo riserva a un maestro."
+  },
+  {
+   "id": "orlando",
+   "n": "Orlando",
+   "k": [
+    "Orlando"
+   ],
+   "g": 2,
+   "ru": "Il paladino che suona il corno a Roncisvalle",
+   "v": [
+    [
+     16,
+     18
+    ]
+   ],
+   "chi": "Il corno di Nembrot suona ancora più terribile del suo.",
+   "ori": "Nella *Chanson de Roland* suona l’olifante per chiamare Carlo Magno, quando la retroguardia è ormai massacrata a causa di un traditore, Gano.",
+   "dan": "La battaglia fu perduta per un tradimento, e Dante sta per entrare nel cerchio dei traditori. Il ricordo non è casuale, e Gano comparirà nel canto XXXII."
+  }
+ ],
+ "qa": [
+  {
+   "q": "Che cosa succede nel canto XXXI?",
+   "k": "riassunto trama sintesi breve succede",
+   "v": null,
+   "b": "Fra la nebbia Dante sente un corno più forte di quello di Orlando e crede di vedere le torri di una città. Sono i giganti, piantati nel pozzo dall’ombelico in giù. Il primo è Nembrot, che volle la torre di Babele e parla una lingua che nessuno capisce. Il secondo è Fialte, che combatté contro gli dèi, legato con cinque giri di catena. Il terzo, Anteo, è libero e sa parlare. Virgilio lo lusinga, e lui prende i due nella mano e li posa sul fondo del pozzo, nel lago di Cocito.",
+   "m": "Le parti del canto sono cinque. Una lingua e un corno (vv. 1-18), Le torri (vv. 19-45), Nembrot (vv. 46-81), Fialte (vv. 82-111), Anteo (vv. 112-145)."
+  },
+  {
+   "q": "Chi sono i giganti e perché stanno lì?",
+   "k": "giganti pozzo perché custodi superbia ribelli",
+   "v": [
+    28,
+    57
+   ],
+   "b": "Sono i giganti della Bibbia e del mito che hanno sfidato Dio o gli dèi. Stanno piantati nel pozzo, fra l’ottavo e il nono cerchio.",
+   "m": "Fanno da guardiani e sono essi stessi puniti. Erano forti, intelligenti e malvagi, e secondo Dante la natura ha fatto bene a smettere di crearli. La loro superbia anticipa quella di Lucifero."
+  },
+  {
+   "q": "Chi sono i peccatori, e come sono puniti?",
+   "k": "peccatori dannati chi punito pena punizione contrappasso colpa",
+   "v": null,
+   "b": "I giganti che sfidarono gli dèi o Dio. Stanno nel pozzo, sepolti dall’ombelico in giù; Fialte è incatenato, Nembrot non può capire né essere capito.",
+   "m": "I giganti avevano voluto salire. Nembrot aveva cominciato una torre che doveva arrivare al cielo, gli altri avevano messo una montagna sull’altra per assalire gli dèi. Adesso sono piantati nel fondo della terra e non si possono spostare. Nembrot, che ha costretto gli uomini a non capirsi più, non capisce nessuno. La superbia è una questione di misura, e loro hanno perso la misura nel corpo e nella testa."
+  },
+  {
+   "q": "Perché Dante crede di vedere delle torri?",
+   "k": "torri errore giganti monteriggioni lontananza buio nebbia",
+   "v": [
+    19,
+    45
+   ],
+   "b": "Perché è buio e guarda da lontano. I giganti spuntano dal pozzo come torri da una cerchia di mura.",
+   "m": "Virgilio lo prende per mano prima di dirgli la verità. Più si avvicina, più l’errore svanisce e la paura cresce. Monteriggioni, vicino a Siena, ha ancora le sue mura circolari con quattordici torri."
+  },
+  {
+   "q": "Che cosa vuol dire «Raphèl maì amècche zabì almi»?",
+   "k": "raphel mai amecche zabi almi nembrot lingua babele significato",
+   "v": [
+    67,
+    81
+   ],
+   "b": "Non vuol dire nulla che si possa capire. È la lingua di Nembrot, che nessun altro conosce.",
+   "m": "Secondo la Bibbia, dopo la torre di Babele gli uomini non si capirono più. Virgilio spiega che per lui ogni lingua è come la sua per gli altri. È la solitudine perfetta di chi parla senza essere ascoltato."
+  },
+  {
+   "q": "Chi è Nembrot?",
+   "k": "nembrot babele torre bibbia corno gigante",
+   "v": [
+    58,
+    81
+   ],
+   "b": "È il re che, secondo la tradizione, fece costruire la torre di Babele per arrivare al cielo.",
+   "m": "Dante lo immagina gigante. Lo aveva letto in sant’Agostino. Suona il corno come un cacciatore, e Virgilio lo prende in giro perché non trova nemmeno la cinghia che ha sul petto."
+  },
+  {
+   "q": "Perché Fialte è incatenato?",
+   "k": "fialte catena gigante giove prove braccia",
+   "v": [
+    82,
+    96
+   ],
+   "b": "Perché cercò di combattere contro gli dèi, mettendo un monte sopra l’altro per salire al cielo.",
+   "m": "La catena gli fa cinque giri intorno al corpo. Le braccia, che si mossero contro Giove, sono bloccate. Si scuote soltanto quando sente dire che un altro gigante è più feroce, e la superbia non è finita."
+  },
+  {
+   "q": "Perché Anteo non è legato?",
+   "k": "anteo libero disciolto ercole scipione aiuta",
+   "v": [
+    100,
+    145
+   ],
+   "b": "Perché non partecipò alla guerra dei giganti contro gli dèi. È libero e sa parlare.",
+   "m": "Virgilio lo convince promettendogli la fama, che Dante potrà dargli perché è vivo. L’adulazione funziona. Anteo prende i due come un fascio e li posa «lievemente» sul ghiaccio."
+  },
+  {
+   "q": "Quanto sono alti i giganti?",
+   "k": "altezza misura palmi frisoni pigna proporzioni grandi",
+   "v": [
+    58,
+    66
+   ],
+   "b": "Più di venti metri, secondo i conti che si possono fare con le misure date da Dante.",
+   "m": "Il viso è lungo come la pigna di San Pietro, quasi quattro metri. Dall’orlo del pozzo al collo ci sono trenta palmi. Dante calcola le proporzioni come un disegnatore, perché l’incredibile deve essere preciso."
+  },
+  {
+   "q": "Perché Dante ricorda Orlando?",
+   "k": "orlando corno roncisvalle carlo magno tradimento",
+   "v": [
+    16,
+    18
+   ],
+   "b": "Perché il corno che sente è più terribile di quello suonato da Orlando a Roncisvalle.",
+   "m": "Quella sconfitta fu causata dal tradimento di Gano. Il lettore capisce che ci si avvicina ai traditori. Dante sceglie i paragoni anche per preparare ciò che viene dopo."
+  },
+  {
+   "q": "Che cosa vuol dire l’inizio con la lancia di Achille?",
+   "k": "lancia achille ferisce guarisce lingua medicina inizio",
+   "v": [
+    1,
+    6
+   ],
+   "b": "Le parole di Virgilio hanno prima ferito Dante e poi lo hanno curato, come la lancia di Achille.",
+   "m": "Si riferisce al rimprovero del canto XXX. Dante ammette che un maestro può essere duro e buono insieme. La vergogna sulle guance è il segno che la lezione è arrivata."
+  },
+  {
+   "q": "Che cos’è la Garisenda?",
+   "k": "garisenda carisenda torre bologna nuvola anteo pende",
+   "v": [
+    136,
+    141
+   ],
+   "b": "È una torre pendente di Bologna. A chi la guarda da sotto, quando passa una nuvola, sembra che stia cadendo.",
+   "m": "Dante l’aveva osservata da giovane, forse quando studiava in città. La stessa impressione gli fa Anteo che si china. È un’illusione ottica descritta con esattezza."
+  },
+  {
+   "q": "Dove arrivano i due alla fine?",
+   "k": "fondo cocito nono cerchio lucifero giuda ghiaccio",
+   "v": [
+    139,
+    145
+   ],
+   "b": "Sul fondo dell’Inferno, nel nono cerchio, dove il fiume Cocito è gelato.",
+   "m": "È il luogo che «divora / Lucifero con Giuda». Da qui in poi non ci sarà più fuoco, solo ghiaccio. Il viaggio verso il centro della Terra è quasi finito."
+  },
+  {
+   "q": "Dove si svolge il canto XXXI, e a che ora del viaggio?",
+   "k": "luogo dove siamo trova cerchio girone bolgia custode guardiano ora tempo quando giorno I giganti che sfidarono gli dèi o Dio",
+   "v": null,
+   "b": "Il pozzo dei giganti, fra il cerchio VIII (Malebolge) e il cerchio IX (Cocito). Sabato 9 aprile 1300, fra le tre e le quattro del pomeriggio.",
+   "m": "Chi lo sorveglia? I giganti stessi, Nembrot, Fialte, Anteo."
   }
  ]
 }

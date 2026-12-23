@@ -4,15 +4,15 @@
    "n": 1,
    "r": "I",
    "t": "La selva, le tre fiere, Virgilio",
-   "es": 38,
-   "q": 19,
+   "es": 88,
+   "q": 15,
    "f": 23
   },
   {
    "n": 2,
    "r": "II",
    "t": "I dubbi di Dante e le tre donne",
-   "es": 40,
+   "es": 84,
    "q": 13,
    "f": 31
   },
@@ -20,7 +20,7 @@
    "n": 3,
    "r": "III",
    "t": "La porta dell’Inferno, gli ignavi, Caronte",
-   "es": 46,
+   "es": 89,
    "q": 11,
    "f": 16
   },
@@ -28,7 +28,7 @@
    "n": 4,
    "r": "IV",
    "t": "Il Limbo e gli spiriti magni",
-   "es": 37,
+   "es": 80,
    "q": 14,
    "f": 34
   },
@@ -36,7 +36,7 @@
    "n": 5,
    "r": "V",
    "t": "Paolo e Francesca",
-   "es": 42,
+   "es": 98,
    "q": 14,
    "f": 30
   },
@@ -44,7 +44,7 @@
    "n": 6,
    "r": "VI",
    "t": "Ciacco e Firenze",
-   "es": 42,
+   "es": 89,
    "q": 15,
    "f": 29
   },
@@ -52,7 +52,7 @@
    "n": 7,
    "r": "VII",
    "t": "Avari, prodighi e Fortuna",
-   "es": 38,
+   "es": 88,
    "q": 14,
    "f": 35
   },
@@ -60,7 +60,7 @@
    "n": 8,
    "r": "VIII",
    "t": "Filippo Argenti e le mura di Dite",
-   "es": 41,
+   "es": 92,
    "q": 13,
    "f": 39
   },
@@ -68,7 +68,7 @@
    "n": 9,
    "r": "IX",
    "t": "Le Furie, Medusa e il Messo del cielo",
-   "es": 40,
+   "es": 87,
    "q": 11,
    "f": 33
   },
@@ -76,7 +76,7 @@
    "n": 10,
    "r": "X",
    "t": "Farinata e Cavalcante",
-   "es": 38,
+   "es": 81,
    "q": 10,
    "f": 27
   },
@@ -84,7 +84,7 @@
    "n": 11,
    "r": "XI",
    "t": "L’ordine dell’Inferno",
-   "es": 35,
+   "es": 77,
    "q": 10,
    "f": 23
   },
@@ -92,7 +92,7 @@
    "n": 12,
    "r": "XII",
    "t": "Il Minotauro, i Centauri e il fiume di sangue",
-   "es": 38,
+   "es": 84,
    "q": 10,
    "f": 23
   },
@@ -100,7 +100,7 @@
    "n": 13,
    "r": "XIII",
    "t": "La selva dei suicidi",
-   "es": 41,
+   "es": 86,
    "q": 12,
    "f": 25
   },
@@ -108,7 +108,7 @@
    "n": 14,
    "r": "XIV",
    "t": "Capaneo e il vecchio di Creta",
-   "es": 35,
+   "es": 77,
    "q": 10,
    "f": 26
   },
@@ -116,7 +116,7 @@
    "n": 15,
    "r": "XV",
    "t": "Brunetto Latini",
-   "es": 37,
+   "es": 81,
    "q": 11,
    "f": 24
   },
@@ -124,7 +124,7 @@
    "n": 16,
    "r": "XVI",
    "t": "I tre Fiorentini e la corda",
-   "es": 35,
+   "es": 78,
    "q": 10,
    "f": 23
   },
@@ -132,7 +132,7 @@
    "n": 17,
    "r": "XVII",
    "t": "Gerione",
-   "es": 38,
+   "es": 80,
    "q": 10,
    "f": 26
   },
@@ -140,7 +140,7 @@
    "n": 18,
    "r": "XVIII",
    "t": "Ruffiani, seduttori e adulatori",
-   "es": 38,
+   "es": 84,
    "q": 10,
    "f": 20
   },
@@ -148,7 +148,7 @@
    "n": 19,
    "r": "XIX",
    "t": "I papi simoniaci",
-   "es": 38,
+   "es": 82,
    "q": 11,
    "f": 25
   },
@@ -156,7 +156,7 @@
    "n": 20,
    "r": "XX",
    "t": "Gli indovini e la nascita di Mantova",
-   "es": 34,
+   "es": 73,
    "q": 11,
    "f": 20
   },
@@ -164,7 +164,7 @@
    "n": 21,
    "r": "XXI",
    "t": "I barattieri e i Malebranche",
-   "es": 37,
+   "es": 84,
    "q": 14,
    "f": 24
   },
@@ -172,7 +172,7 @@
    "n": 22,
    "r": "XXII",
    "t": "Ciampolo e la zuffa dei diavoli",
-   "es": 37,
+   "es": 79,
    "q": 11,
    "f": 23
   },
@@ -180,7 +180,7 @@
    "n": 23,
    "r": "XXIII",
    "t": "Gli ipocriti",
-   "es": 38,
+   "es": 87,
    "q": 11,
    "f": 21
   },
@@ -188,7 +188,7 @@
    "n": 24,
    "r": "XXIV",
    "t": "I ladri e Vanni Fucci",
-   "es": 35,
+   "es": 73,
    "q": 11,
    "f": 22
   },
@@ -196,7 +196,7 @@
    "n": 25,
    "r": "XXV",
    "t": "Le metamorfosi dei ladri",
-   "es": 35,
+   "es": 77,
    "q": 11,
    "f": 31
   },
@@ -204,7 +204,7 @@
    "n": 26,
    "r": "XXVI",
    "t": "Il canto di Ulisse",
-   "es": 37,
+   "es": 82,
    "q": 15,
    "f": 34
   },
@@ -212,7 +212,7 @@
    "n": 27,
    "r": "XXVII",
    "t": "Guido da Montefeltro",
-   "es": 35,
+   "es": 77,
    "q": 10,
    "f": 22
   },
@@ -220,7 +220,7 @@
    "n": 28,
    "r": "XXVIII",
    "t": "I seminatori di discordia",
-   "es": 38,
+   "es": 81,
    "q": 9,
    "f": 18
   },
@@ -228,7 +228,7 @@
    "n": 29,
    "r": "XXIX",
    "t": "Geri del Bello e i falsi alchimisti",
-   "es": 37,
+   "es": 83,
    "q": 9,
    "f": 19
   },
@@ -236,7 +236,7 @@
    "n": 30,
    "r": "XXX",
    "t": "Mastro Adamo e Sinone",
-   "es": 37,
+   "es": 79,
    "q": 9,
    "f": 19
   },
@@ -244,7 +244,7 @@
    "n": 31,
    "r": "XXXI",
    "t": "I giganti",
-   "es": 37,
+   "es": 79,
    "q": 9,
    "f": 16
   },
@@ -252,7 +252,7 @@
    "n": 32,
    "r": "XXXII",
    "t": "Il lago di Cocito",
-   "es": 39,
+   "es": 85,
    "q": 9,
    "f": 20
   },
@@ -260,7 +260,7 @@
    "n": 33,
    "r": "XXXIII",
    "t": "Il conte Ugolino",
-   "es": 39,
+   "es": 85,
    "q": 13,
    "f": 21
   },
@@ -268,7 +268,7 @@
    "n": 34,
    "r": "XXXIV",
    "t": "Lucifero e l’uscita dall’Inferno",
-   "es": 44,
+   "es": 88,
    "q": 10,
    "f": 17
   }
@@ -615,6 +615,18 @@
   "34-331": [
    701,
    992
+  ],
+  "s16": [
+   1200,
+   800
+  ],
+  "s20": [
+   1200,
+   800
+  ],
+  "s27": [
+   1200,
+   800
   ]
  },
  "tav": [
@@ -1311,5 +1323,5 @@
    2
   ]
  ],
- "tot": 1809
+ "tot": 3330
 }
