@@ -1,0 +1,1718 @@
+{
+ "n": 9,
+ "r": "IX",
+ "t": "Le Furie, Medusa e il Messo del cielo",
+ "br": "Davanti alle porte di Dite Virgilio nasconde a fatica la preoccupazione. Dante gli chiede se qualcuno del Limbo sia mai sceso fin laggiù, e lui risponde di avere già fatto quella strada. Sulla torre compaiono le tre Furie, che chiamano Medusa per trasformare Dante in pietra. Virgilio gli copre gli occhi. Arriva allora, con il rumore di una tempesta, un Messo del cielo, che apre la porta con un tocco di verga. Oltre le mura ci sono tombe infuocate e scoperchiate, dove stanno gli eretici.",
+ "pt": [
+  "La ragione ha un limite, e la porta si apre soltanto con l’aiuto di Dio.",
+  "Le Furie e Medusa vengono dal mito classico. Medusa può indicare la disperazione, o il dubbio che pietrifica l’anima.",
+  "Dante si rivolge ai lettori e chiede di cercare la dottrina nascosta «sotto ’l velame de li versi strani».",
+  "Gli eretici sono chiusi in sepolcri ardenti, divisi secondo le sette."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Le mura della città di Dite; poi il cerchio VI, una pianura coperta di tombe"
+  ],
+  [
+   "Custode",
+   "I diavoli di Dite e le tre Furie, Megera, Aletto e Tesifone"
+  ],
+  [
+   "Peccatori",
+   "Eretici"
+  ],
+  [
+   "Pena",
+   "Sono sepolti, setta per setta, in tombe arroventate dal fuoco, con i coperchi sollevati"
+  ],
+  [
+   "Tempo",
+   "Prime ore di sabato 9 aprile 1300"
+  ]
+ ],
+ "contr": "Gli eretici di questo cerchio sono chiusi in un sepolcro. Nel canto X scopriremo che i primi della lista credevano che l’anima morisse insieme al corpo, e chi ha immaginato la tomba come ultima parola si ritrova per sempre in una tomba, con l’anima ben sveglia. La corrispondenza è per analogia. Il fuoco, nel Medioevo, era anche il supplizio riservato agli eretici, e i lettori di Dante non avevano bisogno di spiegazioni.",
+ "intro": [
+  "Il canto IX è il canto dell’attesa. Dante e Virgilio sono fermi davanti a una porta chiusa, la guida ha perso la sicurezza, dall’alto di una torre qualcuno li minaccia, e il soccorso non si vede. Quando finalmente arriva, risolve tutto in pochi istanti e se ne va senza salutare.",
+  "Il canto VIII si era chiuso con una porta sbattuta in faccia a Virgilio e con una promessa, perché qualcuno stava già scendendo per aprirla. Adesso siamo ancora lì, davanti ai fossati di Dite, e non succede niente. Chi ha aspettato un soccorso stradale di notte, al freddo, con il telefono in mano, conosce la situazione. Hanno detto che arrivano, i minuti passano, e si comincia a guardare in faccia la persona che ha fatto la telefonata per capire se è sicura di avere dato l’indirizzo giusto.",
+  "In questo canto la persona che ha fatto la telefonata è Virgilio. Finora lo avevamo visto sistemare ogni problema con una frase, e adesso vediamo che cosa succede a un allievo quando il maestro non ha la risposta pronta. Dante osserva, ascolta, interpreta, e quasi sempre immagina il peggio.",
+  "C’è anche un filo che riguarda le parole. Nel canto precedente i diavoli avevano pronunciato «parole maladette»; in questo Virgilio ne dirà una «tronca», cioè spezzata, e verso la fine ne sentiremo alcune che Dante chiama «sante». Teodolinda Barolini ha messo in fila le tre espressioni, e il canto si può leggere come il passaggio dall’una all’altra."
+ ],
+ "parti": [
+  {
+   "t": "Una frase lasciata a metà",
+   "bl": [
+    {
+     "a": 1,
+     "b": 6,
+     "p": "Il colore che la paura mi fece salire in viso, quando vidi la mia guida tornare indietro, gli fece nascondere più in fretta quello insolito che era comparso sul suo. Si fermò attento, come uno che ascolta, perché l’occhio non riusciva a portarlo lontano in quell’aria nera e in quella nebbia fitta.",
+     "c": [
+      "Nella prima terzina ci sono due facce che si guardano. Dante vede Virgilio tornare sconfitto e impallidisce; Virgilio vede Dante impallidire e si affretta a ricomporre la propria espressione. Chi ha lavorato con qualcuno più giovane accanto riconosce il meccanismo, perché a volte ci si calma soltanto per non spaventare chi dipende da noi. I commentatori discutono se il colore «novo» di Virgilio, quello insolito, fosse il rosso della rabbia o il bianco dello sconforto. In tutti e due i casi lui lo rimanda dentro.",
+      "Poi si mette in ascolto, perché la nebbia gli impedisce di vedere. La similitudine, «com’uom ch’ascolta», è quasi invisibile, e la usiamo anche noi quando diciamo di qualcuno che sembra sentire qualcosa. Il poeta che conosceva ogni cosa, adesso, tende l’orecchio come una persona qualunque che spera di sentire arrivare una macchina."
+     ]
+    },
+    {
+     "a": 7,
+     "b": 15,
+     "p": "«Eppure questa battaglia dobbiamo vincerla», cominciò, «a meno che... Ma si è offerto di aiutarci uno così grande! Quanto mi sembra lungo aspettare che arrivi!». Mi accorsi bene che aveva coperto l’inizio della frase con quello che aveva detto dopo, e che le seconde parole erano diverse dalle prime. Il suo discorso mi fece paura lo stesso, perché davo alla frase interrotta un senso forse peggiore di quello che aveva.",
+     "c": [
+      "Virgilio pensa ad alta voce, e a un certo punto si ferma. «Se non...», dice, e la fine della frase non arriva. La figura si chiama reticenza, e chiunque abbia ascoltato un meccanico con la testa nel cofano che dice «dovrebbe bastare questo, a meno che...» sa quale effetto produce. Virgilio si corregge subito e si aggrappa alla promessa ricevuta, «Tal ne s’offerse», che di solito si riferisce a Beatrice, la quale nel canto II era scesa a chiedergli aiuto. Poi gli sfugge un sospiro di impazienza.",
+      "Dante racconta quello che è accaduto nella sua testa con la precisione di uno psicologo. Ha capito che la seconda parte della frase serviva a coprire la prima, e ha completato da solo il pezzo mancante, nel modo peggiore. La chiama «parola tronca». Quando un’informazione manca la riempiamo quasi sempre con una paura, e lui ammette onestamente che forse Virgilio non intendeva niente di così grave."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 15
+  },
+  {
+   "t": "Virgilio conosce la strada",
+   "bl": [
+    {
+     "a": 16,
+     "b": 21,
+     "p": "«In questo fondo della triste conca scende mai qualcuno del primo cerchio, dove l’unica pena è la speranza troncata?». Questa fu la mia domanda, e lui mi rispose: «Capita di rado che uno di noi faccia la strada che sto facendo io».",
+     "c": [
+      "La domanda di Dante è molto diplomatica. Vorrebbe chiedere «tu sai dove stiamo andando?», e sarebbe un’offesa. Chiede invece, in generale, se qualcuno del Limbo sia mai arrivato così in basso. Anche noi facciamo così con un collega nuovo, quando gli domandiamo con aria distratta se ha già usato quella macchina.",
+      "Per indicare il Limbo Dante ricorda la sua pena, che consiste nell’avere «la speranza cionca», cioè spezzata, come un ramo o come un arto. Le tre parole in rima, «conca», «tronca», «cionca», hanno lo stesso suono duro, e tutte e tre hanno a che fare con qualcosa di cavo o di rotto."
+     ]
+    },
+    {
+     "a": 22,
+     "b": 33,
+     "p": "«È vero però che un’altra volta sono già sceso quaggiù, costretto dagli scongiuri di quella crudele Eritone che richiamava le ombre nei loro corpi. Ero morto da poco quando mi fece entrare dentro quel muro, per portarne fuori uno spirito del cerchio di Giuda. Quello è il luogo più basso, il più buio e il più lontano dal cielo che fa girare tutto. Conosco bene la strada, perciò stai tranquillo. Questa palude, che manda un gran puzzo, gira tutt’intorno alla città del dolore, dove ormai non possiamo più entrare senza scontro».",
+     "c": [
+      "Virgilio ha capito benissimo la domanda che stava sotto la domanda, e risponde a quella. La strada la conosce, perché l’ha già fatta. Lo mandò una maga, Eritone, che faceva tornare i morti nei loro corpi per interrogarli sul futuro. Dante la trova nel poema di Lucano, la Farsaglia, dove la donna risuscita un soldato alla vigilia di una battaglia. Che abbia usato anche Virgilio come fattorino dell’aldilà, invece, se lo inventa lui, e i commentatori più antichi, a cominciare da Boccaccio, lo avevano già notato.",
+      "L’invenzione serve al racconto, perché dà alla guida una credibilità che in quel momento vacillava. Il maestro tira fuori il curriculum. Per descrivere il punto più profondo usa tre volte la parola «più», e poi conclude con «ti fa sicuro», stai tranquillo. Non sappiamo quanto Dante si sia tranquillizzato, perché l’ultimo verso del discorso ammette che dentro non si entra più «sanz’ira». Su questa ira si discute. Può essere la resistenza dei diavoli, oppure lo sdegno necessario a vincerli, che fra poco vedremo arrivare."
+     ]
+    }
+   ],
+   "a": 16,
+   "b": 33
+  },
+  {
+   "t": "Le Furie e Medusa",
+   "bl": [
+    {
+     "a": 34,
+     "b": 48,
+     "p": "Disse anche altro, ma non me lo ricordo, perché gli occhi mi avevano tirato tutto verso l’alta torre dalla cima rovente, dove in un attimo si erano alzate in piedi tre Furie infernali, sporche di sangue, con corpo e gesti di donna. Erano cinte di idre verdissime, e al posto dei capelli avevano serpentelli e vipere cornute, avvolti attorno alle tempie feroci. Virgilio, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni. Quella a sinistra è Megera, quella che piange a destra è Aletto, Tesifone è nel mezzo». E non disse altro.",
+     "c": [
+      "Il narratore confessa una distrazione. Virgilio stava ancora parlando e Dante ha smesso di ascoltarlo, perché in cima alla torre è comparso qualcosa. Tre figure si sono alzate tutte insieme, «in un punto», come se qualcuno avesse premuto un interruttore. Hanno il corpo di donna, il sangue addosso, serpenti verdi come cintura e altri serpenti al posto dei capelli.",
+      "Sono le Furie, che i Greci chiamavano Erinni. Nella mitologia perseguitavano chi aveva versato il sangue di un parente, e lo facevano senza tregua, finché la persona perdeva la ragione. Per questo le si interpreta spesso come il rimorso, la voce che ritorna di notte a ricordare quello che si è fatto. Servono Proserpina, la sposa del dio dei morti, che Virgilio chiama con una perifrasi «la regina de l’etterno pianto». La parola «meschine», al v. 43, significa serve, e viene da un termine arabo che voleva dire povero.",
+      "Virgilio le conosce per nome e le presenta una per una, con la posizione, come si fa indicando le persone in una vecchia fotografia. Con i diavoli cristiani si era trovato in difficoltà. Con i mostri classici, che aveva descritto lui stesso nell’Eneide, è di nuovo a casa sua."
+     ]
+    },
+    {
+     "a": 49,
+     "b": 60,
+     "p": "Ognuna si lacerava il petto con le unghie; si colpivano con le mani aperte e gridavano così forte che per la paura mi strinsi al poeta. «Venga Medusa, così lo trasformiamo in pietra», dicevano tutte guardando in giù; «abbiamo fatto male a non vendicarci dell’assalto di Teseo». «Voltati e tieni gli occhi chiusi, perché se la Gorgone si mostra e tu la vedi, non ci sarebbe più modo di tornare lassù». Così disse il maestro; e mi girò lui stesso, e non si fidò delle mie mani, tanto che sopra ci mise anche le sue.",
+     "c": [
+      "Le Furie si feriscono da sole e minacciano gli altri. Rimpiangono di essersi mostrate troppo indulgenti con Teseo, l’eroe greco che era sceso negli Inferi per rapire Proserpina e che Ercole era riuscito a riportare fuori. Se quella volta avessero dato un esempio, pensano, nessun altro vivo si sarebbe azzardato a venire. Stavolta chiamano Medusa, una delle Gorgoni, che trasformava in pietra chiunque la guardasse negli occhi. Noi diciamo ancora «restare di sasso», e lo diciamo per uno spavento da cui di solito ci si riprende.",
+      "La reazione di Virgilio è una delle scene più affettuose del poema. Prima dà un ordine, voltati e chiudi gli occhi. Poi lo gira con le sue mani. Alla fine, siccome non si fida del tutto, mette le proprie mani sopra quelle di Dante. Ha capito che la tentazione di guardare proprio la cosa che ci fa male è molto forte, e che un consiglio, in certi casi, non basta.",
+      "Medusa non comparirà mai. L’abbiamo temuta, ce ne siamo difesi, e non sapremo nemmeno se fosse davvero in arrivo. La minaccia ha fatto il suo lavoro lo stesso, perché per qualche istante Dante è rimasto immobile, al buio, con due paia di mani sugli occhi."
+     ]
+    },
+    {
+     "a": 61,
+     "b": 63,
+     "p": "Voi che sapete ragionare bene, guardate quale insegnamento c’è dietro il velo di questi versi difficili.",
+     "c": [
+      "Per la seconda volta in due canti Dante interrompe il racconto e parla con noi. Stavolta ci assegna un compito. La lettera della storia è un velo, e sotto c’è una «dottrina» da cercare. È una delle dichiarazioni più chiare di come lui stesso voleva essere letto, e ci autorizza a chiederci che cosa rappresenti Medusa.",
+      "La risposta più diffusa è la disperazione. Dante sta cercando di cambiare vita, e le Furie, cioè il rimorso, gli ricordano tutto ciò che ha sbagliato. Se a quel punto si convincesse di non avere più speranza, si fermerebbe per sempre, duro come una pietra, e il viaggio finirebbe lì, «nulla sarebbe di tornar mai suso». Altri hanno pensato all’eresia o alla sensualità, e le note del Dante Lab invitano a non allargare troppo il significato, perché forse i versi si riferiscono soltanto al gesto di chiudere gli occhi. Dante ci ha detto che la dottrina esiste, e si è guardato bene dal dirci quale sia."
+     ]
+    }
+   ],
+   "a": 34,
+   "b": 63
+  },
+  {
+   "t": "Il Messo del cielo",
+   "bl": [
+    {
+     "a": 64,
+     "b": 75,
+     "p": "E già sulle onde torbide veniva avanti il fracasso di un suono pieno di spavento, che faceva tremare tutte e due le rive, simile a quello di un vento reso impetuoso dallo scontro fra calori opposti, che colpisce il bosco e senza che niente lo trattenga spezza i rami, li abbatte e li porta via; avanza superbo dietro la sua polvere e fa scappare le bestie e i pastori. Mi liberò gli occhi e disse: «Adesso dirigi lo sguardo su quell’antica schiuma, là dove il fumo è più fitto e pungente».",
+     "c": [
+      "Dante ha gli occhi coperti, quindi l’aiuto si annuncia con un rumore. È il fracasso di un temporale in arrivo, e chi ha visto una tromba d’aria attraversare un bosco sa che cosa descrivono questi versi. Il vento nasce dallo scontro fra masse d’aria calda e fredda, e Dante ne parla con competenza da meteorologo. Poi segue la distruzione passo per passo, «schianta, abbatte e porta fori», in un crescendo che accelera. Alla fine il vento diventa quasi un personaggio, un condottiero che cammina «superbo» dietro la sua nuvola di polvere, mentre davanti a lui scappano «le fiere e li pastori».",
+      "Quando il rumore è vicino Virgilio gli toglie le mani dagli occhi. Gli dice di puntare «il nerbo / del viso», tutta la forza della vista, e l’enjambement separa le due parole come se lo sguardo avesse bisogno di un momento per mettere a fuoco. C’è una cosa da non guardare e una da guardare con attenzione, e il maestro serve a distinguerle."
+     ]
+    },
+    {
+     "a": 76,
+     "b": 90,
+     "p": "Come le rane davanti alla biscia loro nemica si disperdono tutte nell’acqua, finché si ammucchiano a terra, così vidi più di mille anime rovinate scappare davanti a uno che a passo normale attraversava lo Stige con le piante dei piedi asciutte. Si toglieva dal viso quell’aria grassa, muovendo spesso davanti a sé la mano sinistra, e soltanto di quel fastidio sembrava stanco. Mi accorsi bene che era mandato dal cielo, e mi girai verso il maestro; lui mi fece segno di stare zitto e di inchinarmi. Ah, quanto mi sembrava pieno di sdegno! Arrivò alla porta e con una bacchetta la aprì, senza che nessuno gli facesse resistenza.",
+     "c": [
+      "Dopo il vento maestoso ci aspetteremmo un gigante, e la similitudine successiva parla di rane. I dannati si disperdono nella palude come fanno le rane quando vedono una biscia, e la scena, presa dalle Metamorfosi di Ovidio e dall’esperienza di chiunque sia cresciuto vicino a uno stagno, è quasi comica. Quella gente che un canto fa faceva tremare Dante si dilegua in un momento.",
+      "La figura che avanza è descritta con pochissimi tratti. Cammina sull’acqua «con le piante asciutte», come Gesù sul lago nel Vangelo di Matteo. Scosta l’aria sporca con la mano sinistra, come uno che attraversa una stanza piena di fumo. È l’unica cosa che lo infastidisce. Dante capisce da dove viene, «da ciel messo», e cerca gli occhi di Virgilio per sapere come comportarsi. Il maestro gli fa due segni, silenzio e inchino.",
+      "Quasi tutti i commentatori riconoscono in lui un angelo, e qualcuno, come Silvio Pasquazi, pensa proprio a Michele, il vincitore degli angeli ribelli. Dante però lo lascia senza nome e gli dà qualche tratto di Mercurio, il messaggero degli dèi antichi, che portava una verga e faceva da tramite fra il cielo e gli Inferi. La «verghetta» ha il diminutivo giusto. Mille diavoli, mura di ferro, porte sprangate, e per aprire basta un bastoncino, un po’ come quando il tecnico arriva, preme un tasto e l’impianto che nessuno riusciva a far ripartire si rimette in moto."
+     ]
+    }
+   ],
+   "a": 64,
+   "b": 90
+  },
+  {
+   "t": "Le parole sante",
+   "bl": [
+    {
+     "a": 91,
+     "b": 105,
+     "p": "«O cacciati dal cielo, gente disprezzata», cominciò sulla soglia spaventosa, «da dove nasce questa arroganza che ospitate in voi? Perché vi ribellate a quella volontà che non può mai essere fermata prima del suo scopo, e che più di una volta vi ha aumentato il dolore? A che serve dare testate contro il destino? Il vostro Cerbero, se ben ricordate, ne ha ancora il mento e la gola spellati». Poi se ne tornò per la strada sporca, senza dirci una parola, con l’aria di un uomo che ha una preoccupazione ben più pressante di chi gli sta davanti; e noi ci avviammo verso la città, sicuri dopo quelle parole sante.",
+     "c": [
+      "Il discorso del Messo dura nove versi e non contiene una sola minaccia. Comincia ricordando ai diavoli chi sono, «cacciati del ciel, gente dispetta», e dispetta qui vuol dire disprezzata. Poi fa tre domande retoriche, di quelle che non aspettano risposta. Da dove vi viene questa arroganza, perché scalciate, a che serve dare testate. «Recalcitrare» si dice dei cavalli e dei muli che tirano calci, e «dar di cozzo» dei montoni e delle capre, sicché i diavoli escono dal discorso trasformati in bestiame testardo.",
+      "L’esempio finale viene dalla mitologia. Quando Ercole scese agli Inferi, Cerbero, il cane a tre teste incontrato nel canto VI, cercò di fermarlo, e l’eroe lo trascinò fuori con una catena. Da allora ha «pelato il mento e ’l gozzo», il pelo consumato sotto il muso. Un inviato del Dio cristiano che cita un’impresa di Ercole può stupirci. Per Dante i miti antichi contenevano una parte di verità, raccontata da persone che non avevano gli strumenti per capirla fino in fondo.",
+      "Poi se ne va. Non saluta, non si presenta, non chiede come stiano. Ha la faccia di chi è stato chiamato mentre faceva qualcosa di molto più importante, come succede con certi specialisti che entrano in reparto, risolvono in un minuto e sono già in corridoio. Ci si può restare male, e tuttavia Dante e Virgilio si muovono «sicuri». Le parole del Messo, che sono state aspre e rivolte ad altri, per loro sono «sante», e chiudono la serie cominciata con le «parole maladette» e con la «parola tronca»."
+     ]
+    }
+   ],
+   "a": 91,
+   "b": 105
+  },
+  {
+   "t": "Il campo delle tombe",
+   "bl": [
+    {
+     "a": 106,
+     "b": 123,
+     "p": "Entrammo senza nessuna lotta; e io, che desideravo vedere la condizione di chi sta rinchiuso in una fortezza come quella, appena fui dentro mandai lo sguardo tutt’intorno, e vidi da ogni parte una grande pianura, piena di dolore e di tormenti crudeli. Come ad Arles, dove il Rodano ristagna, e come a Pola, vicino al Quarnaro che chiude l’Italia e ne bagna i confini, le tombe rendono tutto il terreno irregolare, così succedeva lì da ogni lato, soltanto che la maniera era più dolorosa. Fra le tombe, infatti, erano sparse delle fiamme che le rendevano tutte così roventi che nessun mestiere ha bisogno di ferro più caldo. Tutti i coperchi erano sollevati, e ne uscivano lamenti così duri che sembravano davvero di gente infelice e tormentata.",
+     "c": [
+      "Dopo tutta la fatica per entrare, Dante si aspetta una città, con le strade e le case, e trova un cimitero. La guerra che temeva non c’è stata, e davanti a lui si apre una pianura piena di tombe. Per farcela vedere sceglie due luoghi che i viaggiatori del suo tempo conoscevano, Arles in Provenza e Pola in Istria, dove c’erano grandi necropoli romane con i sarcofagi appoggiati sul terreno. Quella di Arles si chiama Alyscamps, si visita ancora, e nel 1888 ci andarono a dipingere Van Gogh e Gauguin.",
+      "Il v. 114 contiene un’informazione che in Svizzera può incuriosire. Dante indica nel Quarnaro, il golfo che bagna l’Istria, il punto in cui finisce l’Italia. Nel 1300 l’Italia era una parola geografica e letteraria, divisa in una quantità di Comuni e di signorie, e chi oggi attraversa quei luoghi si trova in Croazia. I confini si spostano più in fretta dei fiumi.",
+      "Le tombe sono roventi, e per dire quanto Dante chiama in causa gli artigiani. «Ferro più non chiede verun’arte», nessun mestiere ha bisogno di un ferro più caldo. Arte qui vuol dire mestiere, e un fabbro o un metalcostruttore può darci un’idea più precisa di quella che trasmette il verso, perché sa a quale colore corrisponde quella temperatura. I coperchi sono «sospesi», sollevati, e da sotto escono i lamenti. Il particolare sarà importante nel canto X, quando da una di quelle tombe qualcuno si alzerà in piedi."
+     ]
+    },
+    {
+     "a": 124,
+     "b": 133,
+     "p": "E io: «Maestro, chi sono quelle persone che, sepolte dentro quelle arche, si fanno sentire con sospiri di dolore?». E lui a me: «Qui ci sono i capi delle eresie con i loro seguaci, di ogni setta, e le tombe sono piene molto più di quanto credi. Ognuno qui è sepolto con chi gli somiglia, e i sepolcri sono più caldi e meno caldi». E dopo avere girato a destra, passammo fra i tormenti e le alte mura.",
+     "c": [
+      "La risposta è breve. In quelle tombe stanno gli eretici, raggruppati per setta. Eresia viene da una parola greca che significa scelta, e indicava chi, fra le verità della fede, ne sceglieva alcune e ne rifiutava altre. Per Tommaso d’Aquino la colpa stava soprattutto nell’ostinazione, cioè nel rifiuto di ricredersi dopo essere stati corretti. «Simile qui con simile è sepolto» e ognuno ha per sempre la compagnia che aveva in vita. Il calore varia secondo la gravità.",
+      "Questa pagina si legge in modo diverso a seconda del posto in cui si nasce. Dante scrive in un’epoca in cui l’eresia si puniva con il rogo, e mette gli eretici nel fuoco. Dalle nostre parti la storia ha un capitolo che vale la pena ricordare. A Locarno, verso la metà del Cinquecento, si era formata una comunità che aveva aderito alla Riforma protestante. Nel 1554 la Dieta federale riunita a Baden impose la scelta fra l’abiura e l’esilio, e l’anno seguente un centinaio di persone lasciò la città e si rifugiò a Zurigo. Fra loro c’erano famiglie come gli Orelli e i Muralto, e a Zurigo contribuirono allo sviluppo del commercio della seta. Gli eretici di una riva diventarono, con il tempo, i cittadini rispettati di un’altra.",
+      "Oggi la parola si usa quasi soltanto per scherzo, per chi mette la panna nella carbonara. Il meccanismo però lo conosciamo bene, perché ogni gruppo, in un’azienda, in un partito o in una squadra, ha le sue verità ufficiali e guarda con sospetto chi ne sceglie solo qualcuna.",
+      "Un’ultima osservazione riguarda la direzione. All’Inferno si gira quasi sempre a sinistra, e qui Virgilio va «a la man destra». Dante non spiega il motivo, e i commentatori hanno proposto sia ragioni simboliche sia ragioni pratiche. I due camminano fra le tombe e le mura, su un sentiero stretto, e il canto finisce mentre stanno ancora camminando."
+     ]
+    }
+   ],
+   "a": 106,
+   "b": 133
+  }
+ ],
+ "dom": [
+  {
+   "q": "Nei vv. 7-15 Virgilio interrompe una frase e Dante la completa dentro di sé. Come potrebbe finire quel «se non», e perché Dante pensa al peggio?",
+   "r": "La frase potrebbe finire con «se non ho capito male», «se non siamo stati abbandonati», «se non arriva nessuno». Dante lo dice al v. 14, attribuisce alla «parola tronca» un senso «peggior».",
+   "o": [
+    "Chiediti quando ci è capitato di leggere il silenzio di un capo, di un medico o di un genitore in modo più nero di quanto fosse."
+   ],
+   "i": 0
+  },
+  {
+   "q": "Dante non chiede direttamente quello che vuole sapere (vv. 16-18). Qual è la vera domanda, e in quale verso Virgilio dimostra di averla capita?",
+   "r": "La vera domanda è se Virgilio conosca la strada. La risposta sta al v. 30, «ben so ’l cammin; però ti fa sicuro». Virgilio potrebbe offendersi e sceglie di rassicurare. Vale la pena notare che fra i due c’è ormai tanta confidenza da potersi capire senza dire tutto.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Virgilio protegge Dante in tre modi, uno dopo l’altro (vv. 55-60). Quali sono, e perché non si accontenta del primo?",
+   "r": "L’ordine a voce (v. 55), il gesto di girarlo (vv. 58-59), le mani sopra le sue (vv. 59-60). Sa che la curiosità può essere più forte di un divieto.",
+   "o": [
+    "Chiediti in quali situazioni qualcuno ci ha impedito fisicamente di fare o di guardare qualcosa, e se in quel momento gliene siamo stati grati."
+   ],
+   "i": 2
+  },
+  {
+   "q": "Se Medusa è la disperazione, come si spiega che trasformi in pietra chi la guarda? E che cosa possono rappresentare le mani di Virgilio?",
+   "r": "Chi è convinto che niente possa cambiare smette di muoversi, e l’immagine della pietra descrive bene la paralisi. Le mani di Virgilio, cioè della ragione, aiutano a non fissare quello che ci blocca. La ragione però può solo impedire di guardare, e per aprire la porta servirà qualcun altro.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Nei vv. 64-90 ci sono due similitudini molto diverse, il vento e le rane. Che cosa racconta ciascuna, e perché Dante le mette vicine?",
+   "r": "Il vento (vv. 67-72) dà la potenza di chi arriva; le rane (vv. 76-78) danno la debolezza di chi scappa. Il contrasto rimpicciolisce i dannati e ingrandisce il Messo. Nota che nella prima fuggono anche i pastori e le fiere, nella seconda soltanto animaletti da stagno.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Il Messo non rivolge la parola a Dante e Virgilio (vv. 100-103). Vi sembra scortese, o c’è un’altra spiegazione?",
+   "r": "Il testo dice che sembra preso da un’altra cura (vv. 101-103). È venuto per compiere un incarico e i ringraziamenti non gli interessano; chi viene dal cielo, inoltre, non si trattiene volentieri all’Inferno.",
+   "o": [
+    "Prova a discutere se preferiamo essere aiutati da una persona gentile o da una persona efficace, quando non si possono avere tutte e due le cose."
+   ],
+   "i": 4
+  },
+  {
+   "q": "«Simile qui con simile è sepolto» (v. 130). Che cosa c’è di punitivo nello stare per sempre con chi la pensa come noi?",
+   "r": "A prima vista potrebbe sembrare un premio. Dopo qualche tempo però nessuno ha più niente da dire che gli altri non sappiano già, e manca chi potrebbe correggere un errore. Si può confrontare con i gruppi, anche in rete, in cui tutti sono d’accordo, e chiedere che cosa si perde quando nessuno ci contraddice.",
+   "o": [],
+   "i": 5
+  },
+  {
+   "q": "In questo canto Virgilio mostra a Dante la propria incertezza, poi cerca di nasconderla. È meglio che chi guida un gruppo dica quando non sa che cosa fare, oppure che lo tenga per sé?",
+   "r": "Si parte dai vv. 1-15. Nascondere il dubbio evita il panico e però genera sospetti, come dimostra la «parola tronca». Dirlo tutto può togliere fiducia. Una via di mezzo è quella dei vv. 28-30, dove Virgilio ammette che il luogo è terribile e spiega su che cosa si basa la sua competenza.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Medusa paralizza chi la guarda. Ci sono cose che è meglio non fissare troppo a lungo, e cose che invece bisogna avere il coraggio di guardare?",
+   "r": "Il testo propone tutti e due i casi, gli occhi chiusi ai vv. 55-60 e lo sguardo puntato ai vv. 73-75. Esempi utili sono un errore sul lavoro, una notizia violenta, un debito.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante mette all’Inferno chi ha avuto opinioni religiose diverse da quelle ufficiali. Come leggiamo oggi una pagina come questa?",
+   "r": "Si può distinguere fra il valore letterario del canto e le idee che contiene. Noi riteniamo che la libertà di coscienza sia un diritto, e la storia dei riformati di Locarno mostra che cosa succedeva quando mancava. Capire perché Dante la pensasse in un altro modo non obbliga a dargli ragione, e lui stesso nel canto X guarderà un eretico con molto rispetto.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Quel color che viltà di fuor mi pinse",
+  "veggendo il duca mio tornare in volta,",
+  "più tosto dentro il suo novo ristrinse.",
+  "Attento si fermò com’uom ch’ascolta;",
+  "ché l’occhio nol potea menare a lunga",
+  "per l’aere nero e per la nebbia folta.",
+  "«Pur a noi converrà vincer la punga»,",
+  "cominciò el, «se non ... Tal ne s’offerse.",
+  "Oh quanto tarda a me ch’altri qui giunga!».",
+  "I’ vidi ben sì com’ei ricoperse",
+  "lo cominciar con l’altro che poi venne,",
+  "che fur parole a le prime diverse;",
+  "ma nondimen paura il suo dir dienne,",
+  "perch’io traeva la parola tronca",
+  "forse a peggior sentenzia che non tenne.",
+  "«In questo fondo de la trista conca",
+  "discende mai alcun del primo grado,",
+  "che sol per pena ha la speranza cionca?».",
+  "Questa question fec’io; e quei «Di rado",
+  "incontra», mi rispuose, «che di noi",
+  "faccia il cammino alcun per qual io vado.",
+  "Ver è ch’altra fïata qua giù fui,",
+  "congiurato da quella Eritón cruda",
+  "che richiamava l’ombre a’ corpi sui.",
+  "Di poco era di me la carne nuda,",
+  "ch’ella mi fece intrar dentr’ a quel muro,",
+  "per trarne un spirto del cerchio di Giuda.",
+  "Quell’è ’l più basso loco e ’l più oscuro,",
+  "e ’l più lontan dal ciel che tutto gira:",
+  "ben so ’l cammin; però ti fa sicuro.",
+  "Questa palude che ’l gran puzzo spira",
+  "cigne dintorno la città dolente,",
+  "u’ non potemo intrare omai sanz’ira».",
+  "E altro disse, ma non l’ho a mente;",
+  "però che l’occhio m’avea tutto tratto",
+  "ver’ l’alta torre a la cima rovente,",
+  "dove in un punto furon dritte ratto",
+  "tre furïe infernal di sangue tinte,",
+  "che membra feminine avieno e atto,",
+  "e con idre verdissime eran cinte;",
+  "serpentelli e ceraste avien per crine,",
+  "onde le fiere tempie erano avvinte.",
+  "E quei, che ben conobbe le meschine",
+  "de la regina de l’etterno pianto,",
+  "«Guarda», mi disse, «le feroci Erine.",
+  "Quest’è Megera dal sinistro canto;",
+  "quella che piange dal destro è Aletto;",
+  "Tesifón è nel mezzo»; e tacque a tanto.",
+  "Con l’unghie si fendea ciascuna il petto;",
+  "battiensi a palme e gridavan sì alto,",
+  "ch’i’ mi strinsi al poeta per sospetto.",
+  "«Vegna Medusa: sì ’l farem di smalto»,",
+  "dicevan tutte riguardando in giuso;",
+  "«mal non vengiammo in Tesëo l’assalto».",
+  "«Volgiti ’n dietro e tien lo viso chiuso;",
+  "ché se ’l Gorgón si mostra e tu ’l vedessi,",
+  "nulla sarebbe di tornar mai suso».",
+  "Così disse ’l maestro; ed elli stessi",
+  "mi volse, e non si tenne a le mie mani,",
+  "che con le sue ancor non mi chiudessi.",
+  "O voi ch’avete li ’ntelletti sani,",
+  "mirate la dottrina che s’asconde",
+  "sotto ’l velame de li versi strani.",
+  "E già venìa su per le torbide onde",
+  "un fracasso d’un suon, pien di spavento,",
+  "per cui tremavano amendue le sponde,",
+  "non altrimenti fatto che d’un vento",
+  "impetüoso per li avversi ardori,",
+  "che fier la selva e sanz’alcun rattento",
+  "li rami schianta, abbatte e porta fori;",
+  "dinanzi polveroso va superbo,",
+  "e fa fuggir le fiere e li pastori.",
+  "Li occhi mi sciolse e disse: «Or drizza il nerbo",
+  "del viso su per quella schiuma antica",
+  "per indi ove quel fummo è più acerbo».",
+  "Come le rane innanzi a la nimica",
+  "biscia per l’acqua si dileguan tutte,",
+  "fin ch’a la terra ciascuna s’abbica,",
+  "vid’io più di mille anime distrutte",
+  "fuggir così dinanzi ad un ch’al passo",
+  "passava Stige con le piante asciutte.",
+  "Dal volto rimovea quell’aere grasso,",
+  "menando la sinistra innanzi spesso;",
+  "e sol di quell’angoscia parea lasso.",
+  "Ben m’accorsi ch’elli era da ciel messo,",
+  "e volsimi al maestro; e quei fé segno",
+  "ch’i’ stessi queto ed inchinassi ad esso.",
+  "Ahi quanto mi parea pien di disdegno!",
+  "Venne a la porta e con una verghetta",
+  "l’aperse, che non v’ebbe alcun ritegno.",
+  "«O cacciati del ciel, gente dispetta»,",
+  "cominciò elli in su l’orribil soglia,",
+  "«ond’esta oltracotanza in voi s’alletta?",
+  "Perché recalcitrate a quella voglia",
+  "a cui non puote il fin mai esser mozzo,",
+  "e che più volte v’ha cresciuta doglia?",
+  "Che giova ne le fata dar di cozzo?",
+  "Cerbero vostro, se ben vi ricorda,",
+  "ne porta ancor pelato il mento e ’l gozzo».",
+  "Poi si rivolse per la strada lorda,",
+  "e non fé motto a noi, ma fé sembiante",
+  "d’omo cui altra cura stringa e morda",
+  "che quella di colui che li è davante;",
+  "e noi movemmo i piedi inver’ la terra,",
+  "sicuri appresso le parole sante.",
+  "Dentro li ’ntrammo sanz’alcuna guerra;",
+  "e io, ch’avea di riguardar disio",
+  "la condizion che tal fortezza serra,",
+  "com’io fui dentro, l’occhio intorno invio:",
+  "e veggio ad ogne man grande campagna,",
+  "piena di duolo e di tormento rio.",
+  "Sì come ad Arli, ove Rodano stagna,",
+  "sì com’a Pola, presso del Carnaro",
+  "ch’Italia chiude e suoi termini bagna,",
+  "fanno i sepulcri tutt’il loco varo,",
+  "così facevan quivi d’ogne parte,",
+  "salvo che ’l modo v’era più amaro;",
+  "ché tra li avelli fiamme erano sparte,",
+  "per le quali eran sì del tutto accesi,",
+  "che ferro più non chiede verun’arte.",
+  "Tutti li lor coperchi eran sospesi,",
+  "e fuor n’uscivan sì duri lamenti,",
+  "che ben parean di miseri e d’offesi.",
+  "E io: «Maestro, quai son quelle genti",
+  "che, seppellite dentro da quell’arche,",
+  "si fan sentir coi sospiri dolenti?».",
+  "E quelli a me: «Qui son li eresïarche",
+  "con lor seguaci, d’ogne setta, e molto",
+  "più che non credi son le tombe carche.",
+  "Simile qui con simile è sepolto,",
+  "e i monimenti son più e men caldi».",
+  "E poi ch’a la man destra si fu vòlto,",
+  "passammo tra i martìri e li alti spaldi."
+ ],
+ "gd": {
+  "q": "Che cosa insegna l’episodio di Dite sul rapporto fra ragione e fede?",
+  "b": "Virgilio, che rappresenta la ragione, ha superato tutti gli ostacoli, ma davanti ai diavoli di Dite si ferma. La porta si apre soltanto quando arriva un inviato di Dio. Dante vuol dire che la ragione porta lontano e che, davanti al male più profondo, serve l’aiuto divino.",
+  "m": "Per otto canti le parole di Virgilio avevano funzionato. A Dite i diavoli gli chiudono la porta «nel petto», e all’inizio del canto IX lui comincia una frase e la lascia a metà, «se non… Tal ne s’offerse» (v. 8). La ragione, per la prima volta, dubita. La minaccia cresce con le Furie e con Medusa, e Virgilio riesce soltanto a proteggere gli occhi di Dante. A risolvere è il Messo, che apre con una «verghetta» (v. 89) e rimprovera i diavoli per avere resistito «a quella voglia / a cui non puote il fin mai esser mozzo» (vv. 94-95), cioè alla volontà di Dio. Dopo, i due entrano «sanz’alcuna guerra» (v. 106). La ragione accompagna, sostiene, insegna a difendersi; la grazia apre.",
+  "a": "Dante segnala l’importanza della scena con un appello diretto. «O voi ch’avete li ’ntelletti sani, / mirate la dottrina che s’asconde / sotto ’l velame de li versi strani» (vv. 61-63). Il lettore è invitato a passare dalla lettera all’allegoria, e il punto in cui l’invito cade, fra Medusa e l’arrivo del Messo, indica che il significato va cercato nell’insieme dell’episodio.\n\nLe interpretazioni sono diverse. Le Furie, che vengono da Virgilio, Ovidio e Stazio, sono state lette come il rimorso o come la violenza del male; Medusa come la disperazione, l’eresia, l’attrazione dei sensi. In tutte resta l’idea di uno sguardo che pietrifica, di un pensiero che blocca la volontà. Virgilio protegge Dante con le proprie mani, e il gesto dice che la ragione può evitare il pericolo senza poterlo eliminare.\n\nIl Messo arriva come un evento naturale, un vento che «fier la selva e sanz’alcun rattento / li rami schianta, abbatte e porta fori» (vv. 69-70). Cammina sullo Stige con le piante asciutte, si scosta l’aria pesante dal viso e pare infastidito solo da quello. Non degna i due di una parola. Se sia un angelo o un’altra figura, come Mercurio, i commentatori ne hanno discusso, e la maggior parte pensa a un angelo. La sua indifferenza misura la distanza fra la potenza di Dio e l’affanno di chi viaggia. Il canto completa così una lezione cominciata nel Limbo. Virgilio è la guida migliore che Dante possa avere, e la sua autorità dipende da qualcosa che la supera."
+ },
+ "noti": [
+  {
+   "a": 55,
+   "b": 63,
+   "p": "«Voltati e tieni gli occhi chiusi, perché se la Gorgone si mostra e tu la vedi, non ci sarebbe più modo di tornare lassù». Così disse il maestro; e mi girò lui stesso, e non si fidò delle mie mani, tanto che sopra ci mise anche le sue. Voi che sapete ragionare bene, guardate quale insegnamento c’è dietro il velo di questi versi difficili.",
+   "s": "Le Furie hanno chiamato Medusa, il mostro che trasforma in pietra chi la guarda. Virgilio non si limita a dare un ordine, e protegge Dante con il proprio corpo. Subito dopo il poeta si rivolge ai lettori e li avverte che l’episodio ha un significato allegorico. L’interpretazione più diffusa vede in Medusa la disperazione, che paralizza chi vorrebbe cambiare vita e gli impedisce di tornare indietro. La ragione può aiutare a non guardarla, e per andare avanti serve l’aiuto di Dio."
+  },
+  {
+   "a": 91,
+   "b": 99,
+   "p": "«O cacciati dal cielo, gente disprezzata», cominciò sulla soglia spaventosa, «da dove vi viene questa arroganza? Perché vi ribellate a quella volontà che raggiunge sempre il suo scopo, e che più di una volta ha aumentato il vostro dolore? A che serve dare testate contro il destino? Il vostro Cerbero, se ben ricordate, ne ha ancora il mento e la gola spellati».",
+   "s": "Il Messo umilia i diavoli con tre domande che non aspettano risposta. Ricorda loro chi sono, angeli cacciati dal cielo, e quanto sia inutile opporsi alla volontà di Dio. L’esempio di Cerbero, trascinato da Ercole con una catena, viene dalla mitologia classica e mostra che la resistenza porta soltanto altro dolore. Il linguaggio è aspro, con verbi come «recalcitrate» e immagini prese dal mondo animale, come «dar di cozzo»."
+  }
+ ],
+ "parole": [
+  [
+   "«sotto ’l velame de li versi strani» (v. 63)",
+   "l’invito a cercare un insegnamento nascosto dietro il racconto di Medusa",
+   "si cita quando un testo, un discorso o una battuta contengono un messaggio che non viene detto apertamente"
+  ],
+  [
+   "«dar di cozzo» (v. 97)",
+   "opporsi inutilmente alla volontà di Dio, come un animale che dà cornate",
+   "dare di cozzo vuol dire urtare contro un ostacolo o scontrarsi con qualcuno"
+  ]
+ ],
+ "aned": [
+  [
+   "La necropoli degli Alyscamps ad Arles, dipinta nel 1888 da Van Gogh e Gauguin",
+   "Ancient History Sites, «The Alyscamps»; Fréquence Sud"
+  ],
+  [
+   "I riformati di Locarno, il decreto della Dieta di Baden (1554) e l’esilio a Zurigo (1555); gli Orelli e i Muralto",
+   "Dizionario storico della Svizzera, voci «Muralto», «Muralto, Giovanni», «Orelli», «Rifugiati per fede»"
+  ],
+  [
+   "Il soccorso stradale, il meccanico con la testa nel cofano, il collega nuovo, la tromba d’aria, il tecnico che preme un tasto, lo specialista in corridoio, il ferro rovente, la panna nella carbonara",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dall’edizione SEI vengono la lettura allegorica del canto (le Furie come rimorso, Medusa come dubbio e disperazione, il Messo come Grazia), le interpretazioni alternative di Medusa secondo Boccaccio, il rapporto fra la ragione che vacilla e l’aiuto divino. Dalle note del Dante Lab, che la piattaforma attribuisce all’edizione di Robert Hollander, vengono la discussione sul colore di Virgilio, l’identificazione di «Tal» con Beatrice (v. 8), l’invenzione dell’episodio di Eritone e la fonte in Lucano, le due interpretazioni dell’ira (v. 33), le fonti sulle Furie, Teseo e Cerbero, i dubbi sull’estensione della «dottrina» (vv. 61-63), le rane di Ovidio, il passo di Matteo (v. 81), il Messo con i tratti di Mercurio, Pasquazi su Michele, la definizione di eresia in Tommaso, le ipotesi sulla svolta a destra. Le note sono state lette in una sintesi della pagina, e i critici sono citati attraverso di esse.",
+ "aperte": "Il significato di Medusa, l’identità del Messo e il senso della svolta a destra sono discussi, e vanno presentati così. Al v. 78 «s’abbica» significa ammucchiarsi, come i covoni di grano nella bica; la parafrasi segue l’edizione SEI.",
+ "coll": "Il canto X comincia sullo stesso sentiero, con Farinata che si alza da una tomba. Cerbero è nel canto VI, la discesa di Beatrice nel canto II, l’altra svolta a destra in Inf. XVII. Il rapporto fra le mura di Dite e la classificazione dei peccati è spiegato in Inf. XI.",
+ "bib": [
+  "Note a Inferno IX, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Teodolinda Barolini, commento a Inferno 9, Digital Dante, Columbia University (digitaldante.columbia.edu), letto soltanto in anteprima.",
+  "Dizionario storico della Svizzera, voci «Muralto», «Orelli» e «Rifugiati per fede» (hls-dhs-dss.ch)."
+ ],
+ "ter": [
+  "Quel pallore (*color*) che la paura mi fece uscire (*di fuor mi pinse*) sul viso, quando vidi la mia guida tornare indietro (*in volta*), fece sparire più in fretta (*più tosto*) quello insolito (*novo*) che era comparso sul suo.",
+  "Si fermò attento come chi tende l’orecchio, perché l’occhio non poteva portarlo lontano (*a lunga*) in quell’aria nera e in quella nebbia fitta (*folta*).",
+  "«Eppure dovremo (*a noi converrà*) vincere questa battaglia (*punga*)», cominciò, «se non... Si è offerto di aiutarci uno tanto grande (*Tal*)! Oh, come mi sembra lunga l’attesa di chi deve arrivare (*quanto tarda a me*)!».",
+  "Vidi bene come coprì (*ricoperse*) l’inizio della frase con quello che disse dopo, parole diverse dalle prime;",
+  "ma il suo discorso mi fece (*dienne*) paura lo stesso, perché davo alla frase lasciata a metà (*parola tronca*) un significato (*sentenzia*) forse peggiore di quello che aveva.",
+  "«In questo fondo della triste cavità (*conca*) scende mai qualcuno del primo cerchio (*grado*), dove l’unica pena è la speranza troncata (*cionca*)?».",
+  "Questa fu la mia domanda; e lui rispose: «Succede (*incontra*) di rado che uno di noi faccia la strada su cui cammino io.",
+  "È vero che sono già stato quaggiù un’altra volta (*altra fïata*), costretto dagli scongiuri (*congiurato*) della feroce (*cruda*) Eritone, che faceva tornare le ombre nei loro corpi (*a’ corpi sui*).",
+  "Da poco la mia carne si era spogliata di me (*di me la carne nuda*), quando lei mi fece entrare dentro quelle mura per portarne fuori uno spirito del cerchio di Giuda.",
+  "Quello è il luogo più basso, più buio e più lontano dal cielo che fa girare ogni cosa (*tutto gira*): conosco bene la strada, quindi stai tranquillo (*ti fa sicuro*).",
+  "Questa palude, che manda (*spira*) la grande puzza, circonda (*cigne*) la città del dolore, dove (*u’*) ormai non possiamo entrare senza lotta (*sanz’ira*)».",
+  "Disse anche altro, ma non lo ricordo (*non l’ho a mente*), perché gli occhi mi avevano attirato (*tratto*) tutto verso l’alta torre dalla cima infuocata (*rovente*),",
+  "dove d’un tratto, in un istante (*in un punto*), si erano alzate in piedi (*furon dritte*) tre Furie dell’Inferno, sporche di sangue, con corpo e gesti (*atto*) di donna,",
+  "e con serpenti acquatici (*idre*) verdissimi stretti attorno alla vita; al posto dei capelli (*per crine*) avevano piccole serpi e vipere cornute (*ceraste*), che fasciavano (*avvinte*) le loro tempie spaventose.",
+  "E lui, che riconobbe bene le serve (*meschine*) della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni.",
+  "Quella sul lato sinistro (*sinistro canto*) è Megera; quella che piange a destra è Aletto; Tesifone sta in mezzo»; e detto questo (*a tanto*) non parlò più.",
+  "Ciascuna si squarciava (*si fendea*) il petto con le unghie; si colpivano con le mani aperte (*a palme*) e gridavano così forte (*alto*) che per la paura (*sospetto*) mi strinsi al poeta.",
+  "«Arrivi Medusa, e lo faremo diventare di pietra (*smalto*)», dicevano tutte insieme guardando giù; «abbiamo fatto male a non vendicarci (*mal non vengiammo*) dell’assalto di Teseo».",
+  "«Voltati e tieni gli occhi (*lo viso*) chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo (*nulla sarebbe*) di ritornare lassù (*suso*)».",
+  "Così disse il maestro; e mi girò lui stesso, e non si accontentò (*non si tenne*) delle mie mani, tanto che mi coprì gli occhi anche con le sue.",
+  "O voi che avete la mente (*’ntelletti*) sana, osservate l’insegnamento (*dottrina*) nascosto dietro il velo (*velame*) di questi versi oscuri (*strani*).",
+  "E già sulle onde torbide si avvicinava il fracasso di un suono che faceva paura, per cui tremavano tutte e due le rive,",
+  "simile a quello di un vento reso violento dal contrasto fra masse d’aria calda e fredda (*li avversi ardori*), che colpisce (*fier*) il bosco e, senza nulla che lo trattenga (*rattento*),",
+  "spezza i rami, li butta giù e li trascina fuori; avanza superbo, preceduto dalla polvere (*dinanzi polveroso*), e mette in fuga le bestie e i pastori.",
+  "Mi liberò (*sciolse*) gli occhi e disse: «Adesso punta la forza della vista (*il nerbo del viso*) su quell’antica schiuma, là (*per indi*) dove il fumo è più pungente (*acerbo*)».",
+  "Come le rane, davanti alla biscia loro nemica, spariscono (*si dileguan*) tutte nell’acqua, finché si ammassano tutte (*s’abbica*) a terra,",
+  "così vidi più di mille anime dannate (*distrutte*) fuggire davanti a uno che a passo d’uomo (*al passo*) attraversava lo Stige senza bagnarsi i piedi (*piante*).",
+  "Scostava dal viso quell’aria densa (*aere grasso*) muovendo spesso davanti a sé la mano sinistra, e soltanto quel fastidio (*angoscia*) sembrava stancarlo (*lasso*).",
+  "Mi accorsi bene che era mandato (*messo*) dal cielo, e mi girai verso il maestro; lui mi fece segno di stare zitto (*queto*) e di chinarmi davanti a quello.",
+  "Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta (*verghetta*), senza trovare nessuna resistenza (*ritegno*).",
+  "«O cacciati dal cielo, gente disprezzata (*dispetta*)», cominciò sulla soglia paurosa, «da dove viene questa arroganza (*oltracotanza*) che ospitate (*s’alletta*) dentro di voi?",
+  "Perché vi ribellate (*recalcitrate*) a quella volontà (*voglia*) il cui scopo non può mai essere interrotto (*mozzo*), e che più di una volta vi ha aumentato il dolore (*cresciuta doglia*)?",
+  "A che cosa serve sbattere la testa (*dar di cozzo*) contro i decreti di Dio (*fata*)? Il vostro Cerbero, se ve lo ricordate bene, ne ha ancora il mento e la gola (*gozzo*) spellati (*pelato*)».",
+  "Poi riprese la strada sporca (*lorda*) da cui era venuto, e a noi non disse una parola (*non fé motto*), con l’aria (*sembiante*) di un uomo che ha un pensiero ben più pressante (*altra cura*)",
+  "di quello per chi gli sta di fronte; e noi ci incamminammo verso la città (*terra*), rassicurati (*sicuri*) dalle parole sante.",
+  "Entrammo senza nessun contrasto (*guerra*); e io, che desideravo guardare la condizione di chi è rinchiuso (*serra*) in una fortezza simile,",
+  "appena fui dentro girai lo sguardo tutt’intorno, e vidi da ogni lato (*ad ogne man*) una grande pianura (*campagna*), piena di dolore e di tormenti crudeli (*rio*).",
+  "Come ad Arles, dove il Rodano rallenta e si allarga (*stagna*), e come a Pola, vicino al golfo del Quarnaro, che chiude l’Italia e ne bagna i confini (*termini*),",
+  "le tombe rendono irregolare (*varo*) tutto il terreno, così succedeva lì da ogni parte, soltanto che la maniera era più dolorosa (*amaro*);",
+  "tra i sepolcri (*avelli*), infatti, erano sparse delle fiamme, che li arroventavano tutti a tal punto che nessun mestiere (*verun’arte*) ha bisogno di ferro più caldo.",
+  "I loro coperchi erano tutti sollevati (*sospesi*), e ne uscivano lamenti così strazianti (*duri*) che sembravano davvero di gente misera e torturata (*offesi*).",
+  "E io: «Maestro, che gente è questa che, sepolta dentro quelle tombe (*arche*), fa sentire i suoi sospiri di dolore?».",
+  "E lui a me: «Qui ci sono i capi delle eresie (*eresïarche*) e i loro discepoli (*seguaci*), setta per setta, e le tombe sono assai più affollate (*carche*) di quanto pensi.",
+  "Qui ognuno è sepolto con chi la pensava come lui (*Simile... con simile*), e i sepolcri (*monimenti*) sono più caldi o meno caldi». E dopo che ebbe girato a destra,",
+  "passammo tra le tombe dei tormentati (*martìri*) e le alte mura (*spaldi*)."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=2DzICy-WWF4",
+  "b": [
+   [
+    "Tutto Dante, spiegazione e lettura (49 min)",
+    "https://www.dailymotion.com/video/x9m5f6w"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "09-097",
+   43,
+   45,
+   "Le tre Furie sopra la torre"
+  ],
+  [
+   "09-101",
+   88,
+   90,
+   "Il Messo del cielo apre la porta di Dite"
+  ],
+  [
+   "09-105",
+   127,
+   129,
+   "Le tombe infuocate degli eretici"
+  ]
+ ],
+ "fig": [
+  [
+   "Similitudine",
+   4,
+   4,
+   [
+    "Attento si fermò _com’uom ch’ascolta;_"
+   ],
+   "Virgilio tende l’orecchio come chi non vede, il Messo arriva con il rumore di una tempesta e fa scappare i dannati come rane, poi riparte come chi ha altro a cui pensare. Le tombe infuocate si capiscono grazie a due cimiteri che i lettori conoscevano."
+  ],
+  [
+   "Reticenza",
+   8,
+   8,
+   [
+    "cominciò el, _«se non_ ... Tal ne s’offerse."
+   ],
+   "Virgilio si ferma a metà di un’ipotesi che non vuole dire. Il silenzio spaventa Dante più di una spiegazione."
+  ],
+  [
+   "Metafora",
+   16,
+   16,
+   [
+    "«In questo fondo de la _trista conca_"
+   ],
+   "L’Inferno è una conca e la speranza un ramo spezzato; chi guarda Medusa diventa pietra; il significato sta sotto un velo; opporsi a Dio è dare testate contro un muro."
+  ],
+  [
+   "Perifrasi",
+   17,
+   17,
+   [
+    "discende mai alcun del _primo grado,_"
+   ],
+   "Il Limbo, la Giudecca, il cielo più alto, Proserpina e la volontà di Dio sono indicati con una caratteristica, spesso per rispetto o per paura."
+  ],
+  [
+   "Metafora",
+   18,
+   18,
+   [
+    "che sol per pena ha la _speranza cionca?»._"
+   ],
+   "L’Inferno è una conca e la speranza un ramo spezzato; chi guarda Medusa diventa pietra; il significato sta sotto un velo; opporsi a Dio è dare testate contro un muro."
+  ],
+  [
+   "Perifrasi",
+   27,
+   27,
+   [
+    "per trarne un spirto del _cerchio di Giuda._"
+   ],
+   "Il Limbo, la Giudecca, il cielo più alto, Proserpina e la volontà di Dio sono indicati con una caratteristica, spesso per rispetto o per paura."
+  ],
+  [
+   "Anafora",
+   28,
+   29,
+   [
+    "Quell’è _’l più basso loco_ e _’l più oscuro,_",
+    "e _’l più lontan_ dal ciel che tutto gira:"
+   ],
+   "«Più» ripetuto tre volte fa sentire quanto sia lontano il fondo dell’Inferno."
+  ],
+  [
+   "Perifrasi",
+   29,
+   29,
+   [
+    "e ’l più lontan dal _ciel che tutto gira:_"
+   ],
+   "Il Limbo, la Giudecca, il cielo più alto, Proserpina e la volontà di Dio sono indicati con una caratteristica, spesso per rispetto o per paura."
+  ],
+  [
+   "Perifrasi",
+   44,
+   44,
+   [
+    "de _la regina de l’etterno pianto,_"
+   ],
+   "Il Limbo, la Giudecca, il cielo più alto, Proserpina e la volontà di Dio sono indicati con una caratteristica, spesso per rispetto o per paura."
+  ],
+  [
+   "Metafora",
+   52,
+   52,
+   [
+    "«Vegna Medusa: sì ’l farem _di smalto»,_"
+   ],
+   "L’Inferno è una conca e la speranza un ramo spezzato; chi guarda Medusa diventa pietra; il significato sta sotto un velo; opporsi a Dio è dare testate contro un muro."
+  ],
+  [
+   "Allegoria",
+   56,
+   57,
+   [
+    "ché se _’l Gorgón_ si mostra e tu ’l vedessi,",
+    "_nulla sarebbe di tornar mai suso»._"
+   ],
+   "Medusa è di solito interpretata come la disperazione che blocca chi vuole cambiare vita; il Messo rappresenta l’aiuto di Dio, la Grazia, che apre dove la ragione si era fermata."
+  ],
+  [
+   "Apostrofe",
+   61,
+   61,
+   [
+    "_O voi ch’avete li ’ntelletti sani,_"
+   ],
+   "Dante ferma il racconto e chiama in causa i lettori; il Messo si rivolge ai diavoli come a una folla di ribelli già sconfitti."
+  ],
+  [
+   "Metafora",
+   63,
+   63,
+   [
+    "sotto _’l velame de li versi strani._"
+   ],
+   "L’Inferno è una conca e la speranza un ramo spezzato; chi guarda Medusa diventa pietra; il significato sta sotto un velo; opporsi a Dio è dare testate contro un muro."
+  ],
+  [
+   "Similitudine",
+   67,
+   68,
+   [
+    "_non altrimenti fatto che d’un vento_",
+    "impetüoso per li avversi ardori,"
+   ],
+   "Virgilio tende l’orecchio come chi non vede, il Messo arriva con il rumore di una tempesta e fa scappare i dannati come rane, poi riparte come chi ha altro a cui pensare. Le tombe infuocate si capiscono grazie a due cimiteri che i lettori conoscevano."
+  ],
+  [
+   "Enjambement",
+   67,
+   68,
+   [
+    "non altrimenti fatto che d’un _vento_",
+    "_impetüoso_ per li avversi ardori,"
+   ],
+   "Il vento, lo sguardo e il serpente si completano soltanto al verso seguente, e il lettore resta in attesa come i due viaggiatori."
+  ],
+  [
+   "Allitterazione",
+   69,
+   69,
+   [
+    "che _fier_ la selva e sanz’alcun rattento"
+   ],
+   "Le effe ripetute fanno sentire il soffio e la fuga."
+  ],
+  [
+   "Climax",
+   70,
+   70,
+   [
+    "li rami _schianta, abbatte e porta fori;_"
+   ],
+   "Il vento prima spezza i rami, poi li fa cadere, infine li trascina via."
+  ],
+  [
+   "Personificazione",
+   71,
+   71,
+   [
+    "dinanzi polveroso _va superbo,_"
+   ],
+   "Il vento avanza superbo, come un capitano alla testa di un esercito."
+  ],
+  [
+   "Allitterazione",
+   72,
+   72,
+   [
+    "e _fa fuggir le fiere_ e li pastori."
+   ],
+   "Le effe ripetute fanno sentire il soffio e la fuga."
+  ],
+  [
+   "Enjambement",
+   73,
+   74,
+   [
+    "Li occhi mi sciolse e disse: «Or drizza _il nerbo_",
+    "_del viso_ su per quella schiuma antica"
+   ],
+   "Il vento, lo sguardo e il serpente si completano soltanto al verso seguente, e il lettore resta in attesa come i due viaggiatori."
+  ],
+  [
+   "Similitudine",
+   76,
+   77,
+   [
+    "_Come le rane_ innanzi a la nimica",
+    "biscia per l’acqua si dileguan tutte,"
+   ],
+   "Virgilio tende l’orecchio come chi non vede, il Messo arriva con il rumore di una tempesta e fa scappare i dannati come rane, poi riparte come chi ha altro a cui pensare. Le tombe infuocate si capiscono grazie a due cimiteri che i lettori conoscevano."
+  ],
+  [
+   "Enjambement",
+   76,
+   77,
+   [
+    "Come le rane innanzi a _la nimica_",
+    "_biscia_ per l’acqua si dileguan tutte,"
+   ],
+   "Il vento, lo sguardo e il serpente si completano soltanto al verso seguente, e il lettore resta in attesa come i due viaggiatori."
+  ],
+  [
+   "Figura etimologica",
+   80,
+   81,
+   [
+    "fuggir così dinanzi ad un ch’al passo",
+    "_passava_ Stige con le piante asciutte."
+   ],
+   "Il Messo cammina sull’acqua come su una strada qualsiasi; ogni eretico ha per sempre la compagnia che si è scelto."
+  ],
+  [
+   "Allegoria",
+   89,
+   90,
+   [
+    "Venne a la porta e _con una verghetta_",
+    "_l’aperse,_ che non v’ebbe alcun ritegno."
+   ],
+   "Medusa è di solito interpretata come la disperazione che blocca chi vuole cambiare vita; il Messo rappresenta l’aiuto di Dio, la Grazia, che apre dove la ragione si era fermata."
+  ],
+  [
+   "Apostrofe",
+   91,
+   91,
+   [
+    "_«O cacciati del ciel, gente dispetta»,_"
+   ],
+   "Dante ferma il racconto e chiama in causa i lettori; il Messo si rivolge ai diavoli come a una folla di ribelli già sconfitti."
+  ],
+  [
+   "Domanda retorica",
+   93,
+   93,
+   [
+    "_«ond’esta oltracotanza in voi s’alletta?_"
+   ],
+   "Tre domande di fila mettono i diavoli davanti all’assurdità di quello che fanno."
+  ],
+  [
+   "Domanda retorica",
+   94,
+   94,
+   [
+    "_Perché recalcitrate_ a quella voglia"
+   ],
+   "Tre domande di fila mettono i diavoli davanti all’assurdità di quello che fanno."
+  ],
+  [
+   "Perifrasi",
+   94,
+   95,
+   [
+    "Perché recalcitrate a _quella voglia_",
+    "_a cui non puote il fin mai esser mozzo,_"
+   ],
+   "Il Limbo, la Giudecca, il cielo più alto, Proserpina e la volontà di Dio sono indicati con una caratteristica, spesso per rispetto o per paura."
+  ],
+  [
+   "Metafora",
+   97,
+   97,
+   [
+    "Che giova ne le fata _dar di cozzo?_"
+   ],
+   "L’Inferno è una conca e la speranza un ramo spezzato; chi guarda Medusa diventa pietra; il significato sta sotto un velo; opporsi a Dio è dare testate contro un muro."
+  ],
+  [
+   "Domanda retorica",
+   97,
+   97,
+   [
+    "_Che giova ne le fata dar di cozzo?_"
+   ],
+   "Tre domande di fila mettono i diavoli davanti all’assurdità di quello che fanno."
+  ],
+  [
+   "Similitudine",
+   101,
+   102,
+   [
+    "e non fé motto a noi, ma _fé sembiante_",
+    "_d’omo_ cui altra cura stringa e morda"
+   ],
+   "Virgilio tende l’orecchio come chi non vede, il Messo arriva con il rumore di una tempesta e fa scappare i dannati come rane, poi riparte come chi ha altro a cui pensare. Le tombe infuocate si capiscono grazie a due cimiteri che i lettori conoscevano."
+  ],
+  [
+   "Similitudine",
+   112,
+   113,
+   [
+    "_Sì come ad Arli,_ ove Rodano stagna,",
+    "_sì com’a Pola,_ presso del Carnaro"
+   ],
+   "Virgilio tende l’orecchio come chi non vede, il Messo arriva con il rumore di una tempesta e fa scappare i dannati come rane, poi riparte come chi ha altro a cui pensare. Le tombe infuocate si capiscono grazie a due cimiteri che i lettori conoscevano."
+  ],
+  [
+   "Figura etimologica",
+   130,
+   130,
+   [
+    "_Simile_ qui _con simile_ è sepolto,"
+   ],
+   "Il Messo cammina sull’acqua come su una strada qualsiasi; ogni eretico ha per sempre la compagnia che si è scelto."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c09.1",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Virgilio riprende in fretta il suo colore normale (vv. 1-3)?",
+   "o": [
+    "Perché si accorge che l’aiuto del cielo è appena arrivato sulla riva",
+    "Perché ha già capito come convincere i diavoli ad aprire",
+    "Perché vede la paura di Dante e non vuole peggiorarla",
+    "Perché si vergogna di essersi arrabbiato davanti alle tre Furie"
+   ],
+   "a": 2,
+   "s": "Il pallore di Dante, nato da «viltà», spinge Virgilio a nascondere il suo turbamento (v. 3). È il comportamento di chi ha la responsabilità di un altro."
+  },
+  {
+   "id": "c09.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa spaventa Dante nelle parole di Virgilio (vv. 7-15)?",
+   "o": [
+    "Una frase lasciata a metà, che lui completa nel modo peggiore",
+    "La notizia che i diavoli sono più di mille",
+    "La richiesta di proseguire il viaggio da solo",
+    "Il racconto delle pene che li aspettano nei cerchi più profondi"
+   ],
+   "a": 0,
+   "s": "Virgilio dice «se non...» e cambia discorso. Dante attribuisce alla «parola tronca» (v. 14) un significato forse peggiore di quello che aveva."
+  },
+  {
+   "id": "c09.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa vuole sapere Dante con la domanda dei vv. 16-18?",
+   "o": [
+    "Se nel Limbo è rimasto qualche suo parente",
+    "Se Virgilio conosce davvero la strada",
+    "Se i dannati possono uscire dal loro cerchio",
+    "Se esiste un’altra entrata per la città di Dite"
+   ],
+   "a": 1,
+   "s": "Chiede in generale se qualcuno del «primo grado», il Limbo, sia mai sceso fin lì. È un modo educato di chiedere alla guida se è capace di guidare."
+  },
+  {
+   "id": "c09.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Virgilio conosce già il fondo dell’Inferno (vv. 22-30)?",
+   "o": [
+    "Perché Beatrice gli ha dato una mappa prima della partenza",
+    "Perché lo ha descritto nell’Eneide dopo averlo sognato",
+    "Perché accompagna ogni anno un’anima fino al cerchio dei traditori",
+    "Perché la maga Eritone lo obbligò a scendere a prendere uno spirito"
+   ],
+   "a": 3,
+   "s": "Era morto da poco (v. 25). La storia è un’invenzione di Dante, che prende Eritone dal poeta latino Lucano."
+  },
+  {
+   "id": "c09.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa vede Dante in cima alla torre (vv. 34-48)?",
+   "o": [
+    "Tre regine antiche che piangono per i loro figli perduti",
+    "Tre anime di eretici che chiedono di parlare con Virgilio",
+    "Tre Furie sporche di sangue, con serpenti al posto dei capelli",
+    "Tre diavoli con le ali che lanciano pietre infuocate"
+   ],
+   "a": 2,
+   "s": "Si chiamano Megera, Aletto e Tesifone, e sono le serve di Proserpina (vv. 43-48). Virgilio le riconosce perché vengono dalla mitologia classica."
+  },
+  {
+   "id": "c09.6",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Virgilio copre gli occhi di Dante (vv. 52-60)?",
+   "o": [
+    "Perché nessun vivo può vedere il volto delle Furie",
+    "Perché Dante sta piangendo e si vergogna di farsi vedere",
+    "Perché chi guarda Medusa diventa di pietra",
+    "Perché il fuoco della torre potrebbe accecarlo"
+   ],
+   "a": 2,
+   "s": "Se Dante la vedesse, non potrebbe più tornare sulla terra (v. 57). Virgilio aggiunge le proprie mani a quelle dell’allievo, perché delle altre non si fida del tutto."
+  },
+  {
+   "id": "c09.7",
+   "k": "mc",
+   "l": 1,
+   "q": "A chi parla Dante ai vv. 61-63, e che cosa chiede?",
+   "o": [
+    "Ai lettori, perché cerchino il significato nascosto dei versi",
+    "Agli eretici, perché si pentano delle loro opinioni sbagliate",
+    "Alle Furie, perché smettano di gridare e di ferirsi il petto",
+    "Ai diavoli, perché aprano la porta senza combattere"
+   ],
+   "a": 0,
+   "s": "Invita chi ha «li ’ntelletti sani» a guardare «la dottrina che s’asconde» sotto il velo dei versi. Di solito la si cerca nell’episodio di Medusa."
+  },
+  {
+   "id": "c09.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si annuncia il Messo celeste (vv. 64-72)?",
+   "o": [
+    "Con una musica dolce che fa addormentare i diavoli",
+    "Con una luce così forte che Dante deve chiudere gli occhi",
+    "Con un fracasso simile a quello di un vento di tempesta",
+    "Con uno squillo di tromba che viene dall’alto della torre"
+   ],
+   "a": 2,
+   "s": "Il rumore fa tremare le due rive (v. 66). La similitudine descrive un vento che spezza i rami e mette in fuga animali e pastori."
+  },
+  {
+   "id": "c09.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa il Messo davanti alla porta di Dite (vv. 88-90)?",
+   "o": [
+    "La apre con una bacchetta, senza trovare resistenza",
+    "Discute a lungo con i diavoli finché non li convince",
+    "Combatte contro i diavoli e ne uccide più di mille",
+    "Chiede a Virgilio di aiutarlo a spingere i battenti di ferro"
+   ],
+   "a": 0,
+   "s": "La «verghetta» (v. 89) basta a vincere quello che Virgilio non era riuscito a ottenere. La sproporzione mostra quanto poco valga la forza dei diavoli."
+  },
+  {
+   "id": "c09.10",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché il Messo ricorda Cerbero ai diavoli (vv. 97-99)?",
+   "o": [
+    "Perché Cerbero è stato perdonato e adesso vive in Paradiso",
+    "Perché Dante lo ha sconfitto nel cerchio dei golosi",
+    "Perché anche lui si oppose al cielo e ne porta ancora i segni",
+    "Perché vuole che lo mandino a chiamare come guardiano della porta"
+   ],
+   "a": 2,
+   "s": "Nel mito Ercole lo trascinò fuori dall’Inferno legato con una catena, che gli spellò il mento e la gola. È un esempio di quanto sia inutile «dar di cozzo» contro il destino."
+  },
+  {
+   "id": "c09.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si comporta il Messo con Dante e Virgilio (vv. 100-103)?",
+   "o": [
+    "Li accompagna fino alle prime tombe e poi scompare",
+    "Li rimprovera perché hanno avuto paura dei diavoli",
+    "Li benedice e indica loro la strada migliore",
+    "Se ne va senza parlare, come chi ha altro a cui pensare"
+   ],
+   "a": 3,
+   "s": "«Non fé motto a noi» (v. 101). Ha compiuto il suo incarico e non gli interessa essere ringraziato."
+  },
+  {
+   "id": "c09.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi si trova nelle tombe infuocate (vv. 127-131)?",
+   "o": [
+    "Gli assassini, sepolti accanto alle loro vittime",
+    "I soldati romani morti nelle battaglie di Arles e di Pola",
+    "I diavoli sconfitti dal Messo e chiusi per punizione",
+    "Gli eretici, divisi per setta e con pene più o meno calde"
+   ],
+   "a": 3,
+   "s": "«Simile qui con simile è sepolto» (v. 130). Arles e Pola servono soltanto da paragone, perché avevano grandi cimiteri con le tombe all’aperto (vv. 112-115)."
+  },
+  {
+   "id": "c09.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio non era mai stato prima nel basso Inferno.",
+   "a": 0,
+   "s": "Ci era sceso per ordine della maga Eritone (vv. 22-24)."
+  },
+  {
+   "id": "c09.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio copre gli occhi di Dante con le proprie mani.",
+   "a": 1,
+   "s": "Non si fida che bastino quelle di Dante, «che con le sue ancor non mi chiudessi» (v. 60)."
+  },
+  {
+   "id": "c09.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Il Messo del cielo combatte a lungo contro i diavoli.",
+   "a": 0,
+   "s": "Apre la porta «con una verghetta» (v. 89), senza incontrare resistenza."
+  },
+  {
+   "id": "c09.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Nel sesto cerchio le tombe hanno i coperchi sollevati.",
+   "a": 1,
+   "s": "«Tutti li lor coperchi eran sospesi» (v. 121). Si chiuderanno dopo il Giudizio."
+  },
+  {
+   "id": "c09.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Come si chiamano le tre Furie?",
+   "o": [
+    [
+     "Aletto",
+     1
+    ],
+    [
+     "Megera",
+     1
+    ],
+    [
+     "Medusa",
+     0
+    ],
+    [
+     "Tesifone",
+     1
+    ],
+    [
+     "Eritone",
+     0
+    ]
+   ],
+   "s": "Medusa è la Gorgone che le Furie invocano, Eritone la maga che aveva costretto Virgilio a scendere (v. 23)."
+  },
+  {
+   "id": "c09.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Quante sono le Furie che appaiono sulla torre?",
+   "a": 3,
+   "s": "«Tre furïe infernal di sangue tinte» (v. 38)."
+  },
+  {
+   "id": "c09.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il mostro che trasforma in pietra chi lo guarda",
+   "a": [
+    "la Medusa",
+    "medusa",
+    "Gorgone",
+    "il Gorgone"
+   ]
+  },
+  {
+   "id": "c09.20",
+   "k": "br",
+   "l": 2,
+   "q": "L’oggetto con cui il Messo apre la porta",
+   "a": [
+    "verghetta",
+    "verga",
+    "una verghetta",
+    "bacchetta"
+   ]
+  },
+  {
+   "id": "c09.21",
+   "k": "br",
+   "l": 2,
+   "q": "I peccatori chiusi nelle tombe infuocate",
+   "a": [
+    "gli eretici",
+    "eretici"
+   ]
+  },
+  {
+   "id": "c09.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Una frase lasciata a metà",
+    "Virgilio conosce la strada",
+    "Le Furie e Medusa",
+    "Il Messo del cielo",
+    "Le parole sante",
+    "Il campo delle tombe"
+   ],
+   "y": [
+    "vv. 1-15",
+    "vv. 16-33",
+    "vv. 34-63",
+    "vv. 64-90",
+    "vv. 91-105",
+    "vv. 106-133"
+   ]
+  },
+  {
+   "id": "c09.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 55-63.",
+   "fmt": "v",
+   "a": 55,
+   "b": 63,
+   "v": [
+    "«Volgiti ’n dietro e tien lo viso chiuso;",
+    "ché se ’l Gorgón si mostra e tu ’l {{vedessi}},",
+    "nulla sarebbe di tornar mai {{suso}}».",
+    "Così disse ’l maestro; ed elli stessi",
+    "mi volse, e non si tenne a le mie {{mani}},",
+    "che con le sue ancor non mi chiudessi.",
+    "O voi ch’avete li ’ntelletti sani,",
+    "mirate la dottrina che s’{{asconde}}",
+    "sotto ’l velame de li versi {{strani}}."
+   ],
+   "alt": [
+    [
+     "stessi",
+     "arche"
+    ],
+    [
+     "chiuso",
+     "alto"
+    ],
+    [
+     "sani",
+     "muro"
+    ],
+    [
+     "sponde",
+     "dienne"
+    ],
+    [
+     "sani",
+     "voglia"
+    ]
+   ],
+   "ex": [
+    "sparte",
+    "sante",
+    "lamenti"
+   ]
+  },
+  {
+   "id": "c09.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 91-99.",
+   "fmt": "v",
+   "a": 91,
+   "b": 99,
+   "v": [
+    "«O cacciati del ciel, gente dispetta»,",
+    "cominciò elli in su l’orribil {{soglia}},",
+    "«ond’esta oltracotanza in voi s’{{alletta}}?",
+    "Perché recalcitrate a quella {{voglia}}",
+    "a cui non puote il fin mai esser mozzo,",
+    "e che più volte v’ha cresciuta {{doglia}}?",
+    "Che giova ne le fata dar di cozzo?",
+    "Cerbero vostro, se ben vi ricorda,",
+    "ne porta ancor pelato il mento e ’l {{gozzo}}»."
+   ],
+   "alt": [
+    [
+     "voglia",
+     "Aletto"
+    ],
+    [
+     "dispetta",
+     "tenne"
+    ],
+    [
+     "soglia",
+     "disio"
+    ],
+    [
+     "soglia",
+     "dolenti"
+    ],
+    [
+     "mozzo",
+     "mani"
+    ]
+   ],
+   "ex": [
+    "eresïarche",
+    "nuda",
+    "Erine"
+   ]
+  },
+  {
+   "id": "c09.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-6.",
+   "fmt": "v",
+   "a": 1,
+   "b": 6,
+   "v": [
+    "Quel color che viltà di fuor mi {{pinse}}",
+    "veggendo il duca mio tornare in {{volta}},",
+    "più tosto dentro il suo novo ristrinse.",
+    "Attento si fermò com’uom ch’{{ascolta}};",
+    "ché l’occhio nol potea menare a {{lunga}}",
+    "per l’aere nero e per la nebbia {{folta}}."
+   ],
+   "alt": [
+    [
+     "ristrinse",
+     "spaldi"
+    ],
+    [
+     "ascolta",
+     "mani"
+    ],
+    [
+     "volta",
+     "ardori"
+    ],
+    [
+     "giunga",
+     "arche"
+    ],
+    [
+     "volta",
+     "sospetto"
+    ]
+   ],
+   "ex": [
+    "Giuda",
+    "meschine",
+    "carche"
+   ]
+  },
+  {
+   "id": "c09.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 7-15.",
+   "fmt": "v",
+   "a": 7,
+   "b": 15,
+   "v": [
+    "«Pur a noi converrà vincer la punga»,",
+    "cominciò el, «se non ... Tal ne s’offerse.",
+    "Oh quanto tarda a me ch’altri qui giunga!».",
+    "I’ vidi ben sì com’ei ricoperse",
+    "lo cominciar con l’altro che poi {{venne}},",
+    "che fur parole a le prime {{diverse}};",
+    "ma nondimen paura il suo dir {{dienne}},",
+    "perch’io traeva la parola {{tronca}}",
+    "forse a peggior sentenzia che non {{tenne}}."
+   ],
+   "alt": [
+    [
+     "dienne",
+     "esso"
+    ],
+    [
+     "offerse",
+     "stessi"
+    ],
+    [
+     "tenne",
+     "antica"
+    ],
+    [
+     "cionca",
+     "tanto"
+    ],
+    [
+     "dienne",
+     "sospesi"
+    ]
+   ],
+   "ex": [
+    "tinte",
+    "canto",
+    "lamenti"
+   ]
+  },
+  {
+   "id": "c09.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 112-120 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Come ad Arles, dove il Rodano rallenta e si allarga ({{stagna}}), e come a Pola, vicino al golfo del Quarnaro, che chiude l’Italia e ne bagna i confini ({{termini}}), le tombe rendono irregolare ({{varo}}) tutto il terreno, così succedeva lì da ogni parte, soltanto che la maniera era più dolorosa ({{amaro}}); tra i sepolcri ({{avelli}}), infatti, erano sparse delle fiamme, che li arroventavano tutti a tal punto che nessun mestiere ({{verun’arte}}) ha bisogno di ferro più caldo."
+   ],
+   "alt": [
+    [
+     "smalto",
+     "folta"
+    ],
+    [
+     "pelato",
+     "eresïarche"
+    ],
+    [
+     "al passo",
+     "altra fïata"
+    ],
+    [
+     "cruda",
+     "si fendea"
+    ],
+    [
+     "terra",
+     "voglia"
+    ],
+    [
+     "color",
+     "cigne"
+    ]
+   ],
+   "ex": [
+    "cionca",
+    "a tanto",
+    "sanz’ira"
+   ],
+   "a": 112,
+   "b": 120
+  },
+  {
+   "id": "c09.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 37-45 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "dove d’un tratto, in un istante, si erano alzate in piedi ({{furon dritte}}) tre Furie dell’Inferno, sporche di sangue, con corpo e gesti ({{atto}}) di donna, e con serpenti acquatici ({{idre}}) verdissimi stretti attorno alla vita; al posto dei capelli ({{per crine}}) avevano piccole serpi e vipere cornute ({{ceraste}}), che fasciavano ({{avvinte}}) le loro tempie spaventose. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni."
+   ],
+   "alt": [
+    [
+     "spira",
+     "queto"
+    ],
+    [
+     "recalcitrate",
+     "dienne"
+    ],
+    [
+     "a tanto",
+     "altra fïata"
+    ],
+    [
+     "parola tronca",
+     "rovente"
+    ],
+    [
+     "dottrina",
+     "tutto gira"
+    ],
+    [
+     "oltracotanza",
+     "verghetta"
+    ]
+   ],
+   "ex": [
+    "serra",
+    "cruda",
+    "pelato"
+   ],
+   "a": 37,
+   "b": 45
+  },
+  {
+   "id": "c09.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Attento si fermò com’uom ch’ascolta; / ché l’occhio nol potea menare a lunga / per l’aere nero e per la nebbia folta.",
+     "Si fermò attento come chi tende l’orecchio, perché l’occhio non poteva portarlo lontano in quell’aria nera e in quella nebbia fitta."
+    ],
+    [
+     "Ver è ch’altra fïata qua giù fui, / congiurato da quella Eritón cruda / che richiamava l’ombre a’ corpi sui.",
+     "È vero che sono già stato quaggiù un’altra volta, costretto dagli scongiuri della feroce Eritone, che faceva tornare le ombre nei loro corpi."
+    ],
+    [
+     "Ahi quanto mi parea pien di disdegno! / Venne a la porta e con una verghetta / l’aperse, che non v’ebbe alcun ritegno.",
+     "Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta, senza trovare nessuna resistenza."
+    ],
+    [
+     "Sì come ad Arli, ove Rodano stagna, / sì com’a Pola, presso del Carnaro / ch’Italia chiude e suoi termini bagna,",
+     "Come ad Arles, dove il Rodano rallenta e si allarga, e come a Pola, vicino al golfo del Quarnaro, che chiude l’Italia e ne bagna i confini"
+    ]
+   ],
+   "s": "I versi sono 4-6, 22-24, 88-90, 112-114."
+  },
+  {
+   "id": "c09.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "O voi ch’avete li ’ntelletti sani, / mirate la dottrina che s’asconde / sotto ’l velame de li versi strani.",
+    "E già venìa su per le torbide onde / un fracasso d’un suon, pien di spavento, / per cui tremavano amendue le sponde,",
+    "non altrimenti fatto che d’un vento / impetüoso per li avversi ardori, / che fier la selva e sanz’alcun rattento",
+    "li rami schianta, abbatte e porta fori; / dinanzi polveroso va superbo, / e fa fuggir le fiere e li pastori.",
+    "Li occhi mi sciolse e disse: «Or drizza il nerbo / del viso su per quella schiuma antica / per indi ove quel fummo è più acerbo»."
+   ],
+   "y": [
+    "vv. 61-63",
+    "vv. 64-66",
+    "vv. 67-69",
+    "vv. 70-72",
+    "vv. 73-75"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c09.31",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la reticenza.",
+   "v": [
+    "cominciò el, _«se non_ ... Tal ne s’offerse."
+   ],
+   "a": 8,
+   "s": "Virgilio si ferma a metà di un’ipotesi che non vuole dire. Il silenzio spaventa Dante più di una spiegazione.",
+   "f": "Reticenza"
+  },
+  {
+   "id": "c09.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "«Vegna Medusa: sì ’l farem _di smalto»,_"
+   ],
+   "a": 52,
+   "s": "L’Inferno è una conca e la speranza un ramo spezzato; chi guarda Medusa diventa pietra; il significato sta sotto un velo; opporsi a Dio è dare testate contro un muro.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c09.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_Come le rane_ innanzi a la nimica",
+    "biscia per l’acqua si dileguan tutte,"
+   ],
+   "a": 76,
+   "s": "Virgilio tende l’orecchio come chi non vede, il Messo arriva con il rumore di una tempesta e fa scappare i dannati come rane, poi riparte come chi ha altro a cui pensare. Le tombe infuocate si capiscono grazie a due cimiteri che i lettori conoscevano.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c09.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_O voi ch’avete li ’ntelletti sani,_ (v. 61)",
+     "Apostrofe"
+    ],
+    [
+     "Perché recalcitrate a _quella voglia_ / _a cui non puote il fin mai esser mozzo,_ (v. 94)",
+     "Perifrasi"
+    ],
+    [
+     "e non fé motto a noi, ma _fé sembiante_ / _d’omo_ cui altra cura stringa e morda (v. 101)",
+     "Similitudine"
+    ],
+    [
+     "non altrimenti fatto che d’un _vento_ / _impetüoso_ per li avversi ardori, (v. 67)",
+     "Enjambement"
+    ],
+    [
+     "dinanzi polveroso _va superbo,_ (v. 71)",
+     "Personificazione"
+    ]
+   ]
+  },
+  {
+   "id": "c09.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Caronte arriva gridando sulla barca",
+    "Le tre Furie sopra la torre",
+    "Dante spezza un ramo, e il tronco grida",
+    "La bella scola dei poeti antichi"
+   ],
+   "a": 1,
+   "im": "09-097",
+   "s": "Canto IX, vv. 43-45."
+  },
+  {
+   "id": "c09.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Il Messo del cielo apre la porta di Dite",
+    "Francesca racconta la sua storia",
+    "Virgilio getta la terra nelle gole di Cerbero",
+    "Dante riconosce Brunetto Latini"
+   ],
+   "a": 0,
+   "im": "09-101",
+   "s": "Canto IX, vv. 88-90."
+  },
+  {
+   "id": "c09.37",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "09-097",
+   "z": [
+    [
+     "Le Furie",
+     18,
+     15,
+     80,
+     50
+    ],
+    [
+     "I due poeti",
+     51,
+     50,
+     86,
+     91
+    ],
+    [
+     "La torre",
+     21,
+     58,
+     42,
+     92
+    ]
+   ],
+   "s": "Le tre Furie sopra la torre, vv. 43-45."
+  },
+  {
+   "id": "c09.38",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca le tre creature che chiamano Medusa.",
+   "im": "09-097",
+   "z": [
+    [
+     18,
+     15,
+     80,
+     50
+    ]
+   ],
+   "s": "Le Furie. Le tre Furie sopra la torre, vv. 43-45."
+  },
+  {
+   "id": "c09.39",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "09-097",
+     "Le tre Furie sopra la torre"
+    ],
+    [
+     "09-101",
+     "Il Messo del cielo apre la porta di Dite"
+    ],
+    [
+     "09-105",
+     "Le tombe infuocate degli eretici"
+    ]
+   ]
+  },
+  {
+   "id": "c09.40",
+   "k": "cru",
+   "l": 2,
+   "q": "Completa il cruciverba, canti VIII-XI.",
+   "g": {
+    "w": 13,
+    "h": 15,
+    "p": [
+     [
+      2,
+      "ARBIA",
+      "Il fiume che si colorò di rosso nella battaglia di Montaperti",
+      0,
+      1,
+      "o"
+     ],
+     [
+      5,
+      "DITE",
+      "La città circondata da mura infuocate",
+      9,
+      2,
+      "o"
+     ],
+     [
+      7,
+      "USURA",
+      "Il peccato di chi presta denaro a interesse",
+      3,
+      4,
+      "o"
+     ],
+     [
+      8,
+      "INCONTINENZA",
+      "La categoria di peccati puniti fuori da Dite, dove manca la misura",
+      1,
+      6,
+      "o"
+     ],
+     [
+      9,
+      "VERGA",
+      "L’oggetto con cui il Messo apre la porta",
+      3,
+      8,
+      "o"
+     ],
+     [
+      10,
+      "FLEGIAS",
+      "Il barcaiolo dello Stige",
+      2,
+      10,
+      "o"
+     ],
+     [
+      1,
+      "ERETICI",
+      "I peccatori chiusi nelle tombe infuocate",
+      1,
+      0,
+      "v"
+     ],
+     [
+      3,
+      "ARISTOTELE",
+      "Il filosofo greco di cui Virgilio cita l’Etica",
+      4,
+      1,
+      "v"
+     ],
+     [
+      4,
+      "MEDUSA",
+      "Il mostro che trasforma in pietra chi lo guarda",
+      12,
+      1,
+      "v"
+     ],
+     [
+      6,
+      "FARINATA",
+      "Il capo ghibellino che si alza dalla tomba",
+      7,
+      3,
+      "v"
+     ],
+     [
+      11,
+      "GUIDO",
+      "Il figlio che Cavalcante cerca accanto a Dante",
+      5,
+      10,
+      "v"
+     ]
+    ]
+   }
+  }
+ ]
+}

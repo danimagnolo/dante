@@ -1,0 +1,1730 @@
+{
+ "n": 4,
+ "r": "IV",
+ "t": "Il Limbo e gli spiriti magni",
+ "br": "Un tuono sveglia Dante, che si trova sull’orlo dell’abisso. Virgilio impallidisce, e Dante pensa che abbia paura, mentre è pietà per le anime del primo cerchio, dove sta anche lui. Nel Limbo non ci sono torture. Ci vivono bambini e adulti che non hanno ricevuto il battesimo o sono nati prima di Cristo, e desiderano Dio senza speranza. In un nobile castello illuminato Dante incontra i grandi poeti antichi, che lo accolgono come sesto fra loro, e poi eroi, filosofi e scienziati, guidati da Aristotele.",
+ "pt": [
+  "Le anime del Limbo non hanno peccato, e la loro pena è un desiderio che resta senza risposta.",
+  "Virgilio abita qui, e il canto mostra il limite della ragione senza la fede.",
+  "La «bella scola» riunisce Omero, Orazio, Ovidio, Lucano e Virgilio, e Dante si mette sesto.",
+  "La luce del castello premia l’onore e il sapere, e accanto a Greci e Romani ci sono tre musulmani, il Saladino, Avicenna e Averroè."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio I, il Limbo: una zona buia, piena di anime, e un castello illuminato con un prato all’interno"
+  ],
+  [
+   "Custode",
+   "Nessuno"
+  ],
+  [
+   "Peccatori",
+   "Giusti vissuti senza battesimo o prima di Cristo, e bambini morti senza battesimo"
+  ],
+  [
+   "Pena",
+   "Soltanto interiore: desiderano vedere Dio e sanno che non lo vedranno mai"
+  ],
+  [
+   "Tempo",
+   "Sera di venerdì santo 8 aprile 1300"
+  ]
+ ],
+ "contr": "Le anime del Limbo non hanno conosciuto Cristo, o non ne hanno ricevuto il battesimo, e adesso desiderano Dio senza poterlo raggiungere. La corrispondenza è per analogia, perché ciò che è mancato in vita continua a mancare per sempre. Nessuno le colpisce e nessuno le insulta. La pena consiste nel desiderio stesso, e Virgilio la riassume in mezzo verso, «sanza speme vivemo in disio» (v. 42).",
+ "intro": [
+  "Il canto IV è il primo che si svolge dentro l’Inferno vero e proprio, e chi entra aspettandosi fuoco e torture trova un prato verde, un castello e una compagnia di poeti. È anche il canto in cui Virgilio ci porta a casa sua.",
+  "L’ultima volta avevamo lasciato Dante per terra. La campagna buia aveva tremato, si era levato un vento, un lampo rosso lo aveva accecato, e lui era caduto «come l’uom cui sonno piglia». Eravamo sulla riva dell’Acheronte, con Caronte che rifiutava il passaggio a un vivo, e aspettavamo di vedere come avrebbe fatto a salire sulla barca. Il canto IV comincia con Dante che si sveglia dall’altra parte, e di come ci sia arrivato non sapremo mai nulla.",
+  "Entriamo così nel primo dei nove cerchi, che ha un nome latino molto semplice. Limbus significa orlo, bordo, come il lembo di un vestito, e il Limbo è il margine dell’Inferno, la zona in cui stanno le persone che non si possono salvare pur non avendo fatto niente di male. Nei canti che abbiamo letto finora le anime meritavano la loro sorte, almeno agli occhi di Dante. Gli ignavi non avevano mai scelto, e il disprezzo del poeta ci sembrava perfino comprensibile. Qui la situazione cambia, perché incontreremo bambini appena nati e uomini di cui ancora oggi studiamo i libri.",
+  "Fra quelle persone c’è la nostra guida. Virgilio ci ha accompagnato per tre canti con l’aria di chi conosce la strada, e adesso scopriamo che abita qui. Immaginate un collega più anziano, capace, rispettato da tutti, che un giorno vi porta a vedere dove vive, e mentre salite le scale si fa sempre più pallido. Il canto IV comincia con un pallore di questo tipo.",
+  "Tenete in mente due parole mentre leggiamo. La prima è «sospesi», al v. 45, e riguarda la prima metà del canto, quella del buio e dei sospiri. La seconda è onore, che dal v. 72 in poi torna di continuo e accompagna la metà luminosa. Fra l’una e l’altra c’è la domanda che Dante si porterà dietro fino al Paradiso, e che forse è anche la nostra, cioè se sia giusto che un uomo buono resti fuori per qualcosa che non dipende da lui."
+ ],
+ "parti": [
+  {
+   "t": "Il tuono e il pallore di Virgilio",
+   "bl": [
+    {
+     "a": 1,
+     "b": 12,
+     "p": "Un tuono cupo mi spezzò il sonno profondo nella testa, e mi scossi come chi viene svegliato con la forza. Mi alzai in piedi, girai intorno gli occhi riposati e guardai con attenzione, per capire dove fossi. La verità è che mi trovavo sull’orlo della valle dolorosa dell’abisso, che raccoglie il rimbombo di infiniti lamenti. Era così scura, profonda e nebbiosa che, per quanto spingessi lo sguardo verso il fondo, non distinguevo niente.",
+     "c": [
+      "La prima parola è un verbo di rottura. «Ruppemi» arriva addosso al lettore prima che si sappia chi o che cosa abbia rotto il sonno, e il soggetto, «un greve truono», si trova soltanto al verso dopo. L’enjambement riproduce quello che succede quando la sveglia suona nel momento sbagliato, perché prima ci si ritrova seduti sul letto e poi si capisce il motivo. Anche i suoni fanno la loro parte, con tutte quelle erre che rotolano, «ruppemi», «greve», «truono», «riscossi».",
+      "Dante si sveglia «come persona ch’è per forza desta». La similitudine è fra le più semplici del poema, e chi ha lavorato a turni la capisce al volo. Poi fa quello che facciamo tutti quando apriamo gli occhi in una stanza che non è la nostra. Si alza, gira lo sguardo, cerca un punto di riferimento. Quello che trova è l’orlo di un precipizio.",
+      "Il testo tace sulla traversata. Caronte aveva parlato di altri porti e di una barca più leggera, e noi non sapremo mai se quella barca sia arrivata, perché Dante preferisce lasciare il vuoto. Ci basti notare che si entra nell’Inferno dormendo, così come nella selva oscura si era entrati «pien di sonno» (Inf. I, 11), e che questa volta a svegliare il viandante ci pensa un tuono. Se poi sia lo stesso rumore che risuona al v. 9, il «’ntrono» di infiniti lamenti, gli studiosi non sono d’accordo; Francesco Mazzoni, per esempio, lo escludeva.",
+      "Guardate infine il v. 10, «Oscura e profonda era e nebulosa». Sono tre aggettivi, e ognuno toglie qualcosa alla vista, prima la luce, poi la misura, infine i contorni. La prima informazione che riceviamo sull’abisso è che non lo si può vedere."
+     ]
+    },
+    {
+     "a": 13,
+     "b": 24,
+     "p": "«Adesso scendiamo quaggiù, nel mondo senza luce», cominciò il poeta, pallidissimo. «Io andrò per primo e tu per secondo». E io, che mi ero accorto del suo colore, dissi: «Come farò a venire, se hai paura tu, che di solito mi fai coraggio quando esito?». E lui a me: «Il dolore delle anime che stanno quaggiù mi dipinge sul viso quella pietà che tu scambi per paura. Andiamo, perché la strada è lunga e ci mette fretta». Così si avviò, e così mi fece entrare nel primo cerchio che circonda l’abisso.",
+     "c": [
+      "Virgilio parla come un capocordata, con una frase pratica e rassicurante, «Io sarò primo, e tu sarai secondo». Il narratore però ha già infilato nel verso precedente un particolare che la smentisce, perché il poeta è «tutto smorto». Le parole dicono una cosa e il viso ne dice un’altra, e Dante, come tutti gli allievi, guarda il viso del maestro prima di ascoltarne le parole.",
+      "La conclusione che ne trae è sbagliata, ma è quella che avremmo tratto anche noi. Se ha paura la guida, che cosa devo fare io? Pensate a un volo in cui la turbolenza non vi preoccupa finché non vedete la faccia dell’assistente di volo. Nel canto II era stato Virgilio a spiegare a Dante il suo stesso stato d’animo, e gli aveva detto senza complimenti che si chiamava viltà. Qui la situazione si rovescia, e per un momento è Dante a credere di aver letto la viltà sul volto dell’altro.",
+      "La risposta distingue due parole che dall’esterno si confondono, «pietà» e «tema». Impallidire si può per paura e si può per dolore, e il colore della pelle è lo stesso. La metafora è quella del pittore, perché l’angoscia «dipigne» la pietà sul viso, e chi guarda il quadro deve saperlo interpretare. Virgilio, con il pudore che lo distingue, parla delle «genti che son qua giù» e non aggiunge altro. Ci vorranno diciotto versi perché confessi di essere una di loro.",
+      "I commentatori si sono chiesti se la pietà riguardi tutti i dannati o soltanto gli abitanti del Limbo. Mazzoni pensava a questi ultimi, e il seguito gli dà ragione, perché la stessa parola «angoscia» si accompagna volentieri, in Dante, ai «sospiri» che sentiremo fra poco. Alfredo Cottignoli aggiunge che l’ombra di viltà, in Virgilio, dura il tempo di una battuta e viene subito cancellata dalla compassione.",
+      "Il v. 23 chiude il dialogo con due «così», uno per ciascuno, «così si mise e così mi fé intrare». Nessuno dei due ha più niente da dire, e si comincia a camminare."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 24
+  },
+  {
+   "t": "Un dolore senza torture",
+   "bl": [
+    {
+     "a": 25,
+     "b": 30,
+     "p": "Qui, a giudicare da quello che si sentiva, non c’era altro pianto che di sospiri, i quali facevano tremare l’aria eterna. Nascevano dal dolore senza torture che provavano le folle, numerose e grandi, di bambini, di donne e di uomini.",
+     "c": [
+      "Dante ci vede poco, e si affida alle orecchie, «secondo che per ascoltare». Nel canto precedente, appena varcata la porta, lo aveva assalito un fracasso di «diverse lingue, orribili favelle» che lo aveva fatto piangere. Qui il volume si abbassa di colpo. Il suono del Limbo è il sospiro, il gesto di chi ha smesso perfino di lamentarsi, e i sospiri sono tanti che l’aria trema. Quel tremito tornerà all’ultimo momento, al v. 150, quando i due poeti lasceranno la zona tranquilla del castello.",
+      "La spiegazione sta in tre parole, «duol sanza martìri». Esiste un dolore che nessuno infligge, senza fuoco, senza fruste e senza demoni, e che basta a riempire un cerchio dell’Inferno. Quando Virgilio, in Purgatorio, descriverà casa sua al poeta Sordello, dirà che è un luogo triste per le sue tenebre, dove «i lamenti non suonan come guai, ma son sospiri» (Purg. VII, 29-30).",
+      "Il v. 30 mette in fila gli abitanti, «infanti», «femmine», «viri», e comincia dai più piccoli. Nel Medioevo moltissimi bambini morivano nei primi giorni di vita, e la domanda su dove andassero non era una questione per specialisti. Sant’Agostino, parecchi secoli prima, li aveva mandati all’Inferno, con una pena che definiva la più mite di tutte. Più tardi i teologi avevano immaginato per loro un luogo a parte, il Limbo appunto, e Tommaso d’Aquino riteneva che lì vivessero in una specie di felicità naturale, senza sapere che cosa fosse loro mancato. Dante è più severo, perché i suoi sospirano, e quindi sanno.",
+      "Quanto la cosa pesasse sulle famiglie ce lo racconta un luogo della Svizzera. A Oberbüren, nel canton Berna, alla fine del Quattrocento c’era un santuario della Madonna dove si portavano i bambini nati morti. Li si scaldava, si posava una piuma davanti alla loro bocca, e quando la piuma si muoveva per il calore si diceva che il bambino aveva respirato, e lo si battezzava in fretta prima di seppellirlo. Il vescovo di Costanza parlò di più di duemila bambini. Gli archeologi, fra il 1992 e il 1997, hanno ritrovato circa duecentocinquanta piccoli scheletri. Quei genitori si mettevano in viaggio per risparmiare al figlio il luogo in cui siamo appena entrati."
+     ]
+    },
+    {
+     "a": 31,
+     "b": 42,
+     "p": "Il buon maestro mi disse: «Non mi chiedi chi sono gli spiriti che vedi? Voglio che tu lo sappia prima di andare oltre. Non hanno peccato; e se hanno dei meriti, non bastano, perché non ebbero il battesimo, che è la porta della fede in cui credi. E se vissero prima del cristianesimo, non adorarono Dio come si doveva; e io stesso sono uno di loro. Per questa mancanza, e per nessun’altra colpa, siamo perduti, e il nostro unico castigo è vivere nel desiderio senza speranza».",
+     "c": [
+      "Di solito è Dante a fare le domande. Questa volta tace, e Virgilio quasi lo rimprovera, «Tu non dimandi / che spiriti son questi che tu vedi?». Ha fretta di spiegare, e la spiegazione comincia con una difesa, «ei non peccaro». È la frase che un avvocato metterebbe all’inizio dell’arringa. Queste persone non hanno fatto niente, anzi, qualcuna ha dei meriti, e i meriti non bastano.",
+      "Il motivo occupa i vv. 35-38. Ai bambini e a chi è nato dopo Cristo manca il battesimo, che Dante chiama «porta de la fede», con una metafora che capiamo bene dopo aver visto, un canto fa, un’altra porta con una scritta sopra. Chi è nato prima non ha adorato Dio nel modo giusto. La mancanza, in entrambi i casi, è di qualcosa che non si poteva scegliere, o che si poteva scegliere soltanto nascendo altrove.",
+      "Adesso seguite i pronomi, perché il dramma passa di lì. Virgilio comincia in terza persona, «ei non peccaro», «elli hanno mercedi», come se parlasse di estranei. Al v. 39 entra nel gruppo, «e di questi cotai son io medesmo». Al v. 41 il verbo è diventato una prima persona plurale, «semo perduti». In otto versi la guida ha fatto il giro ed è passata dalla parte di quelli che stava descrivendo. Ora capiamo il pallore, e capiamo anche perché avesse tanta voglia che Dante chiedesse.",
+      "La definizione della pena, «sanza speme vivemo in disio», mette insieme due parole che di solito viaggiano in coppia. Desideriamo qualcosa perché speriamo di ottenerlo, e quando la speranza finisce, con il tempo, finisce anche il desiderio. Qui il secondo resta e la prima non c’è più. Sopra la porta dell’Inferno avevamo letto «Lasciate ogne speranza», e nel Limbo quella scritta è l’unica condanna che venga applicata.",
+      "Per trovare qualcosa di paragonabile nella nostra esperienza si può pensare a una situazione frequente in Svizzera. Una persona arriva con un mestiere imparato altrove, infermiera, elettricista, ingegnere, sa fare bene il suo lavoro e lo ha fatto per anni, ma il suo diploma qui non è riconosciuto. Nessuno le rimprovera un errore e nessuno mette in dubbio la sua bravura. Manca un foglio, e senza quel foglio la porta resta chiusa. Il paragone regge fino a un certo punto, perché un diploma si può rifare. Virgilio non può rifare niente.",
+      "Un’ultima cosa va detta ai più attenti. I teologi del tempo mettevano nel Limbo i bambini e, prima della discesa di Cristo, i patriarchi ebrei. L’idea di sistemarci anche i pagani adulti è di Dante, e Montanari, nell’Enciclopedia Dantesca, parla di una novità radicale, difficile da far quadrare con la dottrina. Un commentatore del Trecento, Guido da Pisa, se l’era cavata osservando che qui Dante parla da poeta e non da teologo. A lui interessava costruire un luogo in cui potesse stare Virgilio."
+     ]
+    },
+    {
+     "a": 43,
+     "b": 45,
+     "p": "A sentire queste parole mi prese un grande dolore al cuore, perché capii che persone di grande valore erano sospese in quel Limbo.",
+     "c": [
+      "La reazione di Dante occupa una terzina sola, e la parola che conta arriva alla fine, «sospesi». Se la ricordate dal canto II, è la stessa che Virgilio aveva usato per presentarsi, «Io era tra color che son sospesi» (Inf. II, 52). Allora non potevamo capirla fino in fondo. Secondo Mazzoni sono sospesi fra una punizione che non è una vera tortura e un desiderio che non si può esaudire.",
+      "Cottignoli fa notare un particolare che di solito sfugge. Dante ha appena visto folle di bambini, di donne e di uomini, e il «gran duol» lo prende quando pensa alla «gente di molto valore». Lo si può leggere come un difetto di umanità, oppure come la preparazione di quello che verrà. Da questo momento il canto si interessa sempre meno alla massa nel buio e sempre più a quei pochi che nel mondo si sono distinti."
+     ]
+    }
+   ],
+   "a": 25,
+   "b": 45
+  },
+  {
+   "t": "La domanda di Dante e il «possente»",
+   "bl": [
+    {
+     "a": 46,
+     "b": 51,
+     "p": "«Dimmi, maestro mio, dimmi, signore», cominciai, perché volevo essere rassicurato in quella fede che vince ogni dubbio, «è mai uscito qualcuno di qui, per merito suo o di altri, e poi è diventato beato?». E lui, che aveva capito la mia domanda velata,",
+     "c": [
+      "Dante ripete due volte «dimmi» e accumula due titoli, «maestro» e «segnore». Quando qualcuno ci chiama con tanta cortesia, di solito sta per farci una domanda scomoda. La domanda è se da lì si possa uscire, e la giustificazione che il narratore aggiunge, il desiderio di essere sicuro della propria fede, suona un po’ come quando si chiede un’informazione «per un amico».",
+      "Virgilio infatti capisce quello che Dante stesso chiama «il mio parlar coverto», il discorso coperto. Sotto la domanda sui morti in generale ce n’è un’altra, che Dante non ha il coraggio di pronunciare, e che riguarda lui. Già Boccaccio aveva pensato che Dante volesse sapere se il suo maestro potesse salvarsi. La delicatezza è reciproca. Uno chiede senza nominare, l’altro risponde senza rinfacciare, e la risposta sarà in sostanza un no."
+     ]
+    },
+    {
+     "a": 52,
+     "b": 63,
+     "p": "Rispose: «Ero arrivato da poco in questa condizione, quando vidi venire qui un potente, incoronato con il segno della vittoria. Portò via l’anima del primo padre, di Abele suo figlio e quella di Noè, di Mosè, che diede la legge e ubbidì; il patriarca Abramo e il re Davide, Giacobbe con suo padre, con i suoi figli e con Rachele, per la quale fece tanto, e molti altri, e li rese beati. E voglio che tu sappia che prima di loro nessuno spirito umano era stato salvato».",
+     "c": [
+      "Virgilio era morto nel 19 avanti Cristo, e secondo i conti di Dante Gesù morì nell’anno 34. Erano passati una cinquantina d’anni, pochi per chi ha davanti l’eternità, e dunque era ancora «nuovo in questo stato». Un giorno arrivò qualcuno. Il cristianesimo racconta questo episodio come la discesa di Cristo agli inferi, fra la morte in croce e la risurrezione, e i credenti la nominano ancora oggi in una delle versioni del Credo. Noi la ascoltiamo da un testimone particolare, uno che c’era e che è rimasto.",
+      "Guardate come ne parla. Dice «un possente», con l’articolo indeterminativo, come si farebbe con uno sconosciuto visto passare. Ha notato la corona e il segno della vittoria, cioè la croce, e ha capito di trovarsi davanti a una grande forza, perché un romano dell’età di Augusto se ne intendeva. Chi fosse, allora, non lo sapeva. Oggi lo sa, e il nome non lo dice. In tutto l’Inferno la parola Cristo non compare mai, e Virgilio ricorre a una perifrasi per la persona da cui è dipeso il suo destino.",
+      "Segue l’elenco di quelli che uscirono, tenuto insieme dalle congiunzioni, «e quella», «e Davìd», «e co’ suoi nati», «e con Rachele», una dietro l’altra come in una processione. Il polisindeto rallenta il passo e ci fa vedere la fila che si allontana. Ci sono Adamo, Abele, Noè, Mosè che dettò le leggi e fu il primo a ubbidire, Abramo, il re Davide, poi Giacobbe, chiamato con il suo secondo nome, Israele, insieme al padre Isacco, ai figli e alla moglie.",
+      "A Rachele tocca un mezzo verso tutto per lei, «per cui tanto fé». La storia è nella Genesi. Giacobbe si innamora di Rachele e per sposarla lavora sette anni dal futuro suocero, che la mattina dopo le nozze gli fa trovare accanto la sorella maggiore, Lia. Ne dovrà lavorare altri sette. Chi ha firmato un contratto senza leggerlo fino in fondo può consolarsi pensando che a lui è andata meglio.",
+      "Poi la fila finisce, e con lei la speranza. «Feceli beati» sta a metà del v. 61, e Virgilio aggiunge che prima di quel giorno nessuno si era salvato. Del dopo non dice niente. Per lui quella porta si è aperta una volta, mentre stava a guardare. Nel Purgatorio, ripensando ad Aristotele, a Platone e a «molt’altri», chinerà la fronte e resterà turbato, senza finire la frase (Purg. III, 43-45)."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 63
+  },
+  {
+   "t": "Il fuoco nel buio e la parola onore",
+   "bl": [
+    {
+     "a": 64,
+     "b": 72,
+     "p": "Mentre lui parlava non smettevamo di camminare, e intanto attraversavamo la selva, la selva, intendo, delle anime fitte. Non avevamo fatto ancora molta strada dal punto in cui avevo dormito, quando vidi un fuoco che vinceva una mezza sfera di tenebre. Ne eravamo ancora un po’ lontani, ma non tanto da non farmi intravedere che quel luogo era occupato da gente degna di onore.",
+     "c": [
+      "I due poeti camminano mentre parlano, e intorno a loro la folla è così spessa che Dante la chiama «selva». Poi si corregge, o meglio si spiega, «la selva, dico, di spiriti spessi». Il «dico» è quello di chi sta raccontando a voce, alza gli occhi e si accorge che qualcuno potrebbe aver capito male. Dopo il canto I, del resto, la parola selva non è più innocente. La ripetizione ci riporta per un attimo fra gli alberi bui da cui siamo partiti, e ci fa notare che questa volta il bosco è fatto di persone.",
+      "Poi appare un fuoco. Nell’Inferno ne vedremo altri, e serviranno quasi sempre a bruciare qualcuno. Questo fa luce, ed è l’unico caso. Vince un «emisperio di tenebre», ritaglia cioè nel buio una cupola luminosa, come un falò su una spiaggia o le lampade di un cantiere notturno viste dalla strada. Chi sta lì sotto è gente «orrevol», onorevole.",
+      "La teologia, su questa luce, non ci aiuta. Nessuno aveva mai sostenuto che nel Limbo ci fosse una zona riservata, e Charles Singleton scriveva che qui Dante si avventura oltre la dottrina stabilita. Con la luce comincia la seconda metà del canto, e il poeta la costruisce di testa sua."
+     ]
+    },
+    {
+     "a": 73,
+     "b": 81,
+     "p": "«O tu che onori la scienza e l’arte, chi sono questi, che godono di un onore così grande da essere separati dalla condizione degli altri?». E lui a me: «La fama onorata che di loro risuona su nel tuo mondo ottiene dal cielo una grazia che li privilegia così». Intanto sentii una voce: «Onorate l’altissimo poeta; ritorna la sua anima, che se n’era andata».",
+     "c": [
+      "Provate a sottolineare tutte le parole che hanno dentro l’onore. «Orrevol» al v. 72, «onori» al v. 73, «onranza» al v. 74, «onrata» al v. 76, «Onorate» all’inizio del v. 80, e poi ancora «onore» ai vv. 93 e 100, «onor» al v. 133. Sono otto, e le prime cinque stanno in nove versi. Tecnicamente è una figura etimologica, perché le parole sono diverse e la radice è una sola. L’effetto è quello di una campana che continua a suonare la stessa nota.",
+      "La risposta di Virgilio contiene un’idea che merita di essere guardata da vicino. La «nominanza», cioè la fama che quelle persone hanno ancora fra i vivi, «grazïa acquista in ciel». Il fatto che qualcuno, sulla terra, continui a leggere Omero e a ricordare Aristotele vale qualcosa anche lassù. Chi ha lavorato bene con l’intelligenza e con il coraggio non viene salvato, e tuttavia ottiene un po’ di luce. Quando apriamo un libro di duemila anni fa facciamo, nella logica di questo canto, un piccolo favore al suo autore.",
+      "Poi una voce, e Dante non dice di chi sia, interrompe la conversazione. «Onorate l’altissimo poeta; / l’ombra sua torna, ch’era dipartita». I compagni di Virgilio lo avevano visto andare via all’improvviso, la sera in cui Beatrice era scesa a chiamarlo. Una studiosa americana, Elizabeth Statmore, ha immaginato che lo credessero salvato, come i patriarchi, e che adesso lo vedano tornare. Se è così, la frase di benvenuto contiene anche una delusione. L’ombra «torna», e chi torna nel Limbo non è andato in cielo.",
+      "Notate anche l’ironia della situazione. Un momento fa Virgilio era uno dei «perduti», e ora è «l’altissimo poeta». Le due cose sono vere insieme, e Hollander ha scritto che questo passo mostra la doppia natura di Virgilio, il più grande dei poeti e il più grande dei falliti. Tenere unite le due facce, senza che una cancelli l’altra, è il compito più difficile che Dante dia al suo lettore."
+     ]
+    }
+   ],
+   "a": 64,
+   "b": 81
+  },
+  {
+   "t": "La bella scola",
+   "bl": [
+    {
+     "a": 82,
+     "b": 93,
+     "p": "Quando la voce tacque, vidi quattro grandi ombre venirci incontro, e il loro aspetto non era né triste né lieto. Il buon maestro cominciò a dire: «Guarda quello con la spada in mano, che cammina davanti agli altri tre come un re. È Omero, poeta sovrano; l’altro che viene è Orazio, il poeta satirico; Ovidio è il terzo, e l’ultimo Lucano. Dato che ognuno di loro condivide con me il nome che quella voce ha pronunciato, mi fanno onore, e fanno bene a farlo».",
+     "c": [
+      "Arrivano in quattro, e la prima cosa che Dante osserva è l’espressione, «né trista né lieta». Le persone del Limbo non soffrono abbastanza per essere tristi e non hanno motivo di essere contente. È il volto di chi ha smesso di aspettarsi novità.",
+      "Davanti cammina Omero, con la spada. Un poeta armato può stupire, ma la spada indica l’argomento, perché l’Iliade è il poema della guerra, e insieme il comando, dato che gli altri lo seguono «come sire». Dietro vengono tre latini. Orazio è chiamato «satiro», che qui significa autore di satire; Ovidio ha scritto le Metamorfosi, da cui Dante prenderà decine di storie; Lucano ha raccontato la guerra civile fra Cesare e Pompeo. Sono, con Virgilio, gli stessi cinque nomi che Dante aveva citato in un capitolo della Vita nova per difendere la poesia in volgare, e averli ritrovati tutti insieme gli deve aver fatto un certo effetto.",
+      "Del «poeta sovrano», però, Dante non aveva mai letto un verso. Il greco non lo sapeva, e una traduzione latina completa non esisteva ancora. Omero arrivava in Europa occidentale attraverso le citazioni degli autori latini e qualche riassunto. Cinquant’anni dopo la data del viaggio, nel 1354, Petrarca ricevette in dono da un diplomatico bizantino un manoscritto greco dei poemi, e scrisse per ringraziare una frase sconsolata, che il suo Omero per lui era muto, o piuttosto che lui, davanti a Omero, era sordo. Dante si inchina quindi a una fama, la «nominanza» di cui abbiamo appena parlato, e il canto ne dà subito una dimostrazione.",
+      "L’ultima battuta di Virgilio è di una sincerità quasi comica. «Fannomi onore, e di ciò fanno bene». Non si sta vantando, e lo spiega nei due versi precedenti. Il nome gridato dalla voce è «poeta», un nome che portano tutti e cinque, sicché onorando lui onorano il mestiere. Qualsiasi artigiano riconosce il ragionamento."
+     ]
+    },
+    {
+     "a": 94,
+     "b": 105,
+     "p": "Vidi così riunirsi la bella scuola di quel signore della poesia più alta, che vola sopra gli altri come un’aquila. Dopo aver parlato un po’ fra loro, si girarono verso di me con un cenno di saluto, e il mio maestro ne sorrise. Mi fecero poi un onore ancora più grande, perché mi accolsero nella loro schiera, così che io fui il sesto in mezzo a tanta sapienza. Camminammo così fino alla luce, parlando di cose che ora è bello tacere, come era bello parlarne là dov’ero.",
+     "c": [
+      "La scena è costruita con un senso del teatro notevole. I cinque parlano fra loro, a bassa voce, e Dante aspetta da una parte. Poi si voltano. Chi è stato il più giovane in una stanza piena di persone importanti sa che cosa succede nello stomaco durante quei secondi. Arriva un cenno, e Virgilio sorride. È un sorriso da conservare, perché il verbo sorridere, in tutta la prima cantica, compare soltanto qui.",
+      "Il v. 100 sale ancora di un gradino, «più d’onore ancora assai mi fenno». I grandi antichi lo prendono nella loro schiera, e Dante fa il conto, «sì ch’io fui sesto tra cotanto senno». Omero, Orazio, Ovidio, Lucano, Virgilio, e lui. Pensate a un apprendista che a fine serata viene chiamato al tavolo dei cinque migliori maestri del suo mestiere, gli fanno posto e gli riempiono il bicchiere.",
+      "C’è però un dettaglio che rende la cosa più divertente, o più audace. La classifica l’ha scritta l’apprendista. Nel 1300 Dante era conosciuto come autore di poesie d’amore, e quando scrive questo canto la Commedia è appena iniziata, sono passati tre canti e mezzo. Un critico dell’Ottocento, Biagioli, diceva che sembra modestia ed è invece un atto di coraggio, riscattato dal genio. Un modello, forse, era Ovidio, che nei Tristia si contava quarto fra i poeti d’amore di Roma. Settecento anni dopo possiamo dire che il conto era giusto, e che il posto, se mai, era troppo in fondo.",
+      "Mettete questa scena accanto al canto II. «Io non Enëa, io non Paulo sono», diceva Dante, «me degno a ciò né io né altri ’l crede» (Inf. II, 32-33). Due canti dopo siede fra Omero e Virgilio. Secondo Cottignoli il cammino dal canto II al canto IV è il passaggio dalla viltà alla magnanimità, cioè dalla paura di non valere nulla alla coscienza di quanto si vale. Aristotele considerava la seconda una virtù, e metteva nella lista dei difetti tanto chi si sopravvaluta quanto chi si sottovaluta.",
+      "E di che cosa hanno parlato, i sei, fino alla luce? Dante ci dice soltanto che erano «cose che ’l tacere è bello», belle da tacere adesso quanto lo era parlarne allora. La figura si chiama preterizione, e la usa chiunque cominci una frase con «non ti dico che cosa è successo ieri sera». Il risultato è sempre lo stesso, muoriamo dalla voglia di saperlo."
+     ]
+    }
+   ],
+   "a": 82,
+   "b": 105
+  },
+  {
+   "t": "Il nobile castello",
+   "bl": [
+    {
+     "a": 106,
+     "b": 111,
+     "p": "Arrivammo ai piedi di un nobile castello, circondato sette volte da alte mura e difeso tutt’intorno da un bel ruscello. Lo passammo come se fosse terra solida; entrai per sette porte con quei sapienti, e arrivammo su un prato d’erba fresca.",
+     "c": [
+      "Sette giri di mura, un corso d’acqua, sette porte, e dentro un prato. Chi conosce le murate di Bellinzona può usarle per farsi un’idea, aggiungendone qualcuna. La descrizione è semplice come quella di una fiaba, e proprio per questo ha fatto lavorare gli interpreti. Quando in Dante i numeri sono così precisi, di solito vogliono dire qualcosa.",
+      "Che cosa, di preciso, resta da decidere. Per Mazzoni il castello è la vita buona che gli uomini possono costruire senza l’aiuto della grazia. Giorgio Padoan pensava alla filosofia, con le sette mura come sette discipline. Altri hanno proposto le virtù, o le materie che si studiavano nelle scuole medievali. Hollander conclude che il castello rappresenta il meglio a cui gli esseri umani possano arrivare senza Dio, e su questo il canto è chiaro. Siamo davanti a un’allegoria, il senso generale si capisce, e sul significato di ogni mattone conviene restare prudenti.",
+      "Il particolare più curioso è il fiumicello, che dovrebbe difendere le mura e si lascia attraversare «come terra dura». Nel canto precedente c’era voluto uno svenimento per passare un fiume. Per entrare qui basta essere in buona compagnia. Vale la pena di notare il verbo, perché dal plurale di «venimmo» e «passammo» si passa per un momento al singolare, «intrai con questi savi». È Dante che entra, e ci tiene a farlo sapere.",
+      "Il prato, infine, ha il colore che nell’Inferno manca a tutto il resto. Virgilio, nell’Eneide, aveva descritto i Campi Elisi, il posto dei beati antichi, pieni di verde e di luce, e i suoi compagni di Limbo abitano un paesaggio che sembra uscito dal suo poema. È tutto ciò che un pagano poteva immaginare di bello dopo la morte. Per Dante è un’anticamera."
+     ]
+    },
+    {
+     "a": 112,
+     "b": 117,
+     "p": "C’erano persone dallo sguardo lento e serio, dall’aspetto molto autorevole; parlavano poco, con voci dolci. Ci spostammo allora da una parte, in un punto aperto, luminoso e alto, da cui si potevano vedere tutti.",
+     "c": [
+      "In tre versi abbiamo il ritratto di un modo di stare al mondo. «Occhi tardi e gravi», uno sguardo che non salta da una cosa all’altra. «Grande autorità», che si vede dal viso prima ancora di sentire una parola. «Parlavan rado, con voci soavi», poche parole e nessun bisogno di alzare il tono. Cottignoli riconosce qui la descrizione del magnanimo che Dante poteva leggere nel Tresor di Brunetto Latini, il suo vecchio maestro, che a sua volta riassumeva Aristotele.",
+      "Ognuno di noi ha conosciuto, sul lavoro, un capo che urla e un capo che non ne ha bisogno. Il secondo di solito è anche quello che sa fare le cose. Dante guarda i suoi eroi con l’occhio di chi ha imparato la differenza, e quando nei prossimi canti sentiremo Minosse ringhiare e Pluto gridare parole senza senso, ci ricorderemo di queste voci basse."
+     ]
+    }
+   ],
+   "a": 106,
+   "b": 117
+  },
+  {
+   "t": "Gli eroi, le donne e il Saladino",
+   "bl": [
+    {
+     "a": 118,
+     "b": 129,
+     "p": "Là di fronte, sul prato verde e lucente, mi furono mostrati gli spiriti magni, e per averli visti mi sento ancora esaltato dentro di me. Vidi Elettra con molti compagni, e fra loro riconobbi Ettore ed Enea, e Cesare in armi con gli occhi da rapace. Vidi Camilla e Pentesilea; dall’altra parte vidi il re Latino, seduto con sua figlia Lavinia. Vidi quel Bruto che cacciò Tarquinio, e Lucrezia, Giulia, Marzia e Cornelia; e da solo, in disparte, vidi il Saladino.",
+     "c": [
+      "Comincia l’elenco dei nomi, quello che molti lettori saltano. Per Dante è il momento più emozionante, tanto che ne parla al presente, «in me stesso m’essalto», come se gli succedesse mentre scrive. Provate a leggerlo come la folla di un concerto o di una prima al cinema, con qualcuno che vi dà di gomito e indica chi è appena entrato. La parola «vidi» torna nove volte dal v. 121 al v. 140, e chi la ripete è un testimone che quasi non crede ai propri occhi.",
+      "«Spiriti magni» è un’espressione precisa. Fiorenzo Forti ha mostrato che traduce i magnanimi dell’Etica di Aristotele, le persone capaci di grandi cose e consapevoli di esserlo. Stanno sul «verde smalto», un’altra metafora, perché lo smalto degli orafi era lucido e compatto come quest’erba che nessuno calpesta davvero.",
+      "La prima famiglia è quella di Troia e di Roma. Elettra, che non va confusa con la figlia di Agamennone, è la madre di Dardano, l’antenato dei Troiani. Seguono Ettore, il difensore della città, ed Enea, che ne portò via i superstiti. Cesare è l’unico che riceve un ritratto, con l’armatura e gli «occhi grifagni», da falco. Poi due guerriere, Camilla, che nell’Eneide muore combattendo contro i Troiani, e Pentesilea, la regina delle Amazzoni, che era morta combattendo al loro fianco. Camilla l’avevamo già incontrata nel canto I, fra quelli che morirono per l’Italia.",
+      "Seguono il re Latino e la figlia Lavinia, che sposò Enea, e poi la Roma della repubblica. «Quel Bruto» ha bisogno di un’indicazione, «che cacciò Tarquino», perché di Bruto famosi ce ne sono due. Questo liberò Roma dall’ultimo re. L’altro uccise Cesare, e lo vedremo in fondo all’Inferno, in una delle bocche di Lucifero. Quattro donne romane chiudono il gruppo, Lucrezia, Giulia, Marzia e Cornelia, ricordate dagli antichi per la dignità con cui affrontarono la violenza, la guerra civile o il lutto. Marzia era la moglie di Catone, e nel Purgatorio Virgilio proverà a fare il suo nome per ottenere un favore dal marito.",
+      "Tutti questi personaggi raccontano una storia sola, quella che porta da Troia a Roma e da Roma all’Impero. Per questo l’ultimo nome fa l’effetto di una porta che sbatte. «E solo, in parte, vidi ’l Saladino». Il sultano d’Egitto era morto nel 1193, poco più di un secolo prima del viaggio. Nel 1187 aveva tolto Gerusalemme ai cristiani, e per riprendergliela si era mossa un’intera crociata. Nell’Europa del Duecento avrebbe potuto essere il nemico per eccellenza. Era diventato invece un modello di generosità, e Dante lo cita come esempio di liberalità già nel Convivio. Boccaccio, pochi decenni dopo, lo farà protagonista di due novelle del Decameron, e in una gli farà raccontare da un mercante ebreo, Melchisedech, la storia dei tre anelli uguali, che rappresentano le tre religioni e di cui nessuno sa quale sia l’originale.",
+      "Dante lo mette nel castello e lo mette da solo. La solitudine si può spiegare in più modi. Non appartiene alla storia di Troia e di Roma, e gli altri due musulmani del castello siedono più in là, fra i sapienti. In due parole, «solo» e «in parte», c’è però anche il rispetto che si deve a chi ha meritato il posto senza avere nessuno che lo aiutasse a ottenerlo."
+     ]
+    }
+   ],
+   "a": 118,
+   "b": 129
+  },
+  {
+   "t": "Il maestro di color che sanno e l’uscita",
+   "bl": [
+    {
+     "a": 130,
+     "b": 144,
+     "p": "Quando alzai un po’ di più gli occhi, vidi il maestro dei sapienti seduto in mezzo a una famiglia di filosofi. Tutti lo guardano, tutti gli rendono onore; qui vidi Socrate e Platone, che gli stanno più vicini degli altri; Democrito, secondo il quale il mondo è nato per caso, Diogene, Anassagora e Talete, Empedocle, Eraclito e Zenone; e vidi chi raccolse bene le qualità delle piante, Dioscoride dico; e vidi Orfeo, Cicerone e Lino e Seneca morale; Euclide, studioso di geometria, e Tolomeo, Ippocrate, Avicenna e Galeno, e Averroè, che scrisse il grande commento.",
+     "c": [
+      "Per vedere i filosofi Dante deve alzare «un poco più le ciglia». Gli uomini d’azione stanno in basso, quelli del pensiero un gradino sopra, e al centro siede qualcuno di cui non si fa il nome. «’L maestro di color che sanno» è Aristotele, e nel 1300 non c’era bisogno di aggiungere altro. Nelle università lo si chiamava semplicemente il Filosofo, come se non ne esistessero altri.",
+      "Il quadro è quello di una famiglia a tavola, con il padre in mezzo. «Tutti lo miran, tutti onor li fanno», e qui torna per l’ultima volta la parola chiave del canto. Socrate e Platone sono «più presso», e se ci pensate l’ordine è rovesciato, perché Platone era stato il maestro di Aristotele e Socrate il maestro di Platone. Dante misura l’importanza con il metro della sua epoca, che leggeva moltissimo Aristotele e pochissimo Platone.",
+      "Poi l’elenco accelera, i nomi si accostano senza congiunzioni, e ciascuno riceve al massimo un’etichetta. A Democrito ne tocca una severa, perché «’l mondo a caso pone», sostiene cioè che tutto nasca dall’incontro casuale degli atomi, l’idea più lontana che si possa immaginare da un poema in cui ogni cosa ha il suo posto. È nel castello lo stesso. Dante non pretende che i suoi sapienti abbiano ragione, gli basta che abbiano pensato in grande.",
+      "Dioscoride è «il buono accoglitor del quale», e l’espressione sembra un enigma. Il «quale» sono le qualità delle erbe, che questo medico greco aveva raccolto e classificato in un trattato usato per secoli. Vengono poi Orfeo e Lino, poeti leggendari, insieme a Cicerone e a Seneca, e infine gli scienziati, con Euclide per la geometria, Tolomeo per l’astronomia e tre medici.",
+      "Fra i medici c’è Avicenna, e l’elenco si chiude con Averroè. Il primo era persiano, morto nel 1037, il secondo era nato a Cordova, nella Spagna musulmana, ed era morto nel 1198. Con il Saladino fanno tre musulmani nel luogo più onorevole dell’Inferno, gli unici moderni in mezzo agli antichi. La scelta riconosce un debito. Il trattato di medicina di Avicenna si studiava nelle università europee al tempo di Dante, e in qualche sede ha continuato a servire fino al Settecento. Averroè aveva spiegato Aristotele a tutta l’Europa, e il suo «gran comento» era lo strumento con cui lo si leggeva a Parigi e a Bologna. Su un punto Dante lo considerava in errore, e glielo rimprovererà nel Purgatorio (XXV, 63), chiamandolo però «più savio di te».",
+      "Se aggiungiamo i cinque poeti, gli abitanti del castello di cui leggiamo il nome sono quaranta. Hollander ha notato che nella simbologia medievale il quattro è il numero dell’uomo, e che il totale potrebbe non essere casuale. Se la cosa vi sembra una coincidenza, Democrito sarebbe d’accordo con voi."
+     ]
+    },
+    {
+     "a": 145,
+     "b": 151,
+     "p": "Non posso parlare a fondo di tutti, perché la vastità dell’argomento mi spinge avanti, e spesso le parole non bastano a dire i fatti. La compagnia dei sei si riduce a due. La mia saggia guida mi porta per un’altra strada, fuori dall’aria quieta, in quella che trema. E arrivo in un luogo dove non c’è nulla che faccia luce.",
+     "c": [
+      "Dante si scusa di aver fretta. Il «lungo tema» lo incalza come un capo con l’orologio in mano, e aggiunge una frase che varrà per tutto il poema, «molte volte al fatto il dir vien meno». Le cose viste sono più grandi delle parole che ha a disposizione, e ce lo ripeterà fino all’ultimo canto del Paradiso.",
+      "Poi il gruppo si scioglie, e il verbo è triste, «in due si scema», diventa scemo, cioè mancante, come la luna. La festa è durata una cinquantina di versi. I quattro poeti restano nella luce, e Virgilio, che avrebbe potuto restare con loro, torna nel buio per accompagnare un altro. Sa che alla fine del viaggio Dante salirà dove lui non può salire, e che a lui toccherà rifare da solo la strada fin qui.",
+      "Il finale rimette le cose al loro posto con due mezzi versi. Dall’aria «queta» si passa a quella «che trema», la stessa che tremava di sospiri al v. 27, e l’ultimo verso spegne la lampada, «E vegno in parte ove non è che luca». Siamo di nuovo al buio, e la prossima volta, in quel buio, sentiremo ringhiare qualcuno.",
+      "La domanda sulla giustizia, intanto, è rimasta in sospeso come le anime del Limbo. Dante non la dimentica. In Paradiso, nel cielo dei giusti, la farà a voce alta, immaginando un uomo che nasce in riva all’Indo, dove nessuno ha mai parlato di Cristo, e che vive una vita buona. Muore senza battesimo, e il poeta chiede «ov’è questa giustizia che ’l condanna? / ov’è la colpa sua, se ei non crede?» (Par. XIX, 77-78). La risposta che riceve è che la mente umana non può arrivare a capire tutto, e un canto dopo vedrà fra i beati un troiano pagano, Rifeo, che secondo le regole non dovrebbe esserci.",
+      "La Chiesa stessa, molto più tardi, ci ha ripensato. Nel 2007 una commissione di teologi nominata dal Vaticano ha scritto che il Limbo dei bambini non è mai stato un dogma, che resta un’ipotesi possibile, e che ci sono buone ragioni per sperare nella loro salvezza. Sono passati sette secoli, e la discussione che Dante aveva aperto in questo canto continua."
+     ]
+    }
+   ],
+   "a": 130,
+   "b": 151
+  }
+ ],
+ "dom": [
+  {
+   "q": "Rileggete i vv. 4-12. Quali gesti fa Dante appena sveglio, e che cosa riesce a sapere del luogo in cui si trova?",
+   "r": "Si alza («dritto levato», v. 5), gira gli occhi, guarda fisso «per conoscer lo loco» (v. 6). Scopre di essere sull’orlo dell’abisso (v. 7), sente un rimbombo di lamenti (v. 9) e non vede nulla (v. 12). L’udito, nel Limbo, arriva prima della vista. Puoi raccontare un risveglio in un posto che non riconoscevano.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Dante ha visto il pallore di Virgilio e ha capito male. Quali parole del testo mostrano l’errore, e quali la correzione?",
+   "r": "L’errore sta in «se tu paventi» (v. 17), la correzione nei vv. 19-21, dove «pietà» e «tema» stanno nello stesso verso.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Leggete di seguito i verbi e i pronomi dei vv. 34-42. In quale punto Virgilio smette di parlare degli altri e comincia a parlare di sé?",
+   "r": "In «e di questi cotai son io medesmo» (v. 39); da lì in poi usa la prima persona plurale, «semo» (v. 41) e «vivemo» (v. 42). Vale la pena di chiedere perché abbia aspettato tanto e che cosa cambi, per chi ascolta, quando una spiegazione generale diventa una confessione.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Virgilio racconta l’arrivo di Cristo senza farne il nome. Quali parole usa, e che cosa ci dicono del suo modo di vedere quell’episodio?",
+   "r": "«un possente» (v. 53), «con segno di vittoria coronato» (v. 54), e poi soltanto verbi di cui quello è il soggetto, «trasseci» (v. 55) e «feceli beati» (v. 61). Virgilio descrive ciò che poteva capire un pagano, la forza e la vittoria.",
+   "o": [
+    "Prova a discutere se taccia il nome per rispetto, per dolore o perché, quel giorno, non lo conosceva."
+   ],
+   "i": 2
+  },
+  {
+   "q": "Contate, dal v. 72 al v. 100, le parole che contengono l’idea di onore. Chi onora chi, in questi versi?",
+   "r": "«orrevol» (v. 72), «onori» (v. 73), «onranza» (v. 74), «onrata» (v. 76), «Onorate» (v. 80), «onore» (vv. 93 e 100). Virgilio onora la scienza e l’arte, la fama onora gli spiriti, la voce invita a onorare Virgilio, i quattro poeti onorano lui e poi, ancora di più, Dante. La catena porta dritta al v. 102.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Dante si assegna il sesto posto fra i più grandi poeti. Vi sembra superbia o una giusta valutazione di sé? Quali parole del testo vi aiutano a decidere?",
+   "r": "Per la superbia parla il conto esplicito, «fui sesto tra cotanto senno» (v. 102); per la giusta valutazione il fatto che l’onore arrivi dagli altri, «e’ sì mi fecer de la loro schiera» (v. 101), e il sorriso di Virgilio (v. 99). Si può ricordare che il Dante personaggio riceve l’invito, e il Dante autore lo ha scritto. Il ragionamento può passare a una lettera di candidatura, dove si deve dire quanto si vale senza esagerare e senza scusarsi.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Da quali particolari dei vv. 112-114 capite che queste persone sono autorevoli, anche senza sapere chi siano?",
+   "r": "Dagli occhi «tardi e gravi» (v. 112), dai «sembianti» di «grande autorità» (v. 113), dal fatto che parlano «rado» e «con voci soavi» (v. 114).",
+   "o": [],
+   "i": 5
+  },
+  {
+   "q": "Nei vv. 121-129 il Saladino è l’unico di cui si dica che sta «solo, in parte». Perché Dante lo accoglie, e perché lo lascia in disparte?",
+   "r": "Lo accoglie perché giudica le persone dal loro valore, e la fama di generosità del sultano superava le religioni; lo lascia solo perché è l’unico, fra gli eroi, a non appartenere alla storia di Troia e di Roma. Puoi pensare a chi entra in un gruppo per merito e ci resta, almeno per un po’, isolato.",
+   "o": [],
+   "i": 6
+  },
+  {
+   "q": "Democrito credeva che il mondo fosse nato per caso, Avicenna e Averroè erano musulmani. Perché Dante, che la pensava diversamente, li mette nel castello?",
+   "r": "Perché il criterio del castello è il valore dell’intelligenza e delle opere, e la «nominanza» che ne è venuta (vv. 76-78). Dante segnala il disaccordo con mezzo verso («che ’l mondo a caso pone», v. 136) e passa oltre.",
+   "o": [],
+   "i": 7
+  },
+  {
+   "q": "Confrontate l’aria del v. 27 e quella del v. 150. Perché, secondo voi, Dante fa tornare proprio alla fine il verbo tremare?",
+   "r": "L’aria del Limbo tremava per i sospiri (vv. 26-27); nel castello è «queta», perché la luce e l’onore hanno tenuto lontano il dolore; uscendo si torna in quella «che trema» (v. 150). La ripresa chiude il canto ad anello e ricorda che il castello è un’isola. Intorno, il buio e i sospiri non sono mai finiti.",
+   "o": [],
+   "i": 7
+  },
+  {
+   "q": "Virgilio resta fuori dalla salvezza per un motivo che non dipende da lui. Conoscete situazioni di oggi in cui il luogo o il momento in cui si nasce decidono che cosa si potrà avere?",
+   "r": "Si può partire dai vv. 34-39, dove avere dei meriti «non basta», e arrivare a esempi concreti come il passaporto, l’accesso alle cure o alla scuola, il riconoscimento di un diploma. Conviene distinguere fra ciò che il testo racconta, cioè una mancanza senza colpa, e il giudizio che ciascuno ne dà. Dante stesso non era tranquillo, e la domanda di Par. XIX lo dimostra.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante compila l’elenco delle persone che meritano la luce, e ci mette anche avversari e uomini di un’altra religione. Chi mettereste nel vostro castello, e con quale criterio?",
+   "r": "I criteri di Dante sono le opere e la fama che dura (vv. 76-78). Interessa anche chi resta fuori, e se qualcuno ha messo una persona con cui non è d’accordo.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Un grande maestro accompagna l’allievo fino a un punto in cui lui non potrà entrare. Perché lo fa?",
+   "r": "Il testo offre alcuni indizi: la pietà dei vv. 19-21, la voglia di spiegare del v. 31, il sorriso del v. 99, la partenza dal castello ai vv. 148-149. Virgilio non guadagna nulla dal viaggio e lo sa. Si può pensare a un formatore che insegna un mestiere a chi farà più strada di lui, o a un genitore.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Ruppemi l’alto sonno ne la testa",
+  "un greve truono, sì ch’io mi riscossi",
+  "come persona ch’è per forza desta;",
+  "e l’occhio riposato intorno mossi,",
+  "dritto levato, e fiso riguardai",
+  "per conoscer lo loco dov’io fossi.",
+  "Vero è che ’n su la proda mi trovai",
+  "de la valle d’abisso dolorosa",
+  "che ’ntrono accoglie d’infiniti guai.",
+  "Oscura e profonda era e nebulosa",
+  "tanto che, per ficcar lo viso a fondo,",
+  "io non vi discernea alcuna cosa.",
+  "«Or discendiam qua giù nel cieco mondo»,",
+  "cominciò il poeta tutto smorto.",
+  "«Io sarò primo, e tu sarai secondo».",
+  "E io, che del color mi fui accorto,",
+  "dissi: «Come verrò, se tu paventi",
+  "che suoli al mio dubbiare esser conforto?».",
+  "Ed elli a me: «L’angoscia de le genti",
+  "che son qua giù, nel viso mi dipigne",
+  "quella pietà che tu per tema senti.",
+  "Andiam, ché la via lunga ne sospigne».",
+  "Così si mise e così mi fé intrare",
+  "nel primo cerchio che l’abisso cigne.",
+  "Quivi, secondo che per ascoltare,",
+  "non avea pianto mai che di sospiri",
+  "che l’aura etterna facevan tremare;",
+  "ciò avvenia di duol sanza martìri,",
+  "ch’avean le turbe, ch’eran molte e grandi,",
+  "d’infanti e di femmine e di viri.",
+  "Lo buon maestro a me: «Tu non dimandi",
+  "che spiriti son questi che tu vedi?",
+  "Or vo’ che sappi, innanzi che più andi,",
+  "ch’ei non peccaro; e s’elli hanno mercedi,",
+  "non basta, perché non ebber battesmo,",
+  "ch’è porta de la fede che tu credi;",
+  "e s’e’ furon dinanzi al cristianesmo,",
+  "non adorar debitamente a Dio:",
+  "e di questi cotai son io medesmo.",
+  "Per tai difetti, non per altro rio,",
+  "semo perduti, e sol di tanto offesi",
+  "che sanza speme vivemo in disio».",
+  "Gran duol mi prese al cor quando lo ’ntesi,",
+  "però che gente di molto valore",
+  "conobbi che ’n quel limbo eran sospesi.",
+  "«Dimmi, maestro mio, dimmi, segnore»,",
+  "comincia’ io per volere esser certo",
+  "di quella fede che vince ogne errore:",
+  "«uscicci mai alcuno, o per suo merto",
+  "o per altrui, che poi fosse beato?».",
+  "E quei che ’ntese il mio parlar coverto,",
+  "rispuose: «Io era nuovo in questo stato,",
+  "quando ci vidi venire un possente,",
+  "con segno di vittoria coronato.",
+  "Trasseci l’ombra del primo parente,",
+  "d’Abèl suo figlio e quella di Noè,",
+  "di Moïsè legista e ubidente;",
+  "Abraàm patrïarca e Davìd re,",
+  "Israèl con lo padre e co’ suoi nati",
+  "e con Rachele, per cui tanto fé,",
+  "e altri molti, e feceli beati.",
+  "E vo’ che sappi che, dinanzi ad essi,",
+  "spiriti umani non eran salvati».",
+  "Non lasciavam l’andar perch’ei dicessi,",
+  "ma passavam la selva tuttavia,",
+  "la selva, dico, di spiriti spessi.",
+  "Non era lunga ancor la nostra via",
+  "di qua dal sonno, quand’io vidi un foco",
+  "ch’emisperio di tenebre vincia.",
+  "Di lungi n’eravamo ancora un poco,",
+  "ma non sì ch’io non discernessi in parte",
+  "ch’orrevol gente possedea quel loco.",
+  "«O tu ch’onori scïenzïa e arte,",
+  "questi chi son c’hanno cotanta onranza,",
+  "che dal modo de li altri li diparte?».",
+  "E quelli a me: «L’onrata nominanza",
+  "che di lor suona sù ne la tua vita,",
+  "grazïa acquista in ciel che sì li avanza».",
+  "Intanto voce fu per me udita:",
+  "«Onorate l’altissimo poeta;",
+  "l’ombra sua torna, ch’era dipartita».",
+  "Poi che la voce fu restata e queta,",
+  "vidi quattro grand’ombre a noi venire:",
+  "sembianz’avevan né trista né lieta.",
+  "Lo buon maestro cominciò a dire:",
+  "«Mira colui con quella spada in mano,",
+  "che vien dinanzi ai tre sì come sire:",
+  "quelli è Omero poeta sovrano;",
+  "l’altro è Orazio satiro che vene;",
+  "Ovidio è ’l terzo, e l’ultimo Lucano.",
+  "Però che ciascun meco si convene",
+  "nel nome che sonò la voce sola,",
+  "fannomi onore, e di ciò fanno bene».",
+  "Così vid’i’ adunar la bella scola",
+  "di quel segnor de l’altissimo canto",
+  "che sovra li altri com’aquila vola.",
+  "Da ch’ebber ragionato insieme alquanto,",
+  "volsersi a me con salutevol cenno,",
+  "e ’l mio maestro sorrise di tanto;",
+  "e più d’onore ancora assai mi fenno,",
+  "ch’e’ sì mi fecer de la loro schiera,",
+  "sì ch’io fui sesto tra cotanto senno.",
+  "Così andammo infino a la lumera,",
+  "parlando cose che ’l tacere è bello,",
+  "sì com’era ’l parlar colà dov’era.",
+  "Venimmo al piè d’un nobile castello,",
+  "sette volte cerchiato d’alte mura,",
+  "difeso intorno d’un bel fiumicello.",
+  "Questo passammo come terra dura;",
+  "per sette porte intrai con questi savi:",
+  "giugnemmo in prato di fresca verdura.",
+  "Genti v’eran con occhi tardi e gravi,",
+  "di grande autorità ne’ lor sembianti:",
+  "parlavan rado, con voci soavi.",
+  "Traemmoci così da l’un de’ canti,",
+  "in loco aperto, luminoso e alto,",
+  "sì che veder si potien tutti quanti.",
+  "Colà diritto, sovra ’l verde smalto,",
+  "mi fuor mostrati li spiriti magni,",
+  "che del vedere in me stesso m’essalto.",
+  "I’ vidi Eletra con molti compagni,",
+  "tra’ quai conobbi Ettòr ed Enea,",
+  "Cesare armato con li occhi grifagni.",
+  "Vidi Cammilla e la Pantasilea;",
+  "da l’altra parte vidi ’l re Latino",
+  "che con Lavina sua figlia sedea.",
+  "Vidi quel Bruto che cacciò Tarquino,",
+  "Lucrezia, Iulia, Marzïa e Corniglia;",
+  "e solo, in parte, vidi ’l Saladino.",
+  "Poi ch’innalzai un poco più le ciglia,",
+  "vidi ’l maestro di color che sanno",
+  "seder tra filosofica famiglia.",
+  "Tutti lo miran, tutti onor li fanno:",
+  "quivi vid’ïo Socrate e Platone,",
+  "che ’nnanzi a li altri più presso li stanno;",
+  "Democrito che ’l mondo a caso pone,",
+  "Dïogenès, Anassagora e Tale,",
+  "Empedoclès, Eraclito e Zenone;",
+  "e vidi il buono accoglitor del quale,",
+  "Dïascoride dico; e vidi Orfeo,",
+  "Tulïo e Lino e Seneca morale;",
+  "Euclide geomètra e Tolomeo,",
+  "Ipocràte, Avicenna e Galïeno,",
+  "Averoìs che ’l gran comento feo.",
+  "Io non posso ritrar di tutti a pieno,",
+  "però che sì mi caccia il lungo tema,",
+  "che molte volte al fatto il dir vien meno.",
+  "La sesta compagnia in due si scema:",
+  "per altra via mi mena il savio duca,",
+  "fuor de la queta, ne l’aura che trema.",
+  "E vegno in parte ove non è che luca."
+ ],
+ "gd": {
+  "q": "È giusto che uomini virtuosi come Virgilio restino esclusi dalla salvezza? Come risolve la questione Dante?",
+  "b": "Le anime del Limbo non hanno colpe, ma non hanno conosciuto Cristo o non sono state battezzate. Per la dottrina del tempo non potevano salvarsi. Dante accetta la regola e la addolcisce, perché toglie le torture, costruisce per i migliori un castello pieno di luce e prova un grande dolore quando ascolta la spiegazione di Virgilio.",
+  "m": "Virgilio lo dice con chiarezza, «ei non peccaro; e s’elli hanno mercedi, / non basta» (vv. 34-35). A queste anime è mancato il battesimo, e l’unica pena è vivere «sanza speme […] in disio» (v. 42). Dante non contesta la dottrina, ma la guarda dal punto di vista di chi ne porta il peso, e «gran duol mi prese al cor» (v. 43) è la sua risposta. Poi inventa qualcosa che i teologi non avevano previsto. Un fuoco vince il buio, e un «nobile castello, / sette volte cerchiato d’alte mura» (vv. 106-107) accoglie chi ha lasciato un nome onorato. L’onore ottenuto in terra, dice il canto, conta anche in cielo e allevia la pena. Così il giudizio religioso resta fermo e l’ammirazione umana trova posto.",
+  "a": "Il Limbo della teologia era un luogo spoglio, destinato soprattutto ai bambini non battezzati. Dante lo ripensa e ci mette gli adulti virtuosi dell’antichità, comprese le figure dell’Islam. È una scelta che lo espone, e il canto fa sentire la tensione da più parti. Virgilio parla di sé alla prima persona plurale, «semo perduti» (v. 41), e la formula è quasi un’ammissione di sconfitta detta con dignità. Dante, che nel canto I lo aveva chiamato maestro, scopre che il maestro è un escluso.\n\nLa risposta passa per una parola che torna molte volte nei vv. 72-100, onore, con le sue varianti orrevol, onori, onranza, onrata. L’«onrata nominanza» (v. 76) che i grandi hanno lasciato nel mondo ottiene grazia in cielo. Il castello con sette mura e sette porte raffigura con ogni probabilità il sapere, forse le arti liberali, e la luce che lo rischiara è quella della ragione, che illumina un mezzo cerchio e lascia al buio il resto.\n\nC’è poi l’episodio della «bella scola» (v. 94). Dante si fa accogliere sesto fra i massimi poeti, prima di avere scritto il poema che lo giustificherà, e il gesto unisce orgoglio e programma letterario. Il Saladino, Avicenna e Averroè, «che ’l gran comento feo» (v. 144), mostrano un’idea di cultura che attraversa le religioni. Resta la domanda sulla giustizia, che Dante riaprirà nel Paradiso, davanti all’aquila del cielo di Giove, senza chiuderla del tutto. Il canto non dà ragione alla dottrina con serenità, la rispetta e ne soffre."
+ },
+ "noti": [
+  {
+   "a": 34,
+   "b": 42,
+   "p": "Non hanno peccato; e se hanno dei meriti, non bastano, perché non ebbero il battesimo, che è la porta della fede in cui credi. E se vissero prima del cristianesimo, non adorarono Dio come si doveva; e io stesso sono uno di loro. Per questa mancanza, e per nessun’altra colpa, siamo perduti, e il nostro unico castigo è vivere nel desiderio senza speranza.",
+   "s": "Virgilio spiega chi sono gli abitanti del Limbo. Sono persone senza colpe personali, a cui manca il battesimo o la fede, e che perciò non possono vedere Dio. La loro pena è interiore, perché desiderano una cosa che sanno di non poter avere. Il passaggio da «ei» (v. 34) a «io medesmo» (v. 39) e a «semo» (v. 41) mostra che Virgilio sta parlando di sé, e spiega il pallore dell’inizio."
+  },
+  {
+   "a": 94,
+   "b": 102,
+   "p": "Così vidi riunirsi la bella compagnia del maestro della poesia più alta, che vola sopra gli altri come un’aquila. Dopo aver parlato un po’ fra loro, si girarono verso di me con un cenno di saluto, e il mio maestro ne sorrise; e mi fecero un onore ancora più grande, perché mi accolsero nel loro gruppo, così che fui il sesto in mezzo a tanta sapienza.",
+   "s": "I grandi poeti antichi accolgono Dante come uno di loro. Con questa scena egli dichiara da quale tradizione viene e quale posto pensa di meritare, mettendo un poeta in volgare accanto a chi ha scritto in greco e in latino. Il sorriso di Virgilio è quello di un maestro contento dell’allievo. Chi nel canto II si sentiva indegno del viaggio qui ha ritrovato la fiducia in sé."
+  }
+ ],
+ "parole": [
+  [
+   "«quel limbo» (v. 45)",
+   "il primo cerchio dell’Inferno, ai margini dell’abisso, dove le anime restano «sospese»",
+   "una situazione senza via d’uscita né soluzione, per esempio una pratica o un progetto che «resta nel limbo»"
+  ],
+  [
+   "«sesto tra cotanto senno» (v. 102)",
+   "Dante accolto fra i cinque grandi poeti antichi",
+   "si dice, quasi sempre con ironia, di chi si trova in mezzo a persone molto più importanti o competenti"
+  ],
+  [
+   "«’l maestro di color che sanno» (v. 131)",
+   "Aristotele, il filosofo per eccellenza",
+   "la massima autorità in un campo; spesso è detto scherzando di chi crede di sapere tutto"
+  ]
+ ],
+ "aned": [
+  [
+   "L’origine del nome Limbo (limbus, orlo) e l’anno 34 per la morte di Cristo",
+   "Danteworlds, Circle 1, University of Texas at Austin"
+  ],
+  [
+   "Agostino, Tommaso e il documento del 2007 sui bambini morti senza battesimo",
+   "Giuseppe De Rosa, La Civiltà Cattolica, 2007, III, pp. 64-72, sul sito vatican.va"
+  ],
+  [
+   "Il santuario di Oberbüren: la piuma, i 2000 bambini secondo il vescovo, i circa 250 scheletri degli scavi 1992-1997",
+   "Kathrin Utz Tremp, «Oberbüren», Dizionario storico della Svizzera"
+  ],
+  [
+   "Petrarca «sordo» davanti al manoscritto greco di Omero (Familiares XVIII, 2, inizio 1354)",
+   "Juan Ramón Muñoz Sánchez, «La recepción de Homero en el Humanismo y el Renacimiento», Artifara, 14, 2014"
+  ],
+  [
+   "Il Saladino nel Convivio (IV, XI, 14) e nel Decameron (I, 3 e X, 9)",
+   "Decameron Web, Brown University; Gobbato, Studi sul Boccaccio, 2016"
+  ],
+  [
+   "Avicenna nelle facoltà di medicina europee, in qualche sede fino al XVIII secolo",
+   "Encyclopaedia Iranica, «Avicenna xiii»"
+  ],
+  [
+   "Il diploma non riconosciuto, il risveglio nel turno di notte, l’assistente di volo, il tavolo dei maestri, il capo che non urla, le murate di Bellinzona",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dall’edizione SEI vengono la divisione del canto, la definizione della pena come soltanto spirituale, il rilievo dato a Virgilio e al suo destino, il valore autobiografico del v. 102, il collegamento fra il dubbio sul battesimo e il cielo della giustizia in Paradiso. Dalle note di Hollander vengono la discussione sui due tuoni (vv. 1 e 9), la pietà di Virgilio secondo Mazzoni (vv. 19-21), il confronto con Tommaso e la battuta di Guido da Pisa (vv. 28-42), i «sospesi» (v. 45), l’ipotesi di Boccaccio sul «parlar coverto» (v. 51), il segno di vittoria come croce (v. 54), la regia del «dico» (v. 66), il giudizio di Singleton sulla luce, le parole con la radice di onore, l’ipotesi di Elizabeth Statmore (v. 81), la doppia natura di Virgilio, il giudizio di Biagioli e il rinvio a Ovidio (v. 102), le interpretazioni del castello (Mazzoni, Padoan), il numero quaranta. Mazzoni, Padoan, Singleton, Biagioli, Guido da Pisa e Statmore sono citati attraverso Hollander e non sono stati letti direttamente. Dalla voce di Montanari vengono la novità dei pagani adulti nel Limbo e la tesi di Forti sugli «spiriti magni»; da Cottignoli il dolore per la «gente di molto valore» (vv. 43-45), il passaggio dalla viltà alla magnanimità e il confronto con il Tresor (vv. 112-114). La presenza degli stessi cinque poeti nella Vita nova (cap. XXV) è ricordata nella voce «Dante» del Dizionario biografico Treccani.",
+ "coll": "Per chi proseguirà il poema, Virgilio riparla del Limbo in Purg. III, 34-45, VII, 25-36 e XXII, 97-114; la domanda sulla giustizia è in Par. XIX, 70-78, Rifeo in Par. XX, 67-72, la sorte dei bambini in Par. XXXII, 76-84. Dentro l’Inferno il canto si lega al II (viltà e magnanimità) e al X, dove torna l’aggettivo «magnanimo» (v. 73).",
+ "bib": [
+  "Fausto Montanari, «Limbo», in Enciclopedia Dantesca, Milano, Treccani-Mondadori, 2005, ristampato da Edizioni Atlas (edatlas.it).",
+  "Robert Hollander, note a Inferno IV, Dante Lab, Dartmouth College (dantelab.dartmouth.edu).",
+  "Alfredo Cottignoli, «\"Magnanimità\" dantesca. Una lettura di Inf. I-IV», Conservation Science in Cultural Heritage (unibo.it).",
+  "Danteworlds, «Circle 1, Inferno 4», University of Texas at Austin (danteworlds.laits.utexas.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Un tuono cupo (*greve truono*) interruppe il sonno pesante (*alto*) che avevo nella testa, e io mi scossi come chi viene svegliato di colpo (*per forza*);",
+  "mi alzai in piedi (*dritto levato*), girai attorno gli occhi ormai riposati e guardai con attenzione (*fiso*), per capire in che luogo fossi.",
+  "La verità è che mi trovavo sull’orlo (*proda*) della dolorosa cavità dell’Inferno (*valle d’abisso*), che raccoglie il rimbombo (*’ntrono*) di infiniti lamenti (*guai*).",
+  "Era così scura, profonda e piena di nebbia che, per quanto spingessi lo sguardo (*ficcar lo viso*) verso il fondo, non riuscivo a distinguere nulla.",
+  "«Adesso scendiamo quaggiù, nel mondo senza luce (*cieco*)», cominciò il poeta, pallidissimo (*tutto smorto*). «Io andrò per primo e tu mi verrai dietro».",
+  "E io, che avevo notato il suo pallore (*color*), dissi: «Come farò a venire, se hai paura (*paventi*) tu, che di solito mi fai coraggio (*conforto*) quando esito (*dubbiare*)?».",
+  "E lui a me: «Il dolore (*angoscia*) delle anime che stanno quaggiù mi colora il viso di quella pietà che tu scambi per paura (*tema*).",
+  "Andiamo, perché la strada lunga ci mette fretta (*ne sospigne*)». Così si avviò (*si mise*) e mi fece entrare nel primo cerchio, che circonda (*cigne*) l’abisso.",
+  "Qui, a giudicare da quello che si sentiva (*secondo che per ascoltare*), non c’era altro pianto che sospiri (*mai che di sospiri*), i quali facevano tremare l’aria eterna;",
+  "e questo nasceva dal dolore senza torture del corpo (*martìri*) che provavano le schiere, numerose e grandi, di bambini, di donne e di uomini (*viri*).",
+  "Il mio buon maestro mi disse: «Non mi chiedi chi sono le anime che stai vedendo? Voglio che tu lo sappia prima di andare (*andi*) oltre:",
+  "non hanno peccato; e se hanno dei meriti (*mercedi*), questi non bastano, perché non ebbero il battesimo, che è la porta d’ingresso della fede in cui credi;",
+  "e se vissero prima (*dinanzi*) del cristianesimo, non adorarono Dio come si doveva (*debitamente*): io stesso sono uno di loro.",
+  "Per questa mancanza (*difetti*), e per nessun’altra colpa (*rio*), siamo perduti, e il nostro castigo (*offesi*) è soltanto questo, vivere nel desiderio (*disio*) senza speranza».",
+  "A queste parole il cuore mi si strinse per il dolore (*Gran duol*), perché capii che persone di grande valore erano sospese in quel Limbo.",
+  "«Dimmi, maestro mio, dimmi, signore», cominciai, perché volevo essere rassicurato in quella fede che vince ogni dubbio (*errore*):",
+  "«è mai uscito (*uscicci*) qualcuno da qui, per merito suo o di altri, e poi è diventato beato?». E lui, che aveva capito la mia domanda velata (*parlar coverto*),",
+  "rispose: «Ero arrivato da poco (*nuovo*) in questa condizione, quando vidi venire qui un potente, incoronato con il segno della vittoria.",
+  "Portò via da qui (*Trasseci*) l’anima del primo padre (*primo parente*), Adamo, quella di suo figlio Abele e quella di Noè, quella di Mosè, che diede la legge (*legista*) e ubbidì a Dio;",
+  "il patriarca Abramo e il re Davide, Giacobbe (*Israèl*) con suo padre, con i suoi figli (*nati*) e con Rachele, per la quale lavorò tanto (*tanto fé*),",
+  "e molti altri, e li rese beati. E sappi che prima di loro (*dinanzi ad essi*) nessuna anima umana si era salvata».",
+  "Mentre lui parlava non smettevamo di camminare, e intanto attraversavamo (*tuttavia*) la selva, intendo la selva fitta (*spessi*) di anime.",
+  "Non avevamo fatto ancora molta strada dal punto in cui mi ero addormentato, quando vidi un fuoco che vinceva (*vincia*) una mezza sfera (*emisperio*) di tenebre.",
+  "Ne eravamo ancora un po’ lontani (*Di lungi*), ma non tanto da non farmi intravedere che quel luogo era occupato da gente degna di onore (*orrevol*).",
+  "«O tu che onori la scienza e l’arte, chi sono questi, che godono di un onore così grande (*cotanta onranza*) da essere separati (*diparte*) dalla condizione (*modo*) degli altri?».",
+  "E lui a me: «La fama onorata (*onrata nominanza*) che di loro risuona ancora nel tuo mondo ottiene in cielo una grazia che dà loro questo privilegio (*sì li avanza*)».",
+  "Nel frattempo sentii (*per me udita*) una voce: «Onorate il grandissimo poeta; ritorna la sua anima, che se n’era andata (*dipartita*)».",
+  "Quando la voce si fermò (*restata*) e tacque, vidi quattro grandi ombre venirci incontro: il loro aspetto (*sembianz’*) non era né triste né lieto.",
+  "Il buon maestro prese a dirmi: «Guarda quello con la spada in mano, che cammina davanti agli altri tre come un re (*sire*):",
+  "è Omero, il poeta più grande (*sovrano*); quello che viene dopo è Orazio, autore di satire (*satiro*); il terzo è Ovidio, e l’ultimo Lucano.",
+  "Dato che ognuno di loro condivide con me (*meco si convene*) il nome di poeta, che quella voce isolata ha pronunciato, mi fanno onore, e fanno bene a farlo».",
+  "Vidi così riunirsi la bella compagnia (*scola*) di quel maestro (*segnor*) della poesia più alta (*altissimo canto*), che vola sopra gli altri come un’aquila.",
+  "Dopo aver parlato (*ragionato*) un po’ fra loro, si girarono (*volsersi*) verso di me con un cenno di saluto, e il mio maestro ne sorrise;",
+  "e mi fecero (*fenno*) un onore ancora più grande, perché mi accolsero nel loro gruppo (*schiera*), così che io fui il sesto in mezzo a tanta sapienza (*senno*).",
+  "Camminammo in questo modo fino alla luce (*lumera*), parlando di cose che ora è bello tacere, come era bello parlarne là dove eravamo.",
+  "Arrivammo ai piedi di un nobile castello, chiuso (*cerchiato*) da sette giri di mura alte e protetto tutt’attorno da un bel ruscello (*fiumicello*).",
+  "Lo passammo come se fosse terra solida (*dura*); entrai con quei sapienti (*savi*) per sette porte, e arrivammo su un prato d’erba (*verdura*) fresca.",
+  "C’erano persone dallo sguardo lento (*tardi*) e serio (*gravi*), dall’aspetto (*sembianti*) molto autorevole: parlavano poco (*rado*), con voci dolci.",
+  "Ci spostammo (*Traemmoci*) allora da una parte (*da l’un de’ canti*), in un punto aperto, luminoso e rialzato, da cui si poteva (*si potien*) vederli tutti.",
+  "Là di fronte (*diritto*), sul prato verde e lucente (*smalto*), mi furono mostrate le anime grandi (*magni*), e per averle viste mi sento ancora esaltato dentro di me.",
+  "Vidi Elettra con molti compagni, e fra loro riconobbi Ettore, Enea e Cesare in armi, con gli occhi da uccello rapace (*grifagni*).",
+  "Vidi Camilla e Pentesilea; dall’altro lato vidi il re Latino, seduto con sua figlia Lavinia.",
+  "Vidi quel Bruto che cacciò Tarquinio, e Lucrezia, Giulia, Marzia e Cornelia; e da solo, in disparte (*in parte*), vidi il Saladino.",
+  "Quando alzai un po’ di più lo sguardo (*le ciglia*), vidi il maestro dei sapienti (*color che sanno*), Aristotele, seduto in mezzo a una famiglia di filosofi.",
+  "Tutti lo guardano con ammirazione (*miran*), tutti gli rendono onore: qui vidi Socrate e Platone, che gli stanno più vicini (*presso*) degli altri;",
+  "Democrito, secondo il quale il mondo è nato per caso (*a caso pone*), Diogene, Anassagora e Talete, Empedocle, Eraclito e Zenone;",
+  "e vidi chi raccolse e classificò bene le qualità delle piante (*accoglitor del quale*), cioè Dioscoride; e vidi Orfeo, Cicerone (*Tulïo*), Lino e Seneca, autore di opere morali;",
+  "Euclide, studioso di geometria, e Tolomeo, Ippocrate, Avicenna e Galeno, e Averroè, che scrisse (*feo*) il grande commento ad Aristotele.",
+  "Non posso parlare a fondo (*ritrar... a pieno*) di tutti, perché la vastità dell’argomento (*lungo tema*) mi spinge avanti (*mi caccia*), e spesso le parole non bastano (*vien meno*) a dire i fatti.",
+  "Il gruppo dei sei (*sesta compagnia*) si riduce (*si scema*) a due: la mia saggia guida mi porta per un’altra via, dall’aria quieta (*queta*) a quella che trema.",
+  "E arrivo in un luogo dove non c’è nulla che faccia luce (*luca*)."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=3808-CPnW5U",
+  "b": [
+   [
+    "Tutto Dante, spiegazione e lettura (65 min)",
+    "https://www.dailymotion.com/video/x9m5era"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "04-039",
+   40,
+   42,
+   "Le anime del Limbo, che vivono nel desiderio"
+  ],
+  [
+   "04-043",
+   94,
+   96,
+   "La bella scola dei poeti antichi"
+  ]
+ ],
+ "fig": [
+  [
+   "Enjambement",
+   1,
+   2,
+   [
+    "_Ruppemi_ l’alto sonno ne la testa",
+    "_un greve truono,_ sì ch’io mi riscossi"
+   ],
+   "Il verbo «Ruppemi» apre il canto e il soggetto arriva soltanto al verso dopo, come succede a chi si sveglia di colpo e capisce in ritardo che cosa lo ha svegliato. Più avanti resta sospeso «gente di molto valore», che Dante riconosce con dolore."
+  ],
+  [
+   "Similitudine",
+   3,
+   3,
+   [
+    "_come persona_ ch’è per forza desta;"
+   ],
+   "Dante si scuote come chi è svegliato con la forza; Omero cammina come un re, e la sua poesia vola sopra le altre come un’aquila; il fiumicello si lascia attraversare come se fosse terra."
+  ],
+  [
+   "Metafora",
+   20,
+   20,
+   [
+    "che son qua giù, nel viso _mi dipigne_"
+   ],
+   "Il dolore dipinge il viso di Virgilio come un pittore, il battesimo è una porta, la folla delle anime è un bosco, il prato brilla come uno smalto, gli occhi di Cesare sono quelli di un rapace."
+  ],
+  [
+   "Antitesi",
+   21,
+   21,
+   [
+    "quella _pietà_ che tu per _tema_ senti."
+   ],
+   "Virgilio corregge Dante, che ha scambiato la pietà per paura; la luce del castello si oppone al buio del Limbo; il tacere e il parlare si danno il cambio nello stesso passo; l’aria quieta lascia il posto a quella che trema."
+  ],
+  [
+   "Personificazione",
+   22,
+   22,
+   [
+    "Andiam, ché _la via lunga ne sospigne»._"
+   ],
+   "La strada mette fretta ai due viandanti e l’argomento insegue il poeta, che non può fermarsi su tutti i nomi."
+  ],
+  [
+   "Metafora",
+   36,
+   36,
+   [
+    "ch’è _porta de la fede_ che tu credi;"
+   ],
+   "Il dolore dipinge il viso di Virgilio come un pittore, il battesimo è una porta, la folla delle anime è un bosco, il prato brilla come uno smalto, gli occhi di Cesare sono quelli di un rapace."
+  ],
+  [
+   "Enjambement",
+   44,
+   45,
+   [
+    "però che _gente di molto valore_",
+    "_conobbi_ che ’n quel limbo eran sospesi."
+   ],
+   "Il verbo «Ruppemi» apre il canto e il soggetto arriva soltanto al verso dopo, come succede a chi si sveglia di colpo e capisce in ritardo che cosa lo ha svegliato. Più avanti resta sospeso «gente di molto valore», che Dante riconosce con dolore."
+  ],
+  [
+   "Anafora",
+   46,
+   46,
+   [
+    "_«Dimmi,_ maestro mio, _dimmi,_ segnore»,"
+   ],
+   "«Dimmi» rivela l’ansia della domanda; «vidi» scandisce il catalogo e fa sentire l’emozione del testimone; «tutti» mette Aristotele al centro della sua famiglia."
+  ],
+  [
+   "Perifrasi",
+   53,
+   53,
+   [
+    "quando ci vidi venire _un possente,_"
+   ],
+   "Adamo, Cristo, Virgilio, Omero, Aristotele e Dioscoride sono indicati con la qualità per cui contano. Il nome di Cristo, taciuto qui, non compare in tutto l’Inferno."
+  ],
+  [
+   "Perifrasi",
+   55,
+   55,
+   [
+    "Trasseci l’ombra del _primo parente,_"
+   ],
+   "Adamo, Cristo, Virgilio, Omero, Aristotele e Dioscoride sono indicati con la qualità per cui contano. Il nome di Cristo, taciuto qui, non compare in tutto l’Inferno."
+  ],
+  [
+   "Enumerazione",
+   56,
+   60,
+   [
+    "d’Abèl suo figlio _e quella_ di Noè,",
+    "di Moïsè legista e ubidente;",
+    "Abraàm patrïarca _e Davìd_ re,",
+    "Israèl con lo padre _e co’ suoi nati_",
+    "_e con Rachele,_ per cui tanto fé,"
+   ],
+   "I patriarchi escono uno dopo l’altro, legati dalla «e» come in una processione; i filosofi sono allineati in fretta, un nome accanto all’altro."
+  ],
+  [
+   "Metafora",
+   66,
+   66,
+   [
+    "_la selva,_ dico, di spiriti spessi."
+   ],
+   "Il dolore dipinge il viso di Virgilio come un pittore, il battesimo è una porta, la folla delle anime è un bosco, il prato brilla come uno smalto, gli occhi di Cesare sono quelli di un rapace."
+  ],
+  [
+   "Antitesi",
+   68,
+   69,
+   [
+    "di qua dal sonno, quand’io vidi un _foco_",
+    "ch’emisperio di _tenebre_ vincia."
+   ],
+   "Virgilio corregge Dante, che ha scambiato la pietà per paura; la luce del castello si oppone al buio del Limbo; il tacere e il parlare si danno il cambio nello stesso passo; l’aria quieta lascia il posto a quella che trema."
+  ],
+  [
+   "Litote",
+   71,
+   72,
+   [
+    "ma _non sì ch’io non discernessi_ in parte",
+    "ch’orrevol gente possedea quel loco."
+   ],
+   "Dante distingue già qualcosa, e lo dice con una doppia negazione che rende l’incertezza della vista nel buio."
+  ],
+  [
+   "Figura etimologica",
+   72,
+   76,
+   [
+    "_ch’orrevol_ gente possedea quel loco.",
+    "«O tu _ch’onori_ scïenzïa e arte,",
+    "questi chi son c’hanno cotanta _onranza,_",
+    "che dal modo de li altri li diparte?».",
+    "E quelli a me: _«L’onrata_ nominanza"
+   ],
+   "In nove versi la radice di «onore» ritorna cinque volte e diventa il tema della seconda metà del canto."
+  ],
+  [
+   "Perifrasi",
+   80,
+   80,
+   [
+    "«Onorate _l’altissimo poeta;_"
+   ],
+   "Adamo, Cristo, Virgilio, Omero, Aristotele e Dioscoride sono indicati con la qualità per cui contano. Il nome di Cristo, taciuto qui, non compare in tutto l’Inferno."
+  ],
+  [
+   "Figura etimologica",
+   80,
+   80,
+   [
+    "_«Onorate_ l’altissimo poeta;"
+   ],
+   "In nove versi la radice di «onore» ritorna cinque volte e diventa il tema della seconda metà del canto."
+  ],
+  [
+   "Similitudine",
+   87,
+   87,
+   [
+    "che vien dinanzi ai tre sì _come sire:_"
+   ],
+   "Dante si scuote come chi è svegliato con la forza; Omero cammina come un re, e la sua poesia vola sopra le altre come un’aquila; il fiumicello si lascia attraversare come se fosse terra."
+  ],
+  [
+   "Enjambement",
+   91,
+   92,
+   [
+    "Però che ciascun meco _si convene_",
+    "_nel nome_ che sonò la voce sola,"
+   ],
+   "Il verbo «Ruppemi» apre il canto e il soggetto arriva soltanto al verso dopo, come succede a chi si sveglia di colpo e capisce in ritardo che cosa lo ha svegliato. Più avanti resta sospeso «gente di molto valore», che Dante riconosce con dolore."
+  ],
+  [
+   "Perifrasi",
+   95,
+   95,
+   [
+    "di _quel segnor de l’altissimo canto_"
+   ],
+   "Adamo, Cristo, Virgilio, Omero, Aristotele e Dioscoride sono indicati con la qualità per cui contano. Il nome di Cristo, taciuto qui, non compare in tutto l’Inferno."
+  ],
+  [
+   "Similitudine",
+   96,
+   96,
+   [
+    "che sovra li altri _com’aquila_ vola."
+   ],
+   "Dante si scuote come chi è svegliato con la forza; Omero cammina come un re, e la sua poesia vola sopra le altre come un’aquila; il fiumicello si lascia attraversare come se fosse terra."
+  ],
+  [
+   "Reticenza",
+   104,
+   104,
+   [
+    "parlando _cose che ’l tacere è bello,_"
+   ],
+   "Dante fa sapere di aver parlato con i cinque poeti e tiene per sé l’argomento, così la curiosità cresce."
+  ],
+  [
+   "Antitesi",
+   104,
+   105,
+   [
+    "parlando cose che ’l _tacere_ è bello,",
+    "sì com’era ’l _parlar_ colà dov’era."
+   ],
+   "Virgilio corregge Dante, che ha scambiato la pietà per paura; la luce del castello si oppone al buio del Limbo; il tacere e il parlare si danno il cambio nello stesso passo; l’aria quieta lascia il posto a quella che trema."
+  ],
+  [
+   "Allegoria",
+   106,
+   110,
+   [
+    "Venimmo al piè d’un _nobile castello,_",
+    "_sette volte cerchiato_ d’alte mura,",
+    "difeso intorno d’un bel fiumicello.",
+    "Questo passammo come terra dura;",
+    "per _sette porte_ intrai con questi savi:"
+   ],
+   "Il castello rappresenta il punto più alto a cui gli uomini possono arrivare con le loro sole forze. Sulle sette mura e sulle sette porte gli interpreti danno spiegazioni diverse."
+  ],
+  [
+   "Similitudine",
+   109,
+   109,
+   [
+    "Questo passammo _come terra dura;_"
+   ],
+   "Dante si scuote come chi è svegliato con la forza; Omero cammina come un re, e la sua poesia vola sopra le altre come un’aquila; il fiumicello si lascia attraversare come se fosse terra."
+  ],
+  [
+   "Metafora",
+   118,
+   118,
+   [
+    "Colà diritto, sovra ’l _verde smalto,_"
+   ],
+   "Il dolore dipinge il viso di Virgilio come un pittore, il battesimo è una porta, la folla delle anime è un bosco, il prato brilla come uno smalto, gli occhi di Cesare sono quelli di un rapace."
+  ],
+  [
+   "Metafora",
+   123,
+   123,
+   [
+    "Cesare armato con li _occhi grifagni._"
+   ],
+   "Il dolore dipinge il viso di Virgilio come un pittore, il battesimo è una porta, la folla delle anime è un bosco, il prato brilla come uno smalto, gli occhi di Cesare sono quelli di un rapace."
+  ],
+  [
+   "Anafora",
+   124,
+   127,
+   [
+    "_Vidi_ Cammilla e la Pantasilea;",
+    "da l’altra parte _vidi_ ’l re Latino",
+    "che con Lavina sua figlia sedea.",
+    "Vidi quel Bruto che cacciò Tarquino,"
+   ],
+   "«Dimmi» rivela l’ansia della domanda; «vidi» scandisce il catalogo e fa sentire l’emozione del testimone; «tutti» mette Aristotele al centro della sua famiglia."
+  ],
+  [
+   "Perifrasi",
+   131,
+   131,
+   [
+    "vidi _’l maestro di color che sanno_"
+   ],
+   "Adamo, Cristo, Virgilio, Omero, Aristotele e Dioscoride sono indicati con la qualità per cui contano. Il nome di Cristo, taciuto qui, non compare in tutto l’Inferno."
+  ],
+  [
+   "Anafora",
+   133,
+   133,
+   [
+    "_Tutti_ lo miran, _tutti_ onor li fanno:"
+   ],
+   "«Dimmi» rivela l’ansia della domanda; «vidi» scandisce il catalogo e fa sentire l’emozione del testimone; «tutti» mette Aristotele al centro della sua famiglia."
+  ],
+  [
+   "Enumerazione",
+   137,
+   138,
+   [
+    "_Dïogenès, Anassagora e Tale,_",
+    "_Empedoclès, Eraclito e Zenone;_"
+   ],
+   "I patriarchi escono uno dopo l’altro, legati dalla «e» come in una processione; i filosofi sono allineati in fretta, un nome accanto all’altro."
+  ],
+  [
+   "Perifrasi",
+   139,
+   139,
+   [
+    "e vidi _il buono accoglitor del quale,_"
+   ],
+   "Adamo, Cristo, Virgilio, Omero, Aristotele e Dioscoride sono indicati con la qualità per cui contano. Il nome di Cristo, taciuto qui, non compare in tutto l’Inferno."
+  ],
+  [
+   "Personificazione",
+   146,
+   146,
+   [
+    "però che sì _mi caccia il lungo tema,_"
+   ],
+   "La strada mette fretta ai due viandanti e l’argomento insegue il poeta, che non può fermarsi su tutti i nomi."
+  ],
+  [
+   "Antitesi",
+   150,
+   150,
+   [
+    "fuor de la _queta,_ ne l’aura che _trema._"
+   ],
+   "Virgilio corregge Dante, che ha scambiato la pietà per paura; la luce del castello si oppone al buio del Limbo; il tacere e il parlare si danno il cambio nello stesso passo; l’aria quieta lascia il posto a quella che trema."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c04.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Come comincia il canto (vv. 1-12)?",
+   "o": [
+    "Dante è svegliato da un tuono e si ritrova sull’orlo dell’abisso infernale",
+    "Dante attraversa l’Acheronte sulla barca di Caronte e descrive la traversata",
+    "Dante sente il pianto dei bambini e chiede a Virgilio di tornare indietro",
+    "Dante si sveglia nella selva oscura e crede di avere sognato il viaggio"
+   ],
+   "a": 0,
+   "s": "Alla fine del canto III Dante era caduto «come l’uom cui sonno piglia». Adesso si trova già «’n su la proda» dell’abisso (v. 7) e non racconta come ha passato il fiume."
+  },
+  {
+   "id": "c04.2",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Virgilio è pallido (vv. 13-21)?",
+   "o": [
+    "Perché prova pietà per le anime del cerchio in cui stanno entrando",
+    "Perché teme che Dante scopra il suo peccato e smetta di seguirlo",
+    "Perché ha paura dei mostri che lo aspettano nei cerchi più profondi",
+    "Perché è stanco, dopo aver portato in braccio Dante addormentato"
+   ],
+   "a": 0,
+   "s": "Dante crede che il suo maestro abbia paura («se tu paventi», v. 17) e Virgilio lo corregge: è «quella pietà che tu per tema senti» (v. 21). In quel cerchio abita anche lui."
+  },
+  {
+   "id": "c04.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa si sente nel Limbo (vv. 25-30)?",
+   "o": [
+    "Soltanto sospiri, che nascono da un dolore senza torture",
+    "Il canto dei patriarchi che aspettano la liberazione",
+    "Urla e bestemmie, come presso la porta dell’Inferno",
+    "Un silenzio completo, perché le anime sono addormentate"
+   ],
+   "a": 0,
+   "s": "Non c’è «pianto mai che di sospiri» (v. 26). La pena è tutta interiore, un «duol sanza martìri» (v. 28)."
+  },
+  {
+   "id": "c04.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché queste anime non sono salve (vv. 33-42)?",
+   "o": [
+    "Perché manca loro il battesimo, oppure la fede nel Dio che doveva venire",
+    "Perché hanno rifiutato il battesimo che era stato loro offerto",
+    "Perché sono ancora in attesa del giudizio di Minosse sulle loro colpe",
+    "Perché hanno commesso peccati leggeri di cui non si sono mai pentite"
+   ],
+   "a": 0,
+   "s": "«Ei non peccaro», dice Virgilio (v. 34), e i meriti che hanno non bastano. La loro unica pena è vivere «sanza speme... in disio» (v. 42), cioè desiderare Dio senza speranza di vederlo."
+  },
+  {
+   "id": "c04.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è il «possente» di cui parla Virgilio (vv. 52-63)?",
+   "o": [
+    "Cristo, che scese nel Limbo e portò via i patriarchi ebrei",
+    "L’imperatore Augusto, sotto il quale Virgilio visse a Roma",
+    "Enea, che secondo l’Eneide visitò da vivo il regno dei morti",
+    "L’arcangelo Michele, che aveva vinto gli angeli ribelli"
+   ],
+   "a": 0,
+   "s": "Virgilio era morto da poco («nuovo in questo stato», v. 52) e racconta quello che vide senza fare il nome di Cristo. Escono Adamo, Abele, Noè, Mosè, Abramo, Davide, Giacobbe con i suoi e Rachele."
+  },
+  {
+   "id": "c04.6",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa significa la «selva» del v. 66?",
+   "o": [
+    "La folla delle anime, fitta come gli alberi di un bosco",
+    "Un bosco di alberi secchi, nei quali sono chiuse le anime",
+    "Il giardino del castello, dove passeggiano gli spiriti magni",
+    "La selva oscura del canto I, che i due poeti devono riattraversare"
+   ],
+   "a": 0,
+   "s": "È Dante stesso a spiegare la metafora: «la selva, dico, di spiriti spessi»."
+  },
+  {
+   "id": "c04.7",
+   "k": "mc",
+   "l": 3,
+   "q": "Perché alcune anime del Limbo stanno in un luogo illuminato (vv. 67-78)?",
+   "o": [
+    "Perché stanno per essere accompagnate in Purgatorio da un angelo",
+    "Perché Virgilio ha chiesto a Beatrice di farle uscire dal buio",
+    "Perché in vita furono battezzate di nascosto dai loro parenti",
+    "Perché la fama meritata nel mondo ottiene loro un privilegio dal cielo"
+   ],
+   "a": 3,
+   "s": "«L’onrata nominanza» che di loro risuona nel mondo «grazïa acquista in ciel» (vv. 76-78). È un’idea di Dante, perché i teologi non prevedevano niente di simile."
+  },
+  {
+   "id": "c04.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i quattro poeti che vengono incontro a Virgilio e a Dante (vv. 85-90)?",
+   "o": [
+    "Orfeo, Lino, Orazio e Seneca",
+    "Omero, Esiodo, Ovidio e Stazio",
+    "Omero, Terenzio, Ovidio e Cicerone",
+    "Omero, Orazio, Ovidio e Lucano"
+   ],
+   "a": 3,
+   "s": "Omero porta la spada, perché è il poeta della guerra e cammina «come sire» (v. 87). Con Virgilio i poeti antichi sono cinque."
+  },
+  {
+   "id": "c04.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa vuol dire Dante con «sesto tra cotanto senno» (v. 102)?",
+   "o": [
+    "Che i grandi poeti antichi lo hanno accolto come uno di loro",
+    "Che è arrivato sesto in una gara di poesia contro gli antichi",
+    "Che nel Limbo ci sono sei saggi e lui è il meno importante",
+    "Che Virgilio lo ha presentato come il suo sesto allievo"
+   ],
+   "a": 0,
+   "s": "È un onore ancora più grande del saluto («più d’onore ancora assai», v. 100). Dante si mette accanto a Omero e a Virgilio quando la Commedia è appena cominciata."
+  },
+  {
+   "id": "c04.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Che aspetto hanno le persone nel castello (vv. 112-114)?",
+   "o": [
+    "Sono allegre, cantano insieme e si muovono veloci sul prato",
+    "Sono serie e autorevoli, e parlano poco e con voce dolce",
+    "Sono tristi, piangono in silenzio e tengono gli occhi bassi",
+    "Sono armate, e sorvegliano le sette porte del castello"
+   ],
+   "a": 1,
+   "s": "«Occhi tardi e gravi», «grande autorità», «voci soavi»: è il ritratto del magnanimo, l’uomo che conosce il proprio valore e non ha bisogno di alzare la voce."
+  },
+  {
+   "id": "c04.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa ha di particolare il Saladino (v. 129)?",
+   "o": [
+    "È l’unico personaggio che rivolge la parola a Dante",
+    "È un cristiano convertito, perdonato per le sue vittorie",
+    "È l’unico sovrano del catalogo e siede accanto al re Latino",
+    "È un sultano musulmano, vissuto da poco, e sta da solo"
+   ],
+   "a": 3,
+   "s": "Aveva tolto Gerusalemme ai cristiani nel 1187, eppure in Europa era ammirato per la sua generosità. Con Avicenna e Averroè è uno dei tre musulmani del castello."
+  },
+  {
+   "id": "c04.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è «’l maestro di color che sanno» (v. 131)?",
+   "o": [
+    "Averroè, che scrisse il grande commento alle opere antiche",
+    "Virgilio, che Dante chiama maestro per tutto il viaggio",
+    "Aristotele, che siede in mezzo alla famiglia dei filosofi",
+    "Socrate, che insegnò a Platone e a tutti i filosofi greci"
+   ],
+   "a": 2,
+   "s": "Dante non ne fa il nome, sicuro che il lettore lo riconosca. Socrate e Platone gli stanno più vicini degli altri (v. 135), e Averroè è ricordato come suo commentatore (v. 144)."
+  },
+  {
+   "id": "c04.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio impallidisce perché ha paura di scendere.",
+   "a": 0,
+   "s": "È pallido per la pietà, «quella pietà che tu per tema senti» (v. 21)."
+  },
+  {
+   "id": "c04.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Nel Limbo le anime sospirano senza essere torturate.",
+   "a": 1,
+   "s": "Non ci sono pianti, ma sospiri, e il dolore è «duol sanza martìri» (v. 28)."
+  },
+  {
+   "id": "c04.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante mette nel Limbo soltanto Greci, Romani e personaggi della Bibbia.",
+   "a": 0,
+   "s": "Ci sono anche il Saladino, «solo, in parte» (v. 129), Avicenna e Averroè, tutti di cultura islamica."
+  },
+  {
+   "id": "c04.16",
+   "k": "vf",
+   "l": 1,
+   "q": "I grandi poeti antichi accolgono Dante nel loro gruppo.",
+   "a": 1,
+   "s": "Lo fanno «sesto tra cotanto senno» (v. 102)."
+  },
+  {
+   "id": "c04.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali poeti formano la «bella scola»?",
+   "o": [
+    [
+     "Aristotele",
+     0
+    ],
+    [
+     "Seneca",
+     0
+    ],
+    [
+     "Ovidio",
+     1
+    ],
+    [
+     "Omero",
+     1
+    ],
+    [
+     "Orazio",
+     1
+    ],
+    [
+     "Lucano",
+     1
+    ]
+   ],
+   "s": "Aristotele e Seneca stanno fra i filosofi (vv. 131 e 141). Con Virgilio i poeti antichi sono cinque, e Dante si aggiunge come sesto."
+  },
+  {
+   "id": "c04.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Contando anche Dante, quanti sono i poeti riuniti nella «bella scola»?",
+   "a": 6,
+   "s": "Omero, Orazio, Ovidio, Lucano e Virgilio, più Dante, «sì ch’io fui sesto tra cotanto senno» (v. 102)."
+  },
+  {
+   "id": "c04.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il poeta greco che Dante chiama «sovrano»",
+   "a": [
+    "Omero",
+    "omero"
+   ]
+  },
+  {
+   "id": "c04.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il «maestro di color che sanno»",
+   "a": [
+    "Aristotele",
+    "aristotele"
+   ]
+  },
+  {
+   "id": "c04.21",
+   "k": "br",
+   "l": 2,
+   "q": "Il sovrano musulmano che sta da solo, in disparte",
+   "a": [
+    "il Saladino",
+    "saladino"
+   ]
+  },
+  {
+   "id": "c04.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Il tuono e il pallore di Virgilio",
+    "Un dolore senza torture",
+    "La domanda di Dante e il «possente»",
+    "Il fuoco nel buio e la parola onore",
+    "La bella scola",
+    "Il nobile castello",
+    "Gli eroi, le donne e il Saladino",
+    "Il maestro di color che sanno e l’uscita"
+   ],
+   "y": [
+    "vv. 1-24",
+    "vv. 25-45",
+    "vv. 46-63",
+    "vv. 64-81",
+    "vv. 82-105",
+    "vv. 106-117",
+    "vv. 118-129",
+    "vv. 130-151"
+   ]
+  },
+  {
+   "id": "c04.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 34-42.",
+   "fmt": "v",
+   "a": 34,
+   "b": 42,
+   "v": [
+    "ch’ei non peccaro; e s’elli hanno {{mercedi}},",
+    "non basta, perché non ebber {{battesmo}},",
+    "ch’è porta de la fede che tu credi;",
+    "e s’e’ furon dinanzi al {{cristianesmo}},",
+    "non adorar debitamente a Dio:",
+    "e di questi cotai son io medesmo.",
+    "Per tai difetti, non per altro rio,",
+    "semo perduti, e sol di tanto {{offesi}}",
+    "che sanza speme vivemo in {{disio}}»."
+   ],
+   "alt": [
+    [
+     "vedi",
+     "tema"
+    ],
+    [
+     "cristianesmo",
+     "Pantasilea"
+    ],
+    [
+     "battesmo",
+     "tremare"
+    ],
+    [
+     "ntesi",
+     "quanti"
+    ],
+    [
+     "tema",
+     "paventi"
+    ]
+   ],
+   "ex": [
+    "Saladino",
+    "ascoltare",
+    "scema"
+   ]
+  },
+  {
+   "id": "c04.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 94-102.",
+   "fmt": "v",
+   "a": 94,
+   "b": 102,
+   "v": [
+    "Così vid’i’ adunar la bella {{scola}}",
+    "di quel segnor de l’altissimo canto",
+    "che sovra li altri com’aquila vola.",
+    "Da ch’ebber ragionato insieme alquanto,",
+    "volsersi a me con salutevol {{cenno}},",
+    "e ’l mio maestro sorrise di {{tanto}};",
+    "e più d’onore ancora assai mi {{fenno}},",
+    "ch’e’ sì mi fecer de la loro schiera,",
+    "sì ch’io fui sesto tra cotanto {{senno}}."
+   ],
+   "alt": [
+    [
+     "vola",
+     "alquanto"
+    ],
+    [
+     "sanno",
+     "tremare"
+    ],
+    [
+     "alquanto",
+     "meno"
+    ],
+    [
+     "sanno",
+     "trovai"
+    ],
+    [
+     "sanno",
+     "parte"
+    ]
+   ],
+   "ex": [
+    "castello",
+    "grandi",
+    "luca"
+   ]
+  },
+  {
+   "id": "c04.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "Ruppemi l’alto sonno ne la {{testa}}",
+    "un greve truono, sì ch’io mi riscossi",
+    "come persona ch’è per forza {{desta}};",
+    "e l’occhio riposato intorno {{mossi}},",
+    "dritto levato, e fiso {{riguardai}}",
+    "per conoscer lo loco dov’io fossi.",
+    "Vero è che ’n su la proda mi trovai",
+    "de la valle d’abisso dolorosa",
+    "che ’ntrono accoglie d’infiniti {{guai}}."
+   ],
+   "alt": [
+    [
+     "desta",
+     "morale"
+    ],
+    [
+     "testa",
+     "sospiri"
+    ],
+    [
+     "essi",
+     "Zenone"
+    ],
+    [
+     "smalto",
+     "cosa"
+    ],
+    [
+     "offesi",
+     "dire"
+    ]
+   ],
+   "ex": [
+    "sospesi",
+    "alto",
+    "andi"
+   ]
+  },
+  {
+   "id": "c04.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 13-21.",
+   "fmt": "v",
+   "a": 13,
+   "b": 21,
+   "v": [
+    "«Or discendiam qua giù nel cieco mondo»,",
+    "cominciò il poeta tutto smorto.",
+    "«Io sarò primo, e tu sarai {{secondo}}».",
+    "E io, che del color mi fui accorto,",
+    "dissi: «Come verrò, se tu {{paventi}}",
+    "che suoli al mio dubbiare esser conforto?».",
+    "Ed elli a me: «L’angoscia de le {{genti}}",
+    "che son qua giù, nel viso mi {{dipigne}}",
+    "quella pietà che tu per tema {{senti}}."
+   ],
+   "alt": [
+    [
+     "fondo",
+     "lieta"
+    ],
+    [
+     "genti",
+     "duca"
+    ],
+    [
+     "quanti",
+     "dipigne"
+    ],
+    [
+     "cigne",
+     "valore"
+    ],
+    [
+     "genti",
+     "diparte"
+    ]
+   ],
+   "ex": [
+    "dire",
+    "stanno",
+    "dimandi"
+   ]
+  },
+  {
+   "id": "c04.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 10-18 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Era così scura, profonda e piena di nebbia che, per quanto spingessi lo sguardo verso il fondo, non riuscivo a distinguere nulla. «Adesso scendiamo quaggiù, nel mondo senza luce ({{cieco}})», cominciò il poeta, pallidissimo ({{tutto smorto}}). «Io andrò per primo e tu mi verrai dietro». E io, che avevo notato il suo pallore ({{color}}), dissi: «Come farò a venire, se hai paura ({{paventi}}) tu, che di solito mi fai coraggio ({{conforto}}) quando esito ({{dubbiare}})?»."
+   ],
+   "alt": [
+    [
+     "onrata nominanza",
+     "sesta compagnia"
+    ],
+    [
+     "viri",
+     "sesta compagnia"
+    ],
+    [
+     "fiumicello",
+     "restata"
+    ],
+    [
+     "angoscia",
+     "grifagni"
+    ],
+    [
+     "tema",
+     "si scema"
+    ],
+    [
+     "queta",
+     "parlar coverto"
+    ]
+   ],
+   "ex": [
+    "volsersi",
+    "feo",
+    "diparte"
+   ],
+   "a": 10,
+   "b": 18
+  },
+  {
+   "id": "c04.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 7-15 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "La verità è che mi trovavo sull’orlo ({{proda}}) della dolorosa cavità dell’Inferno ({{valle d’abisso}}), che raccoglie il rimbombo ({{’ntrono}}) di infiniti lamenti ({{guai}}). Era così scura, profonda e piena di nebbia che, per quanto spingessi lo sguardo verso il fondo, non riuscivo a distinguere nulla. «Adesso scendiamo quaggiù, nel mondo senza luce ({{cieco}})», cominciò il poeta, pallidissimo ({{tutto smorto}}). «Io andrò per primo e tu mi verrai dietro»."
+   ],
+   "alt": [
+    [
+     "dritto levato",
+     "color"
+    ],
+    [
+     "gravi",
+     "diparte"
+    ],
+    [
+     "rio",
+     "scola"
+    ],
+    [
+     "le ciglia",
+     "conforto"
+    ],
+    [
+     "modo",
+     "viri"
+    ],
+    [
+     "savi",
+     "le ciglia"
+    ]
+   ],
+   "ex": [
+    "diritto",
+    "Traemmoci",
+    "dura"
+   ],
+   "a": 7,
+   "b": 15
+  },
+  {
+   "id": "c04.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "«Or discendiam qua giù nel cieco mondo», / cominciò il poeta tutto smorto. / «Io sarò primo, e tu sarai secondo».",
+     "«Adesso scendiamo quaggiù, nel mondo senza luce», cominciò il poeta, pallidissimo. «Io andrò per primo e tu mi verrai dietro»."
+    ],
+    [
+     "«O tu ch’onori scïenzïa e arte, / questi chi son c’hanno cotanta onranza, / che dal modo de li altri li diparte?».",
+     "«O tu che onori la scienza e l’arte, chi sono questi, che godono di un onore così grande da essere separati dalla condizione degli altri?»."
+    ],
+    [
+     "Intanto voce fu per me udita: / «Onorate l’altissimo poeta; / l’ombra sua torna, ch’era dipartita».",
+     "Nel frattempo sentii una voce: «Onorate il grandissimo poeta; ritorna la sua anima, che se n’era andata»."
+    ],
+    [
+     "Però che ciascun meco si convene / nel nome che sonò la voce sola, / fannomi onore, e di ciò fanno bene».",
+     "Dato che ognuno di loro condivide con me il nome di poeta, che quella voce isolata ha pronunciato, mi fanno onore, e fanno bene a farlo»."
+    ]
+   ],
+   "s": "I versi sono 13-15, 73-75, 79-81, 91-93."
+  },
+  {
+   "id": "c04.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Non era lunga ancor la nostra via / di qua dal sonno, quand’io vidi un foco / ch’emisperio di tenebre vincia.",
+    "Di lungi n’eravamo ancora un poco, / ma non sì ch’io non discernessi in parte / ch’orrevol gente possedea quel loco.",
+    "«O tu ch’onori scïenzïa e arte, / questi chi son c’hanno cotanta onranza, / che dal modo de li altri li diparte?».",
+    "E quelli a me: «L’onrata nominanza / che di lor suona sù ne la tua vita, / grazïa acquista in ciel che sì li avanza».",
+    "Intanto voce fu per me udita: / «Onorate l’altissimo poeta; / l’ombra sua torna, ch’era dipartita»."
+   ],
+   "y": [
+    "vv. 67-69",
+    "vv. 70-72",
+    "vv. 73-75",
+    "vv. 76-78",
+    "vv. 79-81"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c04.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’anafora.",
+   "v": [
+    "_Tutti_ lo miran, _tutti_ onor li fanno:"
+   ],
+   "a": 133,
+   "s": "«Dimmi» rivela l’ansia della domanda; «vidi» scandisce il catalogo e fa sentire l’emozione del testimone; «tutti» mette Aristotele al centro della sua famiglia.",
+   "f": "Anafora"
+  },
+  {
+   "id": "c04.32",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la litote.",
+   "v": [
+    "ma _non sì ch’io non discernessi_ in parte",
+    "ch’orrevol gente possedea quel loco."
+   ],
+   "a": 71,
+   "s": "Dante distingue già qualcosa, e lo dice con una doppia negazione che rende l’incertezza della vista nel buio.",
+   "f": "Litote"
+  },
+  {
+   "id": "c04.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "Cesare armato con li _occhi grifagni._"
+   ],
+   "a": 123,
+   "s": "Il dolore dipinge il viso di Virgilio come un pittore, il battesimo è una porta, la folla delle anime è un bosco, il prato brilla come uno smalto, gli occhi di Cesare sono quelli di un rapace.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c04.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "Però che ciascun meco _si convene_ / _nel nome_ che sonò la voce sola, (v. 91)",
+     "Enjambement"
+    ],
+    [
+     "Trasseci l’ombra del _primo parente,_ (v. 55)",
+     "Perifrasi"
+    ],
+    [
+     "ma _non sì ch’io non discernessi_ in parte / ch’orrevol gente possedea quel loco. (v. 71)",
+     "Litote"
+    ],
+    [
+     "parlando _cose che ’l tacere è bello,_ (v. 104)",
+     "Reticenza"
+    ],
+    [
+     "che son qua giù, nel viso _mi dipigne_ (v. 20)",
+     "Metafora"
+    ]
+   ]
+  },
+  {
+   "id": "c04.35",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni espressione al significato che ha nel canto.",
+   "c": [
+    [
+     "«quel limbo» (v. 45)",
+     "il primo cerchio dell’Inferno, ai margini dell’abisso, dove le anime restano «sospese»"
+    ],
+    [
+     "«sesto tra cotanto senno» (v. 102)",
+     "Dante accolto fra i cinque grandi poeti antichi"
+    ],
+    [
+     "«’l maestro di color che sanno» (v. 131)",
+     "Aristotele, il filosofo per eccellenza"
+    ]
+   ]
+  },
+  {
+   "id": "c04.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Il Messo del cielo apre la porta di Dite",
+    "Le anime del Limbo, che vivono nel desiderio",
+    "Virgilio va a trattare con i diavoli di Dite",
+    "Le tre Furie sopra la torre"
+   ],
+   "a": 1,
+   "im": "04-039",
+   "s": "Canto IV, vv. 40-42."
+  },
+  {
+   "id": "c04.37",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "La bella scola dei poeti antichi",
+    "Le anime si gettano verso la barca",
+    "Il bacio e il libro di Lancillotto",
+    "La barca di Flegiàs attraversa lo Stige"
+   ],
+   "a": 0,
+   "im": "04-043",
+   "s": "Canto IV, vv. 94-96."
+  }
+ ]
+}

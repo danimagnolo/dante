@@ -1,0 +1,1539 @@
+{
+ "n": 19,
+ "r": "XIX",
+ "t": "I papi simoniaci",
+ "br": "Nella terza bolgia la pietra è piena di fori rotondi, da cui spuntano gambe che si agitano, con le piante dei piedi in fiamme. Sono i simoniaci, che hanno venduto le cose sacre. Virgilio porta Dante in braccio fino al fondo. Una voce chiede «Se’ tu già costì ritto, Bonifazio?». È papa Niccolò III, che crede sia arrivato in anticipo Bonifacio VIII. Dante risponde con un’invettiva contro i papi avidi e contro la donazione di Costantino, e Virgilio lo ascolta contento.",
+ "pt": [
+  "I simoniaci stanno a testa in giù, perché hanno rovesciato l’ordine fra Dio e il denaro.",
+  "L’equivoco del v. 52 permette a Dante di condannare un papa ancora vivo.",
+  "Per la prima volta Dante fa un lungo discorso d’accusa.",
+  "La donazione di Costantino, per lui, ha dato alla Chiesa la ricchezza che l’ha corrotta."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), terza bolgia, con le pareti e il fondo pieni di fori rotondi"
+  ],
+  [
+   "Custode",
+   "Nessuno"
+  ],
+  [
+   "Peccatori",
+   "Simoniaci, cioè chi ha venduto le cose sacre e le cariche della Chiesa"
+  ],
+  [
+   "Pena",
+   "Piantati a testa in giù nei fori, con le piante dei piedi in fiamme; quando ne arriva uno nuovo, i precedenti scivolano più in fondo"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso il levar del sole"
+  ]
+ ],
+ "contr": "I simoniaci dovevano guardare il cielo e hanno guardato la borsa, dovevano mettere in alto le cose di Dio e le hanno messe sotto il denaro. Perciò stanno capovolti, con la testa nella pietra e le gambe all’aria. Le fiamme sui piedi sono il rovescio delle lingue di fuoco che a Pentecoste scesero sul capo degli apostoli, e il foro in cui sono piantati somiglia a un fonte battesimale. La pena è una parodia di tutto quello che avrebbero dovuto amministrare.",
+ "intro": [
+  "Nel canto XIX Dante incontra un papa piantato a testa in giù in un buco, con i piedi che bruciano, e gli fa la predica. In centotrentatré versi ci sono un bambino salvato, uno scambio di persona, una profezia su due papi ancora da venire e un’invettiva che nel Trecento conveniva leggere guardandosi alle spalle.",
+  "Nella bolgia precedente avevamo lasciato gli adulatori nel letame. La terza è asciutta e quasi pulita, e quello che ci vedremo è più scandaloso. Dante sta per parlare dei capi della Chiesa, e lo fa da credente. Se fosse stato un ateo o un nemico della religione il canto sarebbe stato più facile da scrivere e meno interessante da leggere.",
+  "Il peccato si chiama simonia, una parola che oggi non usa quasi più nessuno. Significa vendere quello che non è in vendita, un perdono, una benedizione, un posto da vescovo. Il nome viene da un mago di Samaria, Simone. Gli Atti degli Apostoli raccontano che, dopo avere visto san Pietro imporre le mani e trasmettere lo Spirito Santo, quello tirò fuori i soldi e gli chiese quanto volesse per insegnargli il trucco. Pietro gli rispose che poteva andare in perdizione insieme al suo denaro.",
+  "Nel Medioevo la faccenda era tutt’altro che marginale. Una carica nella Chiesa dava terre, rendite e potere, e la si comprava, la si otteneva dai parenti, la si scambiava. Un papa poteva sistemare un’intera famiglia in pochi anni. Dante, che ne aveva conosciuto uno da vicino e ci aveva rimesso la casa, ha qualcosa da dire in proposito."
+ ],
+ "parti": [
+  {
+   "t": "La tromba contro Simon mago",
+   "bl": [
+    {
+     "a": 1,
+     "b": 12,
+     "p": "O Simon mago, e voi, miserabili che lo seguite, che le cose di Dio, le quali dovrebbero essere le spose dei giusti, nella vostra rapacità le fate prostituire in cambio di oro e argento, adesso è ora che la tromba squilli per voi, visto che vi trovate nella terza bolgia. Eravamo già arrivati alla tomba che segue, saliti nel punto del ponte che sta a perpendicolo sopra la metà del fossato. O sapienza suprema, che grande arte dimostri in cielo, in terra e nel mondo cattivo, e come sa essere giusta la tua potenza quando assegna!",
+     "c": [
+      "Di solito un canto comincia spiegando dove siamo. Questo comincia con un grido. «O Simon mago, o miseri seguaci», e per sei versi Dante insulta i dannati prima ancora di averceli mostrati. È un’apostrofe doppia, al fondatore della ditta e ai suoi successori, e poi annuncia che per loro suonerà la tromba. Può essere la tromba del Giudizio, oppure quella del banditore che in piazza leggeva le condanne, e in tutti e due i casi il banditore è lui.",
+      "Guardate l’immagine che sceglie. Le cose di Dio sono «spose», e i simoniaci le rendono «avolterate», cioè le costringono all’adulterio per oro e per argento. La metafora viene dalla Bibbia, in cui la Chiesa è la sposa di Cristo, e prepara quello che leggeremo fra poco. Un papa che vende le cariche assomiglia, per Dante, a un marito che manda la moglie sul marciapiede. Nel canto precedente, del resto, abbiamo incontrato i ruffiani.",
+      "Subito dopo il tono cambia, e dalla rabbia si passa alla lode. Dante ammira la giustizia di Dio, e la ammira come si ammira un lavoro ben fatto, parlando di «arte». Sta per mostrarci una punizione che è un’invenzione notevole, e la attribuisce con modestia al Creatore."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 12
+  },
+  {
+   "t": "I fori e il battistero",
+   "bl": [
+    {
+     "a": 13,
+     "b": 21,
+     "p": "Vidi la pietra scura, sui fianchi e sul fondo, piena di fori, tutti di uguale larghezza e tutti quanti rotondi. Non mi sembravano né meno larghi né più larghi di quelli che si trovano nel mio bel San Giovanni, costruiti come posto per chi battezza; uno di quelli, e non è passato molto tempo, l’ho spaccato io per uno che ci soffocava dentro: e questo valga come sigillo che tolga a chiunque ogni sospetto.",
+     "c": [
+      "La roccia è bucherellata come una forma di Emmental, e i buchi sono tutti uguali e tutti rotondi. Per darci la misura Dante pensa al posto in cui era stato battezzato, il battistero di San Giovanni a Firenze. Attorno alla vasca c’erano dei pozzetti in cui stavano i preti, al riparo dalla folla, nei giorni in cui si battezzavano insieme decine di bambini. «Nel mio bel San Giovanni», dice, e in due aggettivi ci sono l’infanzia, la città e l’esilio. Quando scrive non può più tornarci.",
+      "Poi, all’improvviso, un fatto personale. Uno di quei pozzetti, racconta, l’ho rotto io, perché qualcuno ci stava soffocando. I commentatori antichi parlano di un bambino che ci era caduto dentro mentre giocava, e Benvenuto da Imola aggiunge che Dante si fece portare una scure. Doveva essersene parlato parecchio, a Firenze, e qualcuno doveva avere detto che aveva profanato un luogo sacro, dato che sente il bisogno di mettere la cosa in chiaro, «e questo sia suggel ch’ogn’omo sganni». Oggi scriverebbe una lettera al giornale.",
+      "Diversi studiosi, fra i quali Leo Spitzer e Mirko Tavoni, sospettano che ci sia di più. Un uomo che rompe un oggetto sacro per salvare una vita sta facendo in piccolo quello che il poeta fa in tutto il canto, cioè rompere il rispetto dovuto a un papa per salvare la Chiesa. Il gesto vero, se c’è stato, diventa così il simbolo di quello che stiamo per leggere."
+     ]
+    },
+    {
+     "a": 22,
+     "b": 30,
+     "p": "Dall’imboccatura di ognuno sporgevano i piedi di un peccatore e le gambe fino alla coscia, mentre tutto il resto rimaneva dentro. Avevano tutti le due piante dei piedi infuocate; e perciò le ginocchia si agitavano con tanta violenza che avrebbero strappato corde e legami di vimini. Come il fuoco, sulle cose unte, di solito si muove solo a fior di superficie, così faceva là, dal tallone fino alla punta delle dita.",
+     "c": [
+      "Ci vuole un momento per mettere a fuoco la scena, perché di questi dannati vediamo soltanto le gambe. Escono dalla pietra come i fiori da un vaso, e scalciano. Sulle piante dei piedi corre una fiamma leggera, di quelle che si vedono su una padella unta quando prende fuoco, e anche l’unto, spiega Hollander, ha la sua malizia. I sacerdoti e i vescovi vengono consacrati con l’olio, sulle mani e sul capo. Questi sono unti dalla parte sbagliata.",
+      "Filippo Zanini ha fatto il conto dei sacramenti capovolti nel canto. C’è il battesimo, con i pozzetti. C’è l’unzione, con le cose unte. Fra poco ci sarà la confessione, con un frate e un assassino. C’è perfino la pietra, la stessa parola con cui Cristo aveva fondato la Chiesa, tu sei Pietro e su questa pietra, e qui la pietra inghiotte i successori di Pietro uno dopo l’altro. Dante ha costruito una chiesa rovesciata, e l’ha riempita di papi."
+     ]
+    }
+   ],
+   "a": 13,
+   "b": 30
+  },
+  {
+   "t": "In braccio a Virgilio",
+   "bl": [
+    {
+     "a": 31,
+     "b": 45,
+     "p": "«Maestro, chi è quello che si tormenta agitandosi più degli altri suoi compagni», chiesi, «e che una fiamma di un rosso più vivo divora?». E lui: «Se desideri che ti ci porti, scendendo per quella sponda che è più bassa, sarà lui a dirti di sé e delle sue colpe». E io: «Mi piace tutto ciò che è gradito a te: sei tu che comandi, e sai che non mi allontano da ciò che vuoi, e sai anche quello che non dico». Allora raggiungemmo il quarto argine; piegammo a sinistra e scendemmo laggiù, nel fondo angusto e pieno di fori. Il bravo maestro non mi fece scendere dal suo fianco finché non mi ebbe accostato alla buca di quello che si lamentava così con le gambe.",
+     "c": [
+      "Fra tante gambe ce n’è un paio che si agita di più, e la fiamma che lo brucia è più rossa. Dante vuole sapere di chi sono, e Virgilio, che nelle ultime bolge si era limitato a indicare dall’alto, questa volta lo prende in braccio e lo porta giù. Per scendere servono le braccia libere e il piede sicuro, e non è un particolare buttato lì, perché alla fine del canto lo riporterà su nello stesso modo. Tutta l’invettiva sta fra due abbracci.",
+      "Lo scambio di battute sembra una cerimonia. Tu sei il signore, la tua volontà è la mia, e sai anche quello che taccio. Dante dichiara obbedienza totale alla sua guida proprio quando si prepara a mancare di rispetto a un papa, e l’accostamento serve. Un’autorità giusta la riconosce volentieri.",
+      "Godetevi l’ultimo verso, «di quel che si piangeva con la zanca». Zanca è una parola bassa per gamba. Quest’uomo, che non può usare la faccia, piange con i piedi."
+     ]
+    },
+    {
+     "a": 46,
+     "b": 51,
+     "p": "«Chiunque tu sia, che la parte alta la tieni in basso, anima sventurata, conficcata come un palo», presi a dire, «parla, se ne sei capace». Ero nella posizione del frate che confessa il sicario traditore, il quale, dopo che è stato interrato, lo fa tornare indietro per ritardare la morte.",
+     "c": [
+      "Per parlare con un paio di gambe bisogna chinarsi verso il buco, e a Dante viene in mente una scena che a Firenze si era vista davvero. Gli assassini a pagamento venivano giustiziati così, calati a testa in giù in una fossa che poi si riempiva di terra. Un frate si chinava ad ascoltare l’ultima confessione, e il condannato, finché aveva qualcosa da confessare, restava vivo. Si capisce che trovasse sempre un altro peccato da aggiungere.",
+      "Adesso assegnate le parti. Il frate confessore è Dante, un laico, un politico in esilio. L’assassino è chi ha passato la vita a confessare gli altri, e che della confessione era il garante supremo. Nessuno ha ancora detto che quell’uomo è un papa, e il paragone lo ha già spogliato di tutto."
+     ]
+    }
+   ],
+   "a": 31,
+   "b": 51
+  },
+  {
+   "t": "Lo scambio di persona",
+   "bl": [
+    {
+     "a": 52,
+     "b": 66,
+     "p": "E quello urlò: «Sei già qui, in piedi? Già qui, in piedi, Bonifacio? Il libro mi ha detto una bugia di diversi anni. Ti sei già stufato di quei beni per i quali non hai esitato a portarti via con la frode la donna bella, per poi farla a pezzi?». Io divenni come chi, non avendo compreso la risposta che gli viene data, rimane quasi umiliato e non sa replicare. Allora Virgilio mi disse: «Presto, digli: ’Non sono io, non sono io quello che tu credi’»; e io risposi nel modo che mi era stato indicato.",
+     "c": [
+      "La risposta arriva urlata da sotto terra ed è completamente fuori bersaglio. «Se’ tu già costì ritto, / se’ tu già costì ritto, Bonifazio?». Il dannato sente dei passi, non vede niente, e crede che sia arrivato il suo successore. Si meraviglia perché è in anticipo. I dannati conoscono il futuro, lo aveva spiegato Farinata, e nel suo libro c’era scritta un’altra data.",
+      "Conviene fare i conti. Siamo nell’aprile del 1300, e il papa in carica è proprio Bonifacio VIII, vivo, potente e in pieno Giubileo. Morirà nel 1303. Dante non può metterlo all’Inferno, perché nella finzione del viaggio non è ancora morto, e allora si inventa un equivoco, che gli permette di farlo condannare con tre anni di anticipo da un collega. Cristoforo Landino, nel Quattrocento, ne era ammirato. In pratica gli ha prenotato il posto.",
+      "L’accusa che Niccolò lancia è pesante. Bonifacio avrebbe preso «la bella donna» con l’inganno, e poi l’avrebbe rovinata. La donna è la Chiesa, e l’inganno è la rinuncia di Celestino V, il vecchio eremita che nel dicembre del 1294 lasciò il papato dopo pochi mesi. I nemici di Bonifacio sostenevano che fosse stato lui a convincerlo. Per Dante c’era anche un conto personale, dato che secondo lui era stato Bonifacio a favorire nel 1301 il colpo di mano dei Neri, mentre lui si trovava a Roma come ambasciatore.",
+      "Davanti a questa sfuriata Dante resta a bocca aperta, e Virgilio deve suggerirgli la risposta parola per parola. È una scena da commedia. Il papa grida al telefono con la persona sbagliata, e chi ha risposto non trova il coraggio di dirglielo. Nel canto X c’era stato un altro equivoco, quello del padre di Cavalcanti, e faceva male. Qui si ride, e si ride di un papa."
+     ]
+    }
+   ],
+   "a": 52,
+   "b": 66
+  },
+  {
+   "t": "L’orsa e gli orsetti",
+   "bl": [
+    {
+     "a": 67,
+     "b": 78,
+     "p": "«Se ti importa tanto di conoscere chi sono, da avere percorso per questo la discesa, sappi che fui rivestito del grande manto; e fui proprio figlio dell’orsa, così bramoso di dare vantaggi agli orsacchiotti, che nel mondo misi in borsa i beni, e quaggiù ci ho messo me stesso. Sotto la mia testa ci sono gli altri, trascinati qui, che furono simoniaci prima di me, appiattiti dentro le crepe della pietra. Anch’io finirò là sotto, appena arriverà quello per cui ti avevo preso quando ti feci quella domanda affrettata».",
+     "c": [
+      "Chiarito l’equivoco, i piedi si torcono per la stizza e la voce diventa un pianto. L’uomo si presenta. È stato papa, perché il «gran manto» è quello, ed è figlio dell’orsa, cioè un Orsini. Giovanni Gaetano Orsini, Niccolò III, papa dal 1277 al 1280. Il suo gioco di parole continua con gli «orsatti», gli orsacchiotti, che sono nipoti e cugini da sistemare. Il cronista Giovanni Villani scrive che fu il primo nella cui corte si vide apertamente la simonia a vantaggio dei parenti.",
+      "La parola nepotismo viene proprio da qui, dai nipoti dei papi, e non è passata di moda. Nell’indice sulla percezione della corruzione del 2025 la Svizzera è sesta su 182 Paesi, quindi messa molto bene, e fra i punti deboli Transparency International indica il nepotismo e i conflitti di interesse. In un Paese piccolo, in cui tutti conoscono tutti, gli orsacchiotti hanno vita facile. Quando un posto di lavoro è già assegnato prima che esca il concorso, il concorso serve a dare lavoro a chi lo scrive.",
+      "Poi viene la battuta migliore. Lassù ho messo in borsa il denaro, «e qui me». La bolgia è una borsa, e lui ci è finito dentro di persona. Sotto di lui, schiacciati nelle fessure, ci sono i papi simoniaci di prima, e Dante fa sentire la pressione con le consonanti, «per le fessure de la pietra piatti». Quando arriverà il successore scivolerà anche lui. È la successione dei papi, quella che la Chiesa fa risalire a san Pietro, e qui funziona come un distributore automatico."
+     ]
+    },
+    {
+     "a": 79,
+     "b": 87,
+     "p": "«Però è già più lungo il tempo che ho passato a cuocermi i piedi, e a stare così capovolto, di quello che lui rimarrà piantato con i piedi arrossati: perché dopo di lui arriverà da occidente un pastore che non rispetta la legge, di opere ancora più turpi, tanto che dovrà coprire lui e me. Sarà un altro Giasone, quello di cui raccontano i Maccabei; e come il re di quello fu debole con lui, così farà con questo il sovrano di Francia».",
+     "c": [
+      "Niccolò fa un calcolo da detenuto. Io sono qui da vent’anni con i piedi che bruciano, Bonifacio ci resterà di meno, perché dopo di lui ne arriverà uno peggiore. È Clemente V, un francese, eletto nel 1305 con l’appoggio del re di Francia Filippo il Bello, che spostò la corte papale in Francia, dove sarebbe rimasta per circa settant’anni. Il Giasone che lo rappresenta è un altro, diverso da quello del vello d’oro che abbiamo incontrato nel canto precedente. È un sacerdote ebreo, e nel libro dei Maccabei si racconta che comprò la carica dal re.",
+      "Gli studiosi discutono su una questione di date. Clemente morì nel 1314, e se Dante sa che arriverà prima che siano passati vent’anni dalla morte di Bonifacio, o ha tirato a indovinare o ha ritoccato questi versi dopo. Nessuno ha trovato la prova definitiva. In ogni caso, nel giro di venti versi i papi sistemati in un buco solo sono tre."
+     ]
+    }
+   ],
+   "a": 67,
+   "b": 87
+  },
+  {
+   "t": "L’invettiva",
+   "bl": [
+    {
+     "a": 88,
+     "b": 99,
+     "p": "Non so dire se in quel momento fui troppo audace, perché gli ribattei esattamente su questa musica: «Su, dimmi un po’: che somma chiese Nostro Signore a san Pietro prima di affidargli le chiavi? Di certo non domandò altro che ’Vieni dietro di me’. Neanche Pietro e gli altri presero da Mattia oro o argento, quando la sorte lo destinò al posto perduto dall’anima malvagia. Quindi rimani dove sei, perché la punizione è giusta; e custodisci con cura i soldi presi ingiustamente, che ti diedero tanto coraggio contro Carlo».",
+     "c": [
+      "Dante esita per un verso. Forse sono stato «folle», dice, cioè temerario, e poi parte, e non si ferma per quasi trenta versi. È il discorso più lungo che gli abbiamo sentito fare finora.",
+      "Comincia con una domanda che farebbe invidia a un avvocato. Quanto ha voluto Gesù da Pietro per dargli le chiavi? Dove sta la ricevuta? L’unica richiesta fu «Viemmi retro», vienimi dietro. Poi ricorda Mattia, l’apostolo che prese il posto di Giuda e che fu scelto tirando a sorte. Nella Chiesa delle origini, insomma, le cariche si davano gratis, o si lasciava decidere al caso.",
+      "Sorteggiare una carica ci sembra una stranezza, e invece è un metodo serio contro chi se la vorrebbe comprare. Nella vecchia Confederazione i posti di balivo, il governatore mandato dai cantoni a comandare nei territori soggetti, come lo erano allora i nostri, rendevano bene, spesso a spese dei sudditi, e li si otteneva con regali e promesse. I divieti non bastarono, e alcuni cantoni, fra cui Berna, Friburgo e Glarona, finirono per assegnarli a sorte. Nel Dizionario storico della Svizzera, alla voce sulla vendita delle cariche, si comincia proprio dalla simonia.",
+      "Il colpo finale della prima parte è ironico. «Ti sta», ti sta bene, e fa’ buona guardia ai soldi. Dante allude a un denaro che Niccolò avrebbe ricevuto per mettersi contro Carlo d’Angiò, re di Napoli, una storia che circolava allora e che gli storici non hanno confermato."
+     ]
+    },
+    {
+     "a": 100,
+     "b": 117,
+     "p": "«E se a impedirmelo non fosse ancora il rispetto per le chiavi sovrane che avesti in mano nella vita gioiosa, adopererei parole anche più aspre; perché la vostra cupidigia riempie il mondo di tristezza, mettendo sotto i piedi gli onesti e innalzando i disonesti. Era a pastori come voi che pensava l’Evangelista, quando gli apparve quella che sta seduta sulle acque mentre fa la puttana con i re; quella che nacque con sette teste, e dalle dieci corna trasse sostegno, finché il suo sposo amò la virtù. Vi siete costruiti un dio d’oro e d’argento; e in che cosa siete diversi dagli idolatri, se non perché essi ne adorano uno, e voi cento? Ah, Costantino, quanto male ha generato, non il fatto che ti sei convertito, ma quella dote che ebbe da te il primo padre ricco!».",
+     "c": [
+      "Qui c’è una distinzione che vale la pena di portarsi a casa. Dante dice che il rispetto per le chiavi gli impedisce di usare parole più dure. Rispetta il papato e disprezza questo papa, e tiene le due cose separate. La carica è una cosa, la persona che la occupa un’altra. Serve in molte situazioni, con un ufficio, con una divisa, con una scuola.",
+      "Poi spiega perché la faccenda riguarda tutti. La vostra avidità «il mondo attrista, / calcando i buoni e sollevando i pravi». Quando chi sta in cima si vende, il mondo si capovolge, i buoni finiscono sotto i piedi e i malvagi in alto, e ritroviamo nella politica la stessa posizione che abbiamo visto nella bolgia.",
+      "Segue il passo più difficile, e il più violento. Nell’Apocalisse san Giovanni vede una donna seduta su molte acque, che si prostituisce con i re della terra, e una bestia con sette teste e dieci corna. Era Roma pagana. Dante ci vede la Roma dei papi, fonde la donna e la bestia in una figura sola, e fa diventare buone le teste e le corna, che sarebbero i sette sacramenti e i dieci comandamenti, forti finché al marito, cioè al papa, piacque la virtù. Il verbo del v. 108 è quello che è, e viene, quasi uguale, dalla Bibbia. Cita le Scritture contro i loro custodi ufficiali.",
+      "Arriva infine la domanda sugli idolatri. Voi adorate l’oro e l’argento, e l’unica differenza è che gli altri hanno un idolo solo, mentre voi ne avete cento, uno per ogni moneta.",
+      "L’ultima terzina cerca la causa, e la trova in un documento. Si credeva che l’imperatore Costantino, guarito dalla lebbra dal papa Silvestro, gli avesse donato Roma e una parte dell’impero, e che da lì fosse nato il potere politico della Chiesa. Dante ci credeva e lo deplorava. Era un falso. Lo dimostrò nel 1440 Lorenzo Valla, un prete umanista, studiando il latino del testo e trovandoci parole che ai tempi di Costantino non esistevano ancora, e una delle edizioni che diffusero il suo libro in Europa fu stampata a Basilea nel 1520. Fu un passo importante nella storia della critica dei documenti. Un testo falso aveva retto per secoli, e lo fece cadere uno che conosceva bene la grammatica."
+     ]
+    }
+   ],
+   "a": 88,
+   "b": 117
+  },
+  {
+   "t": "La risalita",
+   "bl": [
+    {
+     "a": 118,
+     "b": 133,
+     "p": "E intanto che gli suonavo queste note, non so se lo mordesse la rabbia oppure la coscienza, scalciava con forza con tutti e due i piedi. Penso davvero che alla mia guida facesse piacere, dato che, con l’espressione molto soddisfatta, ascoltò fino in fondo il suono di quelle parole sincere. Perciò mi afferrò con tutte e due le braccia; e quando mi ebbe interamente contro il petto, rifece in salita la strada per cui era sceso. Né si affaticò a tenermi stretto, ma mi portò fin sulla sommità dell’arco con cui si passa dal quarto argine al quinto. Là depose con delicatezza il suo peso, con delicatezza perché la roccia era dissestata e ripida, e anche per le capre sarebbe stato un passaggio difficile. Da quel punto mi si rivelò un’altra valle.",
+     "c": [
+      "Dante dice che gli «cantava» quelle note, e noi diciamo ancora cantarle a qualcuno, quando gli si dice in faccia quello che si pensa. Il pubblico reagisce come può. Niccolò scalcia, e non sappiamo se per l’ira o perché la coscienza lo morde. Virgilio invece ha il viso contento, e ascolta fino alla fine «lo suon de le parole vere espresse».",
+      "Poi lo prende in braccio. Nel canto VIII, quando Dante aveva trattato male Filippo Argenti, Virgilio lo aveva abbracciato e baciato. Qui se lo stringe al petto e lo porta su per una salita che metterebbe in difficoltà le capre. La terzina finale ha una dolcezza inattesa, «soavemente spuose il carco, / soave», e la ripetizione accompagna il gesto di chi posa a terra qualcosa di fragile.",
+      "È una delle ragioni per cui questo canto funziona. Un uomo ha appena detto a un potente quello che pochi osavano dirgli, e qualcuno che stima lo prende in braccio come un bambino. La Chiesa ha impiegato più tempo a perdonarlo. Sei secoli dopo, nel 1921, il papa Benedetto XV dedicò a Dante un’enciclica e lodò la sua deferenza verso l’autorità della Chiesa. Viene da pensare che il canto XIX lo avesse letto in fretta, oppure che lo avesse capito benissimo."
+     ]
+    }
+   ],
+   "a": 118,
+   "b": 133
+  }
+ ],
+ "dom": [
+  {
+   "q": "Perché, secondo voi, Dante comincia questo canto con un insulto, prima di farci vedere i dannati?",
+   "r": "L’argomento lo tocca da vicino e la colpa riguarda chi doveva dare l’esempio. L’apostrofe ci obbliga a prendere posizione subito.",
+   "o": [
+    "Chiediti che effetto faccia un discorso che comincia dalla condanna, e confrontarlo con chi prima espone i fatti e poi giudica."
+   ],
+   "i": 0
+  },
+  {
+   "q": "Elencate tutto quello che in questa pena è rovesciato rispetto a ciò che dovrebbe essere (vv. 13-30). Quale rovesciamento vi sembra il più riuscito?",
+   "r": "La testa in basso e i piedi in alto, il fuoco sui piedi al posto del capo, l’olio che brucia, il fonte battesimale che diventa una tomba.",
+   "o": [
+    "Chiediti perché la satira usi spesso il mondo alla rovescia, e cerca esempi nelle vignette o nel carnevale."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Ai vv. 49-51 Dante si paragona a un confessore. Che cosa cambia nel suo ruolo rispetto agli incontri precedenti?",
+   "r": "Prima ascoltava, chiedeva, si commuoveva. Adesso si mette nella posizione di chi giudica. Si può confrontare con l’incontro con Brunetto, in cui camminava a testa bassa.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Perché Dante usa un equivoco comico per condannare Bonifacio VIII (vv. 52-57)?",
+   "r": "La data del viaggio gli impedisce di incontrarlo, e la comicità toglie dignità a chi ha molto potere.",
+   "o": [
+    "Chiediti se ridere di un potente sia un modo efficace di criticarlo, e quali rischi corra chi lo fa, allora e oggi."
+   ],
+   "i": 3
+  },
+  {
+   "q": "Che cosa vuol dire Niccolò III con la frase «sù l’avere e qui me misi in borsa» (v. 72)?",
+   "r": "In vita ha messo in borsa le ricchezze, adesso nella borsa, cioè nella bolgia, c’è lui. La colpa e la pena stanno nella stessa parola. Si può osservare che Niccolò ha spirito e conosce la propria colpa, ma non dice mai di essere pentito.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Dante dice che il rispetto per la carica gli impedisce di parlare più duramente (vv. 100-103). Si può criticare una persona e rispettare il ruolo che ricopre?",
+   "r": "Il testo distingue le «somme chiavi» da chi le ha tenute. Puoi portare esempi di insegnanti, poliziotti, politici, capireparto.",
+   "o": [
+    "Chiediti quando il rispetto per il ruolo diventi una scusa per non criticare nessuno."
+   ],
+   "i": 5
+  },
+  {
+   "q": "Virgilio approva le parole di Dante con il viso e con un abbraccio (vv. 121-126). Quanto conta, quando si dice una cosa scomoda, avere qualcuno dalla propria parte?",
+   "r": "Dante trova il coraggio da solo, e l’approvazione arriva dopo. Puoi pensare a una riunione, a una classe, a una squadra in cui una persona parla e le altre tacciono.",
+   "o": [
+    "Chiediti che cosa possa fare chi è d’accordo e non ha il coraggio di parlare per primo."
+   ],
+   "i": 6
+  },
+  {
+   "q": "Dante è un credente e attacca tre papi. Vi sembra una contraddizione?",
+   "r": "Il canto mostra il contrario, perché la critica nasce dall’idea di quello che la Chiesa dovrebbe essere.",
+   "o": [
+    "Chiediti se chi critica la propria azienda, il proprio partito o la propria squadra le voglia male, e quando la critica dall’interno sia più efficace di quella dall’esterno."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Che cosa, oggi, non dovrebbe essere in vendita?",
+   "r": "Il punto di partenza è la simonia, la vendita di ciò che non ha prezzo. Le risposte possibili sono molte e possono riguardare la salute, i voti, i diplomi, le cariche, l’amicizia.",
+   "o": [
+    "Chiediti che cosa succeda alla cosa venduta, e se cambi natura quando la si paga."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Dante mette all’Inferno un papa ancora vivo, e lo fa in un’opera destinata a circolare. È coraggio, vendetta o giustizia?",
+   "r": "Ci sono argomenti per tutte e tre le risposte. Dante rischia, ha subito un torto da Bonifacio, e invoca una norma superiore, il Vangelo.",
+   "o": [
+    "Prova a discutere se il rancore personale renda meno vera un’accusa."
+   ],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "O Simon mago, o miseri seguaci",
+  "che le cose di Dio, che di bontate",
+  "deon essere spose, e voi rapaci",
+  "per oro e per argento avolterate,",
+  "or convien che per voi suoni la tromba,",
+  "però che ne la terza bolgia state.",
+  "Già eravamo, a la seguente tomba,",
+  "montati de lo scoglio in quella parte",
+  "ch’a punto sovra mezzo ’l fosso piomba.",
+  "O somma sapïenza, quanta è l’arte",
+  "che mostri in cielo, in terra e nel mal mondo,",
+  "e quanto giusto tua virtù comparte!",
+  "Io vidi per le coste e per lo fondo",
+  "piena la pietra livida di fóri,",
+  "d’un largo tutti e ciascun era tondo.",
+  "Non mi parean men ampi né maggiori",
+  "che que’ che son nel mio bel San Giovanni,",
+  "fatti per loco d’i battezzatori;",
+  "l’un de li quali, ancor non è molt’anni,",
+  "rupp’io per un che dentro v’annegava:",
+  "e questo sia suggel ch’ogn’omo sganni.",
+  "Fuor de la bocca a ciascun soperchiava",
+  "d’un peccator li piedi e de le gambe",
+  "infino al grosso, e l’altro dentro stava.",
+  "Le piante erano a tutti accese intrambe;",
+  "per che sì forte guizzavan le giunte,",
+  "che spezzate averien ritorte e strambe.",
+  "Qual suole il fiammeggiar de le cose unte",
+  "muoversi pur su per la strema buccia,",
+  "tal era lì dai calcagni a le punte.",
+  "«Chi è colui, maestro, che si cruccia",
+  "guizzando più che li altri suoi consorti»,",
+  "diss’io, «e cui più roggia fiamma succia?».",
+  "Ed elli a me: «Se tu vuo’ ch’i’ ti porti",
+  "là giù per quella ripa che più giace,",
+  "da lui saprai di sé e de’ suoi torti».",
+  "E io: «Tanto m’è bel, quanto a te piace:",
+  "tu se’ segnore, e sai ch’i’ non mi parto",
+  "dal tuo volere, e sai quel che si tace».",
+  "Allor venimmo in su l’argine quarto;",
+  "volgemmo e discendemmo a mano stanca",
+  "là giù nel fondo foracchiato e arto.",
+  "Lo buon maestro ancor de la sua anca",
+  "non mi dipuose, sì mi giunse al rotto",
+  "di quel che si piangeva con la zanca.",
+  "«O qual che se’ che ’l di sù tien di sotto,",
+  "anima trista come pal commessa»,",
+  "comincia’io a dir, «se puoi, fa motto».",
+  "Io stava come ’l frate che confessa",
+  "lo perfido assessin, che, poi ch’è fitto,",
+  "richiama lui per che la morte cessa.",
+  "Ed el gridò: «Se’ tu già costì ritto,",
+  "se’ tu già costì ritto, Bonifazio?",
+  "Di parecchi anni mi mentì lo scritto.",
+  "Se’ tu sì tosto di quell’aver sazio",
+  "per lo qual non temesti tòrre a ’nganno",
+  "la bella donna, e poi di farne strazio?».",
+  "Tal mi fec’io, quai son color che stanno,",
+  "per non intender ciò ch’è lor risposto,",
+  "quasi scornati, e risponder non sanno.",
+  "Allor Virgilio disse: «Dilli tosto:",
+  "‘Non son colui, non son colui che credi’»;",
+  "e io rispuosi come a me fu imposto.",
+  "Per che lo spirto tutti storse i piedi;",
+  "poi, sospirando e con voce di pianto,",
+  "mi disse: «Dunque che a me richiedi?",
+  "Se di saper ch’i’ sia ti cal cotanto,",
+  "che tu abbi però la ripa corsa,",
+  "sappi ch’i’ fui vestito del gran manto;",
+  "e veramente fui figliuol de l’orsa,",
+  "cupido sì per avanzar li orsatti,",
+  "che sù l’avere e qui me misi in borsa.",
+  "Di sotto al capo mio son li altri tratti",
+  "che precedetter me simoneggiando,",
+  "per le fessure de la pietra piatti.",
+  "Là giù cascherò io altresì quando",
+  "verrà colui ch’i’ credea che tu fossi,",
+  "allor ch’i’ feci ’l sùbito dimando.",
+  "Ma più è ’l tempo già che i piè mi cossi",
+  "e ch’i’ son stato così sottosopra,",
+  "ch’el non starà piantato coi piè rossi:",
+  "ché dopo lui verrà di più laida opra,",
+  "di ver’ ponente, un pastor sanza legge,",
+  "tal che convien che lui e me ricuopra.",
+  "Nuovo Iasón sarà, di cui si legge",
+  "ne’ Maccabei; e come a quel fu molle",
+  "suo re, così fia lui chi Francia regge».",
+  "Io non so s’i’ mi fui qui troppo folle,",
+  "ch’i’ pur rispuosi lui a questo metro:",
+  "«Deh, or mi dì: quanto tesoro volle",
+  "Nostro Segnore in prima da san Pietro",
+  "ch’ei ponesse le chiavi in sua balìa?",
+  "Certo non chiese se non ‘Viemmi retro’.",
+  "Né Pier né li altri tolsero a Matia",
+  "oro od argento, quando fu sortito",
+  "al loco che perdé l’anima ria.",
+  "Però ti sta, ché tu se’ ben punito;",
+  "e guarda ben la mal tolta moneta",
+  "ch’esser ti fece contra Carlo ardito.",
+  "E se non fosse ch’ancor lo mi vieta",
+  "la reverenza de le somme chiavi",
+  "che tu tenesti ne la vita lieta,",
+  "io userei parole ancor più gravi;",
+  "ché la vostra avarizia il mondo attrista,",
+  "calcando i buoni e sollevando i pravi.",
+  "Di voi pastor s’accorse il Vangelista,",
+  "quando colei che siede sopra l’acque",
+  "puttaneggiar coi regi a lui fu vista;",
+  "quella che con le sette teste nacque,",
+  "e da le diece corna ebbe argomento,",
+  "fin che virtute al suo marito piacque.",
+  "Fatto v’avete dio d’oro e d’argento;",
+  "e che altro è da voi a l’idolatre,",
+  "se non ch’elli uno, e voi ne orate cento?",
+  "Ahi, Costantin, di quanto mal fu matre,",
+  "non la tua conversion, ma quella dote",
+  "che da te prese il primo ricco patre!».",
+  "E mentr’io li cantava cotai note,",
+  "o ira o coscïenza che ’l mordesse,",
+  "forte spingava con ambo le piote.",
+  "I’ credo ben ch’al mio duca piacesse,",
+  "con sì contenta labbia sempre attese",
+  "lo suon de le parole vere espresse.",
+  "Però con ambo le braccia mi prese;",
+  "e poi che tutto su mi s’ebbe al petto,",
+  "rimontò per la via onde discese.",
+  "Né si stancò d’avermi a sé distretto,",
+  "sì men portò sovra ’l colmo de l’arco",
+  "che dal quarto al quinto argine è tragetto.",
+  "Quivi soavemente spuose il carco,",
+  "soave per lo scoglio sconcio ed erto",
+  "che sarebbe a le capre duro varco.",
+  "Indi un altro vallon mi fu scoperto."
+ ],
+ "gd": {
+  "q": "Che cosa rimprovera Dante ai papi simoniaci, e con quali argomenti?",
+  "b": "Li accusa di avere amato il denaro più di Dio. Ricorda che Gesù non chiese soldi a Pietro quando gli affidò le chiavi. Dice che l’avidità dei papi rovina il mondo, schiaccia i buoni e solleva i cattivi. All’origine mette la donazione di Costantino, che rese ricca la Chiesa.",
+  "m": "L’invettiva dei vv. 90-117 procede per prove. La prima è evangelica, «quanto tesoro volle / Nostro Segnore in prima da san Pietro / ch’ei ponesse le chiavi in sua balìa?» (vv. 90-92). La seconda viene dagli Atti degli apostoli, nessuno chiese oro a Mattia quando prese il posto di Giuda. Poi c’è il danno, «la vostra avarizia il mondo attrista, / calcando i buoni e sollevando i pravi» (vv. 104-105). L’Apocalisse fornisce l’immagine della donna che si prostituisce con i re. Infine l’accusa di idolatria, «fatto v’avete dio d’oro e d’argento» (v. 112). La chiusura nomina Costantino. Dante parla come un credente che difende la Chiesa da chi la guida male.",
+  "a": "Dante deve risolvere un problema di autorità, perché un laico, per di più esiliato, sta giudicando dei papi. Lo risolve con una premessa, «io non so s’i’ mi fui qui troppo folle» (v. 88), e con un riconoscimento, la «reverenza de le somme chiavi» (v. 101). La carica resta sacra, l’uomo che la occupa può essere indegno. Su questa distinzione si regge tutto il discorso.\n\nGli argomenti sono scritturali, come in una predica. Pietro e Mattia mostrano una Chiesa delle origini senza denaro. L’Apocalisse (XVII) offre la donna «che siede sopra l’acque» (v. 107) e si unisce ai re della terra. Dante, riprendendo una lettura diffusa fra i francescani spirituali, applica alla Curia un’immagine che nel testo biblico riguardava Roma pagana. L’idolatria è un crescendo, perché gli idolatri adorano un dio, i simoniaci cento, uno per moneta.\n\nIl finale tocca la storia. «Ahi, Costantin, di quanto mal fu matre, / non la tua conversion, ma quella dote / che da te prese il primo ricco patre!» (vv. 115-117). La donazione era un documento con cui l’imperatore avrebbe ceduto al papa Silvestro il potere su Roma e sull’Occidente. Oggi sappiamo che è un falso dell’VIII secolo, e lo dimostrò Lorenzo Valla nel 1440. Dante la credeva autentica e la considerava un errore, giuridico e morale, come argomenterà nella Monarchia.\n\nLa scena comica che precede, il papa che parla con i piedi e sbaglia persona, prepara il terreno. Il ridicolo toglie autorità a chi la pretendeva intera, e la condanna di Bonifacio, vivo e nemico, passa per bocca di un suo predecessore. Virgilio approva, e il sentimento privato dell’esule si trasforma in una causa pubblica."
+ },
+ "noti": [
+  {
+   "a": 46,
+   "b": 57,
+   "p": "«Chiunque tu sia, tu che tieni sotto quello che dovrebbe stare sopra, anima triste, piantata come un palo», cominciai a dire, «se ci riesci, parla». Io stavo come il frate che confessa l’assassino malvagio, il quale, quando è già piantato nella terra, lo richiama per rimandare la morte. E lui gridò: «Sei già qui, in piedi? Sei già qui, in piedi, Bonifacio? Allora il libro del futuro mi ha ingannato di diversi anni. Ti sei saziato così in fretta di quelle ricchezze per cui non hai avuto paura di prendere con un imbroglio la bella donna, e poi di rovinarla?».",
+   "s": "Dante si rivolge a un papa capovolto, e la posizione dice già tutto, perché chi doveva guardare in alto ha guardato il denaro. Il paragone con il frate scambia le parti, dato che un laico ascolta la confessione di un pontefice. L’equivoco sul nome è un’invenzione comica e serve a uno scopo molto serio, quello di condannare Bonifacio VIII, vivo nel 1300. La bella donna è la Chiesa, che Bonifacio, secondo i suoi nemici, aveva ottenuto spingendo Celestino V a rinunciare."
+  },
+  {
+   "a": 100,
+   "b": 117,
+   "p": "«E se non me lo impedisse ancora il rispetto per le chiavi supreme che hai avuto nella vita felice, userei parole anche più dure. La vostra avidità rattrista il mondo, schiaccia i buoni e innalza i malvagi. A pastori come voi pensava l’Evangelista quando vide la donna seduta sulle acque che si prostituiva con i re, quella che nacque con sette teste, e che dalle dieci corna ebbe forza, finché al suo sposo piacque la virtù. Vi siete fatti un dio d’oro e d’argento. E che differenza c’è fra voi e chi adora gli idoli, tranne che loro ne pregano uno e voi cento? Ah, Costantino, di quanto male è stata madre non la tua conversione, ma quella dote che ha ricevuto da te il primo papa ricco!».",
+   "s": "È il cuore dell’invettiva. Dante rispetta la carica e condanna chi l’ha occupata. L’accusa ha una conseguenza politica, perché quando chi guida la Chiesa pensa ai soldi il mondo intero si rovescia. Il linguaggio viene dalla Bibbia, e Dante usa contro i papi la loro stessa autorità. La donna dell’Apocalisse rappresenta la Chiesa che si vende ai re. Alla fine indica l’origine del male nella donazione di Costantino, cioè nel momento in cui la Chiesa cominciò ad avere un potere terreno."
+  }
+ ],
+ "parole": [
+  [
+   "«io li cantava cotai note» (v. 118)",
+   "Dante dice al papa, senza riguardi, quello che pensa",
+   "«cantarle a qualcuno», rimproverare con franchezza"
+  ],
+  [
+   "«Fatto v’avete dio d’oro e d’argento» (v. 112)",
+   "l’accusa ai papi di adorare il denaro",
+   "si cita contro chi mette il guadagno davanti a tutto, soprattutto se ricopre un ruolo pubblico"
+  ],
+  [
+   "«così sottosopra» (v. 80)",
+   "la posizione del papa capovolto",
+   "«sottosopra» per una cosa rovesciata o in disordine"
+  ]
+ ],
+ "aned": [
+  [
+   "L’indice di percezione della corruzione 2025, Svizzera sesta con 80 punti su 100, 182 Paesi considerati; il nepotismo fra i punti deboli",
+   "swissinfo, febbraio 2026; swissinfo, dettagli"
+  ],
+  [
+   "La compravendita delle cariche di balivo e il sorteggio introdotto da alcuni cantoni",
+   "Peter Steiner, «Venalità degli uffici», Dizionario storico della Svizzera"
+  ],
+  [
+   "Lorenzo Valla e la falsa donazione di Costantino (1440); l’edizione di Basilea del 1520",
+   "House of European History; estratto da Carlo Ginzburg, Università di Trieste"
+  ],
+  [
+   "L’Emmental, la lettera al giornale, la padella che prende fuoco, la telefonata alla persona sbagliata, il concorso già deciso, il distributore automatico",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dalle note e dalle schede dell’edizione SEI vengono il racconto di Simon mago, la spiegazione dei pozzetti, la propagginazione degli assassini, i dati sui papi, la citazione di Landino e quella di Villani (letti quindi attraverso la SEI), il gioco di parole sugli Orsini, la spiegazione dell’Apocalisse, l’infondatezza della storia di Carlo d’Angiò, l’enciclica di Benedetto XV, l’espressione «cantarle chiare». Dalle note del Dante Lab vengono la scure di Benvenuto, l’interpretazione simbolica del gesto (Spitzer, Tavoni), l’unzione rovesciata, la discussione sulla data dei vv. 79-87. Da Filippo Zanini vengono la parodia dei sacramenti, la «pietra» e la successione capovolta dei papi. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Al v. 18 «battezzatori» può indicare i preti oppure i fonti. Al v. 51 la morte che «cessa» può essere quella del corpo, rimandata, o quella dell’anima, evitata con il pentimento. Ai vv. 106-111 l’uso dell’Apocalisse si allontana dal testo biblico. Non sappiamo se la profezia su Clemente V sia stata scritta prima o dopo la sua morte.",
+ "coll": "Celestino V in Inf. III, 59-60; gli avari di Chiesa in Inf. VII; Farinata e la conoscenza del futuro in Inf. X, 100-108; Bonifacio VIII in Inf. XXVII, 85-111; papa Adriano V in Purg. XIX; Costantino in Par. XX, 55-60; l’invettiva di san Pietro in Par. XXVII. Il canto XX presenta gli indovini.",
+ "bib": [
+  "Note a Inferno XIX, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Filippo Zanini, «Simulacra gentium argentum et aurum. Parodia sacra e polemica anticlericale nell’Inferno», in «L’Alighieri», 39, 2012, pp. 133-147 (flore.unifi.it).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Oh Simon mago, oh sciagurati suoi seguaci, che le cose di Dio, destinate a essere spose (*spose*) della bontà, voi, avidi (*rapaci*),",
+  "mettete in vendita (*avolterate*) per oro e per argento, ora è giusto (*convien*) che la tromba suoni per voi, perché state nella terza bolgia.",
+  "Eravamo già sopra la tomba successiva (*seguente tomba*), saliti su quella parte del ponte (*scoglio*) che cade a piombo (*piomba*) proprio sul centro del fosso.",
+  "Oh somma sapienza, quanta maestria (*arte*) fai vedere in cielo, sulla terra e nel mondo del male (*mal mondo*), e con quanta giustizia distribuisce (*comparte*) la tua potenza (*virtù*)!",
+  "Vidi che sulle pareti (*coste*) e sul fondo la pietra grigia (*livida*) era piena di buchi (*fóri*), tutti della stessa larghezza (*d’un largo tutti*), e ciascuno era rotondo.",
+  "Non mi sembravano meno larghi (*ampi*) né più grandi di quelli che nel mio bel San Giovanni sono fatti come posto per chi battezza (*battezzatori*);",
+  "uno di questi, non sono ancora molti anni, lo ruppi io per uno che ci stava affogando (*annegava*): e questa sia la prova (*suggel*) che toglie a tutti il dubbio (*ch’ogn’omo sganni*).",
+  "Fuori dalla bocca di ciascuno uscivano (*soperchiava*) i piedi di un peccatore e le gambe fino alla coscia (*grosso*), e il resto stava dentro.",
+  "A tutti erano in fiamme (*accese*) tutte e due le piante dei piedi; e per questo le giunture (*giunte*) guizzavano così forte che avrebbero spezzato legacci e funi (*ritorte e strambe*).",
+  "Come nelle cose unte la fiamma di solito (*suole*) scorre soltanto (*pur*) sulla superficie esterna (*strema buccia*), così succedeva lì dai calcagni alle punte.",
+  "«Maestro, chi è quello che si dispera (*si cruccia*), e scalcia (*guizzando*) più degli altri suoi compagni (*consorti*)», dissi, «e che una fiamma più rossa (*roggia*) consuma (*succia*)?».",
+  "E lui a me: «Se vuoi che ti porti laggiù, per la parete che è meno ripida (*più giace*), saprai da lui chi è e quali sono le sue colpe (*torti*)».",
+  "E io: «Quello che piace a te, a me sta bene (*m’è bel*): tu sei il signore, e sai che non mi stacco (*non mi parto*) dalla tua volontà, e sai anche ciò che non dico (*si tace*)».",
+  "Arrivammo allora sul quarto argine; girammo e scendemmo a sinistra (*a mano stanca*), laggiù nel fondo bucherellato (*foracchiato*) e stretto (*arto*).",
+  "E il buon maestro non mi staccò ancora dal suo fianco (*anca*), finché non mi portò (*mi giunse*) al buco (*rotto*) di quello che piangeva così con le gambe (*zanca*).",
+  "«Chiunque tu sia, che tieni sotto la parte di sopra (*’l di sù*), anima infelice (*trista*) piantata (*commessa*) come un palo», cominciai a dire, «se puoi, di’ una parola (*fa motto*)».",
+  "Stavo come il frate che confessa l’assassino traditore (*perfido assessin*), che, quando è già infilato nella buca (*poi ch’è fitto*), lo chiama ancora perché la morte aspetti (*cessa*).",
+  "E lui gridò: «Sei già lì in piedi (*costì ritto*), sei già lì in piedi, Bonifacio? Lo scritto, dove leggo il futuro, mi ha mentito di parecchi anni.",
+  "Ti sei stancato così presto (*sì tosto... sazio*) di quella ricchezza (*quell’aver*) per la quale non hai avuto paura di prendere con l’inganno (*tòrre a ’nganno*) la bella donna, la Chiesa, e poi di farne scempio (*strazio*)?».",
+  "Diventai come quelli che restano lì, quasi presi in giro (*quasi scornati*), perché non capiscono ciò che è stato loro risposto, e non sanno che cosa ribattere.",
+  "Allora Virgilio disse: «Digli subito (*tosto*): ‘Non sono lui, non sono chi pensi’»; e io risposi come mi era stato ordinato (*imposto*).",
+  "A queste parole lo spirito storse (*storse*) tutti e due i piedi; poi, con un sospiro e con voce di pianto, mi disse: «Allora che cosa vuoi (*richiedi*) da me?",
+  "Se sapere chi sono ti sta così a cuore (*ti cal cotanto*) che per questo sei sceso lungo la parete (*la ripa corsa*), sappi che indossai (*fui vestito*) il grande manto;",
+  "e davvero (*veramente*) fui figlio dell’orsa, tanto desideroso (*cupido*) di far avanzare i miei orsetti che lassù misi in borsa le ricchezze (*l’avere*), e qui me stesso.",
+  "Sotto la mia testa sono stati trascinati (*tratti*) gli altri che prima di me (*precedetter me*) hanno venduto cose sacre (*simoneggiando*), schiacciati (*piatti*) nelle spaccature (*fessure*) della pietra.",
+  "Laggiù cascherò anch’io, quando verrà quello che credevo tu fossi, nel momento in cui ti feci quella domanda improvvisa (*sùbito dimando*).",
+  "Ma è già più lungo il tempo in cui mi sono bruciato (*mi cossi*) i piedi, e in cui sono stato così sottosopra, di quello che lui passerà piantato (*piantato*) qui con i piedi rossi:",
+  "perché dopo di lui verrà, da occidente (*di ver’ ponente*), un pastore senza legge, dalle azioni più sporche (*di più laida opra*), tale che è giusto che copra (*ricuopra*) lui e me.",
+  "Sarà un nuovo Giasone, di cui si legge nei Maccabei; e come con quello il suo re fu arrendevole (*molle*), così sarà con questo chi governa (*regge*) la Francia».",
+  "Non so se qui fui troppo temerario (*folle*), perché gli risposi proprio (*pur*) con questo tono (*metro*): «Ah, adesso dimmi: quanto tesoro volle",
+  "Nostro Signore da san Pietro, prima di mettergli le chiavi in mano (*in sua balìa*)? Di sicuro non chiese altro che ‘Vienimi dietro’.",
+  "Né Pietro né gli altri presero a Mattia oro o argento, quando fu tirato a sorte (*sortito*) per il posto che l’anima colpevole (*ria*) aveva perso.",
+  "Perciò resta lì (*ti sta*), perché sei punito bene; e fa’ buona guardia (*guarda ben*) al denaro rubato (*mal tolta moneta*) che ti rese coraggioso (*ardito*) contro Carlo.",
+  "E se non fosse che ancora me lo proibisce (*lo mi vieta*) il rispetto (*reverenza*) per le somme chiavi che hai tenuto nella vita felice (*lieta*),",
+  "userei parole ancora più pesanti (*gravi*); perché la vostra avidità (*avarizia*) rende triste il mondo, calpesta i buoni e solleva i malvagi (*pravi*).",
+  "A voi pastori pensò (*s’accorse*) l’Evangelista, quando vide quella che siede sopra le acque prostituirsi (*puttaneggiar*) con i re;",
+  "quella che nacque con sette teste, e dalle dieci corna ebbe forza (*argomento*), finché la virtù piacque al suo sposo (*marito*).",
+  "Vi siete fatti un dio d’oro e d’argento; e che differenza c’è (*che altro è*) fra voi e chi adora gli idoli (*idolatre*), se non che loro ne pregano uno e voi cento?",
+  "Ah, Costantino, di quanto male fu madre (*matre*), non la tua conversione, ma quel dono (*dote*) che prese da te il primo papa ricco (*ricco patre*)!».",
+  "E mentre gli cantavo questa musica (*cotai note*), fosse la rabbia o la coscienza a morderlo, tirava calci forti (*forte spingava*) con tutti e due i piedi.",
+  "Credo proprio che alla mia guida piacesse, perché con una faccia (*labbia*) molto contenta ascoltò sempre (*sempre attese*) il suono delle parole vere che pronunciavo (*espresse*).",
+  "Perciò mi prese con tutte e due le braccia; e dopo avermi sollevato tutto sul petto, risalì (*rimontò*) per la strada da cui era sceso.",
+  "E non si stancò di tenermi stretto a sé (*a sé distretto*), finché (*sì*) non mi ebbe portato in cima (*colmo*) all’arco che fa da passaggio (*tragetto*) dal quarto al quinto argine.",
+  "Qui posò dolcemente (*soavemente*) il carico, con dolcezza per via (*per*) dello scoglio malridotto (*sconcio*) e ripido (*erto*), che sarebbe un passaggio faticoso (*duro varco*) anche per le capre.",
+  "Da lì mi si aprì davanti (*mi fu scoperto*) un altro vallone."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=KOa9s7d2U4I",
+  "b": []
+ },
+ "img": [
+  [
+   "19-187",
+   46,
+   51,
+   "Dante davanti al papa piantato a testa in giù"
+  ]
+ ],
+ "fig": [
+  [
+   "Apostrofe",
+   1,
+   1,
+   [
+    "_O Simon mago, o miseri seguaci_"
+   ],
+   "Il canto si apre gridando in faccia a Simon mago e si avvia alla fine gridando in faccia a Costantino. In mezzo, una lode alla sapienza di Dio."
+  ],
+  [
+   "Metafora",
+   3,
+   4,
+   [
+    "deon essere _spose,_ e voi rapaci",
+    "per oro e per argento _avolterate,_"
+   ],
+   "Le cose sacre sono spose, venderle è farle prostituire. La Chiesa è una bella donna sposata per denaro, gli Orsini sono una cucciolata di orsi."
+  ],
+  [
+   "Metonimia",
+   5,
+   5,
+   [
+    "or convien che per voi _suoni la tromba,_"
+   ],
+   "La tromba sta per il giudizio di Dio, il manto e le chiavi per l’autorità del papa."
+  ],
+  [
+   "Apostrofe",
+   10,
+   10,
+   [
+    "_O somma sapïenza,_ quanta è l’arte"
+   ],
+   "Il canto si apre gridando in faccia a Simon mago e si avvia alla fine gridando in faccia a Costantino. In mezzo, una lode alla sapienza di Dio."
+  ],
+  [
+   "Similitudine",
+   16,
+   17,
+   [
+    "_Non mi parean men ampi né maggiori_",
+    "che que’ che son _nel mio bel San Giovanni,_"
+   ],
+   "I paragoni vengono dal battistero, dalla cucina, dal cantiere e dal patibolo, cioè dalla Firenze di tutti i giorni."
+  ],
+  [
+   "Similitudine",
+   28,
+   28,
+   [
+    "_Qual suole il fiammeggiar de le cose unte_"
+   ],
+   "I paragoni vengono dal battistero, dalla cucina, dal cantiere e dal patibolo, cioè dalla Firenze di tutti i giorni."
+  ],
+  [
+   "Antitesi",
+   46,
+   46,
+   [
+    "«O qual che se’ che _’l di sù tien di sotto,_"
+   ],
+   "Tutto è rovesciato, l’alto e il basso, il denaro e l’uomo, i buoni e i malvagi."
+  ],
+  [
+   "Similitudine",
+   47,
+   47,
+   [
+    "anima trista _come pal commessa»,_"
+   ],
+   "I paragoni vengono dal battistero, dalla cucina, dal cantiere e dal patibolo, cioè dalla Firenze di tutti i giorni."
+  ],
+  [
+   "Similitudine",
+   49,
+   50,
+   [
+    "Io stava _come ’l frate che confessa_",
+    "_lo perfido assessin,_ che, poi ch’è fitto,"
+   ],
+   "I paragoni vengono dal battistero, dalla cucina, dal cantiere e dal patibolo, cioè dalla Firenze di tutti i giorni."
+  ],
+  [
+   "Ripetizione",
+   52,
+   53,
+   [
+    "Ed el gridò: _«Se’ tu già costì ritto,_",
+    "_se’ tu già costì ritto,_ Bonifazio?"
+   ],
+   "Niccolò ripete la domanda perché non crede alle proprie orecchie; Virgilio fa ripetere a Dante la risposta, come a chi non sente bene."
+  ],
+  [
+   "Metafora",
+   57,
+   57,
+   [
+    "_la bella donna,_ e poi di farne strazio?»."
+   ],
+   "Le cose sacre sono spose, venderle è farle prostituire. La Chiesa è una bella donna sposata per denaro, gli Orsini sono una cucciolata di orsi."
+  ],
+  [
+   "Ripetizione",
+   62,
+   62,
+   [
+    "_‘Non son colui, non son colui_ che credi’»;"
+   ],
+   "Niccolò ripete la domanda perché non crede alle proprie orecchie; Virgilio fa ripetere a Dante la risposta, come a chi non sente bene."
+  ],
+  [
+   "Metonimia",
+   69,
+   69,
+   [
+    "sappi ch’i’ fui vestito del _gran manto;_"
+   ],
+   "La tromba sta per il giudizio di Dio, il manto e le chiavi per l’autorità del papa."
+  ],
+  [
+   "Metafora",
+   70,
+   72,
+   [
+    "e veramente fui _figliuol de l’orsa,_",
+    "cupido sì per avanzar _li orsatti,_",
+    "che sù l’avere e qui _me misi in borsa._"
+   ],
+   "Le cose sacre sono spose, venderle è farle prostituire. La Chiesa è una bella donna sposata per denaro, gli Orsini sono una cucciolata di orsi."
+  ],
+  [
+   "Antitesi",
+   72,
+   72,
+   [
+    "che _sù l’avere e qui me_ misi in borsa."
+   ],
+   "Tutto è rovesciato, l’alto e il basso, il denaro e l’uomo, i buoni e i malvagi."
+  ],
+  [
+   "Allitterazione",
+   74,
+   75,
+   [
+    "che _precedetter_ me simoneggiando,",
+    "_per le fessure de la pietra piatti._"
+   ],
+   "Le p e le t schiacciano i papi uno sopra l’altro dentro la roccia."
+  ],
+  [
+   "Perifrasi",
+   87,
+   87,
+   [
+    "suo re, così fia lui _chi Francia regge»._"
+   ],
+   "Il re di Francia e Giuda non vengono nominati, e per tutti e due il giro di parole è un giudizio."
+  ],
+  [
+   "Domanda retorica",
+   90,
+   92,
+   [
+    "«Deh, or mi dì: _quanto tesoro volle_",
+    "Nostro Segnore in prima da san Pietro",
+    "_ch’ei ponesse le chiavi in sua balìa?_"
+   ],
+   "Dante incalza il papa come un avvocato dell’accusa. La prima domanda ha per risposta niente, la seconda ha per risposta nessuna differenza."
+  ],
+  [
+   "Perifrasi",
+   96,
+   96,
+   [
+    "al loco che perdé _l’anima ria._"
+   ],
+   "Il re di Francia e Giuda non vengono nominati, e per tutti e due il giro di parole è un giudizio."
+  ],
+  [
+   "Ironia",
+   97,
+   98,
+   [
+    "Però ti sta, ché _tu se’ ben punito;_",
+    "e _guarda ben la mal tolta moneta_"
+   ],
+   "Dante raccomanda al dannato di fare buona guardia a un denaro che non gli serve più."
+  ],
+  [
+   "Metonimia",
+   101,
+   101,
+   [
+    "la reverenza de _le somme chiavi_"
+   ],
+   "La tromba sta per il giudizio di Dio, il manto e le chiavi per l’autorità del papa."
+  ],
+  [
+   "Antitesi",
+   105,
+   105,
+   [
+    "_calcando i buoni e sollevando i pravi._"
+   ],
+   "Tutto è rovesciato, l’alto e il basso, il denaro e l’uomo, i buoni e i malvagi."
+  ],
+  [
+   "Allegoria",
+   107,
+   108,
+   [
+    "quando _colei che siede sopra l’acque_",
+    "_puttaneggiar coi regi_ a lui fu vista;"
+   ],
+   "La donna dell’Apocalisse, seduta sulle acque e legata ai re, rappresenta la Chiesa corrotta dal potere."
+  ],
+  [
+   "Domanda retorica",
+   113,
+   114,
+   [
+    "e _che altro è da voi a l’idolatre,_",
+    "se non ch’elli uno, e voi ne orate cento?"
+   ],
+   "Dante incalza il papa come un avvocato dell’accusa. La prima domanda ha per risposta niente, la seconda ha per risposta nessuna differenza."
+  ],
+  [
+   "Apostrofe",
+   115,
+   115,
+   [
+    "_Ahi, Costantin,_ di quanto mal fu matre,"
+   ],
+   "Il canto si apre gridando in faccia a Simon mago e si avvia alla fine gridando in faccia a Costantino. In mezzo, una lode alla sapienza di Dio."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c19.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i peccatori della terza bolgia (vv. 1-6)?",
+   "o": [
+    "I simoniaci, che hanno venduto le cose sacre",
+    "Gli avari, che hanno tenuto per sé tutto il loro denaro",
+    "Gli eretici, che hanno negato le verità della Chiesa",
+    "Gli indovini, che hanno preteso di conoscere il futuro"
+   ],
+   "a": 0,
+   "s": "Prendono il nome da Simon mago, che negli Atti degli Apostoli vuole comprare da san Pietro il potere di dare lo Spirito Santo."
+  },
+  {
+   "id": "c19.2",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa sono paragonati i fori nella pietra (vv. 13-21)?",
+   "o": [
+    "Alle finestre rotonde di una chiesa vista da lontano",
+    "Ai pozzetti per il battesimo in San Giovanni, a Firenze",
+    "Alle tombe aperte che circondano la città di Dite",
+    "Alle tane scavate dagli animali nel fianco della montagna"
+   ],
+   "a": 1,
+   "s": "«Non mi parean men ampi né maggiori / che que’ che son nel mio bel San Giovanni» (vv. 16-17)."
+  },
+  {
+   "id": "c19.3",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante dice di avere rotto uno di quei pozzetti (vv. 19-21)?",
+   "o": [
+    "Per sbaglio, durante una festa per un battesimo",
+    "Per nascondere dei documenti prima dell’esilio",
+    "Per rabbia contro i preti che lo avevano offeso",
+    "Per salvare qualcuno che stava soffocando lì dentro"
+   ],
+   "a": 3,
+   "s": "«Rupp’io per un che dentro v’annegava» (v. 20). Con queste parole vuole mettere fine alle voci su quel gesto."
+  },
+  {
+   "id": "c19.4",
+   "k": "mc",
+   "l": 1,
+   "q": "Come sono puniti i simoniaci (vv. 22-30)?",
+   "o": [
+    "Sono piantati a testa in giù, con i piedi che bruciano",
+    "Sono sepolti fino al collo, con la testa avvolta dal fuoco",
+    "Sono appesi per le mani sopra un lago di pece",
+    "Camminano a piedi nudi sopra delle monete roventi"
+   ],
+   "a": 0,
+   "s": "Fuori dai fori escono i piedi e le gambe. La fiamma scorre sulle piante come su una superficie unta (vv. 28-30)."
+  },
+  {
+   "id": "c19.5",
+   "k": "mc",
+   "l": 1,
+   "q": "A chi si paragona Dante mentre ascolta il dannato (vv. 49-51)?",
+   "o": [
+    "A un giudice che interroga un testimone impaurito",
+    "A un frate che confessa un assassino condannato a morte",
+    "A un bambino che parla con qualcuno caduto in un pozzo",
+    "A un medico che ascolta il cuore di un malato grave"
+   ],
+   "a": 1,
+   "s": "Gli assassini venivano sepolti a testa in giù. Dante, un laico, fa la parte del confessore, e il papa quella del criminale."
+  },
+  {
+   "id": "c19.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Per chi lo scambia Niccolò III (vv. 52-57)?",
+   "o": [
+    "Per san Pietro, venuto a liberarlo dalla pena",
+    "Per Bonifacio VIII, che dovrà prendere il suo posto",
+    "Per suo nipote, che aspettava da molti anni in fondo alla bolgia",
+    "Per un diavolo venuto a spingerlo più in basso"
+   ],
+   "a": 1,
+   "s": "«Se’ tu già costì ritto, Bonifazio?» (v. 53). In questo modo Dante annuncia la condanna di un papa che nel 1300 era ancora vivo."
+  },
+  {
+   "id": "c19.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa vuol dire Niccolò con «figliuol de l’orsa» e «li orsatti» (vv. 70-72)?",
+   "o": [
+    "Che da bambino era stato allevato in mezzo ai boschi",
+    "Che il suo carattere era feroce come quello di un animale",
+    "Che nello stemma della Chiesa è raffigurato un orso",
+    "Che era della famiglia Orsini e ha favorito i suoi parenti"
+   ],
+   "a": 3,
+   "s": "Gioca sul nome della famiglia. Per arricchire i parenti ha messo il denaro in borsa, e adesso nella borsa, cioè nella bolgia, c’è lui."
+  },
+  {
+   "id": "c19.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede quando arriva un nuovo papa simoniaco (vv. 73-78)?",
+   "o": [
+    "Prende il posto del precedente, che scivola più in fondo",
+    "Quello che c’era prima viene liberato e sale in Purgatorio",
+    "I diavoli scavano per lui un foro più largo e profondo",
+    "I due vengono messi uno di fronte all’altro in fori vicini"
+   ],
+   "a": 0,
+   "s": "I papi stanno «per le fessure de la pietra piatti» (v. 75), uno sotto l’altro. Niccolò aspetta Bonifacio, e dopo Bonifacio verrà Clemente V."
+  },
+  {
+   "id": "c19.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa ricorda Dante a Niccolò con gli esempi di Pietro e di Mattia (vv. 90-96)?",
+   "o": [
+    "Che nella Chiesa delle origini le cariche non si pagavano",
+    "Che gli apostoli erano poveri perché nessuno li aiutava",
+    "Che gli apostoli litigavano spesso per le cariche",
+    "Che Giuda era stato scelto dagli altri senza consultare Cristo"
+   ],
+   "a": 0,
+   "s": "Cristo a Pietro chiese soltanto «Viemmi retro» (v. 93), e Mattia fu scelto tirando a sorte."
+  },
+  {
+   "id": "c19.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa frena Dante dal parlare ancora più duramente (vv. 100-103)?",
+   "o": [
+    "Il consiglio di Virgilio di essere prudente",
+    "Il dolore che prova per quell’uomo",
+    "Il rispetto per la carica di papa",
+    "La paura che il dannato si vendichi"
+   ],
+   "a": 2,
+   "s": "«La reverenza de le somme chiavi» (v. 101). Dante distingue la carica, che merita rispetto, dall’uomo che l’ha usata male."
+  },
+  {
+   "id": "c19.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Di che cosa è accusato l’imperatore Costantino (vv. 115-117)?",
+   "o": [
+    "Di avere donato ricchezze e potere al papa",
+    "Di avere tolto a Roma il titolo di capitale dell’impero",
+    "Di essersi convertito soltanto per interesse politico",
+    "Di avere perseguitato i cristiani prima di convertirsi"
+   ],
+   "a": 0,
+   "s": "Dante credeva autentica la donazione di Costantino. Il documento era un falso, come dimostrò Lorenzo Valla nel 1440."
+  },
+  {
+   "id": "c19.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Come reagisce Virgilio alle parole di Dante (vv. 121-126)?",
+   "o": [
+    "Gli tappa la bocca e chiede scusa al dannato",
+    "È contento, lo abbraccia e lo riporta in braccio sul ponte",
+    "Lo rimprovera a lungo, perché ha mancato di rispetto a un papa",
+    "Si allontana in silenzio e lo lascia risalire da solo"
+   ],
+   "a": 1,
+   "s": "«Con sì contenta labbia sempre attese / lo suon de le parole vere espresse» (vv. 122-123)."
+  },
+  {
+   "id": "c19.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Niccolò III scambia Dante per Bonifacio VIII.",
+   "a": 1,
+   "s": "«Se’ tu già costì ritto, Bonifazio?» (v. 53)."
+  },
+  {
+   "id": "c19.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Bonifacio VIII è già all’Inferno quando Dante passa.",
+   "a": 0,
+   "s": "Nell’aprile 1300 è vivo, e morirà nel 1303. Niccolò lo aspetta."
+  },
+  {
+   "id": "c19.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio è infastidito dall’invettiva di Dante.",
+   "a": 0,
+   "s": "Lo ascolta «con sì contenta labbia» (v. 122), con il viso soddisfatto."
+  },
+  {
+   "id": "c19.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante rispetta comunque «le somme chiavi», cioè la dignità del papa.",
+   "a": 1,
+   "s": "Dice che la reverenza per le chiavi gli vieta di usare parole «ancor più gravi» (v. 103)."
+  },
+  {
+   "id": "c19.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali papi sono condannati o annunciati in questo canto come simoniaci?",
+   "o": [
+    [
+     "Celestino V",
+     0
+    ],
+    [
+     "Niccolò III",
+     1
+    ],
+    [
+     "Pietro",
+     0
+    ],
+    [
+     "Clemente V",
+     1
+    ],
+    [
+     "Bonifacio VIII",
+     1
+    ]
+   ],
+   "s": "Clemente V è il «pastor sanza legge» (v. 83) che arriverà dopo Bonifacio. San Pietro è l’esempio opposto, perché a lui Cristo non chiese denaro (vv. 90-93)."
+  },
+  {
+   "id": "c19.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale bolgia sono puniti i simoniaci?",
+   "a": 3,
+   "s": "«Però che ne la terza bolgia state» (v. 6)."
+  },
+  {
+   "id": "c19.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il mago da cui prende nome il peccato di chi vende le cose sacre",
+   "a": [
+    "Simon mago",
+    "simone",
+    "Simone mago"
+   ]
+  },
+  {
+   "id": "c19.20",
+   "k": "br",
+   "l": 2,
+   "q": "L’imperatore a cui si attribuiva la donazione alla Chiesa",
+   "a": [
+    "Costantino",
+    "costantino"
+   ]
+  },
+  {
+   "id": "c19.21",
+   "k": "br",
+   "l": 2,
+   "q": "Il papa che gli altri dannati aspettano al posto di Dante",
+   "a": [
+    "Bonifacio VIII",
+    "bonifacio",
+    "Bonifazio"
+   ]
+  },
+  {
+   "id": "c19.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "La tromba contro Simon mago",
+    "I fori e il battistero",
+    "In braccio a Virgilio",
+    "Lo scambio di persona",
+    "L’orsa e gli orsetti",
+    "L’invettiva",
+    "La risalita"
+   ],
+   "y": [
+    "vv. 1-12",
+    "vv. 13-30",
+    "vv. 31-51",
+    "vv. 52-66",
+    "vv. 67-87",
+    "vv. 88-117",
+    "vv. 118-133"
+   ]
+  },
+  {
+   "id": "c19.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 46-54.",
+   "fmt": "v",
+   "a": 46,
+   "b": 54,
+   "v": [
+    "«O qual che se’ che ’l di sù tien di sotto,",
+    "anima trista come pal commessa»,",
+    "comincia’io a dir, «se puoi, fa {{motto}}».",
+    "Io stava come ’l frate che {{confessa}}",
+    "lo perfido assessin, che, poi ch’è {{fitto}},",
+    "richiama lui per che la morte cessa.",
+    "Ed el gridò: «Se’ tu già costì {{ritto}},",
+    "se’ tu già costì ritto, Bonifazio?",
+    "Di parecchi anni mi mentì lo {{scritto}}."
+   ],
+   "alt": [
+    [
+     "petto",
+     "piatti"
+    ],
+    [
+     "cessa",
+     "vieta"
+    ],
+    [
+     "petto",
+     "piedi"
+    ],
+    [
+     "petto",
+     "corsa"
+    ],
+    [
+     "petto",
+     "punito"
+    ]
+   ],
+   "ex": [
+    "risposto",
+    "molle",
+    "opra"
+   ]
+  },
+  {
+   "id": "c19.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 100-108.",
+   "fmt": "v",
+   "a": 100,
+   "b": 108,
+   "v": [
+    "E se non fosse ch’ancor lo mi {{vieta}}",
+    "la reverenza de le somme chiavi",
+    "che tu tenesti ne la vita lieta,",
+    "io userei parole ancor più {{gravi}};",
+    "ché la vostra avarizia il mondo {{attrista}},",
+    "calcando i buoni e sollevando i pravi.",
+    "Di voi pastor s’accorse il {{Vangelista}},",
+    "quando colei che siede sopra l’{{acque}}",
+    "puttaneggiar coi regi a lui fu vista;"
+   ],
+   "alt": [
+    [
+     "lieta",
+     "attrista"
+    ],
+    [
+     "chiavi",
+     "soperchiava"
+    ],
+    [
+     "Vangelista",
+     "sganni"
+    ],
+    [
+     "vista",
+     "molle"
+    ],
+    [
+     "piacque",
+     "anni"
+    ]
+   ],
+   "ex": [
+    "piomba",
+    "credi",
+    "tosto"
+   ]
+  },
+  {
+   "id": "c19.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "O Simon mago, o miseri seguaci",
+    "che le cose di Dio, che di {{bontate}}",
+    "deon essere spose, e voi {{rapaci}}",
+    "per oro e per argento avolterate,",
+    "or convien che per voi suoni la tromba,",
+    "però che ne la terza bolgia {{state}}.",
+    "Già eravamo, a la seguente {{tomba}},",
+    "montati de lo scoglio in quella {{parte}}",
+    "ch’a punto sovra mezzo ’l fosso piomba."
+   ],
+   "alt": [
+    [
+     "state",
+     "discese"
+    ],
+    [
+     "seguaci",
+     "Matia"
+    ],
+    [
+     "avolterate",
+     "tace"
+    ],
+    [
+     "tromba",
+     "dote"
+    ],
+    [
+     "arte",
+     "giace"
+    ]
+   ],
+   "ex": [
+    "molle",
+    "gravi",
+    "stanca"
+   ]
+  },
+  {
+   "id": "c19.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 13-21.",
+   "fmt": "v",
+   "a": 13,
+   "b": 21,
+   "v": [
+    "Io vidi per le coste e per lo fondo",
+    "piena la pietra livida di fóri,",
+    "d’un largo tutti e ciascun era tondo.",
+    "Non mi parean men ampi né {{maggiori}}",
+    "che que’ che son nel mio bel San Giovanni,",
+    "fatti per loco d’i {{battezzatori}};",
+    "l’un de li quali, ancor non è molt’{{anni}},",
+    "rupp’io per un che dentro v’{{annegava}}:",
+    "e questo sia suggel ch’ogn’omo {{sganni}}."
+   ],
+   "alt": [
+    [
+     "battezzatori",
+     "arco"
+    ],
+    [
+     "maggiori",
+     "parto"
+    ],
+    [
+     "sganni",
+     "tromba"
+    ],
+    [
+     "soperchiava",
+     "molle"
+    ],
+    [
+     "anni",
+     "legge"
+    ]
+   ],
+   "ex": [
+    "pianto",
+    "fitto",
+    "patre"
+   ]
+  },
+  {
+   "id": "c19.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 16-24 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Non mi sembravano meno larghi ({{ampi}}) né più grandi di quelli che nel mio bel San Giovanni sono fatti come posto per chi battezza ({{battezzatori}}); uno di questi, non sono ancora molti anni, lo ruppi io per uno che ci stava affogando ({{annegava}}): e questa sia la prova ({{suggel}}) che toglie a tutti il dubbio ({{ch’ogn’omo sganni}}). Fuori dalla bocca di ciascuno uscivano ({{soperchiava}}) i piedi di un peccatore e le gambe fino alla coscia, e il resto stava dentro."
+   ],
+   "alt": [
+    [
+     "consorti",
+     "sconcio"
+    ],
+    [
+     "erto",
+     "espresse"
+    ],
+    [
+     "trista",
+     "colmo"
+    ],
+    [
+     "livida",
+     "più giace"
+    ],
+    [
+     "strazio",
+     "idolatre"
+    ],
+    [
+     "rimontò",
+     "tratti"
+    ]
+   ],
+   "ex": [
+    "imposto",
+    "sconcio",
+    "arte"
+   ],
+   "a": 16,
+   "b": 24
+  },
+  {
+   "id": "c19.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 121-129 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Credo proprio che alla mia guida piacesse, perché con una faccia ({{labbia}}) molto contenta ascoltò sempre ({{sempre attese}}) il suono delle parole vere che pronunciavo ({{espresse}}). Perciò mi prese con tutte e due le braccia; e dopo avermi sollevato tutto sul petto, risalì ({{rimontò}}) per la strada da cui era sceso. E non si stancò di tenermi stretto a sé, finché non mi ebbe portato in cima ({{colmo}}) all’arco che fa da passaggio ({{tragetto}}) dal quarto al quinto argine."
+   ],
+   "alt": [
+    [
+     "si tace",
+     "mi giunse"
+    ],
+    [
+     "commessa",
+     "quasi scornati"
+    ],
+    [
+     "forte spingava",
+     "anca"
+    ],
+    [
+     "sùbito dimando",
+     "roggia"
+    ],
+    [
+     "lieta",
+     "trista"
+    ],
+    [
+     "guizzando",
+     "fa motto"
+    ]
+   ],
+   "ex": [
+    "ch’ogn’omo sganni",
+    "simoneggiando",
+    "argomento"
+   ],
+   "a": 121,
+   "b": 129
+  },
+  {
+   "id": "c19.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "O Simon mago, o miseri seguaci / che le cose di Dio, che di bontate / deon essere spose, e voi rapaci",
+     "Oh Simon mago, oh sciagurati suoi seguaci, che le cose di Dio, destinate a essere spose della bontà, voi, avidi"
+    ],
+    [
+     "Io vidi per le coste e per lo fondo / piena la pietra livida di fóri, / d’un largo tutti e ciascun era tondo.",
+     "Vidi che sulle pareti e sul fondo la pietra grigia era piena di buchi, tutti della stessa larghezza, e ciascuno era rotondo."
+    ],
+    [
+     "Qual suole il fiammeggiar de le cose unte / muoversi pur su per la strema buccia, / tal era lì dai calcagni a le punte.",
+     "Come nelle cose unte la fiamma di solito scorre soltanto sulla superficie esterna, così succedeva lì dai calcagni alle punte."
+    ],
+    [
+     "Quivi soavemente spuose il carco, / soave per lo scoglio sconcio ed erto / che sarebbe a le capre duro varco.",
+     "Qui posò dolcemente il carico, con dolcezza per via dello scoglio malridotto e ripido, che sarebbe un passaggio faticoso anche per le capre."
+    ]
+   ],
+   "s": "I versi sono 1-3, 13-15, 28-30, 130-132."
+  },
+  {
+   "id": "c19.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Io stava come ’l frate che confessa / lo perfido assessin, che, poi ch’è fitto, / richiama lui per che la morte cessa.",
+    "Ed el gridò: «Se’ tu già costì ritto, / se’ tu già costì ritto, Bonifazio? / Di parecchi anni mi mentì lo scritto.",
+    "Se’ tu sì tosto di quell’aver sazio / per lo qual non temesti tòrre a ’nganno / la bella donna, e poi di farne strazio?».",
+    "Tal mi fec’io, quai son color che stanno, / per non intender ciò ch’è lor risposto, / quasi scornati, e risponder non sanno.",
+    "Allor Virgilio disse: «Dilli tosto: / ‘Non son colui, non son colui che credi’»; / e io rispuosi come a me fu imposto."
+   ],
+   "y": [
+    "vv. 49-51",
+    "vv. 52-54",
+    "vv. 55-57",
+    "vv. 58-60",
+    "vv. 61-63"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c19.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’allitterazione.",
+   "v": [
+    "che _precedetter_ me simoneggiando,",
+    "_per le fessure de la pietra piatti._"
+   ],
+   "a": 74,
+   "s": "Le p e le t schiacciano i papi uno sopra l’altro dentro la roccia.",
+   "f": "Allitterazione"
+  },
+  {
+   "id": "c19.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "suo re, così fia lui _chi Francia regge»._"
+   ],
+   "a": 87,
+   "s": "Il re di Francia e Giuda non vengono nominati, e per tutti e due il giro di parole è un giudizio.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c19.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "«O qual che se’ che _’l di sù tien di sotto,_"
+   ],
+   "a": 46,
+   "s": "Tutto è rovesciato, l’alto e il basso, il denaro e l’uomo, i buoni e i malvagi.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c19.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_Non mi parean men ampi né maggiori_ / che que’ che son _nel mio bel San Giovanni,_ (v. 16)",
+     "Similitudine"
+    ],
+    [
+     "_O somma sapïenza,_ quanta è l’arte (v. 10)",
+     "Apostrofe"
+    ],
+    [
+     "quando _colei che siede sopra l’acque_ / _puttaneggiar coi regi_ a lui fu vista; (v. 107)",
+     "Allegoria"
+    ],
+    [
+     "e _che altro è da voi a l’idolatre,_ / se non ch’elli uno, e voi ne orate cento? (v. 113)",
+     "Domanda retorica"
+    ],
+    [
+     "al loco che perdé _l’anima ria._ (v. 96)",
+     "Perifrasi"
+    ]
+   ]
+  },
+  {
+   "id": "c19.35",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni espressione al significato che ha nel canto.",
+   "c": [
+    [
+     "«io li cantava cotai note» (v. 118)",
+     "Dante dice al papa, senza riguardi, quello che pensa"
+    ],
+    [
+     "«Fatto v’avete dio d’oro e d’argento» (v. 112)",
+     "l’accusa ai papi di adorare il denaro"
+    ],
+    [
+     "«così sottosopra» (v. 80)",
+     "la posizione del papa capovolto"
+    ]
+   ]
+  },
+  {
+   "id": "c19.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "I diavoli frustano ruffiani e seduttori",
+    "Il volo in groppa a Gerione",
+    "Dante davanti al papa piantato a testa in giù",
+    "La caccia agli scialacquatori"
+   ],
+   "a": 2,
+   "im": "19-187",
+   "s": "Canto XIX, vv. 46-51."
+  },
+  {
+   "id": "c19.37",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "19-187",
+   "z": [
+    [
+     "I piedi dei simoniaci",
+     53,
+     65,
+     99,
+     97
+    ],
+    [
+     "Virgilio",
+     17,
+     42,
+     38,
+     84
+    ],
+    [
+     "Dante",
+     39,
+     49,
+     56,
+     80
+    ]
+   ],
+   "s": "Dante davanti al papa piantato a testa in giù, vv. 46-51."
+  },
+  {
+   "id": "c19.38",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca la parte del corpo dei simoniaci che esce dai fori.",
+   "im": "19-187",
+   "z": [
+    [
+     53,
+     65,
+     99,
+     97
+    ]
+   ],
+   "s": "I piedi dei simoniaci. Dante davanti al papa piantato a testa in giù, vv. 46-51."
+  }
+ ]
+}

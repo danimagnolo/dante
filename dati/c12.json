@@ -1,0 +1,1529 @@
+{
+ "n": 12,
+ "r": "XII",
+ "t": "Il Minotauro, i Centauri e il fiume di sangue",
+ "br": "Per scendere al settimo cerchio bisogna passare da una frana, sorvegliata dal Minotauro. Virgilio lo fa infuriare e intanto corre giù con Dante. Sotto scorre il Flegetonte, un fiume di sangue bollente in cui sono immersi i violenti contro il prossimo, più a fondo quanto più grave è la colpa. Migliaia di Centauri li sorvegliano con le frecce. Il saggio Chirone si accorge che Dante muove le pietre, e affida ai due una guida, Nesso, che indica i tiranni e li porta al guado.",
+ "pt": [
+  "Il fiume è una scala di gravità, con i tiranni immersi fino alle ciglia e altri fino ai piedi.",
+  "Custodi metà uomini e metà animali raccontano la violenza, che abbassa l’uomo alla bestia.",
+  "Le cause della violenza sono la cupidigia e l’ira, «cieca» l’una e «folle» l’altra.",
+  "La roccia è franata per il terremoto avvenuto alla morte di Cristo."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VII, primo girone; una frana, poi il Flegetonte, fiume di sangue bollente"
+  ],
+  [
+   "Custode",
+   "Il Minotauro; i Centauri, guidati da Chirone"
+  ],
+  [
+   "Peccatori",
+   "Violenti contro il prossimo, cioè tiranni, omicidi, predoni"
+  ],
+  [
+   "Pena",
+   "Bollono nel sangue, più o meno immersi secondo la colpa; chi emerge troppo è colpito dalle frecce"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, dopo le quattro del mattino"
+  ]
+ ],
+ "contr": "Chi ha versato il sangue degli altri ci sta dentro, e il sangue bolle, come bolliva quello di chi colpiva. La corrispondenza è per analogia, e Dante la rende misurabile. Il fiume è profondo per i tiranni e basso per i meno colpevoli, sicché la gravità della colpa si potrebbe leggere su un’asta graduata, come il livello di un lago.",
+ "intro": [
+  "Il canto XII comincia con una frana e finisce con un guado. Fra l’una e l’altro ci sono un mostro che si morde, una squadra di arcieri a quattro zampe e un fiume di sangue in cui sono immersi, ciascuno alla sua profondità, i violenti contro il prossimo. È anche il primo canto in cui un guardiano dell’Inferno fa da guida al posto di Virgilio.",
+  "Nel canto XI Virgilio ci ha dato la mappa, e adesso si tratta di camminare. Il primo reparto del basso Inferno è quello della violenza, e il primo girone riguarda la violenza che conosciamo meglio, quella contro gli altri. Ci aspetteremmo urla, sangue, corpi che lottano, e qualcosa di tutto questo c’è. Dante però sceglie di farci guardare soprattutto i guardiani, e ai dannati riserva poche parole, come se avessero già avuto in vita tutta l’attenzione che meritavano.",
+  "I guardiani sono mostri per metà uomini e per metà animali. Prima troviamo il Minotauro, poi i Centauri, e la scelta è coerente con il peccato. Chi usa la violenza, in qualche momento, ha lasciato che la parte animale prendesse il comando. I due incontri però vanno in modo opposto. Con il primo non si può ragionare, con i secondi sì, e il motivo sta in un vecchio insegnante dalla barba lunga.",
+  "Tenete d’occhio i piedi di Dante. In questo canto spostano le pietre, vengono notati, e alla fine diventano un problema, perché il fiume da attraversare scotta e serve qualcuno che lo porti in groppa."
+ ],
+ "parti": [
+  {
+   "t": "La frana e il Minotauro",
+   "bl": [
+    {
+     "a": 1,
+     "b": 9,
+     "p": "Il posto in cui arrivammo per scendere il pendio era di montagna e, per via di quello che c’era, tale che chiunque avrebbe evitato di guardarlo. Com’è quella frana che colpì l’Adige nel fianco a valle di Trento, per un terremoto o per mancanza di sostegno, dove dalla cima del monte da cui si staccò fino al piano la roccia è così crollata che darebbe un passaggio a chi si trovasse in alto,",
+     "c": [
+      "Per descrivere l’ingresso al settimo cerchio Dante prende una frana vera, a sud di Trento. Con buona probabilità pensa ai Lavini di Marco, vicino a Rovereto, un’enorme distesa di massi che si può ancora visitare, anche se alcuni studiosi propongono un altro punto della valle e nessuno sa se lui ci sia passato di persona o ne abbia letto in un trattato. Ragiona da geologo, e si chiede se la causa sia stata un terremoto oppure il «sostegno manco», cioè l’acqua che aveva scavato la base.",
+      "Su quella frana sono state trovate, verso il 1990, più di mille orme di dinosauri. Dante ha guardato quei sassi, o chi li aveva descritti, senza sapere che sotto i piedi c’erano già le tracce di altri mostri.",
+      "Noi abbiamo un esempio più vicino. Il 30 settembre 1513 una parte del Monte Crenone, sopra Biasca, precipitò nella valle e chiuse lo sbocco del Blenio con un muro di detriti. Dietro si formò un lago lungo cinque chilometri. Il 20 maggio 1515 la diga naturale cedette, e un’onda di acqua e fango scese fino al Lago Maggiore, portandosi via anche il ponte della Torretta a Bellinzona. È la Buzza di Biasca. Se Dante fosse nato due secoli dopo e un po’ più a nord, la similitudine avrebbe potuto cominciare così."
+     ]
+    },
+    {
+     "a": 10,
+     "b": 27,
+     "p": "Tale era la discesa di quel burrone; e sull’orlo della parete spaccata stava distesa la vergogna di Creta, che fu concepita nella vacca finta; e quando ci vide si morse da sola, come uno che la rabbia consuma dentro. Il mio saggio gli gridò: «Credi forse che qui ci sia il duca d’Atene, che su nel mondo ti diede la morte? Vattene, bestia, perché questo non viene istruito da tua sorella, ma passa per vedere le vostre pene». Com’è quel toro che rompe i lacci nel momento in cui ha già ricevuto il colpo mortale, e non sa camminare ma saltella qua e là, così vidi fare il Minotauro; e lui, attento, gridò: «Corri al passaggio; finché è infuriato, è bene che tu scenda».",
+     "c": [
+      "Sull’orlo della frana è sdraiato il Minotauro, e Dante lo chiama «l’infamïa di Creti», la vergogna di Creta, prima di farne il nome. Nel mito la regina Pasifae si innamorò di un toro, si nascose dentro una vacca di legno costruita da Dedalo e mise al mondo un essere mezzo uomo e mezzo bestia. Il re lo chiuse nel labirinto e gli dava da mangiare ragazzi ateniesi, finché Teseo, il «duca d’Atene», lo uccise con l’aiuto della sorella del mostro, Arianna, che gli aveva insegnato come ritrovare l’uscita con un filo.",
+      "Quando vede i due viaggiatori il Minotauro si morde. Il gesto lo conosciamo, perché lo aveva fatto anche Filippo Argenti nel canto VIII, e racconta una rabbia che non trova bersaglio e si accontenta del primo corpo disponibile, il proprio. Virgilio se ne approfitta. Gli ricorda la sconfitta, gli nomina la sorella, lo chiama «bestia», e il mostro perde la testa. La similitudine lo paragona a un toro ferito nel mattatoio, che ha strappato la corda troppo tardi e saltella senza direzione.",
+      "«Corri al varco», grida la guida, e si passa. La ragione ha vinto la forza bruta con una provocazione ben calcolata. Chi ha assistito a una discussione in cui uno resta calmo e l’altro si infuria sa già chi dei due finirà per dire qualcosa di cui pentirsi."
+     ]
+    },
+    {
+     "a": 28,
+     "b": 30,
+     "p": "Così prendemmo la via giù per lo scarico di quelle pietre, che spesso si muovevano sotto i miei piedi per il peso insolito.",
+     "c": [
+      "Una sola terzina, e un particolare da escursionista. Chi è sceso da una pietraia in montagna conosce il rumore dei sassi che partono sotto gli scarponi. Qui si muovono per il «novo carco», il peso di un vivo, che lì non era mai passato. Come già la barca di Flegiàs, anche la frana si accorge che Dante ha un corpo, e fra poco se ne accorgerà qualcun altro."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 30
+  },
+  {
+   "t": "Perché la roccia è crollata",
+   "bl": [
+    {
+     "a": 31,
+     "b": 45,
+     "p": "Io camminavo pensieroso; e lui disse: «Tu pensi forse a questa frana, sorvegliata da quella rabbia bestiale che ho appena spento. Devi sapere che l’altra volta che scesi quaggiù nel basso Inferno questa roccia non era ancora caduta. Ma certamente poco prima, se calcolo bene, che venisse colui che portò via a Dite la grande preda del cerchio più alto, la profonda valle puzzolente tremò da ogni parte così forte che pensai che l’universo provasse amore, per il quale c’è chi crede che il mondo sia tornato più volte nel caos; e in quel momento questa vecchia roccia, qui e altrove, si rovesciò in questo modo».",
+     "c": [
+      "Virgilio indovina i pensieri di Dante e gli dà una spiegazione che mette insieme geologia e fede. Il Vangelo racconta che alla morte di Gesù la terra tremò. Dante prende la frase alla lettera e ne calcola le conseguenze sotto terra, dove la roccia si è spaccata. Virgilio c’era. Era già sceso una volta, ai tempi della maga Eritone di cui ci ha parlato nel canto IX, e allora la parete era intera.",
+      "Poco dopo il terremoto arrivò «colui che la gran preda / levò a Dite». È Cristo, che scese nel Limbo a liberare i patriarchi, e Virgilio come sempre evita di nominarlo. Ne parla come di un condottiero che torna a casa con il bottino.",
+      "Molto bella è la reazione che Virgilio ricorda di avere avuto. Non sapendo che cosa stesse succedendo, pensò che l’universo «sentisse amor». La frase va spiegata, perché viene da Empedocle, un filosofo greco che abbiamo incontrato nel Limbo. Secondo lui il mondo esiste grazie alla discordia, che tiene separati gli elementi, e quando prevale l’amore tutto si fonde e torna il caos. Virgilio, pagano, aveva sentito l’amore di Cristo scuotere l’Inferno, e lo aveva spiegato con il libro sbagliato e con la parola giusta."
+     ]
+    },
+    {
+     "a": 46,
+     "b": 51,
+     "p": "«Ma guarda bene giù a valle, perché si avvicina il fiume di sangue in cui bolle chi fa del male agli altri con la violenza». Oh cupidigia cieca e rabbia pazza, che ci spronate così nella vita breve, e poi in quella eterna ci immergete così male!",
+     "c": [
+      "Il fiume è annunciato in un verso, «la riviera del sangue», e il nome, Flegetonte, lo sapremo soltanto nel canto XIV. Prima di descriverlo Dante alza la voce. Nell’apostrofe dei vv. 49-51 indica le due cause della violenza, la «cupidigia», cioè la voglia di avere, e l’«ira». La prima è cieca, la seconda è pazza, e insieme «ci sproni», ci piantano gli speroni nei fianchi.",
+      "Notate il pronome. Dante dice «ci», e si mette fra i cavalli. Poi fa un conto elementare, perché da una parte c’è la «vita corta» e dall’altra quella eterna. Le cronache nere, anche quelle dei nostri giornali, confermano la diagnosi con una certa monotonia. Se si tolgono i soldi e la rabbia, rimane poco altro."
+     ]
+    }
+   ],
+   "a": 31,
+   "b": 51
+  },
+  {
+   "t": "I Centauri",
+   "bl": [
+    {
+     "a": 52,
+     "b": 66,
+     "p": "Vidi un ampio fossato piegato ad arco, come uno che abbraccia tutto il piano, secondo quello che aveva detto la mia guida; e fra il piede della parete e il fossato correvano in fila i Centauri, armati di frecce, come nel mondo erano abituati ad andare a caccia. Vedendoci scendere, si fermarono tutti, e dal gruppo se ne staccarono tre con archi e frecce scelte prima; e uno gridò da lontano: «A quale pena venite, voi che scendete il pendio? Ditelo da lì; se no, tiro con l’arco». Il mio maestro disse: «La risposta la daremo a Chirone, quando saremo vicini; la tua voglia è sempre stata troppo frettolosa, e ti è andata male».",
+     "c": [
+      "Dalla pietraia si vede un fossato curvo, e sulla riva corre una fila di Centauri, uomini fino alla vita e cavalli per il resto. Sono armati di arco, e si muovono «come solien nel mondo andare a caccia». La similitudine fa venire freddo, se si pensa a quale sia la selvaggina. I commentatori antichi ci vedevano i cavalieri mercenari che ai tempi di Dante attraversavano la Toscana al servizio di chi pagava.",
+      "La scena seguente è quella di un posto di blocco. Tutti si fermano, tre si staccano con le armi pronte, e uno grida da lontano la frase che si grida sempre, dite da lì chi siete o sparo. Virgilio non si scompone. Riconosce il soldato impulsivo, si rifiuta di trattare con lui e chiede del superiore. Gli ricorda anche, con una certa perfidia, che la fretta gli è già costata cara una volta."
+     ]
+    },
+    {
+     "a": 67,
+     "b": 75,
+     "p": "Poi mi toccò con il gomito e disse: «Lui è Nesso, che per la bella Deianira perse la vita e che si vendicò da sé. Al centro, con gli occhi abbassati sul petto, c’è il grande Chirone, il maestro di Achille; e quell’altro è Folo, che l’ira riempì tutto. Girano attorno al fosso a migliaia, colpendo con le frecce qualunque anima emerga dal sangue più di quanto la sua colpa le ha dato in sorte».",
+     "c": [
+      "«Mi tentò» è un gesto da compagni di banco, un colpetto per richiamare l’attenzione prima di dire qualcosa sottovoce. Le presentazioni sono tre. Nesso è quello che ha gridato. Nel mito si innamorò di Deianira, la moglie di Ercole, e cercò di rapirla mentre la trasportava attraverso un fiume. Ercole lo colpì con una freccia avvelenata, e lui, morendo, regalò alla donna la propria camicia intrisa di sangue, dicendole che era un filtro d’amore. Quando anni dopo Ercole la indossò, il veleno lo uccise. Ecco perché «fé di sé la vendetta elli stesso».",
+      "Chirone è un caso a parte. Era saggio, conosceva la medicina e la musica, e gli antichi gli affidavano i figli da educare, fra i quali Achille. Sta in mezzo e «al petto si mira», guarda in basso, in un atteggiamento da persona che pensa prima di parlare. Folo è ricordato soltanto per la sua furia.",
+      "Il loro lavoro consiste nel far rispettare i livelli. Ogni anima ha la sua profondità, assegnata dalla colpa, e chi cerca di sollevarsi anche di poco riceve una freccia. Detto fra noi, nessuno dei tre sembra in pena. Sono dei violenti messi a sorvegliare altri violenti, e l’incarico li ha resi quasi disciplinati."
+     ]
+    }
+   ],
+   "a": 52,
+   "b": 75
+  },
+  {
+   "t": "Chirone",
+   "bl": [
+    {
+     "a": 76,
+     "b": 84,
+     "p": "Ci avvicinammo a quelle bestie veloci. Chirone prese una freccia, e con la cocca si tirò indietro la barba sulle mascelle. Quando ebbe scoperto la grande bocca, disse ai compagni: «Vi siete accorti che quello dietro muove ciò che tocca? I piedi dei morti non fanno così». E la mia buona guida, che gli era già arrivata al petto, dove le due nature si uniscono,",
+     "c": [
+      "Per parlare Chirone deve prima trovare la bocca. Ha una barba enorme, e se la sposta con la cocca della freccia, cioè con la parte dietro, quella con l’intaglio. Uno strumento di morte diventa un pettine, e in quel gesto tranquillo c’è tutto il personaggio. Molti lettori ricordano questo particolare più dei nomi dei tiranni.",
+      "Poi dimostra di essere un buon osservatore. Gli altri hanno visto due intrusi, lui ha guardato i piedi e i sassi, e ha notato che uno dei due «move ciò ch’el tocca». È il ragionamento di un medico, o di un investigatore, che parte da un indizio minimo e arriva alla conclusione. Non la comunica a Dante, la comunica ai colleghi, come si fa nelle visite in reparto.",
+      "Virgilio intanto gli è arrivato davanti, e gli arriva al petto, nel punto in cui «le due nature son consorti», dove l’uomo e il cavallo sono uniti come marito e moglie. La misura ci fa capire quanto sia grande il Centauro, e quanto coraggio ci voglia per andargli così vicino."
+     ]
+    },
+    {
+     "a": 85,
+     "b": 99,
+     "p": "Rispose: «È vivo davvero, e così, da solo, devo mostrargli la valle buia; lo porta qui la necessità, e non il piacere. Una che lasciò il canto dell’alleluia mi affidò questo incarico nuovo; lui non è un ladro, e io non sono un’anima da ladro. Ma per quella forza in nome della quale muovo i miei passi su una strada così selvaggia, dacci uno dei tuoi, che ci stia accanto, che ci mostri dove si passa a guado e che porti costui in groppa, perché non è uno spirito che possa andare per l’aria». Chirone si voltò verso destra, e disse a Nesso: «Torna indietro e guidali così; e se un’altra schiera vi viene incontro, falla spostare».",
+     "c": [
+      "Con Minosse, con Caronte e con Pluto Virgilio aveva usato una formula, quasi una parola d’ordine. A Chirone spiega la situazione con rispetto, come a un collega. Dice che il viaggio è una necessità, che l’incarico viene da chi canta «alleluia», e quindi dal Paradiso, e aggiunge una precisazione divertente, nessuno di noi due è un ladro. Poi chiede una guida e un mezzo di trasporto, perché Dante pesa e il fiume scotta.",
+      "Chirone non fa domande. Si gira verso destra, dà l’ordine a Nesso, e con un verso gli affida anche la sicurezza, se incontrate un’altra pattuglia falla spostare. La scelta sembra fatta apposta per farci sorridere, perché Nesso era morto proprio trasportando una persona da una riva all’altra di un fiume. Gli danno una seconda possibilità, e questa volta il passeggero arriverà intero."
+     ]
+    }
+   ],
+   "a": 76,
+   "b": 99
+  },
+  {
+   "t": "Il fiume dei tiranni",
+   "bl": [
+    {
+     "a": 100,
+     "b": 114,
+     "p": "Ci muovemmo allora con la scorta fidata lungo la riva del bollore rosso, dove i bolliti mandavano urla acute. Vidi persone che erano sotto fino alle ciglia; e il grande Centauro disse: «Sono tiranni, che allungarono le mani sul sangue e sulla roba degli altri. Qui si piangono i danni fatti senza pietà; qui ci sono Alessandro e il feroce Dionisio, che fece passare alla Sicilia anni di dolore. E quella fronte con i capelli così neri è Ezzelino; l’altro, che è biondo, è Obizzo d’Este, il quale in verità fu ucciso dal figliastro su nel mondo». Allora mi girai verso il poeta, e lui disse: «Adesso lui ti sia primo, e io secondo».",
+     "c": [
+      "Nesso, che poco fa voleva tirare con l’arco, si trasforma in un accompagnatore impeccabile, e passa lungo la riva indicando i personaggi come farebbe in un museo. Nel punto più profondo ci sono i tiranni, di cui emergono soltanto gli occhi e i capelli. La definizione occupa un verso, «dier nel sangue e ne l’aver di piglio», misero le mani sulla vita e sui beni altrui. Sono ancora oggi le due accuse che si rivolgono ai dittatori.",
+      "Alla seconda la Svizzera ha dedicato una legge, perché qualcuno di questi signori, nel secolo scorso, aveva il conto da noi. Dal 1° luglio 2016 una legge federale regola il blocco, la confisca e la restituzione dei patrimoni illeciti dei potenti stranieri, in modo che il denaro torni ai Paesi a cui è stato tolto.",
+      "I primi due nomi vengono dalla storia antica. Dionisio è il tiranno di Siracusa, e Alessandro potrebbe essere Alessandro di Fere, un despota greco, oppure, secondo la lettura più antica, Alessandro Magno. Gli altri due sono quasi contemporanei di Dante. Ezzelino da Romano aveva governato con il terrore una parte del Veneto, Obizzo d’Este era stato signore di Ferrara e si diceva che lo avesse soffocato un figlio. Uno ha i capelli neri, l’altro è biondo. Uno stava con i ghibellini e l’altro con i guelfi, e Dante li mette vicini nello stesso sangue.",
+      "La notizia su Obizzo era una voce, e Dante si volta verso Virgilio come per chiedere conferma. La risposta è un gesto di grande correttezza professionale, «Questi ti sia or primo, e io secondo». In questo posto ne sa più lui, ascolta lui. Non tutti i maestri accettano di passare al secondo posto quando arriva uno specialista."
+     ]
+    },
+    {
+     "a": 115,
+     "b": 126,
+     "p": "Poco più avanti il Centauro si fermò sopra della gente che sembrava uscire da quel bollore fino alla gola. Ci mostrò un’ombra da una parte, sola, e disse: «Quello trafisse nel grembo di Dio il cuore che sul Tamigi riceve ancora onori». Poi vidi gente che teneva fuori dal fiume la testa e anche tutto il petto; e fra questi ne riconobbi parecchi. Così il sangue si faceva sempre più basso, fino a cuocere soltanto i piedi; e lì fu il nostro passaggio del fosso.",
+     "c": [
+      "La seconda profondità arriva alla gola, ed è quella degli assassini. Nesso ne indica uno che sta da solo, in disparte, e ne racconta la storia in due versi. È Guido di Montfort. Nel 1271, a Viterbo, mentre i cardinali erano riuniti per eleggere il papa, entrò in una chiesa durante la messa e uccise Enrico di Cornovaglia, suo cugino, per vendicare la morte del padre. Il «grembo di Dio» è la chiesa, e la metafora rende il delitto simile a quello di chi ammazza un bambino in braccio alla madre. Il cuore della vittima fu portato in Inghilterra, e secondo il racconto dei cronisti stava in una coppa d’oro su un ponte del Tamigi.",
+      "L’ultima parola del v. 120 è discussa. Se si legge «si cola», quel cuore è ancora venerato. Se si legge «sì cola», con l’accento, sta ancora gocciolando, perché la vendetta non è arrivata. Pirovano preferisce la seconda possibilità, e un accento cambia tutta la scena.",
+      "Poi il livello scende, dalla gola al petto, dal petto ai piedi. Dante dice che fra quelli immersi a metà «assai riconobb’io», e non aggiunge nessun nome. Possiamo immaginare qualche volto incontrato a Firenze o in battaglia, a Campaldino, dove il poeta aveva combattuto a ventiquattro anni."
+     ]
+    }
+   ],
+   "a": 100,
+   "b": 126
+  },
+  {
+   "t": "L’altra metà del cerchio",
+   "bl": [
+    {
+     "a": 127,
+     "b": 139,
+     "p": "«Come da questa parte vedi il bollore che diminuisce sempre», disse il Centauro, «voglio che tu creda che da quest’altra il fondo scende sempre di più, finché si ricongiunge al punto in cui la tirannia deve gemere. Di là la giustizia divina tormenta quell’Attila che fu un flagello sulla terra, e Pirro e Sesto; e per l’eternità spreme le lacrime, che il bollore fa uscire, a Rinieri da Corneto e a Rinieri Pazzo, che fecero tanta guerra sulle strade». Poi si girò e ripassò il guado.",
+     "c": [
+      "Durante la traversata Nesso completa la spiegazione. Della cavalcata Dante non racconta niente, e ci lascia immaginare da soli come si stia seduti su un Centauro in mezzo a un fiume di sangue. Il fiume è un anello. Da una parte si abbassa fino al guado, dall’altra torna a scendere finché si ricongiunge al punto dei tiranni. La metà che non vedremo è popolata quanto quella che abbiamo visto, e il Centauro ne fa l’appello.",
+      "La lista mescola secoli e categorie. Attila, re degli Unni, era chiamato il «flagello» di Dio. Pirro è probabilmente il figlio di Achille, che nell’Eneide uccide il vecchio re Priamo davanti all’altare, e Sesto il figlio di Pompeo, che si era dato alla pirateria. Accanto a questi nomi da enciclopedia stanno due banditi dei tempi di Dante, Rinieri da Corneto e Rinieri Pazzo, che «fecero a le strade tanta guerra», rapinando i viaggiatori. Per chi doveva percorrere quelle strade per lavoro, probabilmente facevano più paura loro di Attila.",
+      "La giustizia «munge» le lacrime, e il verbo viene dalla stalla. Chi ha spremuto gli altri viene spremuto, goccia dopo goccia, e il sangue bollente apre gli occhi che in vita non avevano mai pianto.",
+      "L’ultimo verso chiude il canto senza cerimonie. Nesso si gira e torna al lavoro. Nessuno lo ringrazia, e Virgilio e il suo allievo, dall’altra parte del fiume, stanno già entrando in un bosco."
+     ]
+    }
+   ],
+   "a": 127,
+   "b": 139
+  }
+ ],
+ "dom": [
+  {
+   "q": "Confrontate il Minotauro con Virgilio (vv. 14-27). Con quali mezzi si affrontano, e perché vince il secondo?",
+   "r": "Il Minotauro ha la forza e la rabbia (vv. 14-15 e 22-24), Virgilio la parola e il tempismo (vv. 16-20 e 26-27). Vince chi osserva l’avversario e aspetta il momento giusto.",
+   "o": [
+    "Chiediti in quali situazioni di lavoro conviene lasciare sfogare una persona prima di parlarle."
+   ],
+   "i": 0
+  },
+  {
+   "q": "Secondo i vv. 49-51, da dove nasce la violenza? Vi sembra che Dante abbia dimenticato qualche causa?",
+   "r": "Dante nomina la cupidigia e l’ira. Puoi aggiungere la paura, l’odio per chi è diverso, l’ubbidienza a un ordine, il desiderio di essere ammirati dal gruppo.",
+   "o": [
+    "Prova a discutere se queste cause si possano ricondurre alle due di Dante oppure no."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Virgilio si rifiuta di rispondere a Nesso e vuole parlare con Chirone (vv. 64-72). Quali informazioni del testo spiegano la sua preferenza?",
+   "r": "Nesso minaccia prima di sapere (vv. 61-63) e ha la voglia «tosta» (v. 66); Chirone sta in mezzo, si guarda il petto, ha educato Achille (vv. 70-71). Virgilio sceglie l’interlocutore capace di ascoltare. Si può collegare alla differenza fra chi ha l’autorità e chi ha soltanto l’arma.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Che cosa rivela il gesto della barba e della freccia (vv. 77-79), se lo confrontate con la minaccia di Nesso (vv. 61-63)?",
+   "r": "I due usano lo stesso oggetto in modo opposto, uno per minacciare e l’altro per liberarsi la bocca e parlare. Chirone ha lo stesso potere di Nesso e non ha bisogno di mostrarlo.",
+   "o": [
+    "Chiediti quali persone, in un posto di lavoro, ottengono rispetto senza alzare la voce."
+   ],
+   "i": 3
+  },
+  {
+   "q": "Ricostruite i livelli del fiume nei vv. 103-126. Chi sta più sotto, chi più sopra, e quale idea di giustizia c’è dietro?",
+   "r": "I tiranni fino alle ciglia (v. 103), gli omicidi fino alla gola (v. 116), altri violenti fino al petto (vv. 121-122), i meno colpevoli fino ai piedi (v. 125). La pena è proporzionata al danno, e chi aveva più potere paga di più.",
+   "o": [
+    "Chiediti se nella realtà succeda la stessa cosa o il contrario."
+   ],
+   "i": 4
+  },
+  {
+   "q": "Nesso nomina nello stesso elenco un re barbaro, due guerrieri antichi e due rapinatori di strada (vv. 134-138). Che effetto fa questa vicinanza?",
+   "r": "Toglie grandezza ai primi e mostra che la violenza è la stessa, cambia soltanto la scala. Dante vuole che il lettore riconosca il male anche quando è vicino e senza gloria.",
+   "o": [
+    "Chiediti perché i grandi distruttori del passato finiscano nei film e i piccoli violenti nella cronaca."
+   ],
+   "i": 5
+  },
+  {
+   "q": "I guardiani del canto sono metà uomo e metà animale. Che cosa ci dice questa figura sulla violenza, e perché Chirone è diverso dal Minotauro?",
+   "r": "Tutti e due hanno una natura doppia, e nel Minotauro comanda la bestia, in Chirone l’uomo. La doppia natura riguarda ciascuno di noi, e il punto è quale delle due tiene le redini. Si può tornare ai vv. 49-51, dove siamo noi a essere spronati.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante mette i tiranni nel punto più profondo e i piccoli rapinatori più in alto. È giusto che chi ha più potere sia giudicato con più severità?",
+   "r": "Per Dante sì, perché il danno di un tiranno colpisce migliaia di persone. Si può confrontare con le sanzioni che dipendono dal reddito, come certe multe, o con la responsabilità di un capo rispetto a quella di un apprendista. Qualcuno può obiettare che la legge deve essere uguale per tutti, e la differenza fra uguaglianza e proporzione è un buon punto di arrivo.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Virgilio lascia il primo posto a Nesso, che è un Centauro e un violento. Da chi è possibile imparare qualcosa?",
+   "r": "Il v. 114 dice che in quel luogo Nesso ne sa di più. Conviene distinguere fra la competenza e il valore morale di una persona. Puoi pensare a un collega difficile da sopportare che però conosce il mestiere meglio di tutti.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Era lo loco ov’a scender la riva",
+  "venimmo, alpestro e, per quel che v’er’ anco,",
+  "tal, ch’ogne vista ne sarebbe schiva.",
+  "Qual è quella ruina che nel fianco",
+  "di qua da Trento l’Adice percosse,",
+  "o per tremoto o per sostegno manco,",
+  "che da cima del monte, onde si mosse,",
+  "al piano è sì la roccia discoscesa,",
+  "ch’alcuna via darebbe a chi sù fosse:",
+  "cotal di quel burrato era la scesa;",
+  "e ’n su la punta de la rotta lacca",
+  "l’infamïa di Creti era distesa",
+  "che fu concetta ne la falsa vacca;",
+  "e quando vide noi, sé stesso morse,",
+  "sì come quei cui l’ira dentro fiacca.",
+  "Lo savio mio inver’ lui gridò: «Forse",
+  "tu credi che qui sia ’l duca d’Atene,",
+  "che sù nel mondo la morte ti porse?",
+  "Pàrtiti, bestia, ché questi non vene",
+  "ammaestrato da la tua sorella",
+  "ma vassi per veder le vostre pene».",
+  "Qual è quel toro che si slaccia in quella",
+  "c’ha ricevuto già ’l colpo mortale,",
+  "che gir non sa, ma qua e là saltella,",
+  "vid’io lo Minotauro far cotale;",
+  "e quello accorto gridò: «Corri al varco;",
+  "mentre ch’e’ ’nfuria, è buon che tu ti cale».",
+  "Così prendemmo via giù per lo scarco",
+  "di quelle pietre, che spesso moviensi",
+  "sotto i miei piedi per lo novo carco.",
+  "Io gia pensando; e quei disse: «Tu pensi",
+  "forse a questa ruina, ch’è guardata",
+  "da quell’ira bestial ch’i’ ora spensi.",
+  "Or vo’ che sappi che l’altra fïata",
+  "ch’i’ discesi qua giù nel basso inferno,",
+  "questa roccia non era ancor cascata.",
+  "Ma certo poco pria, se ben discerno,",
+  "che venisse colui che la gran preda",
+  "levò a Dite del cerchio superno,",
+  "da tutte parti l’alta valle feda",
+  "tremò sì, ch’i’ pensai che l’universo",
+  "sentisse amor, per lo qual è chi creda",
+  "più volte il mondo in caòsso converso;",
+  "e in quel punto questa vecchia roccia,",
+  "qui e altrove, tal fece riverso.",
+  "Ma ficca li occhi a valle, ché s’approccia",
+  "la riviera del sangue in la qual bolle",
+  "qual che per vïolenza in altrui noccia».",
+  "Oh cieca cupidigia e ira folle,",
+  "che sì ci sproni ne la vita corta,",
+  "e ne l’etterna poi sì mal c’immolle!",
+  "Io vidi un’ampia fossa in arco torta,",
+  "come quella che tutto ’l piano abbraccia,",
+  "secondo ch’avea detto la mia scorta;",
+  "e tra ’l piè de la ripa ed essa, in traccia",
+  "corrien centauri, armati di saette,",
+  "come solien nel mondo andare a caccia.",
+  "Veggendoci calar, ciascun ristette,",
+  "e de la schiera tre si dipartiro",
+  "con archi e asticciuole prima elette;",
+  "e l’un gridò da lungi: «A qual martiro",
+  "venite voi che scendete la costa?",
+  "Ditel costinci; se non, l’arco tiro».",
+  "Lo mio maestro disse: «La risposta",
+  "farem noi a Chirón costà di presso:",
+  "mal fu la voglia tua sempre sì tosta».",
+  "Poi mi tentò, e disse: «Quelli è Nesso,",
+  "che morì per la bella Deianira,",
+  "e fé di sé la vendetta elli stesso.",
+  "E quel di mezzo, ch’al petto si mira,",
+  "è il gran Chirón, il qual nodrì Achille;",
+  "quell’altro è Folo, che fu sì pien d’ira.",
+  "Dintorno al fosso vanno a mille a mille,",
+  "saettando qual anima si svelle",
+  "del sangue più che sua colpa sortille».",
+  "Noi ci appressammo a quelle fiere isnelle:",
+  "Chirón prese uno strale, e con la cocca",
+  "fece la barba in dietro a le mascelle.",
+  "Quando s’ebbe scoperta la gran bocca,",
+  "disse a’ compagni: «Siete voi accorti",
+  "che quel di retro move ciò ch’el tocca?",
+  "Così non soglion far li piè d’i morti».",
+  "E ’l mio buon duca, che già li er’al petto,",
+  "dove le due nature son consorti,",
+  "rispuose: «Ben è vivo, e sì soletto",
+  "mostrar li mi convien la valle buia;",
+  "necessità ’l ci ’nduce, e non diletto.",
+  "Tal si partì da cantare alleluia",
+  "che mi commise quest’officio novo:",
+  "non è ladron, né io anima fuia.",
+  "Ma per quella virtù per cu’io movo",
+  "li passi miei per sì selvaggia strada,",
+  "danne un de’ tuoi, a cui noi siamo a provo,",
+  "e che ne mostri là dove si guada,",
+  "e che porti costui in su la groppa,",
+  "ché non è spirto che per l’aere vada».",
+  "Chirón si volse in su la destra poppa,",
+  "e disse a Nesso: «Torna, e sì li guida,",
+  "e fa cansar s’altra schiera v’intoppa».",
+  "Or ci movemmo con la scorta fida",
+  "lungo la proda del bollor vermiglio,",
+  "dove i bolliti facieno alte strida.",
+  "Io vidi gente sotto infino al ciglio;",
+  "e ’l gran centauro disse: «E’ son tiranni",
+  "che dier nel sangue e ne l’aver di piglio.",
+  "Quivi si piangon li spietati danni;",
+  "quivi è Alessandro, e Dïonisio fero",
+  "che fé Cicilia aver dolorosi anni.",
+  "E quella fronte c’ha ’l pel così nero,",
+  "è Azzolino; e quell’altro ch’è biondo,",
+  "è Opizzo da Esti, il qual per vero",
+  "fu spento dal figliastro sù nel mondo».",
+  "Allor mi volsi al poeta, e quei disse:",
+  "«Questi ti sia or primo, e io secondo».",
+  "Poco più oltre il centauro s’affisse",
+  "sovr’una gente che ’nfino a la gola",
+  "parea che di quel bulicame uscisse.",
+  "Mostrocci un’ombra da l’un canto sola,",
+  "dicendo: «Colui fesse in grembo a Dio",
+  "lo cor che ’n su Tamisi ancor si cola».",
+  "Poi vidi gente che di fuor del rio",
+  "tenean la testa e ancor tutto ’l casso;",
+  "e di costoro assai riconobb’io.",
+  "Così a più a più si facea basso",
+  "quel sangue, sì che cocea pur li piedi;",
+  "e quindi fu del fosso il nostro passo.",
+  "«Sì come tu da questa parte vedi",
+  "lo bulicame che sempre si scema»,",
+  "disse ’l centauro, «voglio che tu credi",
+  "che da quest’altra a più a più giù prema",
+  "lo fondo suo, infin ch’el si raggiunge",
+  "ove la tirannia convien che gema.",
+  "La divina giustizia di qua punge",
+  "quell’Attila che fu flagello in terra,",
+  "e Pirro e Sesto; e in etterno munge",
+  "le lagrime, che col bollor diserra,",
+  "a Rinier da Corneto, a Rinier Pazzo,",
+  "che fecero a le strade tanta guerra».",
+  "Poi si rivolse e ripassossi ’l guazzo."
+ ],
+ "gd": {
+  "q": "In che modo il canto mostra che la violenza rende l’uomo simile a una bestia?",
+  "b": "I custodi sono mostri metà uomini e metà animali, il Minotauro e i Centauri. Il Minotauro è pura rabbia e si morde da solo. I dannati sono immersi nel sangue che hanno versato e non hanno più voce, soltanto urla.",
+  "m": "La prima figura è il Minotauro, nato dall’unione di una donna e di un toro. Dante lo chiama «ira bestial» (v. 33), e Virgilio «bestia» (v. 19). La similitudine del toro colpito a morte che «gir non sa, ma qua e là saltella» (v. 24) mostra una forza senza direzione. Poi arrivano i Centauri, che corrono in fila «come solien nel mondo andare a caccia» (v. 57), e la preda sono gli uomini. Fra i due mostri c’è una differenza. Il Minotauro si può soltanto ingannare, Chirone ragiona, osserva e accetta di aiutare. La natura doppia riguarda ogni persona, e il canto mette davanti al lettore che cosa succede quando a comandare è la parte animale.",
+  "a": "Il canto gioca sulla figura dell’essere doppio. Il Minotauro ha la parte bestiale che prevale sull’umana, i Centauri mettono la testa sopra il cavallo, e in Chirone il punto di unione è descritto con esattezza, «dove le due nature son consorti» (v. 84). Il verbo suggerisce un matrimonio, una convivenza possibile. Dal mostro che si addenta fino al maestro di Achille c’è una scala, e il lettore la percorre insieme ai due viandanti.\n\nLa colpa è spiegata nell’apostrofe dei vv. 49-51. «Oh cieca cupidigia e ira folle, / che sì ci sproni ne la vita corta» unisce le due cause della violenza, e il pronome «ci» include chi scrive. Il verbo «sproni» appartiene al linguaggio dell’equitazione, e l’uomo violento diventa il cavallo. È lo stesso rovesciamento che nei Centauri si vede nel corpo.\n\nLa pena completa il discorso. Il sangue bollente risponde al sangue versato e alla collera che ribolliva, e la profondità misura la colpa. I tiranni sono sotto fino alle ciglia, gli assassini fino alla gola, altri mostrano il petto, gli ultimi hanno solo i piedi immersi. Fra i primi Nesso indica Dionisio di Siracusa, Ezzelino da Romano, Obizzo d’Este, e il giudizio morale diventa politico, perché chi ha il potere e lo usa con la forza moltiplica il danno. I dannati di questo girone quasi non parlano. A raccontarli è un Centauro, e la parola, che distingue l’uomo, passa a un essere che uomo lo è soltanto per metà."
+ },
+ "noti": [
+  {
+   "a": 46,
+   "b": 54,
+   "p": "«Adesso però guarda giù nella valle, perché si avvicina il fiume di sangue in cui bolle chiunque fa del male agli altri con la violenza». Oh avidità cieca e rabbia pazza, che ci spronate così nella vita breve, e poi in quella eterna ci mettete a bagno in questo modo orribile! Vidi un largo fossato curvo, che abbraccia tutta la pianura, come aveva detto la mia guida.",
+   "s": "Virgilio indica il Flegetonte, di cui per ora tace il nome, e chi ci è punito. Dante interrompe il racconto con un’apostrofe alla cupidigia e all’ira, le due passioni da cui nasce la violenza. La prima non vede, la seconda ha perso la ragione, e insieme ci guidano come un cavaliere guida il cavallo. L’antitesi fra la «vita corta» e quella «etterna» mette sulla bilancia un vantaggio di pochi anni e una pena senza fine."
+  },
+  {
+   "a": 103,
+   "b": 111,
+   "p": "Vidi persone che erano sotto fino alle ciglia; e il grande Centauro disse: «Sono tiranni, che allungarono le mani sul sangue e sulla roba degli altri. Qui si piangono i danni fatti senza pietà; qui ci sono Alessandro e il feroce Dionisio, che fece passare alla Sicilia anni di dolore. E quella fronte con i capelli così neri è Ezzelino; l’altro, che è biondo, è Obizzo d’Este».",
+   "s": "Nesso presenta i tiranni, i più colpevoli fra i violenti contro il prossimo, perché il loro potere moltiplica il danno. Il sangue li copre fino agli occhi, e le persone che facevano tremare una regione si riconoscono ormai soltanto dal colore dei capelli. Accanto a due tiranni antichi Dante mette due signori italiani del Duecento, e la vicinanza fa capire che la sua è anche un’accusa politica."
+  }
+ ],
+ "aned": [
+  [
+   "I Lavini di Marco, a sud di Rovereto, e le oltre mille orme di dinosauri",
+   "Zanichelli, A. Bosellini, scheda «I dinosauri dei Lavini di Marco»; Provincia autonoma di Trento; Visit Trentino"
+  ],
+  [
+   "La frana del Monte Crenone (30 settembre 1513) e la Buzza di Biasca (20 maggio 1515)",
+   "Christophe Bonnard, «Buzza di Biasca», Dizionario storico della Svizzera; A. De Pedrini e altri, Geographica Helvetica, 77, 2022"
+  ],
+  [
+   "La legge federale sui valori patrimoniali di provenienza illecita di persone politicamente esposte all’estero (LVP)",
+   "Dipartimento federale degli affari esteri"
+  ],
+  [
+   "La pietraia in montagna, il toro al mattatoio, il posto di blocco, la visita in reparto, il museo, lo specialista che ne sa più del capo",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dall’edizione SEI vengono l’idea che i protagonisti del canto siano i Centauri, la scena come una caccia, Virgilio che cede il posto a un’altra guida, il Minotauro come guardiano della frana, il legame fra il terremoto e la morte di Cristo, la maggiore severità verso i tiranni. Dalle note del Dante Lab vengono le discussioni sulla frana (Benvenuto da Imola e i Lavini di Marco), Empedocle, le due cause della violenza, i Centauri come cavalleria mercenaria, i miti di Nesso e Chirone, l’ipotesi di un ricordo di Campaldino. Da Donato Pirovano vengono i dubbi sul luogo della frana, l’identificazione di Alessandro, la simmetria fra Ezzelino e Obizzo, la lettura «sì cola», le identità di Pirro, Sesto e Rinieri. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "L’edizione SEI identifica Alessandro con Alessandro Magno, mentre gli studi recenti preferiscono Alessandro di Fere. Sull’aspetto del Minotauro i critici si dividono, perché il testo non dice se abbia la testa di toro o quella di uomo.",
+ "coll": "La selva dei suicidi comincia nel canto XIII, subito dopo il guado. Il nome del Flegetonte e l’origine dei fiumi infernali sono in Inf. XIV. Filippo Argenti, che si morde come il Minotauro, è nel canto VIII.",
+ "bib": [
+  "Note a Inferno XII, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Donato Pirovano, «Sangue (Inferno 12)», in Cento parole per cento canti, Università degli Studi di Milano (air.unimi.it).",
+  "Christophe Bonnard, «Buzza di Biasca», Dizionario storico della Svizzera (hls-dhs-dss.ch)."
+ ],
+ "ter": [
+  "Il posto dove arrivammo per scendere la riva era di montagna (*alpestro*) e, per quello che c’era lì (*v’er’anco*), tale che ogni sguardo lo avrebbe evitato (*sarebbe schiva*).",
+  "Com’è quella frana (*ruina*) che a valle (*di qua*) di Trento colpì nel fianco l’Adige, per un terremoto (*tremoto*) o perché mancava il sostegno (*sostegno manco*),",
+  "e in quel punto la roccia, dalla cima del monte da cui si staccò (*si mosse*) fino alla pianura, è franata (*discoscesa*) in modo da offrire una qualche strada a chi fosse in alto:",
+  "così era la discesa di quel burrone (*burrato*); e sull’orlo (*punta*) della parete spaccata (*rotta lacca*) stava sdraiata la vergogna (*l’infamïa*) di Creta, il Minotauro,",
+  "che fu concepito (*concetta*) nella vacca finta; e quando ci vide si morse da solo, come chi è sopraffatto (*fiacca*) dalla rabbia che ha dentro.",
+  "Il mio saggio maestro (*savio*) gli gridò: «Credi forse che qui ci sia il duca d’Atene, Teseo, che su nel mondo ti diede (*porse*) la morte?",
+  "Vattene (*Pàrtiti*), bestia, perché costui non viene istruito (*ammaestrato*) da tua sorella Arianna: passa di qui (*vassi*) per vedere le vostre pene».",
+  "Com’è il toro che strappa i lacci (*si slaccia*) nell’attimo in cui (*in quella*) ha già ricevuto il colpo mortale, e non sa più camminare (*gir*) ma barcolla (*saltella*) qua e là,",
+  "così vidi fare il Minotauro; e Virgilio, accorto, gridò: «Corri al passaggio (*varco*): finché è in preda alla furia, è bene che tu scenda (*ti cale*)».",
+  "Così prendemmo la via giù per lo scarico (*scarco*) di quelle pietre, che spesso si muovevano sotto i miei piedi per il peso insolito (*novo carco*).",
+  "Io camminavo (*gia*) pensieroso; e lui disse: «Tu forse pensi a questa frana (*ruina*), custodita da quella rabbia bestiale (*ira bestial*) che ho appena spento.",
+  "Devi sapere allora che l’altra volta (*altra fïata*) che scesi quaggiù nel basso Inferno, questa roccia non era ancora crollata (*cascata*).",
+  "Ma di certo poco prima, se giudico bene (*ben discerno*), che venisse colui che tolse a Dite la grande preda del cerchio più alto (*superno*), il Limbo,",
+  "da tutte le parti la profonda (*alta*) valle sporca (*feda*) tremò tanto che pensai che l’universo sentisse l’amore, per il quale c’è chi crede",
+  "che il mondo sia tornato (*converso*) più volte nel caos; e in quell’istante (*punto*) questa vecchia roccia, qui e altrove, si rovesciò (*fece riverso*) in questo modo.",
+  "Ma pianta (*ficca*) gli occhi giù a valle, perché si avvicina (*s’approccia*) il fiume (*riviera*) di sangue in cui bolle chiunque fa del male (*noccia*) agli altri con la violenza».",
+  "Oh cupidigia cieca, e rabbia pazza (*folle*), che ci pungoli (*ci sproni*) così nella vita breve, e poi in quella eterna ci metti a bagno (*c’immolle*) con tanto dolore!",
+  "Vidi un largo fossato (*ampia fossa*) piegato ad arco (*in arco torta*), perché abbraccia tutto il piano, come aveva detto la mia guida (*scorta*);",
+  "e fra il piede della parete e il fiume correvano i Centauri in fila (*in traccia*), con le loro frecce, come nel mondo erano abituati (*solien*) ad andare a caccia.",
+  "Quando ci videro scendere (*calar*), ciascuno si fermò (*ristette*), e dal gruppo (*schiera*) si staccarono in tre con archi e frecce (*asticciuole*) scelte prima;",
+  "e uno gridò da lontano: «Voi che scendete il pendio (*costa*), a quale pena (*martiro*) siete diretti? Parlate da lì dove siete (*costinci*), o tiro la corda dell’arco».",
+  "Il mio maestro disse: «La risposta la daremo a Chirone, quando saremo lì da voi (*costà di presso*); la tua voglia è sempre stata troppo frettolosa (*tosta*), e ti è costata cara (*Mal*)».",
+  "Poi mi toccò appena (*mi tentò*) e mi spiegò: «Quello è Nesso, che per la bella Deianira perse la vita e di sé si vendicò da solo (*elli stesso*).",
+  "Quello in mezzo, che si guarda (*si mira*) il petto, è il grande Chirone, che allevò (*nodrì*) Achille; quell’altro, che l’ira riempì da capo a piedi, è Folo.",
+  "Girano attorno al fosso a migliaia (*a mille a mille*), colpendo con le frecce ogni anima che esce (*si svelle*) dal sangue più di quanto la sua colpa le ha assegnato (*sortille*)».",
+  "Ci avvicinammo a quelle belve veloci (*isnelle*): Chirone prese una freccia (*strale*), e con la cocca si tirò la barba indietro, sulle mascelle.",
+  "Quando si fu scoperto la grande bocca, disse ai compagni: «Avete notato che quello di dietro (*di retro*) muove le cose che tocca?",
+  "I piedi dei morti non fanno così di solito (*Così non soglion*)». E la mia buona guida, che ormai gli stava davanti al petto, dove le due nature si uniscono (*son consorti*),",
+  "rispose: «Sì, è vivo, e così tutto solo devo (*mi convien*) mostrargli la valle buia; ce lo porta la necessità, e non il divertimento (*diletto*).",
+  "Una che lasciò per un poco il canto dell’alleluia (*Tal si partì*) mi affidò (*commise*) questo incarico mai visto (*officio novo*): lui non è un predone (*ladron*), né io un’anima ladra (*fuia*).",
+  "Ma in nome di quella forza (*virtù*) per la quale muovo i miei passi su una strada così aspra (*selvaggia*), dacci uno dei tuoi, a cui possiamo stare accanto (*a provo*),",
+  "e che ci mostri il punto dove si attraversa (*si guada*), e porti costui in groppa, perché non è uno spirito capace di andare per aria (*aere*)».",
+  "Chirone si girò sul lato destro (*destra poppa*) e disse a Nesso: «Torna indietro e guidali così; e se un’altra schiera vi viene incontro (*v’intoppa*), falla spostare (*cansar*)».",
+  "Ci muovemmo allora con la scorta fidata lungo l’argine (*proda*) del bollore rosso, dove quelli che bollivano (*i bolliti*) mandavano urla acute.",
+  "Vidi gente che era sotto fino alle ciglia (*infino al ciglio*); e il grande Centauro disse: «Sono tiranni, che misero le mani (*dier... di piglio*) sul sangue e sulla roba altrui.",
+  "Qui si piangono i danni fatti senza pietà; qui c’è Alessandro, e il feroce (*fero*) Dionisio, che fece passare alla Sicilia (*Cicilia*) anni di dolore.",
+  "E quella fronte con i capelli (*pel*) così neri è Ezzelino; l’altro, il biondo, è Obizzo d’Este, e la verità (*per vero*) è che",
+  "fu ucciso (*spento*) su nel mondo dal figliastro». Allora mi girai verso il poeta, che disse: «Adesso lui ti sia primo, e io secondo».",
+  "Un po’ più avanti il Centauro si fermò (*s’affisse*) sopra della gente che sembrava uscire da quel bollore (*bulicame*) fino alla gola.",
+  "Ci mostrò un’ombra da una parte (*da l’un canto*), sola, e disse: «Costui trapassò (*fesse*) in grembo a Dio, cioè in chiesa, il cuore che sul Tamigi riceve ancora onore (*si cola*)».",
+  "Poi vidi gente che teneva fuori dal fiume (*rio*) la testa e anche tutto il torace (*casso*); e fra loro ne riconobbi parecchi.",
+  "Così quel sangue si faceva sempre più basso (*a più a più... basso*), tanto da cuocere soltanto (*pur*) i piedi; e lì fu il nostro passaggio del fosso.",
+  "«Come da questa parte vedi che il bollore (*bulicame*) continua a calare (*si scema*)», disse il Centauro, «voglio che tu creda",
+  "che da quest’altra il suo fondo preme sempre più in giù (*prema*), finché si ricongiunge (*si raggiunge*) al punto dove la tirannide deve gemere.",
+  "Da quel lato la giustizia di Dio tormenta (*punge*) quell’Attila che fu un flagello sulla terra, e Pirro e Sesto; e per sempre spreme (*munge*)",
+  "le lacrime, che il bollore fa uscire (*diserra*), a Rinieri da Corneto e a Rinieri Pazzo, che sulle strade fecero tanta guerra».",
+  "Poi si girò e ripassò il guado (*guazzo*)."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=eesSmgMDQmo",
+  "b": [
+   [
+    "Lettura del canto (10 min)",
+    "https://www.youtube.com/watch?v=gMjI7nyyCKQ"
+   ],
+   [
+    "Introduzione al canto (11 min)",
+    "https://www.youtube.com/watch?v=yvLGJDCANzM"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "12-123",
+   11,
+   15,
+   "Il Minotauro disteso sulla frana"
+  ],
+  [
+   "12-127",
+   58,
+   63,
+   "I Centauri minacciano i due viaggiatori"
+  ],
+  [
+   "12-129",
+   73,
+   76,
+   "I Centauri corrono lungo il fiume di sangue"
+  ]
+ ],
+ "fig": [
+  [
+   "Similitudine",
+   4,
+   10,
+   [
+    "_Qual è quella ruina_ che nel fianco",
+    "di qua da Trento l’Adice percosse,",
+    "o per tremoto o per sostegno manco,",
+    "che da cima del monte, onde si mosse,",
+    "al piano è sì la roccia discoscesa,",
+    "ch’alcuna via darebbe a chi sù fosse:",
+    "_cotal_ di quel burrato era la scesa;"
+   ],
+   "La discesa somiglia a una frana vera, quella a sud di Trento; il Minotauro a un uomo mangiato dalla rabbia e a un toro colpito a morte; i Centauri si muovono come quando da vivi andavano a caccia."
+  ],
+  [
+   "Perifrasi",
+   12,
+   12,
+   [
+    "_l’infamïa di Creti_ era distesa"
+   ],
+   "Il Minotauro, Teseo, Cristo e Beatrice sono indicati con un giro di frase. Il nome di Cristo, nell’Inferno, non viene mai pronunciato."
+  ],
+  [
+   "Similitudine",
+   15,
+   15,
+   [
+    "_sì come quei cui l’ira dentro fiacca._"
+   ],
+   "La discesa somiglia a una frana vera, quella a sud di Trento; il Minotauro a un uomo mangiato dalla rabbia e a un toro colpito a morte; i Centauri si muovono come quando da vivi andavano a caccia."
+  ],
+  [
+   "Perifrasi",
+   17,
+   17,
+   [
+    "tu credi che qui sia _’l duca d’Atene,_"
+   ],
+   "Il Minotauro, Teseo, Cristo e Beatrice sono indicati con un giro di frase. Il nome di Cristo, nell’Inferno, non viene mai pronunciato."
+  ],
+  [
+   "Apostrofe",
+   19,
+   19,
+   [
+    "_Pàrtiti, bestia,_ ché questi non vene"
+   ],
+   "Virgilio scaccia il mostro come un animale; Dante interrompe il racconto e se la prende con le due passioni che portano alla violenza."
+  ],
+  [
+   "Similitudine",
+   22,
+   25,
+   [
+    "_Qual è quel toro_ che si slaccia in quella",
+    "c’ha ricevuto già ’l colpo mortale,",
+    "che gir non sa, ma qua e là saltella,",
+    "vid’io lo Minotauro _far cotale;_"
+   ],
+   "La discesa somiglia a una frana vera, quella a sud di Trento; il Minotauro a un uomo mangiato dalla rabbia e a un toro colpito a morte; i Centauri si muovono come quando da vivi andavano a caccia."
+  ],
+  [
+   "Perifrasi",
+   38,
+   39,
+   [
+    "che venisse _colui che la gran preda_",
+    "_levò a Dite_ del cerchio superno,"
+   ],
+   "Il Minotauro, Teseo, Cristo e Beatrice sono indicati con un giro di frase. Il nome di Cristo, nell’Inferno, non viene mai pronunciato."
+  ],
+  [
+   "Enjambement",
+   38,
+   39,
+   [
+    "che venisse colui che _la gran preda_",
+    "_levò_ a Dite del cerchio superno,"
+   ],
+   "La preda resta un attimo sospesa prima di essere strappata; il sangue bolle, e soltanto dopo sappiamo chi ci sta dentro."
+  ],
+  [
+   "Enjambement",
+   47,
+   48,
+   [
+    "la riviera del sangue in la qual _bolle_",
+    "_qual che_ per vïolenza in altrui noccia»."
+   ],
+   "La preda resta un attimo sospesa prima di essere strappata; il sangue bolle, e soltanto dopo sappiamo chi ci sta dentro."
+  ],
+  [
+   "Apostrofe",
+   49,
+   49,
+   [
+    "_Oh cieca cupidigia e ira folle,_"
+   ],
+   "Virgilio scaccia il mostro come un animale; Dante interrompe il racconto e se la prende con le due passioni che portano alla violenza."
+  ],
+  [
+   "Personificazione",
+   49,
+   50,
+   [
+    "Oh _cieca_ cupidigia e ira _folle,_",
+    "che sì _ci sproni_ ne la vita corta,"
+   ],
+   "La cupidigia è cieca, l’ira è pazza, e insieme ci cavalcano come un cavallo da spronare."
+  ],
+  [
+   "Antitesi",
+   50,
+   51,
+   [
+    "che sì ci sproni ne la _vita corta,_",
+    "e ne _l’etterna_ poi sì mal c’immolle!"
+   ],
+   "La vita è breve e la pena non finisce; Dante viaggia per necessità e non per piacere; un tiranno ha i capelli neri e l’altro è biondo, e il sangue li rende uguali."
+  ],
+  [
+   "Similitudine",
+   57,
+   57,
+   [
+    "_come solien nel mondo andare a caccia._"
+   ],
+   "La discesa somiglia a una frana vera, quella a sud di Trento; il Minotauro a un uomo mangiato dalla rabbia e a un toro colpito a morte; i Centauri si muovono come quando da vivi andavano a caccia."
+  ],
+  [
+   "Antitesi",
+   87,
+   87,
+   [
+    "_necessità_ ’l ci ’nduce, e non _diletto._"
+   ],
+   "La vita è breve e la pena non finisce; Dante viaggia per necessità e non per piacere; un tiranno ha i capelli neri e l’altro è biondo, e il sangue li rende uguali."
+  ],
+  [
+   "Perifrasi",
+   88,
+   88,
+   [
+    "_Tal si partì da cantare alleluia_"
+   ],
+   "Il Minotauro, Teseo, Cristo e Beatrice sono indicati con un giro di frase. Il nome di Cristo, nell’Inferno, non viene mai pronunciato."
+  ],
+  [
+   "Figura etimologica",
+   101,
+   102,
+   [
+    "lungo la proda del _bollor_ vermiglio,",
+    "dove i _bolliti_ facieno alte strida."
+   ],
+   "Il bollore e i bolliti sono diventati la stessa cosa."
+  ],
+  [
+   "Metafora",
+   105,
+   105,
+   [
+    "che _dier nel sangue e ne l’aver di piglio._"
+   ],
+   "Ci si arricchisce allungando le mani, la chiesa è il grembo di Dio, Attila è una frusta, la giustizia spreme le lacrime come si munge una bestia."
+  ],
+  [
+   "Anafora",
+   106,
+   107,
+   [
+    "_Quivi_ si piangon li spietati danni;",
+    "_quivi_ è Alessandro, e Dïonisio fero"
+   ],
+   "«Quivi» indica lo stesso punto del fiume come farebbe un dito teso."
+  ],
+  [
+   "Sineddoche",
+   109,
+   109,
+   [
+    "E _quella fronte c’ha ’l pel così nero,_"
+   ],
+   "Di Ezzelino si vede soltanto la fronte, perché il resto è sotto il sangue."
+  ],
+  [
+   "Antitesi",
+   109,
+   110,
+   [
+    "E quella fronte c’ha ’l pel così _nero,_",
+    "è Azzolino; e quell’altro ch’è _biondo,_"
+   ],
+   "La vita è breve e la pena non finisce; Dante viaggia per necessità e non per piacere; un tiranno ha i capelli neri e l’altro è biondo, e il sangue li rende uguali."
+  ],
+  [
+   "Metafora",
+   119,
+   119,
+   [
+    "dicendo: «Colui fesse _in grembo a Dio_"
+   ],
+   "Ci si arricchisce allungando le mani, la chiesa è il grembo di Dio, Attila è una frusta, la giustizia spreme le lacrime come si munge una bestia."
+  ],
+  [
+   "Metafora",
+   134,
+   135,
+   [
+    "quell’Attila che fu _flagello_ in terra,",
+    "e Pirro e Sesto; e in etterno _munge_"
+   ],
+   "Ci si arricchisce allungando le mani, la chiesa è il grembo di Dio, Attila è una frusta, la giustizia spreme le lacrime come si munge una bestia."
+  ],
+  [
+   "Enumerazione",
+   134,
+   137,
+   [
+    "_quell’Attila_ che fu flagello in terra,",
+    "_e Pirro e Sesto;_ e in etterno munge",
+    "le lagrime, che col bollor diserra,",
+    "a _Rinier da Corneto,_ a _Rinier Pazzo,_"
+   ],
+   "Nesso fa l’appello dei dannati, dai re antichi ai banditi di strada."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c12.1",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa è paragonata la discesa verso il settimo cerchio (vv. 1-10)?",
+   "o": [
+    "A una scala di pietra scavata nel fianco di un castello",
+    "A una strada costruita dagli antichi Romani e poi abbandonata",
+    "A una frana caduta vicino a Trento, lungo l’Adige",
+    "A una cascata che scende dalle montagne della Toscana"
+   ],
+   "a": 2,
+   "s": "Dante si chiede anche se la causa fosse un terremoto o la mancanza di sostegno (v. 6). La frana offre «alcuna via» a chi deve scendere (v. 9)."
+  },
+  {
+   "id": "c12.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Come reagisce il Minotauro quando vede i due viaggiatori (vv. 11-15)?",
+   "o": [
+    "Finge di dormire per prenderli di sorpresa più tardi",
+    "Corre incontro a Dante e cerca di buttarlo nel fiume",
+    "Chiede a Virgilio di riportarlo a Creta dalla sorella",
+    "Si morde da solo, come chi è vinto dalla propria rabbia"
+   ],
+   "a": 3,
+   "s": "«Sé stesso morse» (v. 14). È la stessa reazione di Filippo Argenti nel canto VIII, e mostra una rabbia che non sa più contro chi dirigersi."
+  },
+  {
+   "id": "c12.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Come fa Virgilio a superare il Minotauro (vv. 16-27)?",
+   "o": [
+    "Gli mostra un permesso scritto che viene direttamente dal cielo",
+    "Lo addormenta con una focaccia, come si fa con un cane da guardia",
+    "Lo provoca con il ricordo di Teseo e approfitta della sua furia",
+    "Lo convince con parole gentili a lasciare libero il passaggio"
+   ],
+   "a": 2,
+   "s": "La provocazione lo fa infuriare come un toro ferito, e Virgilio grida a Dante di correre «mentre ch’e’ ’nfuria» (v. 27). L’intelligenza vince la forza cieca."
+  },
+  {
+   "id": "c12.4",
+   "k": "mc",
+   "l": 1,
+   "q": "Da che cosa si capisce che Dante ha un corpo (vv. 28-30 e 80-82)?",
+   "o": [
+    "Dal rumore del suo respiro, che i Centauri sentono da lontano",
+    "Dall’ombra che proietta sulle pietre della frana",
+    "Dalle pietre che si spostano quando ci mette sopra i piedi",
+    "Dal fatto che il sangue del fiume gli brucia i piedi"
+   ],
+   "a": 2,
+   "s": "Le pietre si muovono «per lo novo carco» (v. 30), e Chirone se ne accorge prima degli altri, perché i piedi dei morti non spostano quello che toccano."
+  },
+  {
+   "id": "c12.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa ha provocato la frana, secondo Virgilio (vv. 34-45)?",
+   "o": [
+    "La caduta di Lucifero dal cielo fino al centro della Terra",
+    "Il terremoto avvenuto alla morte di Cristo",
+    "Un colpo di zoccolo dei Centauri durante una battaglia",
+    "Il peso dei troppi dannati arrivati negli ultimi anni"
+   ],
+   "a": 1,
+   "s": "Accadde poco prima che Cristo scendesse nel Limbo a prendere la «gran preda» (vv. 37-39). Virgilio la prima volta aveva trovato la roccia intatta."
+  },
+  {
+   "id": "c12.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è punito nel fiume di sangue (vv. 46-48)?",
+   "o": [
+    "Chi ha tradito un parente o un amico che si fidava",
+    "Chi ha versato il proprio sangue togliendosi la vita",
+    "Chi ha fatto del male agli altri con la violenza",
+    "Chi ha ucciso soltanto in guerra, ubbidendo a un ordine"
+   ],
+   "a": 2,
+   "s": "Ci bolle «qual che per vïolenza in altrui noccia» (v. 48). Hanno versato il sangue degli altri e ci stanno immersi."
+  },
+  {
+   "id": "c12.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale compito hanno i Centauri (vv. 73-75)?",
+   "o": [
+    "Riscaldano il fiume e lo tengono sempre in ebollizione",
+    "Contano i dannati e ne scrivono i nomi su una lista",
+    "Traghettano i dannati da una riva all’altra del fiume",
+    "Colpiscono con le frecce chi esce dal sangue più del dovuto"
+   ],
+   "a": 3,
+   "s": "Girano attorno al fosso «a mille a mille» (v. 73), come cacciatori. Ogni anima deve restare alla profondità che le spetta."
+  },
+  {
+   "id": "c12.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa chiede Virgilio a Chirone (vv. 91-96)?",
+   "o": [
+    "Il permesso di liberare uno dei dannati dal fiume di sangue",
+    "Una barca abbastanza robusta da reggere il peso di un vivo",
+    "Un Centauro che mostri il guado e porti Dante in groppa",
+    "Un arco e qualche freccia per difendersi nel resto del viaggio"
+   ],
+   "a": 2,
+   "s": "Dante «non è spirto che per l’aere vada» (v. 96). Chirone affida l’incarico a Nesso, che pochi versi prima li aveva minacciati."
+  },
+  {
+   "id": "c12.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i dannati immersi fino alle ciglia (vv. 103-112)?",
+   "o": [
+    "I tiranni, che hanno tolto agli altri la vita e i beni",
+    "I soldati che hanno combattuto per denaro",
+    "I banditi che derubavano i viaggiatori sulle strade",
+    "Gli assassini che hanno ucciso dentro una chiesa"
+   ],
+   "a": 0,
+   "s": "«Dier nel sangue e ne l’aver di piglio» (v. 105). Fra loro ci sono due signori quasi contemporanei di Dante, Ezzelino da Romano e Obizzo d’Este."
+  },
+  {
+   "id": "c12.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede quando Nesso comincia a spiegare (vv. 113-114)?",
+   "o": [
+    "Chirone li raggiunge e gli ordina di tacere subito",
+    "Virgilio lo corregge, perché sbaglia il nome di un tiranno",
+    "Virgilio gli lascia il primo posto e si mette al secondo",
+    "Dante smette di ascoltare, perché ha paura del fiume"
+   ],
+   "a": 2,
+   "s": "«Questi ti sia or primo, e io secondo» (v. 114). Nesso conosce il luogo meglio di lui, e Virgilio lo riconosce senza problemi."
+  },
+  {
+   "id": "c12.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa ha fatto l’ombra che sta da sola in disparte (vv. 118-120)?",
+   "o": [
+    "Ha ucciso un uomo in chiesa, per vendetta",
+    "Ha rubato il tesoro custodito in una chiesa di Londra",
+    "Ha incendiato una città intera per vendicarsi del re",
+    "Ha tradito il proprio esercito durante una battaglia"
+   ],
+   "a": 0,
+   "s": "È Guido di Montfort, che nel 1271, a Viterbo, uccise Enrico di Cornovaglia durante la messa. Il cuore della vittima fu portato a Londra, sul Tamigi."
+  },
+  {
+   "id": "c12.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Come cambia la profondità del fiume (vv. 121-132)?",
+   "o": [
+    "È uguale dappertutto, e cambia soltanto la temperatura",
+    "Cala durante la notte e torna a salire quando viene il giorno",
+    "Diminuisce fino al guado, poi aumenta di nuovo verso i tiranni",
+    "Aumenta ogni volta che un nuovo dannato ci cade dentro"
+   ],
+   "a": 2,
+   "s": "La profondità segue la gravità della colpa. Nel punto in cui il sangue copre soltanto i piedi si può attraversare (vv. 124-126)."
+  },
+  {
+   "id": "c12.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Il Minotauro, quando vede Dante e Virgilio, si morde da solo.",
+   "a": 1,
+   "s": "«Sé stesso morse, / sì come quei cui l’ira dentro fiacca» (vv. 14-15)."
+  },
+  {
+   "id": "c12.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Chirone capisce che Dante è vivo dal colore del viso.",
+   "a": 0,
+   "s": "Lo capisce dalle pietre che si muovono sotto i suoi piedi (vv. 80-82)."
+  },
+  {
+   "id": "c12.15",
+   "k": "vf",
+   "l": 1,
+   "q": "I tiranni stanno nel punto più profondo del fiume.",
+   "a": 1,
+   "s": "Dante vede «gente sotto infino al ciglio» (v. 103), e Nesso dice che sono tiranni."
+  },
+  {
+   "id": "c12.16",
+   "k": "vf",
+   "l": 1,
+   "q": "I Centauri aiutano i dannati a uscire dal sangue.",
+   "a": 0,
+   "s": "Colpiscono con le frecce chi emerge più di quanto la sua colpa consenta (vv. 73-75)."
+  },
+  {
+   "id": "c12.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali di questi personaggi sono Centauri?",
+   "o": [
+    [
+     "Nesso",
+     1
+    ],
+    [
+     "Teseo",
+     0
+    ],
+    [
+     "Folo",
+     1
+    ],
+    [
+     "Chirone",
+     1
+    ],
+    [
+     "Azzolino",
+     0
+    ]
+   ],
+   "s": "Teseo è l’uccisore del Minotauro, Azzolino (Ezzelino da Romano) è un tiranno immerso nel sangue (v. 110)."
+  },
+  {
+   "id": "c12.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale cerchio sono puniti i violenti?",
+   "a": 7,
+   "s": "Nel settimo, diviso in tre gironi. Il canto XII descrive il primo, quello dei violenti contro il prossimo."
+  },
+  {
+   "id": "c12.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il fiume di sangue bollente",
+   "a": [
+    "il Flegetonte",
+    "flegetonte"
+   ]
+  },
+  {
+   "id": "c12.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il Centauro saggio che educò Achille",
+   "a": [
+    "Chirone",
+    "chirone",
+    "Chiron"
+   ]
+  },
+  {
+   "id": "c12.21",
+   "k": "br",
+   "l": 2,
+   "q": "Il mostro di Creta, mezzo uomo e mezzo toro",
+   "a": [
+    "il Minotauro",
+    "minotauro"
+   ]
+  },
+  {
+   "id": "c12.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "La frana e il Minotauro",
+    "Perché la roccia è crollata",
+    "I Centauri",
+    "Chirone",
+    "Il fiume dei tiranni",
+    "L’altra metà del cerchio"
+   ],
+   "y": [
+    "vv. 1-30",
+    "vv. 31-51",
+    "vv. 52-75",
+    "vv. 76-99",
+    "vv. 100-126",
+    "vv. 127-139"
+   ]
+  },
+  {
+   "id": "c12.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 46-54.",
+   "fmt": "v",
+   "a": 46,
+   "b": 54,
+   "v": [
+    "Ma ficca li occhi a valle, ché s’approccia",
+    "la riviera del sangue in la qual {{bolle}}",
+    "qual che per vïolenza in altrui {{noccia}}».",
+    "Oh cieca cupidigia e ira {{folle}},",
+    "che sì ci sproni ne la vita corta,",
+    "e ne l’etterna poi sì mal c’immolle!",
+    "Io vidi un’ampia fossa in arco {{torta}},",
+    "come quella che tutto ’l piano abbraccia,",
+    "secondo ch’avea detto la mia {{scorta}};"
+   ],
+   "alt": [
+    [
+     "folle",
+     "accorti"
+    ],
+    [
+     "approccia",
+     "danni"
+    ],
+    [
+     "sortille",
+     "fosse"
+    ],
+    [
+     "corta",
+     "sortille"
+    ],
+    [
+     "corta",
+     "groppa"
+    ]
+   ],
+   "ex": [
+    "saette",
+    "roccia",
+    "fuia"
+   ]
+  },
+  {
+   "id": "c12.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 103-111.",
+   "fmt": "v",
+   "a": 103,
+   "b": 111,
+   "v": [
+    "Io vidi gente sotto infino al {{ciglio}};",
+    "e ’l gran centauro disse: «E’ son tiranni",
+    "che dier nel sangue e ne l’aver di piglio.",
+    "Quivi si piangon li spietati danni;",
+    "quivi è Alessandro, e Dïonisio {{fero}}",
+    "che fé Cicilia aver dolorosi {{anni}}.",
+    "E quella fronte c’ha ’l pel così {{nero}},",
+    "è Azzolino; e quell’altro ch’è biondo,",
+    "è Opizzo da Esti, il qual per {{vero}}"
+   ],
+   "alt": [
+    [
+     "vermiglio",
+     "dipartiro"
+    ],
+    [
+     "nero",
+     "terra"
+    ],
+    [
+     "danni",
+     "vacca"
+    ],
+    [
+     "fero",
+     "strida"
+    ],
+    [
+     "nero",
+     "scorta"
+    ]
+   ],
+   "ex": [
+    "spensi",
+    "scema",
+    "mira"
+   ]
+  },
+  {
+   "id": "c12.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "Era lo loco ov’a scender la {{riva}}",
+    "venimmo, alpestro e, per quel che v’er’ {{anco}},",
+    "tal, ch’ogne vista ne sarebbe {{schiva}}.",
+    "Qual è quella ruina che nel fianco",
+    "di qua da Trento l’Adice percosse,",
+    "o per tremoto o per sostegno manco,",
+    "che da cima del monte, onde si {{mosse}},",
+    "al piano è sì la roccia discoscesa,",
+    "ch’alcuna via darebbe a chi sù {{fosse}}:"
+   ],
+   "alt": [
+    [
+     "schiva",
+     "bocca"
+    ],
+    [
+     "manco",
+     "inferno"
+    ],
+    [
+     "riva",
+     "moviensi"
+    ],
+    [
+     "percosse",
+     "svelle"
+    ],
+    [
+     "percosse",
+     "tocca"
+    ]
+   ],
+   "ex": [
+    "varco",
+    "vacca",
+    "casso"
+   ]
+  },
+  {
+   "id": "c12.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 67-75.",
+   "fmt": "v",
+   "a": 67,
+   "b": 75,
+   "v": [
+    "Poi mi tentò, e disse: «Quelli è {{Nesso}},",
+    "che morì per la bella Deianira,",
+    "e fé di sé la vendetta elli stesso.",
+    "E quel di mezzo, ch’al petto si mira,",
+    "è il gran Chirón, il qual nodrì {{Achille}};",
+    "quell’altro è Folo, che fu sì pien d’ira.",
+    "Dintorno al fosso vanno a mille a {{mille}},",
+    "saettando qual anima si {{svelle}}",
+    "del sangue più che sua colpa {{sortille}}»."
+   ],
+   "alt": [
+    [
+     "casso",
+     "fida"
+    ],
+    [
+     "folle",
+     "saltella"
+    ],
+    [
+     "folle",
+     "poppa"
+    ],
+    [
+     "folle",
+     "piglio"
+    ],
+    [
+     "folle",
+     "vedi"
+    ]
+   ],
+   "ex": [
+    "cale",
+    "converso",
+    "vene"
+   ]
+  },
+  {
+   "id": "c12.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 82-90 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "I piedi dei morti non fanno così di solito». E la mia buona guida, che ormai gli stava davanti al petto, dove le due nature si uniscono ({{son consorti}}), rispose: «Sì, è vivo, e così tutto solo devo ({{mi convien}}) mostrargli la valle buia; ce lo porta la necessità, e non il divertimento ({{diletto}}). Una che lasciò per un poco il canto dell’alleluia mi affidò ({{commise}}) questo incarico mai visto ({{officio novo}}): lui non è un predone ({{ladron}}), né io un’anima ladra."
+   ],
+   "alt": [
+    [
+     "sostegno manco",
+     "sortille"
+    ],
+    [
+     "si guada",
+     "in traccia"
+    ],
+    [
+     "i bolliti",
+     "costinci"
+    ],
+    [
+     "proda",
+     "destra poppa"
+    ],
+    [
+     "scorta",
+     "v’er’anco"
+    ],
+    [
+     "rotta lacca",
+     "sortille"
+    ]
+   ],
+   "ex": [
+    "gia",
+    "martiro",
+    "tosta"
+   ],
+   "a": 82,
+   "b": 90
+  },
+  {
+   "id": "c12.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 19-27 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Vattene ({{Pàrtiti}}), bestia, perché costui non viene istruito ({{ammaestrato}}) da tua sorella Arianna: passa di qui ({{vassi}}) per vedere le vostre pene». Com’è il toro che strappa i lacci ({{si slaccia}}) nell’attimo in cui ({{in quella}}) ha già ricevuto il colpo mortale, e non sa più camminare ({{gir}}) ma barcolla qua e là, così vidi fare il Minotauro; e Virgilio, accorto, gridò: «Corri al passaggio: finché è in preda alla furia, è bene che tu scenda»."
+   ],
+   "alt": [
+    [
+     "cansar",
+     "v’er’anco"
+    ],
+    [
+     "varco",
+     "l’infamïa"
+    ],
+    [
+     "schiera",
+     "Cicilia"
+    ],
+    [
+     "prema",
+     "isnelle"
+    ],
+    [
+     "selvaggia",
+     "feda"
+    ],
+    [
+     "punta",
+     "si guada"
+    ]
+   ],
+   "ex": [
+    "sostegno manco",
+    "i bolliti",
+    "l’infamïa"
+   ],
+   "a": 19,
+   "b": 27
+  },
+  {
+   "id": "c12.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "che fu concetta ne la falsa vacca; / e quando vide noi, sé stesso morse, / sì come quei cui l’ira dentro fiacca.",
+     "Che fu concepito nella vacca finta; e quando ci vide si morse da solo, come chi è sopraffatto dalla rabbia che ha dentro."
+    ],
+    [
+     "Poi mi tentò, e disse: «Quelli è Nesso, / che morì per la bella Deianira, / e fé di sé la vendetta elli stesso.",
+     "Poi mi toccò appena e mi spiegò: «Quello è Nesso, che per la bella Deianira perse la vita e di sé si vendicò da solo."
+    ],
+    [
+     "Chirón si volse in su la destra poppa, / e disse a Nesso: «Torna, e sì li guida, / e fa cansar s’altra schiera v’intoppa».",
+     "Chirone si girò sul lato destro e disse a Nesso: «Torna indietro e guidali così; e se un’altra schiera vi viene incontro, falla spostare»."
+    ],
+    [
+     "Poco più oltre il centauro s’affisse / sovr’una gente che ’nfino a la gola / parea che di quel bulicame uscisse.",
+     "Un po’ più avanti il Centauro si fermò sopra della gente che sembrava uscire da quel bollore fino alla gola."
+    ]
+   ],
+   "s": "I versi sono 13-15, 67-69, 97-99, 115-117."
+  },
+  {
+   "id": "c12.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Oh cieca cupidigia e ira folle, / che sì ci sproni ne la vita corta, / e ne l’etterna poi sì mal c’immolle!",
+    "Io vidi un’ampia fossa in arco torta, / come quella che tutto ’l piano abbraccia, / secondo ch’avea detto la mia scorta;",
+    "e tra ’l piè de la ripa ed essa, in traccia / corrien centauri, armati di saette, / come solien nel mondo andare a caccia.",
+    "Veggendoci calar, ciascun ristette, / e de la schiera tre si dipartiro / con archi e asticciuole prima elette;",
+    "e l’un gridò da lungi: «A qual martiro / venite voi che scendete la costa? / Ditel costinci; se non, l’arco tiro»."
+   ],
+   "y": [
+    "vv. 49-51",
+    "vv. 52-54",
+    "vv. 55-57",
+    "vv. 58-60",
+    "vv. 61-63"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c12.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’anafora.",
+   "v": [
+    "_Quivi_ si piangon li spietati danni;",
+    "_quivi_ è Alessandro, e Dïonisio fero"
+   ],
+   "a": 106,
+   "s": "«Quivi» indica lo stesso punto del fiume come farebbe un dito teso.",
+   "f": "Anafora"
+  },
+  {
+   "id": "c12.32",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la figura etimologica.",
+   "v": [
+    "lungo la proda del _bollor_ vermiglio,",
+    "dove i _bolliti_ facieno alte strida."
+   ],
+   "a": 101,
+   "s": "Il bollore e i bolliti sono diventati la stessa cosa.",
+   "f": "Figura etimologica"
+  },
+  {
+   "id": "c12.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_Qual è quel toro_ che si slaccia in quella",
+    "c’ha ricevuto già ’l colpo mortale,",
+    "che gir non sa, ma qua e là saltella,",
+    "vid’io lo Minotauro _far cotale;_"
+   ],
+   "a": 22,
+   "s": "La discesa somiglia a una frana vera, quella a sud di Trento; il Minotauro a un uomo mangiato dalla rabbia e a un toro colpito a morte; i Centauri si muovono come quando da vivi andavano a caccia.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c12.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "tu credi che qui sia _’l duca d’Atene,_ (v. 17)",
+     "Perifrasi"
+    ],
+    [
+     "_Oh cieca cupidigia e ira folle,_ (v. 49)",
+     "Apostrofe"
+    ],
+    [
+     "_Quivi_ si piangon li spietati danni; / _quivi_ è Alessandro, e Dïonisio fero (v. 106)",
+     "Anafora"
+    ],
+    [
+     "che _dier nel sangue e ne l’aver di piglio._ (v. 105)",
+     "Metafora"
+    ],
+    [
+     "che sì ci sproni ne la _vita corta,_ / e ne _l’etterna_ poi sì mal c’immolle! (v. 50)",
+     "Antitesi"
+    ]
+   ]
+  },
+  {
+   "id": "c12.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Il Minotauro disteso sulla frana",
+    "La tomba di papa Anastasio, sull’orlo del burrone",
+    "Gerione si posa sull’orlo del burrone",
+    "Virgilio respinge Filippo Argenti"
+   ],
+   "a": 0,
+   "im": "12-123",
+   "s": "Canto XII, vv. 11-15."
+  },
+  {
+   "id": "c12.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "I Centauri minacciano i due viaggiatori",
+    "Dante spezza un ramo, e il tronco grida",
+    "Gerione si posa sull’orlo del burrone",
+    "Virgilio respinge Filippo Argenti"
+   ],
+   "a": 0,
+   "im": "12-127",
+   "s": "Canto XII, vv. 58-63."
+  },
+  {
+   "id": "c12.37",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "12-127",
+   "z": [
+    [
+     "I Centauri",
+     4,
+     31,
+     69,
+     80
+    ],
+    [
+     "I due poeti",
+     73,
+     11,
+     82,
+     25
+    ],
+    [
+     "I violenti nel sangue",
+     14,
+     78,
+     99,
+     98
+    ]
+   ],
+   "s": "I Centauri minacciano i due viaggiatori, vv. 58-63."
+  },
+  {
+   "id": "c12.38",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "12-123",
+     "Il Minotauro disteso sulla frana"
+    ],
+    [
+     "12-127",
+     "I Centauri minacciano i due viaggiatori"
+    ],
+    [
+     "12-129",
+     "I Centauri corrono lungo il fiume di sangue"
+    ]
+   ]
+  }
+ ]
+}

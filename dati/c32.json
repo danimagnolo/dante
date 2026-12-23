@@ -1,0 +1,1474 @@
+{
+ "n": 32,
+ "r": "XXXII",
+ "t": "Il lago di Cocito",
+ "br": "Per descrivere il fondo dell’universo servirebbero rime aspre, e Dante chiede aiuto alle Muse. I traditori sono confitti in un lago ghiacciato, che sembra vetro. Nella Caina, dove stanno i traditori dei parenti, due fratelli hanno le lacrime gelate e si danno testate come montoni. Nell’Antenora, fra i traditori della patria, Dante colpisce con il piede una testa. È Bocca degli Abati, che tradì a Montaperti, e il poeta gli strappa i capelli per farlo parlare. Poi vede due dannati nella stessa buca, e uno morde la nuca dell’altro.",
+ "pt": [
+  "Il fondo dell’Inferno è di ghiaccio, perché il tradimento viene da un cuore freddo.",
+  "Il lago ha quattro zone, Caina, Antenora, Tolomea e Giudecca.",
+  "Dante diventa crudele con Bocca, e la pietà dei primi canti è lontana.",
+  "I traditori si tradiscono ancora, facendo ognuno il nome degli altri."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio IX, il lago ghiacciato di Cocito; prima zona, la Caina, e seconda zona, l’Antenora"
+  ],
+  [
+   "Custode",
+   "I giganti sull’orlo del pozzo"
+  ],
+  [
+   "Peccatori",
+   "Traditori dei parenti (Caina) e traditori della patria o del partito (Antenora)"
+  ],
+  [
+   "Pena",
+   "Confitti nel ghiaccio, da cui esce soltanto la testa; nella Caina tengono il viso abbassato, e le lacrime gelano"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, fra le quattro e le sei del pomeriggio"
+  ]
+ ],
+ "contr": "Si tradisce qualcuno che si fida, e per farlo bisogna tenere il cuore freddo. I traditori hanno premeditato, hanno sorriso e hanno colpito, e adesso il gelo che avevano dentro è fuori e li tiene fermi. In vita nascondevano le intenzioni, e qui vorrebbero nascondere almeno il nome. Anche questo viene loro tolto.",
+ "intro": [
+  "Con il canto XXXII si arriva in fondo. Il fuoco è finito, comincia il ghiaccio, e cambia anche Dante, che prende a calci una testa, strappa dei capelli e non chiede scusa. Questo speech accompagna i vv. 1-123; gli ultimi sedici versi, con il conte Ugolino, si trovano nello speech dedicato a lui.",
+  "Anteo ci ha appena posati e si è raddrizzato come l’albero di una nave. Alziamo gli occhi, e la parete del pozzo è altissima. Li abbassiamo, e il pavimento è di vetro.",
+  "Chi immagina l’Inferno pensa alle fiamme, e le fiamme ci sono state. Il punto più basso, però, per Dante è freddo. Il lago si chiama Cocito ed è diviso in quattro anelli. Oggi ne attraversiamo due. La Caina prende il nome da Caino, che uccise il fratello, e ospita chi ha tradito i parenti. L’Antenora lo prende da Antenore, il troiano che secondo una tradizione consegnò la sua città ai Greci, e ospita chi ha tradito la patria o il partito. Più ci si avvicina al centro, e più il tradimento è grave.",
+  "Vi chiedo di tenere d’occhio Dante. Lo avete visto svenire per Francesca, piangere per gli indovini, vergognarsi davanti a Virgilio. Qui farà qualcosa che non vi aspettate, e alla fine dovremo decidere che cosa ne pensiamo."
+ ],
+ "parti": [
+  {
+   "t": "Parole che grattano",
+   "bl": [
+    {
+     "a": 1,
+     "b": 15,
+     "p": "Mi servirebbero versi rauchi e taglienti, i soli adatti a quella voragine miserabile che regge il peso di tutto l’Inferno; allora sì che tirerei fuori fino all’ultima goccia quello che ho in testa. Non li possiedo, e perciò comincio con un po’ di paura: raccontare il punto più basso del mondo non è uno scherzo, e non ci si riesce con la lingua dei bambini. Mi diano una mano le Muse, che la diedero ad Anfione quando tirò su le mura di Tebe, e facciano in modo che il racconto sia all’altezza della realtà. Quanto a voi, la peggiore marmaglia mai nata, che abitate dove anche parlare costa fatica, vi sarebbe convenuto nascere pecore, o capre.",
+     "c": [
+      "Dante chiede delle parole brutte. Vorrebbe «le rime aspre e chiocce», ruvide e rauche, perché il posto è brutto e un bel suono direbbe una bugia. Ne aveva già scritte da giovane, per una donna che non lo voleva, e quella poesia la conoscete. Cominciava dichiarando di voler essere aspro nel parlare. Adesso riprende quello stile e lo porta dove serve davvero.",
+      "Dice di non esserne capace, e intanto lo fa. Ascoltate le rime di queste prime terzine, «chiocce» e «rocce», «gabbo» e «babbo», «plebe» e «zebe». Grattano. Chiara De Caprio osserva che la dichiarazione di incapacità è una prova di bravura, e che chioccia, nell’Inferno, era già stata la voce di Pluto. È un suono da gallina e da gola chiusa, poco umano.",
+      "Fermatevi sul nono verso. Descrivere il fondo dell’universo non è cosa «da lingua che chiami mamma o babbo». Sono le prime due parole che impariamo, le più calde che abbiamo. Dante le nomina per dire che laggiù non bastano, e in quel modo le porta con sé proprio dove nessuno le ha più dette a nessuno. Fra un momento incontreremo due fratelli che avevano lo stesso babbo e la stessa mamma.",
+      "Alla fine si rivolge ai dannati senza averli ancora visti, e dice loro che avrebbero fatto meglio a nascere pecore o capre. È un’apostrofe, e contiene un’idea che il canto svilupperà con metodo. Una pecora non tradisce."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 15
+  },
+  {
+   "t": "Il lago di vetro",
+   "bl": [
+    {
+     "a": 16,
+     "b": 30,
+     "p": "Eravamo arrivati sul fondo buio, parecchio sotto il livello a cui poggiava il gigante, e io avevo ancora la testa per aria, a guardare quella muraglia. Una voce mi disse: «Occhio a dove metti i piedi! Non camminare in faccia a questi poveri disgraziati di fratelli». Mi girai. Avevo davanti, e sotto le scarpe, uno specchio d’acqua talmente gelato che sembrava una lastra di vetro. Il Danubio, in Austria, e il Don, lassù dove il sole scalda poco, una crosta spessa a quel modo non l’hanno mai avuta nemmeno a gennaio. Si sarebbe potuta rovesciare là sopra la Tambura, o la Pania, e non si sarebbe sentito neanche un cric, neppure sul margine.",
+     "c": [
+      "Una voce avverte di non calpestare le teste dei «fratei miseri lassi», dei poveri fratelli infelici. Non sappiamo chi parli. Può essere Virgilio, può essere uno dei dannati. La parola fratelli, in quel posto, fa uno strano effetto, e fra poco ne farà uno ancora più strano.",
+      "Il lago «avea di vetro e non d’acqua sembiante». Per darci la misura del ghiaccio Dante convoca due fiumi del Nord e due montagne, e alla fine un rumore. «Cricchi.» È un’onomatopea, il verso che fa il ghiaccio quando sta per cedere, quello che nessuno vorrebbe sentire in mezzo a un lago. Qui non si sente. Nemmeno una montagna lo farebbe scricchiolare.",
+      "Da noi un ghiaccio così è diventato un ricordo. Nell’inverno del 1963 gelarono completamente il lago di Zurigo e quello di Costanza, e si andava a passeggio sull’acqua, in bicicletta e con i pattini. Il fenomeno ha perfino un nome svizzero, Seegfrörni, e a Zurigo da allora non si è più ripetuto. Il ghiaccio di un lago vero, ogni tanto, geme e scricchiola. Quello di Cocito tace."
+     ]
+    },
+    {
+     "a": 31,
+     "b": 39,
+     "p": "Prendete una ranocchia d’estate, all’epoca in cui le contadine di notte sognano la mietitura: sta a mollo, gracchia, e fuori ha solo la bocca. Le ombre stavano così, ma dentro il ghiaccio, violacee fino alla faccia, cioè fino al posto in cui si diventa rossi; e con i denti facevano lo stesso ticchettio che fa la cicogna con il becco. Guardavano tutte in basso. Che avessero freddo lo si capiva dalla bocca, e che fossero disperate, dagli occhi.",
+     "c": [
+      "Che cosa c’entra una contadina che sogna? Siamo nel punto più gelido dell’universo, e Dante apre una finestra sull’estate. C’è uno stagno, c’è una rana, c’è una donna stanca che di notte continua a raccogliere spighe. Poi la finestra si chiude, e il freddo è più freddo di prima. I denti battono come il becco delle cicogne, e anche questo è un suono esatto.",
+      "Le ombre sono livide «insin là dove appar vergogna», fino al viso. È il posto in cui si arrossisce. Questi non arrossiscono più, sono blu. E tengono la faccia in giù, per un motivo pratico, perché così le lacrime cadono senza gelare negli occhi, e per un motivo che si può indovinare."
+     ]
+    }
+   ],
+   "a": 16,
+   "b": 39
+  },
+  {
+   "t": "I due fratelli",
+   "bl": [
+    {
+     "a": 40,
+     "b": 51,
+     "p": "Dopo un’occhiata in giro guardai per terra, vicino alle mie scarpe. Due teste erano così appiccicate che i capelli dell’una si confondevano con quelli dell’altra. «Chi siete, voi due, petto contro petto?», chiesi. Rovesciarono la testa all’indietro per vedermi. Fino a quel momento avevano pianto verso terra; ora le lacrime scesero fino alla bocca, il freddo le fermò a metà strada e sigillò loro le palpebre. Due assi inchiodate da una sbarra non stanno insieme altrettanto bene. Ne furono così esasperati che presero a incornarsi come montoni.",
+     "c": [
+      "La scena è costruita con una cattiveria perfetta. Dante fa una domanda gentile. I due alzano il viso per rispondere. Le lacrime, che prima cadevano a terra, scorrono sulle guance, gelano e li saldano l’uno all’altro. Da lontano sembra un abbraccio, forse un bacio. Loro si prendono a testate «come due becchi», due caproni.",
+      "Tanto vale saperlo subito. Sono due fratelli, e si sono ammazzati a vicenda. Adesso staranno insieme per sempre, e non si sopportano."
+     ]
+    },
+    {
+     "a": 52,
+     "b": 69,
+     "p": "Ce n’era uno a cui il gelo aveva portato via le orecchie, e che senza tirare su la faccia sbottò: «Hai finito di guardarci come se fossimo uno specchio? Ti interessano quei due? Erano i padroni della valle del Bisenzio, e prima di loro lo era il padre, Alberto. Stessa madre. Gira pure la Caina in lungo e in largo: uno che si meriti questo aspic più di loro non c’è. Non se lo merita di più quello che Artù trapassò con la lancia, tanto che ci passò anche la luce; non se lo merita di più Focaccia, e neppure questo qui davanti che con il suo testone mi toglie la vista: Sassolo Mascheroni, e a un toscano non serve altro. Così evito altre domande: io sono Camicione, dei Pazzi. Sto aspettando Carlino: al suo confronto farò bella figura».",
+     "c": [
+      "Parla uno a cui il gelo ha staccato le orecchie, e la prima cosa che dice è notevole. «Perché cotanto in noi ti specchi?» Perché ci guardi come se fossimo uno specchio? Il ghiaccio riflette, e chi si china a guardare un traditore vede, per un attimo, anche la propria faccia. Dante la domanda la riporta e non risponde. De Caprio ha messo questo verso al centro della sua lettura.",
+      "Poi Camicione fa quello che nessuno gli aveva chiesto, racconta gli affari degli altri. I due sono i fratelli Alberti, Alessandro e Napoleone, che si uccisero per l’eredità del padre. Chi ha lavorato in uno studio di notaio o in un ufficio delle successioni sa che le guerre fra fratelli cominciano quasi sempre da una casa o da un campo. Nessuno, in tutta la Caina, merita la «gelatina» più di loro. È il nome che dà al ghiaccio, ed è un piatto.",
+      "Nell’elenco degli scartati c’è un nome letterario. «Quelli a cui fu rotto il petto e l’ombra» è Mordret, il traditore di re Artù. Il colpo di lancia lo trapassò da parte a parte, così che nella sua ombra, per terra, si vide un buco di luce. Era un episodio dei romanzi francesi, gli stessi che leggevano Paolo e Francesca. Una pagina ha portato due lettori al secondo cerchio, un’altra ha dato un collega ai dannati del nono.",
+      "La battuta finale è un capolavoro di meschinità. Camicione aspetta un parente, Carlino, che è ancora vivo e che tradirà in modo più grave. Quando arriverà, accanto a lui sembrerò innocente. C’è chi, davanti a un proprio errore, si consola pensando a un collega che ne ha fatto uno peggiore. Lui lo fa da morto, e il collega lo aspetta con impazienza."
+     ]
+    }
+   ],
+   "a": 40,
+   "b": 69
+  },
+  {
+   "t": "Un calcio",
+   "bl": [
+    {
+     "a": 70,
+     "b": 93,
+     "p": "Più avanti di facce ne vidi a centinaia, e il gelo le aveva fatte diventare grinze e violette come musi di cane. Da allora uno stagno ghiacciato mi fa accapponare la pelle, e sarà così finché campo. Procedevamo verso il centro, il punto a cui tendono tutte le cose che pesano; in quell’ombra fredda che non finisce mai io battevo i denti. E capitò una cosa. L’avrò voluta, era scritto, è stato un caso: non so dirlo. Passando in mezzo alle teste ne presi una in pieno, nel viso, con una pedata. Quello piangeva e strillava: «Ohi, perché mi calpesti? Cos’è, ti manda Montaperti, a darmi il resto? E se no, che vuoi da me?». Dissi: «Maestro, un momento: con questo qui devo chiarire una cosa. Dopo corro quanto ti pare». Virgilio si arrestò. L’altro imprecava ancora come un facchino. «E tu che ti lamenti tanto, chi saresti?». «Chi saresti tu, piuttosto, che passeggi nell’Antenora e tiri pedate in faccia alla gente! Neanche un vivo picchia così». «Infatti sono vivo», ribattei, «e ti può convenire: se ci tieni a essere famoso, ho un quaderno, e posso scriverci anche te».",
+     "c": [
+      "La confessione dei vv. 70-72 è di quelle che fanno fermare. Da allora, dice Dante, ogni volta che vede uno stagno gelato gli vengono i brividi. Il viaggio è finito da anni, lui è a casa di qualcuno, è inverno, passa accanto a una pozza. È bastato.",
+      "Poi arriva il calcio. Leggete il verso 76. «Se voler fu o destino o fortuna, / non so.» Volontà, destino, caso. Offre tre spiegazioni e non ne sceglie nessuna, e chi ha figli o fratelli minori conosce il tono, perché è quello di chi sta vicino a un vaso rotto. Molti commentatori pensano che l’abbia fatto apposta. Lui ci lascia il dubbio, e ci mette il dubbio in bocca.",
+      "La testa colpita si tradisce da sola. «Se tu non vieni a crescer la vendetta / di Montaperti, perché mi moleste?» Montaperti, 4 settembre 1260, vicino a Siena. Fu la peggiore sconfitta di Firenze, un massacro, e Farinata ce ne aveva già parlato. Si raccontava che nel momento decisivo uno dei cavalieri fiorentini avesse tagliato la mano al compagno che portava la bandiera. Caduta la bandiera, l’esercito si era perso. Dante sente quel nome e si ferma. Chiede a Virgilio di aspettare, promette che dopo andrà veloce, e si china.",
+      "Il dialogo che segue, se non fossimo dove siamo, sarebbe comico. Chi sei tu. No, chi sei tu. Pesti la gente anche per un vivo. Sono vivo. E gli offre quello che nell’Inferno ha sempre funzionato, la fama."
+     ]
+    },
+    {
+     "a": 94,
+     "b": 111,
+     "p": "«È l’ultima cosa che voglio», disse. «Sparisci, e smettila di seccarmi: qua in basso certi complimenti non attaccano». Al che lo acchiappai per la collottola: «Fuori il nome, oppure ti lascio pelato». «Pelami pure: chi sono non lo saprai, e la faccia non te la mostro, dovessi anche piombarmi sulla zucca un migliaio di volte». Mi ero arrotolato i suoi capelli intorno alle dita, più di un ciuffo era già venuto via, e lui ululava a testa bassa. A quel punto gridò un terzo: «Bocca, che ti succede? Il concerto di denti non ti bastava, adesso fai anche il cane? Chi diavolo ti sta toccando?». «Perfetto», feci io, «puoi tacere, lurido traditore. Di te racconterò la verità, e ne avrai vergogna».",
+     "c": [
+      "«Del contrario ho io brama.» Fin qui tutti chiedevano di essere ricordati, Ciacco, Pier delle Vigne, Brunetto. Bocca vuole essere dimenticato. Per un traditore la fama è la pena più lunga, perché continua sulla terra quando lui è già sotto il ghiaccio.",
+      "Quello che Dante fa dopo, finora, non lo aveva mai fatto. Lo afferra per la «cuticagna», la collottola, e lo minaccia. Poi gli strappa i capelli a ciocche, uno che ha le mani nel ghiaccio e non si può difendere. Virgilio guarda e non dice nulla. Le rime, intanto, «rimagna», «dischiomi», «tomi», «ciocca», fanno lo stesso lavoro delle mani.",
+      "Come lo giudichiamo? Chiara De Caprio ricorda che, per la morale del tempo, aver compassione di un traditore vuol dire mancare di compassione verso quelli che ha tradito. C’è anche una spiegazione meno alta. Dante è un fiorentino, Montaperti era la ferita della sua città, e davanti a quel nome perde la testa. Forse la cosa più onesta è tenerle tutte e due. Il freddo di quel posto entra anche in chi ci passa, e lui ce lo fa vedere senza difendersi.",
+      "Il nome, alla fine, lo dice un altro. «Che hai tu, Bocca?» Guardate l’ironia. L’uomo che si rifiutava di aprire la bocca si chiama Bocca, e a tradirlo è il vicino, con una domanda innocente. Nel lago dei traditori non ci si può fidare nemmeno di chi sta gelando accanto a te."
+     ]
+    }
+   ],
+   "a": 70,
+   "b": 111
+  },
+  {
+   "t": "Ognuno fa il nome di un altro",
+   "bl": [
+    {
+     "a": 112,
+     "b": 123,
+     "p": "«Levati di torno», mi rispose, «e di’ quello che ti pare. Però, se riesci a tornare su, mettici anche il chiacchierone di prima. È quello da Duera, e qui sconta i quattrini che prese dai Francesi. Potrai raccontare di averlo incontrato nel posto dove i condannati se ne stanno al fresco. E se vogliono sapere chi altro c’è, guarda di lato: è il Beccheria, quello a cui a Firenze fecero saltare la testa. Più in fondo mi pare ci siano Gianni dei Soldanieri, Gano e Tebaldello, che di notte spalancò le porte di Faenza, e tutti dormivano».",
+     "c": [
+      "Bocca è stato scoperto, e la sua reazione è immediata. Fa il nome di quello che ha fatto il suo. Poi, visto che c’è, fa anche i nomi degli altri. In dodici versi ne denuncia cinque, con il cognome, il reato e la posizione. È un traditore, e tradisce.",
+      "La lista è un pezzo di cronaca. Buoso da Duera doveva fermare i Francesi e lasciò libero il passo, per denaro, e Bocca lo dice con una parola sola, «l’argento». Tesauro dei Beccheria fu decapitato a Firenze. Gano è quello di Orlando, il corno lo abbiamo sentito nel canto scorso. L’ultimo è il peggiore. Tebaldello «aprì Faenza quando si dormia». Pensate a quel verso. Una città che dorme, con le porte chiuse, e uno che si alza dal letto.",
+      "Anche la storia svizzera ha il suo Tebaldello. Nell’aprile del 1500, a Novara, Ludovico il Moro, duca di Milano, era circondato dai Francesi, e nel suo esercito c’erano migliaia di mercenari svizzeri. I Francesi li lasciarono partire, e il duca cercò di uscire in mezzo a loro. Lo riconobbero e lo presero. La Dieta federale aprì un’inchiesta, la colpa ricadde su Hans Turmann, un uomo di Uri, e nel 1501 fu messo a morte. Il Moro morì prigioniero in Francia, e il nome dei mercenari svizzeri restò macchiato per un pezzo. Se Dante fosse passato di lì due secoli dopo, un posto nell’Antenora lo avrebbe trovato.",
+      "Ci resta una battuta. Bocca chiama Cocito il posto «là dove i peccatori stanno freschi». Quando diciamo a qualcuno «stai fresco», se aspetti che ti aiutino, stai fresco, usiamo un modo di dire che di solito si fa risalire a questo verso. Chi lo dice non pensa al ghiaccio, e forse è meglio.",
+      "Dante e Virgilio lasciano Bocca alle sue denunce e riprendono a camminare. Pochi passi più in là, nella stessa buca, ci sono due teste, e una sta mangiando l’altra. Con quelle comincia un’altra lezione."
+     ]
+    }
+   ],
+   "a": 112,
+   "b": 123
+  },
+  {
+   "t": "Il fiero pasto",
+   "bl": [
+    {
+     "a": 124,
+     "b": 129,
+     "p": "Ci eravamo già allontanati da lui quando vidi due dannati ghiacciati nella stessa buca, messi in modo che la testa dell’uno faceva da cappello a quella dell’altro. E come si addenta il pane quando si ha fame, così quello che stava sopra piantava i denti nell’altro, nel punto in cui il cervello si unisce alla nuca.",
+     "c": [
+      "Il dannato da cui Dante si sta allontanando è Bocca degli Abati, il traditore di Montaperti a cui ha appena strappato i capelli. Bastano pochi passi perché la scena cambi completamente. Dante vede due teste chiuse nella stessa buca, una sopra l’altra, «sì che l’un capo a l’altro era cappello», come se una testa facesse da cappello all’altra. L’immagine ha qualcosa di grottesco, quasi da vignetta, e Dante la sceglie apposta, perché prima vi strappa un mezzo sorriso e subito dopo vi mostra che cosa sta succedendo davvero.",
+      "Guardate la similitudine, «come ’l pan per fame si manduca». Dante paragona quel morso al gesto più normale del mondo, addentare il pane quando si ha fame, e il verbo che sceglie, manducare, viene dal latino e significa proprio mangiare a grandi morsi. Tenete a mente due parole di questo verso, pane e fame, perché torneranno nel racconto di Ugolino."
+     ]
+    },
+    {
+     "a": 130,
+     "b": 132,
+     "p": "Non diversamente da come Tideo rosicchiò per rabbia le tempie di Menalippo, così costui faceva con il teschio e con il resto.",
+     "c": [
+      "Per dire l’orrore Dante ricorre a un esempio preso dai classici. Tideo era uno dei sette re che assediarono Tebe, e il poeta latino Stazio, nella Tebaide, racconta che, ferito a morte da Menalippo, riuscì a ucciderlo, si fece portare la sua testa e la rosicchiò mentre moriva, tanto che la dea Minerva, che stava arrivando per renderlo immortale, si voltò disgustata."
+     ]
+    },
+    {
+     "a": 133,
+     "b": 139,
+     "p": "«Tu che con un gesto così bestiale mostri odio verso colui che stai mangiando, dimmi il perché», dissi io, «a questo patto: se ti lamenti di lui con ragione, io, sapendo chi siete e qual è la sua colpa, ti ricompenserò nel mondo di sopra, se prima non mi si secca la lingua con cui parlo».",
+     "c": [
+      "Dante apre con un’apostrofe, «O tu che mostri», e subito dopo propone un affare, «per tal convegno», a questo patto. Tu mi racconti perché lo odi e io, se avrai ragione, racconterò la verità sulla terra. Del resto, che cosa potrebbe offrire un vivo a un dannato, se non la memoria?",
+      "Ascoltate anche l’aggettivo «bestial». Nel Canto XI Virgilio aveva parlato della «matta bestialitade», la colpa di chi rinuncia alla ragione e si riduce ad animale, e Dante ne ha adesso un esempio sotto gli occhi, in quel gesto. Il giuramento finale è invece una perifrasi, perché «quella con ch’io parlo» è la lingua, e Dante dice in sostanza «che mi si secchi la lingua», come noi diremmo «ci metto la mano sul fuoco».",
+      "E qui il canto finisce, con la domanda lasciata in sospeso."
+     ]
+    }
+   ],
+   "a": 124,
+   "b": 139
+  }
+ ],
+ "dom": [
+  {
+   "q": "Leggete ad alta voce i vv. 1-9. Quali parole vi sembrano ruvide, e quali morbide?",
+   "r": "Ruvide «aspre», «chiocce», «rocce», «gabbo», «babbo»; morbide «mamma», «universo». Si può osservare che il suono dipende dalle consonanti doppie e dai gruppi «cc», «bb», e chiedere quali parole del loro mestiere hanno un suono che assomiglia alla cosa.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Nei vv. 31-36 l’estate entra nel ghiaccio. Perché Dante, per descrivere il gelo, parla di una rana e di una contadina?",
+   "r": "Il contrasto rende il freddo più sensibile, e mostra la distanza fra la vita normale e quel posto. La posizione della rana è uguale a quella dei dannati.",
+   "o": [
+    "Chiediti quando un ricordo felice rende più pesante il presente, e collegarlo ai ruscelli di maestro Adamo."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Camicione spera che Carlino lo «scagioni» (v. 69). Perché ci consola pensare che qualcuno si sia comportato peggio di noi?",
+   "r": "Il confronto sposta l’attenzione dalla colpa alla classifica. Il testo è ironico, perché Camicione resta nel ghiaccio comunque.",
+   "o": [
+    "Chiediti quali frasi servono a questo scopo nella vita di tutti i giorni, «almeno io non ho fatto come», «c’è di peggio», e quando invece un confronto è utile."
+   ],
+   "i": 2
+  },
+  {
+   "q": "Dante strappa i capelli a un uomo che non si può difendere (vv. 97-105). Secondo voi ha ragione, ha torto, o la domanda va posta in un altro modo?",
+   "r": "Il testo non lo giustifica e non lo condanna. Si può raccogliere prima che cosa succede, poi i motivi (Montaperti, il silenzio di Bocca, la rabbia), e infine chiedere se una causa giusta autorizzi qualunque mezzo.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Bocca, appena scoperto, denuncia gli altri (vv. 112-123). Che differenza c’è fra dire la verità e fare la spia?",
+   "r": "Contano il motivo, il momento e chi ne trae vantaggio. Bocca dice il vero per vendicarsi. Si può pensare a chi segnala un abuso sul lavoro per proteggere qualcuno, e discutere che cosa distingue i due comportamenti, anche quando le parole sono le stesse.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Per Dante il fondo dell’Inferno è freddo. Vi sembra un’immagine giusta per il tradimento?",
+   "r": "Si possono raccogliere le espressioni che usiamo ancora, a sangue freddo, una persona gelida, raggelare. Il tradimento richiede calma e calcolo, la violenza è calda.",
+   "o": [
+    "Chiediti quale delle due sia più difficile da perdonare."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Francesca, Pier delle Vigne, Brunetto, Bocca. Come è cambiato Dante dal quinto canto a qui?",
+   "r": "All’inizio sviene per compassione, poi discute, si indigna, e adesso colpisce. Si può leggere come crescita nel giudizio oppure come indurimento, e chiedere se lavorare a lungo in mezzo al dolore renda più giusti, più duri o tutte e due le cose.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Ogni anello di Cocito prende il nome da un traditore. Chi tradisce di più, chi vende la sua città o chi inganna un fratello?",
+   "r": "Dante mette la patria più in basso dei parenti. Puoi costruire la loro classifica e confrontarla con quella dello speech su Ugolino, dove si spiega il criterio dell’amore gratuito.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "S’ïo avessi le rime aspre e chiocce,",
+  "come si converrebbe al tristo buco",
+  "sovra ’l qual pontan tutte l’altre rocce,",
+  "io premerei di mio concetto il suco",
+  "più pienamente; ma perch’io non l’abbo,",
+  "non sanza tema a dicer mi conduco;",
+  "ché non è impresa da pigliare a gabbo",
+  "discriver fondo a tutto l’universo,",
+  "né da lingua che chiami mamma o babbo.",
+  "Ma quelle donne aiutino il mio verso",
+  "ch’aiutaro Anfïone a chiuder Tebe,",
+  "sì che dal fatto il dir non sia diverso.",
+  "Oh sovra tutte mal creata plebe",
+  "che stai nel loco onde parlare è duro,",
+  "mei foste state qui pecore o zebe!",
+  "Come noi fummo giù nel pozzo scuro",
+  "sotto i piè del gigante assai più bassi,",
+  "e io mirava ancora a l’alto muro,",
+  "dicere udi’mi: «Guarda come passi:",
+  "va sì, che tu non calchi con le piante",
+  "le teste de’ fratei miseri lassi».",
+  "Per ch’io mi volsi, e vidimi davante",
+  "e sotto i piedi un lago che per gelo",
+  "avea di vetro e non d’acqua sembiante.",
+  "Non fece al corso suo sì grosso velo",
+  "di verno la Danoia in Osterlicchi,",
+  "né Tanaï là sotto ’l freddo cielo,",
+  "com’era quivi; che se Tambernicchi",
+  "vi fosse sù caduto, o Pietrapana,",
+  "non avria pur da l’orlo fatto cricchi.",
+  "E come a gracidar si sta la rana",
+  "col muso fuor de l’acqua, quando sogna",
+  "di spigolar sovente la villana,",
+  "livide, insin là dove appar vergogna",
+  "eran l’ombre dolenti ne la ghiaccia,",
+  "mettendo i denti in nota di cicogna.",
+  "Ognuna in giù tenea volta la faccia;",
+  "da bocca il freddo, e da li occhi il cor tristo",
+  "tra lor testimonianza si procaccia.",
+  "Quand’io m’ebbi dintorno alquanto visto,",
+  "volsimi a’ piedi, e vidi due sì stretti,",
+  "che ’l pel del capo avieno insieme misto.",
+  "«Ditemi, voi che sì strignete i petti»,",
+  "diss’io, «chi siete?». E quei piegaro i colli;",
+  "e poi ch’ebber li visi a me eretti,",
+  "li occhi lor, ch’eran pria pur dentro molli,",
+  "gocciar su per le labbra, e ’l gelo strinse",
+  "le lagrime tra essi e riserrolli.",
+  "Con legno legno spranga mai non cinse",
+  "forte così; ond’ei come due becchi",
+  "cozzaro insieme, tanta ira li vinse.",
+  "E un ch’avea perduti ambo li orecchi",
+  "per la freddura, pur col viso in giùe,",
+  "disse: «Perché cotanto in noi ti specchi?",
+  "Se vuoi saper chi son cotesti due,",
+  "la valle onde Bisenzo si dichina",
+  "del padre loro Alberto e di lor fue.",
+  "D’un corpo usciro; e tutta la Caina",
+  "potrai cercare, e non troverai ombra",
+  "degna più d’esser fitta in gelatina:",
+  "non quelli a cui fu rotto il petto e l’ombra",
+  "con esso un colpo per la man d’Artù;",
+  "non Focaccia; non questi che m’ingombra",
+  "col capo sì, ch’i’ non veggio oltre più,",
+  "e fu nomato Sassol Mascheroni;",
+  "se tosco se’, ben sai omai chi fu.",
+  "E perché non mi metti in più sermoni,",
+  "sappi ch’i’ fu’ il Camiscion de’ Pazzi;",
+  "e aspetto Carlin che mi scagioni».",
+  "Poscia vid’io mille visi cagnazzi",
+  "fatti per freddo; onde mi vien riprezzo,",
+  "e verrà sempre, de’ gelati guazzi.",
+  "E mentre ch’andavamo inver’ lo mezzo",
+  "al quale ogne gravezza si rauna,",
+  "e io tremava ne l’etterno rezzo;",
+  "se voler fu o destino o fortuna,",
+  "non so; ma, passeggiando tra le teste,",
+  "forte percossi ’l piè nel viso ad una.",
+  "Piangendo mi sgridò: «Perché mi peste?",
+  "se tu non vieni a crescer la vendetta",
+  "di Montaperti, perché mi moleste?».",
+  "E io: «Maestro mio, or qui m’aspetta,",
+  "sì ch’io esca d’un dubbio per costui;",
+  "poi mi farai, quantunque vorrai, fretta».",
+  "Lo duca stette, e io dissi a colui",
+  "che bestemmiava duramente ancora:",
+  "«Qual se’ tu che così rampogni altrui?».",
+  "«Or tu chi se’ che vai per l’Antenora,",
+  "percotendo», rispuose, «altrui le gote,",
+  "sì che, se fossi vivo, troppo fora?».",
+  "«Vivo son io, e caro esser ti puote»,",
+  "fu mia risposta, «se dimandi fama,",
+  "ch’io metta il nome tuo tra l’altre note».",
+  "Ed elli a me: «Del contrario ho io brama.",
+  "Lèvati quinci e non mi dar più lagna,",
+  "ché mal sai lusingar per questa lama!».",
+  "Allor lo presi per la cuticagna",
+  "e dissi: «El converrà che tu ti nomi,",
+  "o che capel qui sù non ti rimagna».",
+  "Ond’elli a me: «Perché tu mi dischiomi,",
+  "né ti dirò ch’io sia, né mosterrolti",
+  "se mille fiate in sul capo mi tomi».",
+  "Io avea già i capelli in mano avvolti,",
+  "e tratti glien’avea più d’una ciocca,",
+  "latrando lui con li occhi in giù raccolti,",
+  "quando un altro gridò: «Che hai tu, Bocca?",
+  "non ti basta sonar con le mascelle,",
+  "se tu non latri? qual diavol ti tocca?».",
+  "«Omai», diss’ io, «non vo’ che più favelle,",
+  "malvagio traditor; ch’a la tua onta",
+  "io porterò di te vere novelle».",
+  "«Va via», rispuose, «e ciò che tu vuoi conta;",
+  "ma non tacer, se tu di qua entro eschi,",
+  "di quel ch’ebbe or così la lingua pronta.",
+  "El piange qui l’argento de’ Franceschi:",
+  "‘Io vidi’, potrai dir, ‘quel da Duera",
+  "là dove i peccatori stanno freschi’.",
+  "Se fossi domandato ‘Altri chi v’era?’,",
+  "tu hai dallato quel di Beccheria",
+  "di cui segò Fiorenza la gorgiera.",
+  "Gianni de’ Soldanier credo che sia",
+  "più là con Ganellone e Tebaldello,",
+  "ch’aprì Faenza quando si dormia».",
+  "Noi eravam partiti già da ello,",
+  "ch’io vidi due ghiacciati in una buca,",
+  "sì che l’un capo a l’altro era cappello;",
+  "e come ’l pan per fame si manduca,",
+  "così ’l sovran li denti a l’altro pose",
+  "là ’ve ’l cervel s’aggiugne con la nuca:",
+  "non altrimenti Tidëo si rose",
+  "le tempie a Menalippo per disdegno,",
+  "che quei faceva il teschio e l’altre cose.",
+  "«O tu che mostri per sì bestial segno",
+  "odio sovra colui che tu ti mangi,",
+  "dimmi ’l perché», diss’ io, «per tal convegno,",
+  "che se tu a ragion di lui ti piangi,",
+  "sappiendo chi voi siete e la sua pecca,",
+  "nel mondo suso ancora io te ne cangi,",
+  "se quella con ch’io parlo non si secca»."
+ ],
+ "gd": {
+  "q": "Come si comporta Dante con i traditori, e che cosa è cambiato rispetto ai primi canti?",
+  "b": "Con Francesca aveva pianto, con i traditori è duro. Colpisce Bocca degli Abati con il piede, forse senza volerlo, poi gli strappa i capelli per farsi dire il nome. Dante ha imparato a odiare il male, e il gelo del luogo ha raggiunto anche lui.",
+  "m": "L’episodio di Bocca è uno dei più violenti in cui Dante sia protagonista. Il colpo arriva «se voler fu o destino o fortuna, / non so» (vv. 76-77), un’incertezza che lascia il dubbio. Quando sente nominare Montaperti, la battaglia in cui Bocca tagliò la mano al portabandiera fiorentino, Dante chiede a Virgilio di aspettare. Offre la fama, viene respinto, e passa ai fatti, «allor lo presi per la cuticagna» (v. 97). Il tradimento della città tocca direttamente un cittadino esule. La pietà dei canti V e XIII è scomparsa, e la durezza segue una logica, perché chi ha ingannato chi si fidava ha perso il diritto alla fiducia. Il lettore può chiedersi se il pellegrino, qui, somigli troppo ai suoi dannati.",
+  "a": "Il canto dichiara fin dall’inizio un problema di stile, «S’ïo avessi le rime aspre e chiocce, / come si converrebbe al tristo buco» (vv. 1-2). L’asprezza riguarda le parole e i gesti. Dante aveva sperimentato questo registro nelle rime petrose, in particolare in Così nel mio parlar voglio esser aspro, e qui lo porta in un luogo adatto, con rime come «chiocce» e «rocce», «buco» e «suco».\n\nIl percorso della pietà si può seguire per tappe. Lo svenimento del canto V, il rimprovero di Virgilio nel XX, lo sdegno contro Filippo Argenti nell’VIII, l’invettiva del XIX. In Cocito la pietà tace. La teologia lo giustifica, perché la volontà del pellegrino si sta conformando alla giustizia di Dio. La scena però conserva una violenza che la dottrina non assorbe del tutto. Bocca urla, Dante ha già in mano «più d’una ciocca» (v. 104), e il dialogo assomiglia a un interrogatorio.\n\nC’è una lettura psicologica possibile. Il freddo si trasmette, e il lago in cui tutti si tradiscono raffredda anche chi lo attraversa. Bocca viene denunciato da Buoso da Duera, Bocca a sua volta denuncia Buoso, Tesauro di Beccheria, Gianni de’ Soldanieri, Gano, Tebaldello. La promessa di fama, che negli altri cerchi apriva le conversazioni, qui è una minaccia, perché chi ha tradito vuole l’oblio.\n\nMontaperti spiega l’intensità. Il 4 settembre 1260 i guelfi fiorentini furono sconfitti e la città rischiò di essere rasa al suolo. Farinata, nel canto X, aveva ricordato quel giorno dalla parte dei vincitori, con la dignità di chi aveva difeso Firenze. Bocca ne è il rovescio, l’uomo che stava dalla parte dei suoi e li colpì alle spalle. Dante rende onore al nemico leale e disprezza l’amico falso, e la distanza fra i due canti misura la sua idea di lealtà politica."
+ },
+ "noti": [
+  {
+   "a": 22,
+   "b": 36,
+   "p": "Mi girai, e scoprii di avere di fronte, e anche sotto le suole, un lago così gelato che pareva una lastra di vetro più che acqua. Né il Danubio in Austria né il Don, là sotto il cielo freddo, hanno mai avuto d’inverno una crosta tanto spessa. Se ci fossero cadute sopra delle montagne, non avrebbe scricchiolato neanche sull’orlo. E come la rana sta con il muso fuori dall’acqua a gracidare, nella stagione in cui la contadina sogna di spigolare, così le ombre erano nel ghiaccio, livide fino al viso, e battevano i denti come una cicogna batte il becco.",
+   "s": "Dante descrive il ghiaccio con fiumi, montagne e un rumore, «cricchi», che proprio lì non si sente. L’immagine della rana e della contadina viene dall’estate, e fa sentire ancora di più il freddo. I dannati sono ridotti a teste che spuntano."
+  },
+  {
+   "a": 97,
+   "b": 111,
+   "p": "Allora lo afferrai per la nuca e dissi: «Bisognerà che tu mi dica il tuo nome, o qui sopra non ti resterà un capello». E lui: «Anche se me li strappi tutti, non ti dirò chi sono e non te lo farò vedere, nemmeno se mi cadi mille volte sulla testa». Avevo già i suoi capelli arrotolati in mano, e gliene avevo strappato più di una ciocca, mentre lui abbaiava tenendo gli occhi bassi, quando un altro gridò: «Bocca, che ti succede? I denti che battono non ti bastavano, devi pure abbaiare? Quale diavolo ti ha preso?». «Adesso», dissi, «non ho più bisogno che tu parli, traditore malvagio, perché a tua vergogna porterò di te notizie vere».",
+   "s": "Dante usa la violenza su un uomo che non si può difendere, ed è la scena più dura di tutto il viaggio. Bocca difende l’unica cosa che gli resta, il segreto del suo nome, e lo perde per colpa di un vicino. Dante lo condanna con il suo mestiere, scrivendo la verità."
+  }
+ ],
+ "parole": [
+  [
+   "«stanno freschi» (v. 117)",
+   "i traditori immersi nel ghiaccio di Cocito",
+   "«stare fresco», detto a chi si illude o sta per passare un brutto momento"
+  ]
+ ],
+ "aned": [
+  [
+   "La Seegfrörni del 1963, il lago di Zurigo e il lago di Costanza completamente gelati; a Zurigo il fenomeno non si è più ripetuto",
+   "tio.ch; MeteoSvizzera; SRF"
+  ],
+  [
+   "Il tradimento di Novara dell’aprile 1500, la cattura di Ludovico il Moro, l’inchiesta della Dieta e l’esecuzione di Hans Turmann nel 1501",
+   "Dizionario storico della Svizzera, «Novara, battaglie di»; «Alto tradimento»"
+  ],
+  [
+   "Il modo di dire «stare fresco» e il v. 117",
+   "Focus; La Nazione"
+  ],
+  [
+   "Il cric del ghiaccio, la lite per l’eredità, chi si consola con gli errori di un collega, il vaso rotto",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "L’edizione SEI, per questo canto, non ha note ai versi. Dal sommario, da «Leggiamo il canto» e dal fascicolo per i lavori a gruppi vengono il tempo, la pena, il proemio come nuovo inizio, il richiamo alle rime petrose, l’idea del teatro della crudeltà, il bacio gelato dei fratelli. Dal Dante Lab vengono le parole infantili escluse dal De vulgari eloquentia, l’incertezza sulla voce dei vv. 19-21, la storia degli Alberti e di Camicione, la discussione sul calcio, Bocca a Montaperti, le notizie sui traditori dei vv. 115-123. Da Chiara De Caprio vengono la falsa modestia del proemio e la voce di Pluto, i paragoni con gli animali, lo specchio del v. 54, la compassione negata ai traditori. La morte di Mordret è in un romanzo francese, la Mort Artu. Il legame fra «mamma o babbo» e i fratelli Alberti è una proposta di lettura. Il saggio e le note sono stati letti in sintesi.",
+ "aperte": "Le montagne dei vv. 28-29 sono identificate di solito con la Tambura e la Pania della Croce, nelle Alpi Apuane. Di Buoso da Duera si discute se fu pagato davvero. Sull’origine di «stare fresco» manca una prova definitiva.",
+ "coll": "Le rime petrose e «Così nel mio parlar voglio esser aspro»; Caino nominato da Francesca in Inf. V, 107; Farinata e Montaperti in Inf. X, 85-93; Pluto in Inf. VII; Gano e il corno in Inf. XXXI, 16-18; Ugolino in Inf. XXXII, 124-139.",
+ "bib": [
+  "«Canto XXXII - Il lago Cocito (lavoro a gruppi)», materiali del corso.",
+  "Chiara De Caprio, «Canto XXXII», in «Lectura Dantis Romana. Cento canti per cento anni», I, Inferno, 2, a cura di E. Malato e A. Mazzucchi, Roma, Salerno Editrice, pp. 988-1019 (iris.unina.it).",
+  "Note a Inferno XXXII, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Se avessi dei versi (*rime*) duri e rauchi (*chiocce*), come ci vorrebbero (*si converrebbe*) per il triste buco su cui poggiano (*pontan*) tutte le altre rocce,",
+  "spremerei (*premerei*) il succo (*suco*) del mio pensiero più a fondo; ma poiché non ne ho (*non l’abbo*), mi metto a raccontare non senza paura (*tema*);",
+  "descrivere il fondo di tutto l’universo, infatti, non è un’impresa da prendere per scherzo (*a gabbo*), né una cosa per una lingua che dice mamma e babbo.",
+  "Ma diano un aiuto ai miei versi quelle donne che aiutarono Anfione a chiudere Tebe con le mura, così che le parole (*dir*) non siano diverse dai fatti.",
+  "Oh gente (*plebe*) creata per il male più di ogni altra, che stai nel luogo di cui è difficile parlare, era meglio (*mei*) che qui nel mondo foste state pecore o capre (*zebe*)!",
+  "Quando fummo giù nel pozzo buio, molto più in basso dei piedi del gigante, mentre guardavo ancora in su, verso l’alta parete (*muro*),",
+  "sentii dirmi (*dicere udi’mi*): «Attento a come cammini (*passi*): va’ in modo da non pestare (*calchi*) con i piedi le teste dei poveri fratelli infelici (*lassi*)».",
+  "Allora mi girai: davanti a me (*davante*), e anche sotto i piedi, c’era un lago, che per il gelo sembrava (*avea... sembiante*) di vetro e non d’acqua.",
+  "Né il Danubio (*Danoia*) in Austria (*Osterlicchi*), né il Don (*Tanaï*) laggiù sotto il cielo freddo, coprono d’inverno (*di verno*) la loro corrente con un velo così spesso (*grosso*)",
+  "come quello che c’era lì; se ci fosse caduto sopra il monte Tambura (*Tambernicchi*), o la Pania (*Pietrapana*), non avrebbe fatto cric (*cricchi*) nemmeno sul bordo.",
+  "E come la rana sta a gracidare con il muso fuori dall’acqua, nella stagione in cui la contadina (*villana*) sogna spesso (*sovente*) di raccogliere spighe (*spigolar*),",
+  "così, livide fin dove si vede la vergogna, cioè fino al viso, le ombre sofferenti stavano nel ghiaccio, battendo i denti con il suono della cicogna (*in nota di cicogna*).",
+  "Ciascuna teneva la faccia girata in giù; fra loro il freddo si fa testimoniare (*testimonianza si procaccia*) dalla bocca, e il dolore del cuore (*cor tristo*) dagli occhi.",
+  "Quando mi fui guardato un po’ intorno, abbassai gli occhi ai miei piedi, e vidi due così stretti che avevano i capelli (*’l pel del capo*) mescolati insieme.",
+  "«Ditemi, voi che vi stringete (*strignete*) così petto contro petto», dissi, «chi siete?». E quelli piegarono il collo; e quando ebbero alzato (*eretti*) il viso verso di me,",
+  "i loro occhi, che prima erano bagnati (*molli*) soltanto dentro, gocciolarono (*gocciar*) giù sulle labbra, e il gelo strinse le lacrime fra gli occhi e li richiuse (*riserrolli*).",
+  "Nessuna spranga strinse mai così forte un legno a un altro legno; e allora quelli, come due caproni (*becchi*), si presero a testate (*cozzaro*), tanta fu la rabbia che li vinse.",
+  "E uno, che per il gelo (*freddura*) aveva perso tutte e due le orecchie, sempre con il viso in giù, disse: «Perché ti specchi tanto in noi?",
+  "Se vuoi sapere chi sono questi due, la valle da cui scende (*si dichina*) il Bisenzio fu del loro padre Alberto, e poi loro.",
+  "Sono nati dalla stessa madre (*D’un corpo usciro*); e puoi girare tutta la Caina, e non troverai un’ombra che meriti di più di stare conficcata (*fitta*) nel ghiaccio (*gelatina*):",
+  "né quello a cui la mano di Artù bucò (*fu rotto*) il petto e l’ombra con un colpo solo (*con esso un colpo*); né Focaccia; né questo che mi sta davanti (*m’ingombra*)",
+  "con la testa, così che non vedo più in là, e che si chiamò Sassolo Mascheroni; se sei toscano, ormai sai bene chi fu.",
+  "E perché tu non mi faccia parlare ancora (*non mi metti in più sermoni*), sappi che io fui Camicione dei Pazzi; e aspetto Carlino, che mi faccia sembrare meno colpevole (*mi scagioni*)».",
+  "Poi vidi mille visi fatti lividi (*cagnazzi*) dal freddo; per questo mi vengono i brividi (*riprezzo*), e mi verranno sempre, davanti agli stagni (*guazzi*) gelati.",
+  "E mentre andavamo verso il centro, dove si raccoglie (*si rauna*) ogni peso (*gravezza*), e io tremavo in quel gelo (*rezzo*) eterno,",
+  "non so se fu volontà, o destino, o caso (*fortuna*); ma, camminando fra le teste, colpii forte con il piede il viso di una.",
+  "Piangendo mi sgridò: «Perché mi pesti? Se non vieni ad aumentare (*crescer*) la vendetta di Montaperti, perché mi dai fastidio (*mi moleste*)?».",
+  "E io: «Maestro mio, adesso aspettami qui, perché voglio togliermi (*esca*) un dubbio su costui; poi mi metterai tutta la fretta che vuoi (*quantunque vorrai*)».",
+  "La guida si fermò (*stette*), e io dissi a quello, che continuava a bestemmiare con rabbia (*duramente*): «Chi sei, tu che sgridi (*rampogni*) così gli altri?».",
+  "«E chi sei tu», rispose, «che vai per l’Antenora a colpire le guance (*gote*) della gente, così forte che, se fossi vivo, sarebbe troppo (*troppo fora*)?».",
+  "«Vivo sono io, e può farti comodo (*caro esser ti puote*)», fu la mia risposta, «se cerchi la fama, che metta il tuo nome fra gli altri che ho annotato (*l’altre note*)».",
+  "E lui a me: «È il contrario che desidero (*ho io brama*). Vattene da qui (*Lèvati quinci*) e non darmi più noia (*lagna*), perché in questo avvallamento (*lama*) non sai come lusingarmi!».",
+  "Allora lo presi per i capelli della nuca (*cuticagna*) e dissi: «Ti conviene (*El converrà*) farmi il tuo nome (*che tu ti nomi*), o quassù resterai senza un capello».",
+  "E lui a me: «Anche se (*Perché*) mi strappi i capelli (*mi dischiomi*), non ti dirò chi sono, e non te lo mostrerò, nemmeno se mi cadi (*tomi*) mille volte sulla testa».",
+  "Avevo già i suoi capelli attorcigliati nella mano, e gliene avevo strappata (*tratti*) più di una ciocca, mentre lui abbaiava (*latrando*) con gli occhi abbassati (*in giù raccolti*),",
+  "quando un altro gridò: «Che cos’hai, Bocca? Non ti basta suonare con le mascelle (*sonar con le mascelle*), se non abbai? Che diavolo ti prende (*ti tocca*)?».",
+  "«Ormai», dissi, «non voglio più che parli (*favelle*), traditore malvagio; a tua vergogna (*onta*) porterò di te notizie vere».",
+  "«Vattene», rispose, «e racconta (*conta*) quello che vuoi; ma, se esci da qua dentro, non tacere di quello che ha avuto adesso la lingua così pronta.",
+  "Qui piange i soldi (*argento*) dei Francesi (*Franceschi*): ‘Ho visto’, potrai dire, ‘quello da Duera, là dove i peccatori stanno al fresco (*freschi*)’.",
+  "Se ti chiedessero ‘E chi altro c’era?’, hai di fianco (*dallato*) quello dei Beccheria, a cui Firenze tagliò (*segò*) la gola (*gorgiera*).",
+  "Credo che Gianni dei Soldanieri sia più in là, con Gano (*Ganellone*) e Tebaldello, che aprì le porte di Faenza mentre tutti dormivano»."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=O5BqXc7WQQc",
+  "b": []
+ },
+ "img": [
+  [
+   "32-301",
+   19,
+   24,
+   "Il lago ghiacciato di Cocito"
+  ],
+  [
+   "32-305",
+   97,
+   99,
+   "Dante afferra Bocca degli Abati per i capelli"
+  ],
+  [
+   "32-309",
+   124,
+   129,
+   "Ugolino morde la testa di Ruggieri"
+  ]
+ ],
+ "fig": [
+  [
+   "Metafora",
+   4,
+   4,
+   [
+    "io premerei _di mio concetto il suco_"
+   ],
+   "Il pensiero è un frutto da spremere, il ghiaccio un velo e poi una gelatina. I dannati sono uno specchio, e Bocca è un cane."
+  ],
+  [
+   "Perifrasi",
+   10,
+   10,
+   [
+    "Ma _quelle donne_ aiutino il mio verso"
+   ],
+   "Le Muse sono quelle donne. Il centro della Terra è il punto in cui si raccoglie ogni peso."
+  ],
+  [
+   "Apostrofe",
+   13,
+   13,
+   [
+    "_Oh sovra tutte mal creata plebe_"
+   ],
+   "Prima ancora di averli visti, Dante insulta tutti gli abitanti del lago."
+  ],
+  [
+   "Metafora",
+   25,
+   25,
+   [
+    "Non fece al corso suo sì _grosso velo_"
+   ],
+   "Il pensiero è un frutto da spremere, il ghiaccio un velo e poi una gelatina. I dannati sono uno specchio, e Bocca è un cane."
+  ],
+  [
+   "Iperbole",
+   28,
+   29,
+   [
+    "com’era quivi; che se _Tambernicchi_",
+    "vi fosse sù caduto, o _Pietrapana,_"
+   ],
+   "Una montagna intera che cade sul ghiaccio e non lo incrina, e una testa che non parlerebbe nemmeno dopo mille colpi."
+  ],
+  [
+   "Onomatopea",
+   30,
+   30,
+   [
+    "non avria pur da l’orlo fatto _cricchi._"
+   ],
+   "È il rumore del ghiaccio che si rompe, e qui il ghiaccio non si rompe."
+  ],
+  [
+   "Similitudine",
+   31,
+   31,
+   [
+    "_E come a gracidar si sta la rana_"
+   ],
+   "La rana porta l’estate in mezzo al ghiaccio, i caproni portano la stalla. L’uomo che ha tradito viene sempre paragonato a una bestia."
+  ],
+  [
+   "Similitudine",
+   50,
+   50,
+   [
+    "forte così; ond’ei _come due becchi_"
+   ],
+   "La rana porta l’estate in mezzo al ghiaccio, i caproni portano la stalla. L’uomo che ha tradito viene sempre paragonato a una bestia."
+  ],
+  [
+   "Metafora",
+   54,
+   54,
+   [
+    "disse: «Perché cotanto in noi _ti specchi?_"
+   ],
+   "Il pensiero è un frutto da spremere, il ghiaccio un velo e poi una gelatina. I dannati sono uno specchio, e Bocca è un cane."
+  ],
+  [
+   "Metafora",
+   60,
+   60,
+   [
+    "degna più d’esser fitta _in gelatina:_"
+   ],
+   "Il pensiero è un frutto da spremere, il ghiaccio un velo e poi una gelatina. I dannati sono uno specchio, e Bocca è un cane."
+  ],
+  [
+   "Anafora",
+   61,
+   61,
+   [
+    "_non quelli_ a cui fu rotto il petto e l’ombra"
+   ],
+   "Un elenco di concorrenti scartati. Camicione cerca qualcuno peggiore dei due fratelli e non lo trova."
+  ],
+  [
+   "Anafora",
+   63,
+   63,
+   [
+    "_non Focaccia; non questi_ che m’ingombra"
+   ],
+   "Un elenco di concorrenti scartati. Camicione cerca qualcuno peggiore dei due fratelli e non lo trova."
+  ],
+  [
+   "Perifrasi",
+   73,
+   74,
+   [
+    "E mentre ch’andavamo inver’ _lo mezzo_",
+    "_al quale ogne gravezza si rauna,_"
+   ],
+   "Le Muse sono quelle donne. Il centro della Terra è il punto in cui si raccoglie ogni peso."
+  ],
+  [
+   "Enumerazione",
+   76,
+   76,
+   [
+    "se _voler fu o destino o fortuna,_"
+   ],
+   "Tre spiegazioni per un calcio, e Dante non ne sceglie nessuna."
+  ],
+  [
+   "Iperbole",
+   102,
+   102,
+   [
+    "se _mille fiate_ in sul capo mi tomi»."
+   ],
+   "Una montagna intera che cade sul ghiaccio e non lo incrina, e una testa che non parlerebbe nemmeno dopo mille colpi."
+  ],
+  [
+   "Metafora",
+   105,
+   105,
+   [
+    "_latrando_ lui con li occhi in giù raccolti,"
+   ],
+   "Il pensiero è un frutto da spremere, il ghiaccio un velo e poi una gelatina. I dannati sono uno specchio, e Bocca è un cane."
+  ],
+  [
+   "Metonimia",
+   115,
+   115,
+   [
+    "El piange qui _l’argento de’ Franceschi:_"
+   ],
+   "Il metallo sta per le monete, e le monete per il tradimento."
+  ],
+  [
+   "Ironia",
+   117,
+   117,
+   [
+    "là dove i peccatori _stanno freschi’._"
+   ],
+   "Stare freschi, in mezzo al ghiaccio, è una battuta fra condannati. Ci è rimasta nella lingua."
+  ],
+  [
+   "Similitudine",
+   127,
+   127,
+   [
+    "e _come_ ’l pan per fame si manduca,"
+   ],
+   "Ugolino addenta il cranio di Ruggieri come un affamato il pane, e i suoi denti sono forti come quelli di un cane. Le due immagini legano il pasto eterno alla fame della torre."
+  ],
+  [
+   "Apostrofe",
+   133,
+   133,
+   [
+    "_«O tu che mostri per sì bestial segno_"
+   ],
+   "Dante interpella il dannato e lo giudica."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c32.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Di che cosa si lamenta Dante all’inizio del canto (vv. 1-9)?",
+   "o": [
+    "Di non avere parole abbastanza dure per descrivere quel luogo",
+    "Di non avere mai imparato la lingua dei suoi genitori",
+    "Di non poter nominare i dannati che ha incontrato laggiù",
+    "Di non ricordare più con esattezza quello che ha visto sul fondo del pozzo"
+   ],
+   "a": 0,
+   "s": "Vorrebbe «le rime aspre e chiocce» (v. 1), cioè duri e stridenti come il «tristo buco»."
+  },
+  {
+   "id": "c32.2",
+   "k": "mc",
+   "l": 1,
+   "q": "A chi chiede aiuto (vv. 10-12)?",
+   "o": [
+    "Alle Muse, che aiutarono Anfione con il suo canto",
+    "Ai giganti, che conoscono bene il pozzo",
+    "A Virgilio, che ha già fatto quel viaggio",
+    "A Beatrice e a santa Lucia, che lo proteggono"
+   ],
+   "a": 0,
+   "s": "«Quelle donne [...] ch’aiutaro Anfïone a chiuder Tebe» (vv. 10-11)."
+  },
+  {
+   "id": "c32.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa gli dice la voce ai vv. 19-21?",
+   "o": [
+    "Di non fermarsi, perché il ghiaccio è sottile",
+    "Di non calpestare le teste dei dannati",
+    "Di non guardare il gigante che si allontana",
+    "Di non parlare con i traditori di Firenze"
+   ],
+   "a": 1,
+   "s": "«Va sì, che tu non calchi con le piante / le teste de’ fratei miseri lassi» (vv. 20-21)."
+  },
+  {
+   "id": "c32.4",
+   "k": "mc",
+   "l": 1,
+   "q": "Com’è il lago di Cocito (vv. 22-30)?",
+   "o": [
+    "Pieno di acqua scura, che bolle in mezzo alle rocce",
+    "Attraversato da due grandi fiumi, il Danubio e il Don, che lo rendono agitato",
+    "Così gelato che sembra di vetro, e nemmeno una montagna lo romperebbe",
+    "Coperto di neve fresca, in cui si affonda fino al ginocchio"
+   ],
+   "a": 2,
+   "s": "«Avea di vetro e non d’acqua sembiante» (v. 24)."
+  },
+  {
+   "id": "c32.5",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché i dannati sono paragonati alle rane (vv. 31-36)?",
+   "o": [
+    "Perché hanno fuori soltanto la testa, come le rane nell’acqua",
+    "Perché cantano tutti insieme quando scende la notte",
+    "Perché hanno la pelle verde e fredda dei rospi",
+    "Perché saltano da un punto all’altro del lago gelato per scaldarsi"
+   ],
+   "a": 0,
+   "s": "«Col muso fuor de l’acqua» (v. 32). I denti battono «in nota di cicogna» (v. 36)."
+  },
+  {
+   "id": "c32.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i due dannati attaccati l’uno all’altro (vv. 40-57)?",
+   "o": [
+    "Due amanti, uccisi insieme dal marito di lei",
+    "Due soldati, morti nella battaglia di Montaperti",
+    "Un padre e un figlio, morti di fame in una torre",
+    "Due fratelli, che si sono uccisi a vicenda"
+   ],
+   "a": 3,
+   "s": "Sono i conti Alberti. «D’un corpo usciro» (v. 58), cioè sono nati dalla stessa madre."
+  },
+  {
+   "id": "c32.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede quando alzano il viso verso Dante (vv. 44-51)?",
+   "o": [
+    "Riconoscono Dante, e gli chiedono di pregare per la loro madre",
+    "Il ghiaccio si spacca, e riescono a separarsi per un momento",
+    "Gli occhi si asciugano, e possono finalmente guardarsi",
+    "Le lacrime gelano e li saldano, e loro si prendono a testate"
+   ],
+   "a": 3,
+   "s": "«’L gelo strinse / le lagrime» (vv. 47-48), e «come due becchi / cozzaro insieme» (vv. 50-51)."
+  },
+  {
+   "id": "c32.8",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Camicione aspetta Carlino (vv. 67-69)?",
+   "o": [
+    "Perché Carlino è peggiore, e lo farà sembrare meno colpevole",
+    "Perché è suo fratello e vuole chiedergli perdono",
+    "Perché Carlino deve ancora restituirgli il denaro di una vecchia eredità",
+    "Perché Carlino gli porterà notizie della famiglia"
+   ],
+   "a": 0,
+   "s": "«Aspetto Carlin che mi scagioni» (v. 69). La colpa di Carlino sarà più grave della sua."
+  },
+  {
+   "id": "c32.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa Dante ai vv. 76-78?",
+   "o": [
+    "Cade sul ghiaccio e si ferisce una mano",
+    "Colpisce con il piede il viso di un dannato",
+    "Raccoglie una ciocca di capelli gelati",
+    "Aiuta un dannato a sollevare la testa"
+   ],
+   "a": 1,
+   "s": "«Forte percossi ’l piè nel viso ad una» (v. 78). Dice di non sapere se fu volontà, destino o caso."
+  },
+  {
+   "id": "c32.10",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Bocca non vuole dire il suo nome (vv. 91-102)?",
+   "o": [
+    "Perché ha giurato di non rivolgere più la parola a un fiorentino",
+    "Perché non vuole che si sappia dove si trova",
+    "Perché Dante non gli ha promesso la fama",
+    "Perché non ricorda più come si chiamava"
+   ],
+   "a": 1,
+   "s": "Dante gli offre la fama, e lui risponde «del contrario ho io brama» (v. 94). Per un traditore essere ricordati è un danno."
+  },
+  {
+   "id": "c32.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Come scopre Dante il suo nome (vv. 106-108)?",
+   "o": [
+    "Lo legge su una pietra accanto alla sua testa",
+    "Bocca lo confessa, quando non ha più capelli",
+    "Un altro dannato lo chiama, perché grida troppo",
+    "Virgilio lo riconosce dalla voce e glielo dice"
+   ],
+   "a": 2,
+   "s": "«Che hai tu, Bocca? / non ti basta sonar con le mascelle, / se tu non latri?» (vv. 106-108)."
+  },
+  {
+   "id": "c32.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa Bocca, una volta scoperto (vv. 112-123)?",
+   "o": [
+    "Si volta verso il ghiaccio e non dice più nulla",
+    "Rivela i nomi degli altri traditori che gli stanno vicino",
+    "Racconta come si svolse la battaglia di Montaperti",
+    "Chiede a Dante di cambiargli il nome nel suo racconto"
+   ],
+   "a": 1,
+   "s": "Nomina Buoso da Duera, quello dei Beccheria, Gianni dei Soldanieri, Gano e Tebaldello."
+  },
+  {
+   "id": "c32.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Il fondo dell’Inferno è pieno di fuoco.",
+   "a": 0,
+   "s": "È un lago ghiacciato, che «avea di vetro e non d’acqua sembiante» (v. 24)."
+  },
+  {
+   "id": "c32.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Bocca degli Abati dice subito volentieri il suo nome.",
+   "a": 0,
+   "s": "Si rifiuta, e a rivelarlo è un altro dannato, che grida «Che hai tu, Bocca?» (v. 106)."
+  },
+  {
+   "id": "c32.15",
+   "k": "vf",
+   "l": 1,
+   "q": "I due fratelli della Caina si sono uccisi a vicenda.",
+   "a": 1,
+   "s": "Sono Alessandro e Napoleone degli Alberti, conti di Mangona (vv. 55-58)."
+  },
+  {
+   "id": "c32.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante promette fama ai traditori, ed è quello che loro desiderano.",
+   "a": 0,
+   "s": "Bocca risponde «Del contrario ho io brama» (v. 94). Vorrebbe essere dimenticato."
+  },
+  {
+   "id": "c32.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Come si chiamano le zone del lago di Cocito?",
+   "o": [
+    [
+     "Malebolge",
+     0
+    ],
+    [
+     "Caina",
+     1
+    ],
+    [
+     "Tolomea",
+     1
+    ],
+    [
+     "Giudecca",
+     1
+    ],
+    [
+     "Antenora",
+     1
+    ],
+    [
+     "Dite",
+     0
+    ]
+   ],
+   "s": "Malebolge è l’ottavo cerchio. Dite è la città infuocata e anche un nome di Lucifero."
+  },
+  {
+   "id": "c32.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale cerchio sono puniti i traditori?",
+   "a": 9,
+   "s": "Nel nono e ultimo, il lago di Cocito."
+  },
+  {
+   "id": "c32.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il lago ghiacciato in fondo all’Inferno",
+   "a": [
+    "Cocito",
+    "cocito"
+   ]
+  },
+  {
+   "id": "c32.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il traditore di Montaperti a cui Dante tira i capelli",
+   "a": [
+    "Bocca degli Abati",
+    "bocca"
+   ]
+  },
+  {
+   "id": "c32.21",
+   "k": "br",
+   "l": 2,
+   "q": "La zona dei traditori della patria",
+   "a": [
+    "l'Antenora",
+    "antenora"
+   ]
+  },
+  {
+   "id": "c32.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Parole che grattano",
+    "Il lago di vetro",
+    "I due fratelli",
+    "Un calcio",
+    "Ognuno fa il nome di un altro",
+    "Il fiero pasto"
+   ],
+   "y": [
+    "vv. 1-15",
+    "vv. 16-39",
+    "vv. 40-69",
+    "vv. 70-111",
+    "vv. 112-123",
+    "vv. 124-139"
+   ]
+  },
+  {
+   "id": "c32.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 22-30.",
+   "fmt": "v",
+   "a": 22,
+   "b": 30,
+   "v": [
+    "Per ch’io mi volsi, e vidimi {{davante}}",
+    "e sotto i piedi un lago che per {{gelo}}",
+    "avea di vetro e non d’acqua sembiante.",
+    "Non fece al corso suo sì grosso {{velo}}",
+    "di verno la Danoia in Osterlicchi,",
+    "né Tanaï là sotto ’l freddo {{cielo}},",
+    "com’era quivi; che se {{Tambernicchi}}",
+    "vi fosse sù caduto, o Pietrapana,",
+    "non avria pur da l’orlo fatto cricchi."
+   ],
+   "alt": [
+    [
+     "sembiante",
+     "Tebe"
+    ],
+    [
+     "cielo",
+     "dichina"
+    ],
+    [
+     "cielo",
+     "mangi"
+    ],
+    [
+     "gelo",
+     "gabbo"
+    ],
+    [
+     "cricchi",
+     "becchi"
+    ]
+   ],
+   "ex": [
+    "rauna",
+    "ancora",
+    "universo"
+   ]
+  },
+  {
+   "id": "c32.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 97-105.",
+   "fmt": "v",
+   "a": 97,
+   "b": 105,
+   "v": [
+    "Allor lo presi per la {{cuticagna}}",
+    "e dissi: «El converrà che tu ti {{nomi}},",
+    "o che capel qui sù non ti {{rimagna}}».",
+    "Ond’elli a me: «Perché tu mi dischiomi,",
+    "né ti dirò ch’io sia, né mosterrolti",
+    "se mille fiate in sul capo mi {{tomi}}».",
+    "Io avea già i capelli in mano {{avvolti}},",
+    "e tratti glien’avea più d’una ciocca,",
+    "latrando lui con li occhi in giù raccolti,"
+   ],
+   "alt": [
+    [
+     "lagna",
+     "riprezzo"
+    ],
+    [
+     "tomi",
+     "zebe"
+    ],
+    [
+     "lagna",
+     "muro"
+    ],
+    [
+     "dischiomi",
+     "cose"
+    ],
+    [
+     "raccolti",
+     "scuro"
+    ]
+   ],
+   "ex": [
+    "disdegno",
+    "gelo",
+    "moleste"
+   ]
+  },
+  {
+   "id": "c32.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 40-48.",
+   "fmt": "v",
+   "a": 40,
+   "b": 48,
+   "v": [
+    "Quand’io m’ebbi dintorno alquanto {{visto}},",
+    "volsimi a’ piedi, e vidi due sì {{stretti}},",
+    "che ’l pel del capo avieno insieme misto.",
+    "«Ditemi, voi che sì strignete i petti»,",
+    "diss’io, «chi siete?». E quei piegaro i {{colli}};",
+    "e poi ch’ebber li visi a me eretti,",
+    "li occhi lor, ch’eran pria pur dentro {{molli}},",
+    "gocciar su per le labbra, e ’l gelo strinse",
+    "le lagrime tra essi e {{riserrolli}}."
+   ],
+   "alt": [
+    [
+     "misto",
+     "altrui"
+    ],
+    [
+     "eretti",
+     "buca"
+    ],
+    [
+     "riserrolli",
+     "pose"
+    ],
+    [
+     "riserrolli",
+     "buca"
+    ],
+    [
+     "molli",
+     "segno"
+    ]
+   ],
+   "ex": [
+    "manduca",
+    "Pietrapana",
+    "Osterlicchi"
+   ]
+  },
+  {
+   "id": "c32.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 112-120.",
+   "fmt": "v",
+   "a": 112,
+   "b": 120,
+   "v": [
+    "«Va via», rispuose, «e ciò che tu vuoi {{conta}};",
+    "ma non tacer, se tu di qua entro {{eschi}},",
+    "di quel ch’ebbe or così la lingua {{pronta}}.",
+    "El piange qui l’argento de’ Franceschi:",
+    "‘Io vidi’, potrai dir, ‘quel da Duera",
+    "là dove i peccatori stanno {{freschi}}’.",
+    "Se fossi domandato ‘Altri chi v’era?’,",
+    "tu hai dallato quel di Beccheria",
+    "di cui segò Fiorenza la {{gorgiera}}."
+   ],
+   "alt": [
+    [
+     "onta",
+     "rauna"
+    ],
+    [
+     "Tambernicchi",
+     "gelo"
+    ],
+    [
+     "onta",
+     "convegno"
+    ],
+    [
+     "Tambernicchi",
+     "Caina"
+    ],
+    [
+     "Duera",
+     "ghiaccia"
+    ]
+   ],
+   "ex": [
+    "Caina",
+    "pose",
+    "secca"
+   ]
+  },
+  {
+   "id": "c32.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 82-90 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "E io: «Maestro mio, adesso aspettami qui, perché voglio togliermi ({{esca}}) un dubbio su costui; poi mi metterai tutta la fretta che vuoi ({{quantunque vorrai}})». La guida si fermò ({{stette}}), e io dissi a quello, che continuava a bestemmiare con rabbia ({{duramente}}): «Chi sei, tu che sgridi ({{rampogni}}) così gli altri?». «E chi sei tu», rispose, «che vai per l’Antenora a colpire le guance ({{gote}}) della gente, così forte che, se fossi vivo, sarebbe troppo?»."
+   ],
+   "alt": [
+    [
+     "cuticagna",
+     "Perché"
+    ],
+    [
+     "fitta",
+     "si rauna"
+    ],
+    [
+     "favelle",
+     "dicere udi’mi"
+    ],
+    [
+     "El converrà",
+     "si converrebbe"
+    ],
+    [
+     "sovente",
+     "riserrolli"
+    ],
+    [
+     "eretti",
+     "mei"
+    ]
+   ],
+   "ex": [
+    "mi moleste",
+    "molli",
+    "spigolar"
+   ],
+   "a": 82,
+   "b": 90
+  },
+  {
+   "id": "c32.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 70-78 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Poi vidi mille visi fatti lividi ({{cagnazzi}}) dal freddo; per questo mi vengono i brividi ({{riprezzo}}), e mi verranno sempre, davanti agli stagni ({{guazzi}}) gelati. E mentre andavamo verso il centro, dove si raccoglie ({{si rauna}}) ogni peso ({{gravezza}}), e io tremavo in quel gelo ({{rezzo}}) eterno, non so se fu volontà, o destino, o caso; ma, camminando fra le teste, colpii forte con il piede il viso di una."
+   ],
+   "alt": [
+    [
+     "favelle",
+     "rime"
+    ],
+    [
+     "pontan",
+     "Franceschi"
+    ],
+    [
+     "mi moleste",
+     "tomi"
+    ],
+    [
+     "duramente",
+     "riserrolli"
+    ],
+    [
+     "zebe",
+     "gorgiera"
+    ],
+    [
+     "gocciar",
+     "esca"
+    ]
+   ],
+   "ex": [
+    "di verno",
+    "avea... sembiante",
+    "calchi"
+   ],
+   "a": 70,
+   "b": 78
+  },
+  {
+   "id": "c32.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "dicere udi’mi: «Guarda come passi: / va sì, che tu non calchi con le piante / le teste de’ fratei miseri lassi».",
+     "Sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici»."
+    ],
+    [
+     "col capo sì, ch’i’ non veggio oltre più, / e fu nomato Sassol Mascheroni; / se tosco se’, ben sai omai chi fu.",
+     "Con la testa, così che non vedo più in là, e che si chiamò Sassolo Mascheroni; se sei toscano, ormai sai bene chi fu."
+    ],
+    [
+     "Poscia vid’io mille visi cagnazzi / fatti per freddo; onde mi vien riprezzo, / e verrà sempre, de’ gelati guazzi.",
+     "Poi vidi mille visi fatti lividi dal freddo; per questo mi vengono i brividi, e mi verranno sempre, davanti agli stagni gelati."
+    ],
+    [
+     "«Omai», diss’ io, «non vo’ che più favelle, / malvagio traditor; ch’a la tua onta / io porterò di te vere novelle».",
+     "«Ormai», dissi, «non voglio più che parli, traditore malvagio; a tua vergogna porterò di te notizie vere»."
+    ]
+   ],
+   "s": "I versi sono 19-21, 64-66, 70-72, 109-111."
+  },
+  {
+   "id": "c32.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Poscia vid’io mille visi cagnazzi / fatti per freddo; onde mi vien riprezzo, / e verrà sempre, de’ gelati guazzi.",
+    "E mentre ch’andavamo inver’ lo mezzo / al quale ogne gravezza si rauna, / e io tremava ne l’etterno rezzo;",
+    "se voler fu o destino o fortuna, / non so; ma, passeggiando tra le teste, / forte percossi ’l piè nel viso ad una.",
+    "Piangendo mi sgridò: «Perché mi peste? / se tu non vieni a crescer la vendetta / di Montaperti, perché mi moleste?».",
+    "E io: «Maestro mio, or qui m’aspetta, / sì ch’io esca d’un dubbio per costui; / poi mi farai, quantunque vorrai, fretta»."
+   ],
+   "y": [
+    "vv. 70-72",
+    "vv. 73-75",
+    "vv. 76-78",
+    "vv. 79-81",
+    "vv. 82-84"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c32.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’anafora.",
+   "v": [
+    "_non quelli_ a cui fu rotto il petto e l’ombra"
+   ],
+   "a": 61,
+   "s": "Un elenco di concorrenti scartati. Camicione cerca qualcuno peggiore dei due fratelli e non lo trova.",
+   "f": "Anafora"
+  },
+  {
+   "id": "c32.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’iperbole.",
+   "v": [
+    "se _mille fiate_ in sul capo mi tomi»."
+   ],
+   "a": 102,
+   "s": "Una montagna intera che cade sul ghiaccio e non lo incrina, e una testa che non parlerebbe nemmeno dopo mille colpi.",
+   "f": "Iperbole"
+  },
+  {
+   "id": "c32.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "io premerei _di mio concetto il suco_"
+   ],
+   "a": 4,
+   "s": "Il pensiero è un frutto da spremere, il ghiaccio un velo e poi una gelatina. I dannati sono uno specchio, e Bocca è un cane.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c32.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_«O tu che mostri per sì bestial segno_ (v. 133)",
+     "Apostrofe"
+    ],
+    [
+     "_latrando_ lui con li occhi in giù raccolti, (v. 105)",
+     "Metafora"
+    ],
+    [
+     "se _voler fu o destino o fortuna,_ (v. 76)",
+     "Enumerazione"
+    ],
+    [
+     "El piange qui _l’argento de’ Franceschi:_ (v. 115)",
+     "Metonimia"
+    ],
+    [
+     "e _come_ ’l pan per fame si manduca, (v. 127)",
+     "Similitudine"
+    ]
+   ]
+  },
+  {
+   "id": "c32.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Fialte incatenato",
+    "Mirra",
+    "Il lago ghiacciato di Cocito",
+    "Lucifero confitto nel ghiaccio"
+   ],
+   "a": 2,
+   "im": "32-301",
+   "s": "Canto XXXII, vv. 19-24."
+  },
+  {
+   "id": "c32.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Lucifero confitto nel ghiaccio",
+    "Ugolino brancola sui figli morti",
+    "Dante afferra Bocca degli Abati per i capelli",
+    "Fialte incatenato"
+   ],
+   "a": 2,
+   "im": "32-305",
+   "s": "Canto XXXII, vv. 97-99."
+  },
+  {
+   "id": "c32.37",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "32-305",
+   "z": [
+    [
+     "Bocca degli Abati",
+     34,
+     60,
+     45,
+     71
+    ],
+    [
+     "Dante",
+     43,
+     51,
+     61,
+     71
+    ],
+    [
+     "Virgilio",
+     61,
+     23,
+     74,
+     74
+    ]
+   ],
+   "s": "Dante afferra Bocca degli Abati per i capelli, vv. 97-99."
+  },
+  {
+   "id": "c32.38",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca il traditore di Montaperti.",
+   "im": "32-305",
+   "z": [
+    [
+     34,
+     60,
+     45,
+     71
+    ]
+   ],
+   "s": "Bocca degli Abati. Dante afferra Bocca degli Abati per i capelli, vv. 97-99."
+  },
+  {
+   "id": "c32.39",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "32-301",
+     "Il lago ghiacciato di Cocito"
+    ],
+    [
+     "32-305",
+     "Dante afferra Bocca degli Abati per i capelli"
+    ],
+    [
+     "32-309",
+     "Ugolino morde la testa di Ruggieri"
+    ]
+   ]
+  }
+ ]
+}

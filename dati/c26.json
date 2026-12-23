@@ -1,0 +1,1785 @@
+{
+ "n": 26,
+ "r": "XXVI",
+ "t": "Il canto di Ulisse",
+ "br": "Dante si rivolge con amarezza a Firenze, che ha tanti cittadini fra i ladri. L’ottava bolgia brilla di fiamme, come una valle piena di lucciole. In ogni fiamma c’è un consigliere fraudolento. In una fiamma con due punte stanno Ulisse e Diomede. Virgilio chiede a Ulisse come morì, e lui racconta l’ultimo viaggio. Vecchio, con pochi compagni, passò le colonne d’Ercole e spronò i suoi con un breve discorso. Dopo cinque mesi videro una montagna altissima, e un vortice li affondò.",
+ "pt": [
+  "Ulisse è punito per tre inganni, il cavallo di Troia, Achille portato via da Deidamia, il furto del Palladio.",
+  "L’ultimo viaggio è un’invenzione di Dante, che non conosceva l’Odissea.",
+  "Il discorso ai compagni contiene la terzina più famosa, «fatti non foste a viver come bruti».",
+  "La montagna è il Purgatorio, che non si raggiunge senza l’aiuto di Dio."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), ottava bolgia, buia, silenziosa e piena di fiammelle"
+  ],
+  [
+   "Custode",
+   "Nessuno"
+  ],
+  [
+   "Peccatori",
+   "Consiglieri fraudolenti; fra loro Ulisse e Diomede"
+  ],
+  [
+   "Pena",
+   "Avvolti e nascosti ciascuno in una fiamma; Ulisse e Diomede stanno in una fiamma sola, a due punte"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso mezzogiorno"
+  ]
+ ],
+ "contr": "In vita hanno coperto le loro intenzioni, e adesso sono coperti da una fiamma. Hanno ingannato con la lingua, e la fiamma ha la forma di una lingua, che deve agitarsi a fatica per mettere insieme una frase. Benvenuto da Imola aggiunge che l’ingegno è un fuoco, e che il fuoco da lontano fa luce e da vicino brucia. La corrispondenza è quindi per analogia.",
+ "intro": [
+  "Nel canto XXVI Dante inventa la morte di Ulisse. Nessuno dei libri che aveva letto, a quanto sappiamo, la raccontava così, e lui la fa raccontare al morto, in cinquantadue versi senza interruzioni che da sette secoli dividono i lettori fra chi vorrebbe salire su quella nave e chi avrebbe preferito restare a terra.",
+  "Alcuni versi di questo canto li conoscete già, anche se non lo sapete. «Fatti non foste a viver come bruti, / ma per seguir virtute e canoscenza» sta scritto sui muri di parecchie scuole, e lo citano i direttori a settembre, gli allenatori prima della partita e i politici quando hanno finito gli argomenti. Pochi ricordano chi lo dice, dove si trova mentre lo dice, e che fine hanno fatto quelli a cui lo aveva detto.",
+  "Lo dice un dannato, chiuso dentro una fiamma nell’ottava bolgia. Quelli a cui lo aveva detto sono annegati tutti.",
+  "La bolgia ospita i consiglieri fraudolenti, cioè persone molto intelligenti che hanno usato la testa e la parola per ingannare. Il nome della colpa, in realtà, lo leggeremo nel canto prossimo, e qui Dante lascia un vuoto. Per tutta la lezione proveremo a riempirlo. Ulisse è un eroe della conoscenza, oppure è uno che parla troppo bene? Dante lo ammira o lo condanna? Vi avverto che gli studiosi litigano su questo da settecento anni, e che un buon verso, citato al momento giusto, vale più della loro autorità."
+ ],
+ "parti": [
+  {
+   "t": "Un complimento avvelenato",
+   "bl": [
+    {
+     "a": 1,
+     "b": 6,
+     "p": "Rallegrati, Firenze! Hai raggiunto una tale grandezza che voli sopra i mari e sopra le terre, e ormai di te si parla in tutto l’Inferno. Cinque dei ladri che ho appena visto erano gente tua, e di che famiglie: io me ne sono vergognato, e quanto a te non ci fai una gran bella figura.",
+     "c": [
+      "Il canto comincia con una festa. «Godi, Fiorenza», e sembra l’inizio di un discorso ufficiale, con la bandiera e la banda. Firenze è grande, batte le ali sul mare e sulla terra, il suo nome si diffonde dappertutto. Il veleno arriva al terzo verso, quando scopriamo che il posto in cui si diffonde è l’Inferno. Questa è ironia, il dire una cosa per far capire il suo contrario, e in più è un’apostrofe, perché Dante si gira verso la sua città e le parla in faccia.",
+      "Un motivo in più per ridere amaro ce l’avevano i fiorentini di allora. Sul palazzo del podestà, dal 1255, un’iscrizione in latino dichiarava che Firenze possedeva il mare, la terra e il mondo intero, ed è quasi la frase di Dante. Lui ha preso lo slogan pubblicitario della città e lo ha completato.",
+      "I cinque ladri li abbiamo incontrati nella bolgia precedente, fra serpenti e metamorfosi, e appartenevano alle migliori famiglie. «E tu in grande orranza non ne sali», dice il verso 6, non ci guadagni un grande onore. È una litote, cioè si nega una cosa per affermare con più forza quella opposta. La si usa anche al lavoro, quando il capo dice che il vostro pezzo non è venuto benissimo."
+     ]
+    },
+    {
+     "a": 7,
+     "b": 12,
+     "p": "Dicono però che all’alba i sogni siano veritieri. Se è così, manca poco, e ti capiterà quello che Prato si augura per te, per tacere degli altri. Fosse già capitato, non sarebbe presto. Magari! Tanto non si scappa, e più divento vecchio, più mi farà male.",
+     "c": [
+      "Si credeva che i sogni fatti verso il mattino dicessero la verità, e Dante ne ha fatto uno brutto. Persino Prato, la cittadina accanto, che Firenze trattava dall’alto in basso, le augura una disgrazia. Qualcuno pensa che il verso alluda a Niccolò da Prato, il cardinale che nel 1304 cercò di mettere pace, non ci riuscì e se ne andò maledicendo la città.",
+      "Poi la voce cambia. «Così foss’ei, da che pur esser dee!», magari fosse già successo, visto che deve succedere. Chi ha aspettato una brutta notizia conosce questo stato d’animo, in cui si preferisce la botta all’attesa. E l’ultimo verso è il più sincero dei dodici, «più mi graverà, com’ più m’attempo», più invecchio e più mi peserà. Ha passato quattro terzine a insultare la sua città, e alla fine ci dice quanto male gli farà vederla punita.",
+      "Mario Fubini ha paragonato questi dodici versi a un grande sonetto dell’esule, perché sono chiusi e compiuti come una poesia a sé. Teneteli presenti quando arriveremo a Ulisse. Anche lui ha perso la patria, con la differenza che non ha più nessuna voglia di tornarci."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 12
+  },
+  {
+   "t": "Frenare l’ingegno",
+   "bl": [
+    {
+     "a": 13,
+     "b": 18,
+     "p": "Ci rimettemmo in marcia. Virgilio riprese gli stessi gradini di pietra che all’andata ci avevano fatto perdere colore, e mi issò dietro di sé. Su quella strada deserta, fra spuntoni e sassi, con i soli piedi non si andava da nessuna parte: ci volevano anche le mani.",
+     "c": [
+      "Per vedere meglio i ladri i due erano scesi lungo la parete, e adesso devono risalire. Chi di voi va in montagna riconosce il passaggio, perché «lo piè sanza la man non si spedia» descrive con esattezza il momento in cui un sentiero smette di essere un sentiero. Balducci, uno studioso che ha scritto su questo canto, fa notare che Dante avanza carponi, come un animale, poco prima di ascoltare il discorso in cui gli uomini vengono distinti dalle bestie.",
+      "Anche la posizione conta. Chi si arrampica con le mani guarda dove le mette, e fra poco incontreremo un uomo che guardava soltanto lontano."
+     ]
+    },
+    {
+     "a": 19,
+     "b": 24,
+     "p": "Quello che vidi mi fece male, e mi fa male di nuovo adesso che ci ripenso. Da allora tengo le briglie alla mia intelligenza più di quanto facessi prima, perché non galoppi dove la virtù non la accompagna. Se gli astri, o qualcuno che sta più in alto degli astri, mi hanno fatto un regalo, sarebbe stupido sprecarlo con le mie mani.",
+     "c": [
+      "Il racconto si interrompe, e per sei versi parla chi scrive, seduto al tavolo, anni dopo. «Allor mi dolsi, e ora mi ridoglio», e il verbo torna in un’altra forma, un poliptoto che lega il viaggiatore di allora e lo scrittore di adesso. È una cosa rara. Dante non si ferma quasi mai a dirci che cosa gli ha insegnato una bolgia prima ancora di mostrarcela.",
+      "La lezione è questa, che l’ingegno va tenuto a freno. L’immagine è quella di un cavallo veloce, che senza nessuno in sella corre comunque, e corre dove capita. Dante sapeva di essere intelligente, e non fa finta di niente. Ringrazia la «stella bona», la costellazione dei Gemelli sotto cui era nato, oppure la grazia di Dio, e aggiunge che un dono così si può anche buttare via.",
+      "Aveva le sue ragioni per preoccuparsi. Durante l’esilio viveva nelle corti, e per mestiere dava consigli ai signori, che è esattamente il mestiere dei dannati di questa bolgia. Su quanto questi versi si riferiscano a Ulisse la critica è divisa. Fubini li collega alla pena in generale, altri li leggono come il giudizio anticipato sul viaggio che stiamo per ascoltare. Teneteli da parte, e decidete alla fine."
+     ]
+    }
+   ],
+   "a": 13,
+   "b": 24
+  },
+  {
+   "t": "Le lucciole",
+   "bl": [
+    {
+     "a": 25,
+     "b": 33,
+     "p": "Pensate a un contadino che riposa in cima alla collina. È la stagione in cui il sole si fa vedere più a lungo, è l’ora in cui le mosche smettono e attaccano le zanzare. Guarda verso il fondovalle, forse verso i suoi stessi campi e la sua vigna, e conta le lucciole. Altrettante erano le luci che riempivano l’ottava bolgia quando arrivai dove la si vedeva fino in fondo.",
+     "c": [
+      "Fermatevi un momento, perché siamo all’Inferno e c’è una sera d’estate. Il contadino ha finito di lavorare, si siede, guarda giù e vede la valle piena di lucciole. La similitudine comincia con «Quante» e si chiude sei versi dopo con «tante», quante lucciole, tante fiamme, e nel mezzo Dante si prende tutto il tempo che vuole.",
+      "Guardate come segna l’ora. La stagione è quella in cui il sole nasconde meno la faccia, e la sera è il momento in cui la mosca cede il posto alla zanzara. Sono due perifrasi, e nessuna delle due viene dai libri. Le capisce chiunque abbia cenato in giardino a giugno e si sia grattato le caviglie.",
+      "Per arrivare qui abbiamo attraversato lo sterco, la pece bollente, i serpenti. Dante abbassa il volume di colpo. La luce è quieta, il paesaggio è bello, e viene voglia di avvicinarsi. È la reazione giusta, e forse è anche la trappola. Questi peccatori in vita facevano lo stesso effetto, erano persone brillanti, che da lontano incantavano."
+     ]
+    },
+    {
+     "a": 34,
+     "b": 42,
+     "p": "Conoscete la storia di Eliseo, quello che gli orsi vendicarono. Quando il carro di Elia partì, con i cavalli impennati verso l’alto, lui cercava di non perderlo di vista, e alla fine distingueva soltanto un fuoco, piccolo come una nuvola, che continuava a salire. Laggiù nel fosso era la stessa cosa. Si spostavano tutte quelle fiamme, ciascuna si era portata via un peccatore, e nessuna ammetteva il furto.",
+     "c": [
+      "La seconda similitudine viene dalla Bibbia, dal secondo libro dei Re. Il profeta Elia sale al cielo su un carro di fuoco, e il suo allievo Eliseo lo segue con gli occhi finché non resta che un puntino luminoso. Eliseo è indicato con l’episodio più strano della sua vita. Dei ragazzi lo avevano preso in giro perché era calvo, lui li maledisse, e dal bosco uscirono due orse. Chiamare qualcuno «colui che si vengiò con li orsi» è una perifrasi che si ricorda.",
+      "Le due immagini vanno in direzioni opposte, e Dante le ha messe vicine apposta. Il contadino guarda in basso, Eliseo guarda in alto. Elia è un uomo che Dio porta in cielo dentro il fuoco, mentre questi sono uomini che il fuoco tiene in fondo a un fosso.",
+      "Nell’ultima terzina fate attenzione alle parole da tribunale, «furto» e «invola». Le fiamme rubano i peccatori alla vista, e la metafora è scelta bene, perché chi ha vissuto di inganni ha sempre rubato qualcosa a qualcuno, la verità. Non sapremo mai che faccia ha Ulisse. È uno dei pochi personaggi dell’Inferno che Dante ascolta senza poterlo vedere."
+     ]
+    },
+    {
+     "a": 43,
+     "b": 48,
+     "p": "Mi ero alzato in piedi sul ponte per guardare, e mi sporgevo talmente che senza uno spuntone a cui tenermi sarei volato di sotto da solo. Virgilio notò tutto quell’interesse. «Nei fuochi ci sono delle anime», mi spiegò. «Quello che le brucia è anche quello che le veste».",
+     "c": [
+      "Dante per poco non cade nella bolgia, e nessuno lo ha spinto. Si regge a un pezzo di roccia, il «ronchion», e si sporge perché vuole vedere. È l’autoritratto di un curioso, dipinto poco prima di incontrare il più curioso di tutti.",
+      "La spiegazione di Virgilio sta in un verso, «catun si fascia di quel ch’elli è inceso». Ognuno è vestito di ciò che lo brucia. Dentro avevano un ardore, e l’ardore adesso è fuori e li avvolge. Ricordatevi questa parola, perché fra cinquanta versi la pronuncerà Ulisse parlando di sé."
+     ]
+    }
+   ],
+   "a": 25,
+   "b": 48
+  },
+  {
+   "t": "Una fiamma con due punte",
+   "bl": [
+    {
+     "a": 49,
+     "b": 54,
+     "p": "«Adesso che me lo dice lei ne ho la conferma», risposi, «ma l’avevo intuito, e stavo per farle una domanda. Sta arrivando un fuoco spaccato a metà nella parte alta; mi ricorda il rogo su cui misero Eteocle insieme a suo fratello. Chi c’è là dentro?».",
+     "c": [
+      "Fra tante fiamme uguali Dante ne nota una divisa in cima, e gli viene in mente una storia terribile che aveva letto in un poeta latino, Stazio. Eteocle e Polinice erano fratelli, figli di Edipo, e si ammazzarono a vicenda per il trono di Tebe. Li misero sullo stesso rogo, e la fiamma si divise in due, perché si odiavano anche da morti.",
+      "Il paragone crea un’attesa sbagliata, e probabilmente è voluto. Ci aspettiamo due nemici, e dentro ci sono due amici. Erano inseparabili anche nelle imprese meno onorevoli."
+     ]
+    },
+    {
+     "a": 55,
+     "b": 63,
+     "p": "«Lì dentro soffrono Ulisse e Diomede», mi disse. «Insieme si sono attirati la collera di Dio, e insieme la pagano. Piangono per il trucco del cavallo: fu quello ad aprire il varco da cui se ne andò il capostipite dei Romani. Piangono per la furbizia che costò Achille a Deidamia, e lei non se n’è ancora consolata, neppure nell’aldilà. E pagano per avere portato via la statua di Pallade».",
+     "c": [
+      "Virgilio legge l’atto di accusa, e i capi sono tre. Segnateveli, perché alla fine serviranno.",
+      "Il primo è il cavallo di legno. I Greci fingono di andarsene, lasciano sulla spiaggia una statua enorme come offerta agli dèi, i Troiani la portano in città, e di notte dalla pancia escono i soldati. L’idea ha avuto un tale successo che la trovate ancora oggi nella vostra posta elettronica. Un programma che si presenta come una fattura o un aggiornamento, e che una volta aperto fa entrare qualcun altro, in informatica si chiama cavallo di Troia.",
+      "Il secondo riguarda un ragazzo. La madre di Achille, sapendo che in guerra sarebbe morto, lo aveva nascosto su un’isola travestito da fanciulla. Lì si era innamorato di Deidamia, che aspettava un figlio da lui. Ulisse si presentò come mercante, mise in mezzo alle stoffe delle armi e guardò chi allungava la mano. Achille partì, morì, e Deidamia lo piange ancora.",
+      "Il terzo è un furto sacrilego, quello del Palladio, la statua di Pallade che proteggeva Troia. Fubini vede nell’elenco tre tipi di inganno, militare, politico e religioso. Tutti e tre vengono raccontati in sei versi, di corsa, come una pratica da sbrigare.",
+      "Le colpe per cui Ulisse è all’Inferno sono queste tre. Del suo ultimo viaggio Virgilio non dice niente, e il fatto merita di essere sottolineato, perché su Internet troverete spesso il contrario. Guardate anche chi parla. Virgilio è il poeta dell’Eneide, sta dalla parte dei Troiani, e nel suo poema Ulisse è un inventore di delitti. Dal cavallo, però, è uscita Roma, «de’ Romani il gentil seme», e la storia a volte si serve anche dei furbi."
+     ]
+    }
+   ],
+   "a": 49,
+   "b": 63
+  },
+  {
+   "t": "Virgilio chiede un favore",
+   "bl": [
+    {
+     "a": 64,
+     "b": 75,
+     "p": "«Se riescono a farsi sentire attraverso il fuoco», dissi, «la supplico, maestro, la supplico e la risupplico, e faccia conto che le suppliche siano mille: restiamo qui finché non ci raggiunge quella con le due punte. Non vede come mi ci butto incontro?». E lui: «Chiedi una cosa bella, perciò va bene. Tu però stai zitto, la conversazione la faccio io, so già che cosa ti interessa. Quelli erano greci, e può darsi che ti snobbino».",
+     "c": [
+      "Leggete ad alta voce i versi 65 e 66, e sentirete un bambino davanti a una vetrina. «Priego», «ripriego», «’l priego», la stessa parola in tre forme, e poi la moltiplicazione per mille. Nel verso 69 il desiderio passa di nuovo al corpo, «del disio ver’ lei mi piego». Anche Dante, come le fiamme, si inclina da una parte.",
+      "Virgilio acconsente e gli mette la museruola. Parlo io, perché quelli erano greci e potrebbero essere «schivi». Il motivo non è chiarissimo, e quel «forse» ammette che Virgilio sta tirando a indovinare. Dante non sapeva il greco, e non aveva mai potuto leggere Omero. Il mondo antico lo raggiungeva attraverso i latini, e qui ci vuole appunto un latino che faccia da interprete. Ogni volta che andate in un ufficio importante con qualcuno che «conosce il tono giusto», fate la stessa cosa.",
+      "Nel canto successivo, con un italiano, Virgilio darà a Dante una gomitata e gli dirà di parlare lui. Ci sono mondi in cui si entra soltanto accompagnati."
+     ]
+    },
+    {
+     "a": 76,
+     "b": 84,
+     "p": "La fiamma arrivò. Virgilio aspettò che il punto e il momento gli andassero bene, e poi lo ascoltai rivolgersi a loro così: «Voi due che abitate lo stesso fuoco, se da vivo vi ho reso un servizio, se ve l’ho reso, grande o piccolo che fosse, con la mia poesia più solenne, restate qui. Uno dei due ci racconti in che luogo andò a perdersi e a morire».",
+     "c": [
+      "È un discorso in giacca e cravatta. C’è l’apostrofe, «O voi che siete due dentro ad un foco». C’è l’anafora, «s’io meritai di voi», ripetuta all’inizio di due versi, e la seconda volta corretta con modestia, «assai o poco». La formula è quella latina di chi ricorda un favore fatto prima di chiederne uno. Nell’Eneide la pronuncia Didone, quando supplica Enea di non partire, e non ottiene niente.",
+      "I due eroi gli dovrebbero essere grati perché compaiono nell’Eneide. A voler essere precisi ci compaiono come imbroglioni, e Virgilio, con un certo tatto, evita i particolari.",
+      "La domanda arriva soltanto all’ultimo verso, e riguarda una cosa che nessuno al mondo sapeva. Dove sei andato a morire? «Perduto» era una parola dei romanzi cavallereschi, e si diceva dei cavalieri partiti per un’avventura di cui non erano più arrivate notizie. Le fonti latine di Dante accompagnavano Ulisse fino all’isola di Circe e poi lo lasciavano lì. La pagina dopo era bianca."
+     ]
+    }
+   ],
+   "a": 64,
+   "b": 84
+  },
+  {
+   "t": "Verso il mare aperto",
+   "bl": [
+    {
+     "a": 85,
+     "b": 93,
+     "p": "Delle due punte si mosse la più grande. Quel fuoco vecchio di secoli si scuoteva borbottando, e sembrava che il vento gli desse fastidio. Agitò la cima da una parte e dall’altra, proprio come fa una lingua che ha qualcosa da dire, finché ne uscì una voce: «Quando lasciai Circe, che mi aveva tenuto con sé dodici mesi abbondanti, dalle parti di quella che Enea avrebbe poi chiamato Gaeta...",
+     "c": [
+      "La fiamma si scuote, brontola, trema come una candela davanti a una finestra aperta. Poi la punta comincia a muoversi «come fosse la lingua che parlasse», e il contrappasso è sotto i nostri occhi, perché quella fiamma è davvero una lingua. Parla il corno maggiore, quello di Ulisse. Diomede resterà muto fino alla fine, e viene da chiedersi che cosa pensasse.",
+      "La prima parola è «Quando», lasciata da sola in fondo al verso, con tutto il mare davanti. L’enjambement la stacca dal resto e il racconto comincia senza saluti, senza «io sono Ulisse», senza domandare chi siete. Anna Maria Chiavacci Leonardi ha osservato che Ulisse non si accorge nemmeno dei due che lo interrogano. È una voce che recita, e fra cinquantadue versi si spegnerà allo stesso modo.",
+      "Circe era la maga che trasformava gli uomini in maiali. Anche questo dettaglio ha il suo peso, perché Ulisse parte dal posto in cui i suoi compagni erano diventati bestie, e più avanti dirà loro che non sono fatti per vivere come bestie. Sa di che cosa parla."
+     ]
+    },
+    {
+     "a": 94,
+     "b": 102,
+     "p": "... non ci fu niente da fare. Avevo un figlio a cui volevo bene, un padre anziano da rispettare, una moglie, Penelope, che si meritava di essere felice con me. Tutto questo insieme non bastò a spegnere quello che mi bruciava dentro, la voglia di conoscere il mondo e gli uomini, quando sono vili e quando valgono qualcosa. Presi il largo, in mare profondo, con un’unica barca e i pochi che non mi avevano mai piantato in asso.",
+     "c": [
+      "Contate i «né». «Né dolcezza di figlio, né la pieta / del vecchio padre, né ’l debito amore» per Penelope. È un’enumerazione per polisindeto, e rallenta la frase, così che siamo costretti a guardare in faccia tre persone, Telemaco, Laerte e la moglie, prima di sapere che cosa ne è stato. Ulisse trova per ciascuno la parola esatta, la tenerezza, il rispetto, il debito. Sa benissimo che cosa sta lasciando.",
+      "Poi arriva il verbo, «vincer potero», e il soggetto che ha vinto è «l’ardore». Eccola, la parola che vi avevo chiesto di ricordare. Un uomo avvolto dal fuoco racconta che dentro aveva un fuoco, e che nemmeno suo figlio era riuscito a spegnerlo.",
+      "Nell’Odissea Ulisse torna a casa, e tutto il poema è la storia di quel ritorno. Dante gli cambia il finale. Robert Hollander mette questo passo accanto all’Eneide, dove Enea scappa da Troia con il padre sulle spalle, il figlio per mano e la moglie che lo segue. Sono gli stessi tre affetti, e i due eroi fanno scelte opposte.",
+      "«Ma misi me per l’alto mare aperto». Sentite le tre emme, quell’allitterazione che stringe le parole brevi una contro l’altra, prima che il verso si spalanchi sulle vocali di «alto» e «aperto». Primo Levi, che su questo canto ha scritto pagine di cui parleremo fra poco, si accorse che «misi me» è molto più forte di «mi misi». Uno che dice così si è buttato.",
+      "La spedizione è povera, «sol con un legno», una nave indicata con il materiale di cui è fatta, e una «compagna / picciola», una compagnia così ridotta che l’aggettivo cade nel verso dopo. Sono quelli che non lo hanno mai abbandonato. Lui ha abbandonato molti, e nota con precisione chi gli è rimasto fedele."
+     ]
+    },
+    {
+     "a": 103,
+     "b": 111,
+     "p": "Vidi la costa di qua e la costa di là, la Spagna, il Marocco, la Sardegna e le altre isole che stanno in mezzo a quel mare. Quando fummo allo stretto, io e gli altri, gli anni si facevano sentire e anche la stanchezza. È il punto in cui Ercole aveva messo i suoi cartelli perché nessuno andasse più avanti. Ceuta l’avevo superata sulla sinistra, Siviglia la superai sulla destra.",
+     "c": [
+      "In tre versi attraversano il Mediterraneo. A Ulisse basterebbero per riempire un altro poema, e lui li usa per un elenco di nomi. Non incontrano mostri né sirene né tempeste, e vedono soltanto coste che passano a destra e a sinistra.",
+      "Passa anche il tempo. «Io e’ compagni eravam vecchi e tardi», e «tardi» vuol dire lenti. Allo stretto di Gibilterra arriva un equipaggio di pensionati. Lì Ercole, secondo il mito, aveva piantato le sue colonne, i «riguardi», «acciò che l’uom più oltre non si metta».",
+      "Era un divieto o un avvertimento? La differenza la conoscete da tutti i cantieri, fra il cartello che vieta l’accesso e quello che segnala un pericolo. Per Bruno Nardi superare quel limite significa ribellarsi a Dio, come Adamo. Fubini risponde che i «riguardi» erano soltanto avvisi, e che avvertivano i marinai che oltre non c’erano più terre. Il testo riferisce lo scopo del segnale, e tace sulla pena per chi lo ignora.",
+      "Qualcuno, nella vita vera, era andato oltre da poco. Nel maggio del 1291 due fratelli genovesi, Ugolino e Vadino Vivaldi, si spinsero con due navi verso Gibilterra e non tornarono più. Dante aveva circa ventisei anni, e può darsi che pensasse anche a loro."
+     ]
+    }
+   ],
+   "a": 85,
+   "b": 111
+  },
+  {
+   "t": "Nove versi per convincere",
+   "bl": [
+    {
+     "a": 112,
+     "b": 123,
+     "p": "“Fratelli”, cominciai, “centomila volte avete rischiato la pelle, e siete arrivati fin qui, all’estremo ovest. Di vita davanti a noi ne è rimasta poca, è l’ultima ora di veglia. Non ditele di no, se vi offre di vedere, correndo dietro al sole, la parte di mondo dove non abita nessuno. Ricordatevi da dove venite. Non vi hanno messi al mondo per campare come animali, vi ci hanno messi per cercare ciò che è giusto e ciò che è vero.” Era un discorsetto, eppure li accese a tal punto che se avessi cambiato idea non sarei più riuscito a tenerli.",
+     "c": [
+      "Smontiamo questo discorso come si smonta un motore, perché funziona molto bene. Davanti a Ulisse c’è un gruppo di uomini anziani e stanchi, fermi sotto un cartello che dice di non proseguire. Ha nove versi.",
+      "Comincia con «O frati», fratelli. In mare c’è un capitano, e lui si mette al loro livello. Poi ricorda quello che hanno passato insieme, «cento milia / perigli», e l’iperbole li fa sentire invincibili. Dice quanto poco resta, «questa tanto picciola vigilia / d’i nostri sensi», la breve veglia prima di addormentarsi per sempre, e con una metafora trasforma la vecchiaia in un motivo per partire. Poi la proposta, formulata al negativo, «non vogliate negar l’esperïenza». La litote è furba, perché chi rifiuta sembra fare un torto a sé stesso.",
+      "E alla fine mette sul tavolo la dignità umana. «Considerate la vostra semenza», e l’antitesi divide il mondo in due, da una parte i «bruti», dall’altra la «virtute» e la «canoscenza». Dopo una frase così, chi alza la mano per dire che ha freddo e vorrebbe tornare a casa? Nel discorso manca una sola informazione, il pericolo. Nessuno dei marinai la chiede, e lui si guarda bene dal farla notare.",
+      "Sono parole sincere? Dante le avrebbe firmate. Nel Convivio aveva scritto che tutti gli uomini per natura desiderano sapere, e la voce di Ulisse qui somiglia molto alla sua. Altri lettori, però, hanno notato che il discorso assomiglia anche a quelli di Cesare ai soldati nel poema di Lucano, cioè alle parole di un trascinatore che porta i suoi alla rovina. Un commentatore di inizio Novecento, John Carroll, pensava che quest’ultimo viaggio fosse l’ultimo consiglio fraudolento di Ulisse. Fubini era di tutt’altro avviso, e riteneva che il testo non offrisse appigli per accusarlo di mentire.",
+      "Il risultato si vede subito. I compagni diventano «aguti», appuntiti come frecce, e lui stesso non potrebbe più fermarli. Chiama la sua «orazion picciola», un piccolo discorso, con la modestia di chi sa di averla detta grossa.",
+      "Il 5 agosto 2025 la Guardia costiera degli Stati Uniti ha pubblicato il rapporto sul Titan, il piccolo sommergibile imploso nel giugno del 2023 mentre scendeva verso il relitto del Titanic. A bordo c’erano cinque persone, e una era l’uomo che aveva progettato il mezzo e che lo pilotava. Secondo l’inchiesta la tragedia si poteva evitare, e gli avvertimenti ricevuti erano stati ignorati. Anche lì c’erano il desiderio di vedere ciò che pochi avevano visto, la fiducia in chi guidava e qualcuno che aveva segnalato un limite.",
+      "Queste terzine hanno però anche un’altra storia, e va raccontata. Nel 1944, ad Auschwitz, Primo Levi camminava con un ragazzo alsaziano, Jean, che chiamavano il Pikolo, per andare a prendere la marmitta della zuppa. Jean voleva imparare l’italiano, e a Levi venne in mente il canto di Ulisse. Lo recitava a pezzi, traduceva, cercava i versi che non ricordava più, e avrebbe dato la zuppa di quel giorno per ritrovarli. Arrivato a «fatti non foste a viver come bruti» gli parve di sentirlo per la prima volta, e per un momento dimenticò dov’era. In un posto costruito per trasformare gli uomini in bestie, quei tre versi dicevano il contrario.",
+      "Le stesse parole, dunque, hanno portato un equipaggio a morire e hanno aiutato un prigioniero a restare un uomo. Prima di scriverle su un muro conviene sapere tutte e due le cose."
+     ]
+    }
+   ],
+   "a": 112,
+   "b": 123
+  },
+  {
+   "t": "Il mare si richiude",
+   "bl": [
+    {
+     "a": 124,
+     "b": 135,
+     "p": "Puntammo a ovest, con l’alba dietro le spalle. Remavamo come se avessimo le ali, in quel volo da pazzi, e intanto piegavamo sempre di più a sinistra. Venne il giorno in cui di notte si videro le stelle del cielo di sotto, tutte, mentre le nostre non si alzavano nemmeno più sull’acqua. Cinque lune piene e cinque lune nuove erano passate da quando ci eravamo infilati in quell’avventura, e davanti a noi apparve una montagna. Era lontana, sembrava scura, e di così alte non ne avevo mai incontrate.",
+     "c": [
+      "«De’ remi facemmo ali al folle volo.» La metafora è fra le più belle del poema, i remi che diventano ali, la nave che diventa un uccello. E l’aggettivo è «folle», ed è Ulisse a pronunciarlo, adesso che sa come è andata a finire. Dante conosceva bene la parola. Nel secondo canto aveva confessato a Virgilio la paura che anche il suo viaggio fosse «folle».",
+      "Balducci fa un’osservazione che merita attenzione. Chi rema diventa un’ala, cioè uno strumento. I compagni, che Ulisse aveva chiamato fratelli, da qui in avanti servono a far andare la barca, e nessuno di loro avrà mai un nome.",
+      "Il cielo cambia. Spariscono le stelle che i marinai conoscevano e ne sorgono altre, perché hanno passato l’equatore. Cinque volte la luna si è accesa e cinque si è spenta, e la perifrasi racconta cinque mesi di oceano in due versi, senza una parola su che cosa mangiassero o di che cosa avessero paura.",
+      "Poi la montagna. È scura per la distanza, ed è la più alta che Ulisse abbia mai visto. Lui non sa che cosa sia. Noi lo scopriremo all’inizio della prossima cantica, perché quella è la montagna del Purgatorio, la stessa che Dante salirà a piedi."
+     ]
+    },
+    {
+     "a": 136,
+     "b": 142,
+     "p": "Scoppiò la gioia, e un attimo dopo piangevamo. Da quella terra appena scoperta partì un turbine, che investì la nave a prua. La fece ruotare su sé stessa per tre giri, con l’acqua che ruotava insieme a lei. Al quarto la poppa puntò verso il cielo, la prua sprofondò, perché così aveva deciso qualcuno, e il mare si chiuse sopra le nostre teste».",
+     "c": [
+      "La felicità dura mezzo verso. «Noi ci allegrammo, e tosto tornò in pianto», e l’antitesi non ha neanche una pausa per prendere fiato. La terra che li aveva fatti sperare è quella da cui parte il vento.",
+      "La tempesta viene dall’Eneide, dove un vortice fa girare una nave tre volte prima di inghiottirla. Dante ha tolto quasi tutto quello che c’era intorno, i tuoni, le grida, i corpi che nuotano. Restano un movimento circolare, una poppa che si alza e il silenzio.",
+      "Nel mezzo ci sono tre parole, «com’altrui piacque», come piacque ad altri. Ulisse era pagano, e Dio non lo conosceva. Sa che qualcuno ha deciso, e non sa dire chi. Non protesta e non chiede perdono. Nel primo canto del Purgatorio, sulla spiaggia di quella montagna, Dante ripeterà le stesse tre parole, «com’altrui piacque», mentre Virgilio gli lava il viso e gli cinge i fianchi con un giunco. La riva è la stessa, la formula è la stessa, e uno dei due è arrivato vivo.",
+      "L’ultimo verso si chiude come si chiude l’acqua, «infin che ’l mar fu sovra noi richiuso». Non c’è nessun commento, né di Dante né di Virgilio. La fiamma ha finito di parlare, e a noi resta la domanda dell’inizio.",
+      "Vi lascio le risposte principali, con i loro argomenti. Per Nardi, e in parte per Hollander, Ulisse è un superbo che ha voluto arrivare a Dio con le proprie forze, e il mare lo punisce. Per Fubini è un uomo grande che incontra un limite, perché l’intelligenza senza la grazia arriva a vedere la montagna e non può toccarla. I commenti che avete in mano insistono sul contrasto fra un’intelligenza altissima e l’uso vile che ne aveva fatto. Balducci pensa che la colpa stia nel modo, perché non c’è niente di male ad andare oltre, e il male sta nell’andarci senza ascoltare nessuno.",
+      "Un’agenzia spaziale ha risposto a modo suo. Nel 1990 l’ESA e la NASA lanciarono una sonda che doveva sorvolare i poli del Sole, dove nessuno era mai stato, e la chiamarono Ulysses. Nella spiegazione ufficiale del nome citano proprio questo canto, il «mondo sanza gente» dietro al sole. Non risulta che qualcuno abbia letto loro gli ultimi sei versi."
+     ]
+    }
+   ],
+   "a": 124,
+   "b": 142
+  }
+ ],
+ "dom": [
+  {
+   "q": "In quale punto dei vv. 1-12 la rabbia diventa dolore? Indicate la parola.",
+   "r": "Si può scegliere «vergogna» (v. 5), «Così foss’ei» (v. 11) o «mi graverà» (v. 12). Interessa il passaggio dal «tu» della città all’«io» di chi parla. Puoi pensare a un gruppo, una ditta o un paese che criticano proprio perché ci tengono.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "«Perché non corra che virtù nol guidi» (v. 22). Conoscete qualcuno, anche personaggio di un film, bravissimo in una cosa e incapace di fermarsi?",
+   "r": "Vanno bene esempi di truffatori geniali, hacker, piloti, finanzieri, atleti dopati. Interessa la differenza fra essere capaci di fare una cosa e chiedersi se farla. Il verso tornerà utile per giudicare Ulisse.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Perché Dante paragona dei dannati alle lucciole (vv. 25-33)? Che cosa hanno in comune, e che cosa no?",
+   "r": "In comune hanno il numero, la piccolezza, la luce nel buio, la distanza. Le lucciole sono libere e vive, le fiamme imprigionano. Si può osservare che il lettore prova piacere prima di provare orrore, e chiedere se anche un inganno ben fatto all’inizio non sia bello da vedere.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Delle tre colpe (vv. 58-63) scegliete la più grave, e spiegate chi ne ha pagato il prezzo.",
+   "r": "I Troiani uccisi nella notte, Deidamia abbandonata e Achille morto, una città privata del suo simbolo sacro. Si può ricordare che per Dante la frode è più grave della forza, perché usa la ragione, cioè la parte migliore dell’uomo.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Che cosa rende così solenne il discorso dei vv. 79-84? Indicate almeno due elementi.",
+   "r": "L’apostrofe iniziale, la ripetizione di «s’io meritai di voi», gli «alti versi», l’ordine delle parole, la domanda tenuta per ultima.",
+   "o": [
+    "Chiediti di riscriverlo come se Virgilio parlasse a due vecchi amici, e osserva che cosa si perde."
+   ],
+   "i": 4
+  },
+  {
+   "q": "Rileggete i vv. 94-102. Ulisse si vanta, si giustifica o si pente?",
+   "r": "Il tono è fermo, e il testo non contiene né scuse né vanterie. Nomina gli affetti con precisione e dice che non bastarono. Chi sente un vanto può citare «vincer potero dentro a me l’ardore»; chi sente un rimpianto può citare «dolcezza», «debito amore».",
+   "o": [
+    "Chiediti se oggi giudicheremmo allo stesso modo un padre e una madre che facessero quella scelta."
+   ],
+   "i": 5
+  },
+  {
+   "q": "Siete uno dei compagni, vecchio e stanco, e avete appena sentito i vv. 112-120. Partite? E quale domanda avreste voluto fare?",
+   "r": "Chi parte può citare la «semenza» o l’amicizia; chi resta può osservare che Ulisse non parla dei rischi né di come si torna. Si può allargare ai discorsi che convincono sul lavoro o nella pubblicità.",
+   "o": [],
+   "i": 6
+  },
+  {
+   "q": "Adesso decidete. Il viaggio di Ulisse è una colpa, un atto di coraggio o l’incontro con un limite? Portate un verso come prova.",
+   "r": "Per la colpa, «folle volo» (v. 125), i «riguardi» (v. 108), «com’altrui piacque» (v. 141); per il coraggio, i vv. 97-99 e 118-120; per il limite, la montagna vista e non raggiunta (vv. 133-137). Si può tornare ai vv. 19-24 e chiedere se ora cambiano significato.",
+   "o": [],
+   "i": 7
+  },
+  {
+   "q": "Dante e Ulisse vanno verso la stessa montagna. Perché uno ci arriva e l’altro no?",
+   "r": "Dante ha paura, chiede aiuto, si lascia guidare da Virgilio e poi da Beatrice, e il suo viaggio è voluto dal cielo. Ulisse guida gli altri e non è guidato da nessuno. Si può collegare la risposta alla loro esperienza di apprendisti, a quello che si impara soltanto accanto a un maestro.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Ulisse mette la conoscenza davanti alla famiglia (vv. 94-99). Vi è capitato di dover scegliere fra un’occasione e le persone a cui tenete?",
+   "r": "Possono emergere un lavoro all’estero, uno studio lungo, una carriera sportiva, i turni di notte.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Che cosa significa, nel vostro mestiere, vivere «come bruti»? E che cosa vuol dire seguire «virtute e canoscenza»?",
+   "r": "Si può parlare di chi lavora senza chiedersi perché, di chi tratta male le persone, oppure del piacere di fare bene una cosa e di capirla. Serve a restituire alle due parole un contenuto concreto, dopo averle viste in bocca a Ulisse e nella memoria di Primo Levi.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Che cosa sottolinea Ulisse sull’essenza dell’uomo, nel discorso ai compagni (vv. 112-120)?",
+   "r": "Ricorda la loro «semenza» (v. 118), l’origine di esseri umani. L’uomo non è nato per vivere come le bestie, è nato per seguire «virtute e canoscenza» (v. 120). Il discorso è anche abile, perché li chiama fratelli, ricorda i pericoli superati e li convince al punto che poi non riuscirebbe più a fermarli.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Spiega il v. 136, «Noi ci allegrammo, e tosto tornò in pianto».",
+   "r": "Dopo cinque mesi di oceano i marinai vedono una montagna e credono di essere salvi. Dalla terra nasce però un vortice che affonda la nave. Il verso è costruito sull’antitesi fra gioia e pianto, e «tosto» segna la rapidità del rovesciamento.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Qual è il senso dell’incontro con Ulisse, per Dante?",
+   "r": "Ulisse ha un’intelligenza altissima e la usa senza una guida. Dante vuole raggiungere la stessa montagna, ma per un’altra strada, accompagnato e con un permesso che viene dall’alto. Molti commenti vi leggono il limite della ragione senza la fede. Altri vedono in Ulisse soprattutto la grandezza del desiderio di conoscere, e la discussione resta aperta.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Godi, Fiorenza, poi che se’ sì grande",
+  "che per mare e per terra batti l’ali,",
+  "e per lo ’nferno tuo nome si spande!",
+  "Tra li ladron trovai cinque cotali",
+  "tuoi cittadini onde mi ven vergogna,",
+  "e tu in grande orranza non ne sali.",
+  "Ma se presso al mattin del ver si sogna,",
+  "tu sentirai, di qua da picciol tempo,",
+  "di quel che Prato, non ch’altri, t’agogna.",
+  "E se già fosse, non saria per tempo.",
+  "Così foss’ei, da che pur esser dee!",
+  "ché più mi graverà, com’ più m’attempo.",
+  "Noi ci partimmo, e su per le scalee",
+  "che n’avea fatto iborni a scender pria,",
+  "rimontò ’l duca mio e trasse mee;",
+  "e proseguendo la solinga via,",
+  "tra le schegge e tra’ rocchi de lo scoglio",
+  "lo piè sanza la man non si spedia.",
+  "Allor mi dolsi, e ora mi ridoglio",
+  "quando drizzo la mente a ciò ch’io vidi,",
+  "e più lo ’ngegno affreno ch’i’ non soglio,",
+  "perché non corra che virtù nol guidi;",
+  "sì che, se stella bona o miglior cosa",
+  "m’ha dato ’l ben, ch’io stessi nol m’invidi.",
+  "Quante ’l villan ch’al poggio si riposa,",
+  "nel tempo che colui che ’l mondo schiara",
+  "la faccia sua a noi tien meno ascosa,",
+  "come la mosca cede a la zanzara,",
+  "vede lucciole giù per la vallea,",
+  "forse colà dov’ e’ vendemmia e ara:",
+  "di tante fiamme tutta risplendea",
+  "l’ottava bolgia, sì com’io m’accorsi",
+  "tosto che fui là ’ve ’l fondo parea.",
+  "E qual colui che si vengiò con li orsi",
+  "vide ’l carro d’Elia al dipartire,",
+  "quando i cavalli al cielo erti levorsi,",
+  "che nol potea sì con li occhi seguire,",
+  "ch’el vedesse altro che la fiamma sola,",
+  "sì come nuvoletta, in sù salire:",
+  "tal si move ciascuna per la gola",
+  "del fosso, ché nessuna mostra ’l furto,",
+  "e ogne fiamma un peccatore invola.",
+  "Io stava sovra ’l ponte a veder surto,",
+  "sì che s’io non avessi un ronchion preso,",
+  "caduto sarei giù sanz’esser urto.",
+  "E ’l duca, che mi vide tanto atteso,",
+  "disse: «Dentro dai fuochi son li spirti;",
+  "catun si fascia di quel ch’elli è inceso».",
+  "«Maestro mio», rispuos’io, «per udirti",
+  "son io più certo; ma già m’era avviso",
+  "che così fosse, e già voleva dirti:",
+  "chi è ’n quel foco che vien sì diviso",
+  "di sopra, che par surger de la pira",
+  "dov’Eteòcle col fratel fu miso?».",
+  "Rispuose a me: «Là dentro si martira",
+  "Ulisse e Dïomede, e così insieme",
+  "a la vendetta vanno come a l’ira;",
+  "e dentro da la lor fiamma si geme",
+  "l’agguato del caval che fé la porta",
+  "onde uscì de’ Romani il gentil seme.",
+  "Piangevisi entro l’arte per che, morta,",
+  "Deïdamìa ancor si duol d’Achille,",
+  "e del Palladio pena vi si porta».",
+  "«S’ei posson dentro da quelle faville",
+  "parlar», diss’io, «maestro, assai ten priego",
+  "e ripriego, che ’l priego vaglia mille,",
+  "che non mi facci de l’attender niego",
+  "fin che la fiamma cornuta qua vegna;",
+  "vedi che del disio ver’ lei mi piego!».",
+  "Ed elli a me: «La tua preghiera è degna",
+  "di molta loda, e io però l’accetto;",
+  "ma fa che la tua lingua si sostegna.",
+  "Lascia parlare a me, ch’i’ ho concetto",
+  "ciò che tu vuoi; ch’ei sarebbero schivi,",
+  "perch’e’ fuor greci, forse del tuo detto».",
+  "Poi che la fiamma fu venuta quivi",
+  "dove parve al mio duca tempo e loco,",
+  "in questa forma lui parlare audivi:",
+  "«O voi che siete due dentro ad un foco,",
+  "s’io meritai di voi mentre ch’io vissi,",
+  "s’io meritai di voi assai o poco",
+  "quando nel mondo li alti versi scrissi,",
+  "non vi movete; ma l’un di voi dica",
+  "dove, per lui, perduto a morir gissi».",
+  "Lo maggior corno de la fiamma antica",
+  "cominciò a crollarsi mormorando,",
+  "pur come quella cui vento affatica;",
+  "indi la cima qua e là menando,",
+  "come fosse la lingua che parlasse,",
+  "gittò voce di fuori e disse: «Quando",
+  "mi diparti’ da Circe, che sottrasse",
+  "me più d’un anno là presso a Gaeta,",
+  "prima che sì Enëa la nomasse,",
+  "né dolcezza di figlio, né la pieta",
+  "del vecchio padre, né ’l debito amore",
+  "lo qual dovea Penelopè far lieta,",
+  "vincer potero dentro a me l’ardore",
+  "ch’i’ ebbi a divenir del mondo esperto",
+  "e de li vizi umani e del valore;",
+  "ma misi me per l’alto mare aperto",
+  "sol con un legno e con quella compagna",
+  "picciola da la qual non fui diserto.",
+  "L’un lito e l’altro vidi infin la Spagna,",
+  "fin nel Morrocco, e l’isola d’i Sardi,",
+  "e l’altre che quel mare intorno bagna.",
+  "Io e’ compagni eravam vecchi e tardi",
+  "quando venimmo a quella foce stretta",
+  "dov’Ercule segnò li suoi riguardi",
+  "acciò che l’uom più oltre non si metta;",
+  "da la man destra mi lasciai Sibilia,",
+  "da l’altra già m’avea lasciata Setta.",
+  "‘O frati’, dissi, ‘che per cento milia",
+  "perigli siete giunti a l’occidente,",
+  "a questa tanto picciola vigilia",
+  "d’i nostri sensi ch’è del rimanente",
+  "non vogliate negar l’esperïenza,",
+  "di retro al sol, del mondo sanza gente.",
+  "Considerate la vostra semenza:",
+  "fatti non foste a viver come bruti,",
+  "ma per seguir virtute e canoscenza’.",
+  "Li miei compagni fec’io sì aguti,",
+  "con questa orazion picciola, al cammino,",
+  "che a pena poscia li avrei ritenuti;",
+  "e volta nostra poppa nel mattino,",
+  "de’ remi facemmo ali al folle volo,",
+  "sempre acquistando dal lato mancino.",
+  "Tutte le stelle già de l’altro polo",
+  "vedea la notte, e ’l nostro tanto basso,",
+  "che non surgëa fuor del marin suolo.",
+  "Cinque volte racceso e tante casso",
+  "lo lume era di sotto da la luna,",
+  "poi che ’ntrati eravam ne l’alto passo,",
+  "quando n’apparve una montagna, bruna",
+  "per la distanza, e parvemi alta tanto",
+  "quanto veduta non avëa alcuna.",
+  "Noi ci allegrammo, e tosto tornò in pianto;",
+  "ché de la nova terra un turbo nacque",
+  "e percosse del legno il primo canto.",
+  "Tre volte il fé girar con tutte l’acque;",
+  "a la quarta levar la poppa in suso",
+  "e la prora ire in giù, com’altrui piacque,",
+  "infin che ’l mar fu sovra noi richiuso»."
+ ],
+ "gd": {
+  "q": "Ulisse è un eroe della conoscenza o un peccatore?",
+  "b": "È un grande che ha sbagliato. Dante ammira il suo desiderio di conoscere e gli dà parole bellissime. Lo mette però all’Inferno per gli inganni, e fa finire male il suo viaggio, che era senza Dio e portava alla rovina anche i compagni.",
+  "m": "Le due cose convivono. La colpa per cui brucia è precisa, avere usato l’intelligenza per ingannare, con il cavallo, con Achille, con il Palladio (vv. 58-63). Il racconto dell’ultimo viaggio mostra una passione che Dante conosce, «l’ardore / ch’i’ ebbi a divenir del mondo esperto» (vv. 97-98), e un discorso che celebra «virtute e canoscenza» (v. 120). Ma il viaggio è chiamato «folle volo» (v. 125), e l’orazione, tanto breve quanto efficace, spinge dei vecchi marinai verso la morte. Ulisse arriva davanti al Purgatorio con le sole forze umane, e un turbine lo ferma «com’altrui piacque» (v. 141). Dante ci va con la grazia. La grandezza di Ulisse resta, e il limite anche.",
+  "a": "La critica si è divisa a lungo. Una linea, da De Sanctis in poi, ha visto in Ulisse il precursore dell’uomo moderno, che antepone la conoscenza alla prudenza. Un’altra, con Nardi, ha letto il viaggio come una nuova versione del peccato di Adamo, il superamento di un limite posto da Dio. Fubini ha invitato a non cercare nel racconto una seconda colpa e a riconoscervi una passione nobile, insufficiente a salvare. Maria Corti ha collegato la figura agli intellettuali che, nel Duecento, affidavano la felicità alla sola ragione.\n\nIl testo autorizza una lettura che non sceglie. All’inizio Dante si impone di frenare l’ingegno, «perché non corra che virtù nol guidi» (v. 22), e il lettore è avvertito che la storia lo riguarda. Ulisse ha un ingegno senza guida. L’orazione dei vv. 112-120 è un capolavoro di retorica. Comincia con «O frati», misura la vita rimasta come una «picciola vigilia», fa appello alla «semenza» umana. Dice cose vere e ottiene un effetto rovinoso, che è proprio il profilo del consigliere fraudolento, anche se nessuno può dire che Ulisse voglia ingannare i compagni.\n\nIl parallelo con Dante attraversa il poema. Tutti e due lasciano la famiglia e navigano verso l’ignoto; il primo fa del «folle volo» un’impresa solitaria, il secondo temeva che la sua venuta fosse «folle» (Inf. II, 35) e ha ricevuto un’autorizzazione. Nel Purgatorio e nel Paradiso Ulisse sarà ricordato ancora, segno che la domanda resta aperta.\n\nPrimo Levi, in Se questo è un uomo, prova a ricordare questi versi ad Auschwitz e ne ricava una prova di dignità. La sua lettura si stacca dal contesto dantesco e ne coglie una verità, perché «fatti non foste a viver come bruti» continua a dire che cosa si perde quando a un uomo si toglie il sapere."
+ },
+ "noti": [
+  {
+   "a": 112,
+   "b": 120,
+   "p": "‘Fratelli’, dissi, ‘che attraverso centomila pericoli siete arrivati all’estremo occidente, a questa veglia così breve dei nostri sensi, a quel poco di vita che ci rimane, non vogliate negare l’esperienza, seguendo il sole, del mondo senza abitanti. Pensate alla vostra origine: non siete stati creati per vivere come bestie, ma per inseguire la virtù e la conoscenza’.",
+   "s": "In nove versi Ulisse convince i compagni a rischiare tutto. Li chiama fratelli, ricorda i pericoli superati, il poco tempo che resta, l’origine comune di esseri umani. L’antitesi fra i «bruti» e «virtute e canoscenza» è una delle più alte definizioni dell’uomo, e sta in bocca a un consigliere fraudolento. Il lettore deve decidere quanto fidarsi."
+  },
+  {
+   "a": 136,
+   "b": 142,
+   "p": "Noi ci rallegrammo, e la gioia diventò presto pianto; perché dalla nuova terra nacque un vortice di vento, che colpì la nave sul davanti. Tre volte la fece girare insieme a tutte le acque; alla quarta fece alzare la poppa in su e andare la prua in giù, come volle qualcun altro, Dio, finché il mare non si fu richiuso sopra di noi».",
+   "s": "La gioia dura un verso. Dalla montagna nasce il vortice che fa girare la nave tre volte e la affonda. «Com’altrui piacque» indica Dio, che Ulisse non conosce e non nomina. Il mare che si richiude cancella ogni traccia, e il canto finisce in silenzio."
+  }
+ ],
+ "parole": [
+  [
+   "«Godi, Fiorenza» (v. 1)",
+   "l’elogio ironico della città corrotta",
+   "si cita quando una città o un paese si distingue in negativo"
+  ],
+  [
+   "«fatti non foste a viver come bruti, / ma per seguir virtute e canoscenza» (vv. 119-120)",
+   "l’argomento finale di Ulisse ai compagni",
+   "si cita per difendere lo studio, la ricerca, la dignità umana"
+  ],
+  [
+   "«folle volo» (v. 125)",
+   "la navigazione oltre le colonne d’Ercole",
+   "un’impresa temeraria, quasi sempre finita male"
+  ]
+ ],
+ "aned": [
+  [
+   "Il «cavallo di Troia» informatico, un programma dannoso nascosto in un file che sembra innocuo",
+   "RSI, «Come evitare i ciberattacchi»"
+  ],
+  [
+   "Il rapporto della Guardia costiera statunitense sull’implosione del Titan (giugno 2023, cinque morti), pubblicato il 5 agosto 2025, che definisce la tragedia evitabile e attribuisce responsabilità alla società OceanGate e al suo direttore",
+   "USNI News, 5 agosto 2025; NPR, 5 agosto 2025"
+  ],
+  [
+   "Il capitolo «Il canto di Ulisse» in Se questo è un uomo di Primo Levi, con Jean Samuel detto il Pikolo",
+   "Sibilla Destefani, «Ulisse nelle camere a gas», 2015; scheda SEI «Dante oggi», p. 271"
+  ],
+  [
+   "La sonda Ulysses (ESA e NASA, lancio del 6 ottobre 1990) e la spiegazione del nome con il canto XXVI dell’Inferno",
+   "ESA, pagina delle domande frequenti"
+  ],
+  [
+   "Il passaggio di montagna con le mani, la cena in giardino con le zanzare, i cartelli di cantiere, la vetrina",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dalle note e dalle schede SEI vengono il sonetto dell’esule (Fubini), l’iscrizione del 1255, Niccolò da Prato, Dante consigliere di corte, i Gemelli, Benvenuto sul fuoco, le storie di Eliseo, Eteocle, Achille e del Palladio, «perduto» nei romanzi (Rajna), i Vivaldi. Dall’introduzione di Chiavacci Leonardi vengono la voce che recita e l’identificazione di Dante con Ulisse. Da Fubini vengono le tre categorie di inganno, i «riguardi» come avvisi, la formula di Didone, il limite senza la grazia. Dal Dante Lab vengono il confronto con Enea, Cesare in Lucano, Carroll, il vortice dell’Eneide (I, 116-117); da Balducci la salita carponi, i compagni usati come remi e la colpa cercata nel modo. I saggi e le note del Dante Lab sono stati letti in sintesi. L’osservazione di Levi su «misi me» non compare nel saggio consultato e va riscontrata sul libro.",
+ "aperte": "Se i vv. 19-24 anticipino il giudizio su Ulisse; perché i Greci sarebbero «schivi»; se le colonne siano un divieto; se l’orazione sia sincera. Il nome della colpa viene da Inf. XXVII, 116, e per Donato Pirovano si adatta meglio a Guido che a Ulisse.",
+ "coll": "«Folle» in Inf. II, 35; Guido da Montefeltro in Inf. XXVII; la spiaggia deserta e «com’altrui piacque» in Purg. I, 130-133; la sirena in Purg. XIX; il «varco / folle» in Par. XXVII, 82-83.",
+ "bib": [
+  "«Canto XXVI - Commento» (materiale del corso), con il commento Zanichelli 2011 e l’introduzione di Anna Maria Chiavacci Leonardi, Mondadori 1991.",
+  "Mario Fubini, «Ulisse», in Enciclopedia Dantesca, 1970 (treccani.it), da cui dipendono le posizioni di Nardi e di altri critici.",
+  "Marino Alberto Balducci, «Sintesi di un percorso ermeneutico nel canto XXVI dell’Inferno di Dante», in «Romanica Cracoviensia», 13, 2013, pp. 237-244 (ejournals.eu).",
+  "Sibilla Destefani, «Ulisse nelle camere a gas: la mise en abîme di Inferno XXVI in Se questo è un uomo di Primo Levi», 2015, pp. 97-118 (buffalo.edu).",
+  "Donato Pirovano, «Abisso (Inferno 11)», nella serie «Cento parole per cento canti», Università di Milano (air.unimi.it), letto soltanto nell’estratto del motore di ricerca.",
+  "Note a Inferno XXVI, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Sii contenta (*Godi*), Firenze, perché la tua grandezza batte le ali (*batti l’ali*) su terre e mari, e perfino all’Inferno si sente dappertutto (*si spande*) il tuo nome!",
+  "Fra i ladri trovai cinque tuoi cittadini di un tale rango (*cotali*) che me ne vergogno, e tu non ne guadagni (*non ne sali*) un grande onore (*orranza*).",
+  "Ma se verso il mattino si sogna il vero, fra poco tempo (*di qua da picciol tempo*) proverai quello che Prato, per non dire altri (*non ch’altri*), desidera (*agogna*) per te.",
+  "E se fosse già successo, non sarebbe troppo presto (*per tempo*). Magari fosse così, visto che deve succedere (*esser dee*)! Più invecchio (*m’attempo*), infatti, più mi peserà (*mi graverà*).",
+  "Ce ne andammo, e su per la scala di roccia (*scalee*) che prima, nello scendere, ci aveva fatti impallidire (*iborni*), la mia guida risalì e tirò su anche me (*trasse mee*);",
+  "e proseguendo per la via solitaria (*solinga*), fra le schegge e gli spuntoni (*rocchi*) del ponte, il piede non avanzava (*non si spedia*) senza l’aiuto della mano.",
+  "Allora provai dolore, e lo provo di nuovo (*mi ridoglio*) adesso, se ripenso a quello che vidi, e tengo a freno l’ingegno più del solito (*ch’i’ non soglio*),",
+  "perché non corra dove la virtù non lo guida; così che, se una buona stella o qualcosa di meglio, Dio, mi ha dato questo bene, non sia io a privarmene (*nol m’invidi*).",
+  "Quante ne vede il contadino (*villan*) che si riposa sulla collina, nella stagione in cui il sole, che rischiara (*schiara*) il mondo, ci tiene meno nascosta (*ascosa*) la sua faccia,",
+  "nell’ora in cui la mosca lascia il posto (*cede*) alla zanzara, quante lucciole giù per la valle (*vallea*), forse proprio dove vendemmia e ara:",
+  "di altrettante (*tante*) fiamme risplendeva tutta l’ottava bolgia, come notai appena (*tosto che*) fui nel punto da cui si vedeva (*parea*) il fondo.",
+  "E come quello che si vendicò (*si vengiò*) con gli orsi, Eliseo, vide il carro di Elia alla partenza, quando i cavalli si alzarono (*levorsi*) dritti verso il cielo,",
+  "e con gli occhi non riusciva a seguirlo, se non vedendo soltanto la fiamma che saliva, come una nuvoletta:",
+  "così ciascuna si muove per il canale (*gola*) del fosso, perché nessuna mostra quello che ha rubato (*furto*), e ogni fiamma nasconde (*invola*) un peccatore.",
+  "Stavo sul ponte, dritto in piedi (*surto*) per vedere, tanto che, se non mi fossi tenuto a una roccia (*ronchion*), sarei caduto giù senza bisogno di una spinta (*sanz’esser urto*).",
+  "E la guida, che mi vide così attento (*atteso*), disse: «Gli spiriti stanno dentro i fuochi; ciascuno (*catun*) è fasciato da ciò che lo brucia (*inceso*)».",
+  "«Maestro mio», risposi, «a sentirlo da te ne sono più sicuro; ma mi era già sembrato (*m’era avviso*) che fosse così, e volevo già chiederti:",
+  "chi c’è in quel fuoco che arriva così diviso in cima, che sembra alzarsi (*surger*) dal rogo (*pira*) dove Eteocle fu messo (*miso*) con il fratello?».",
+  "Mi rispose: «Là dentro sono tormentati (*si martira*) Ulisse e Diomede, e come furono insieme nell’ira, così sono insieme nella punizione (*vendetta*);",
+  "e nella loro fiamma si piange (*si geme*) l’inganno (*agguato*) del cavallo, che aprì la porta da cui uscì il nobile antenato (*gentil seme*) dei Romani.",
+  "Vi si piange anche l’astuzia (*arte*) per cui Deidamia, pur essendo morta, soffre ancora per Achille, e vi si sconta la pena per la statua di Pallade (*Palladio*)».",
+  "«Se da dentro quelle fiamme (*faville*) possono parlare», dissi, «maestro, te ne prego tanto, e te ne prego ancora, e la mia preghiera ne valga (*vaglia*) mille,",
+  "di non dirmi di no (*non mi facci... niego*) e di lasciarmi aspettare finché la fiamma a due punte (*cornuta*) non arriva qui: vedi che mi piego verso di lei per il desiderio!».",
+  "E lui a me: «La tua preghiera merita molte lodi, e perciò (*però*) la accolgo; ma fa’ in modo che la tua lingua stia ferma (*si sostegna*).",
+  "Lascia che parli io, che ho capito (*concetto*) quello che vuoi; perché loro, che furono greci, forse si mostrerebbero restii (*schivi*) alle tue parole».",
+  "Quando la fiamma fu venuta là dove alla mia guida sembrarono giusti il momento e il luogo, lo sentii (*audivi*) parlare in questo modo:",
+  "«O voi che siete in due dentro un solo fuoco, se ho avuto qualche merito verso di voi mentre ero vivo, se l’ho avuto, grande o piccolo (*assai o poco*),",
+  "quando nel mondo scrissi i miei nobili (*alti*) versi, fermatevi; e uno di voi dica dove, perdutosi, andò (*gissi*) a morire».",
+  "La punta più grande (*maggior corno*) dell’antica fiamma prese ad agitarsi (*crollarsi*) mormorando, proprio (*pur*) come una fiamma tormentata (*affatica*) dal vento;",
+  "poi, portando (*menando*) la cima di qua e di là, come se fosse una lingua a parlare, gettò fuori una voce e disse: «Quando",
+  "me ne andai (*mi diparti’*) da Circe, che mi tenne nascosto (*sottrasse*) per più di un anno là vicino a Gaeta, prima che Enea le desse questo nome,",
+  "né la tenerezza (*dolcezza*) per mio figlio, né il rispetto (*pieta*) per il vecchio padre, né l’amore dovuto (*debito*), che avrebbe fatto felice Penelope,",
+  "riuscirono a vincere dentro di me il desiderio bruciante (*ardore*) che ebbi di conoscere il mondo (*del mondo esperto*), e i vizi e le virtù (*valore*) degli uomini;",
+  "ma mi misi per il mare profondo (*alto*) e aperto con una sola nave (*legno*) e con quel piccolo gruppo di compagni (*compagna*) che non mi aveva abbandonato (*non fui diserto*).",
+  "Vidi tutte e due le coste (*lito*), fino alla Spagna, fino al Marocco, e la Sardegna (*isola d’i Sardi*), e le altre isole bagnate tutt’intorno da quel mare.",
+  "Io e i compagni eravamo vecchi e lenti (*tardi*), quando arrivammo a quello stretto (*foce stretta*) dove Ercole mise i suoi segnali di confine (*riguardi*)",
+  "perché l’uomo non vada più in là; a destra mi lasciai Siviglia (*Sibilia*), dall’altra parte mi ero già lasciato Ceuta (*Setta*).",
+  "‘Fratelli (*frati*)’, dissi, ‘che attraverso centomila pericoli siete arrivati all’estremo occidente, a questa veglia (*vigilia*) così breve",
+  "dei nostri sensi, a quel poco di vita che ci rimane, non vogliate negare l’esperienza, seguendo (*di retro*) il sole, del mondo senza abitanti.",
+  "Pensate alla vostra origine (*semenza*): non siete stati creati per vivere come bestie (*bruti*), ma per inseguire la virtù e la conoscenza (*canoscenza*)’.",
+  "Con questo breve discorso (*orazion*) resi i miei compagni così impazienti (*aguti*) di partire, che dopo avrei faticato a trattenerli (*ritenuti*);",
+  "e, girata la poppa verso oriente (*mattino*), dei remi facemmo ali per il volo temerario (*folle*), guadagnando (*acquistando*) sempre strada verso sinistra (*lato mancino*).",
+  "Di notte si vedevano ormai tutte le stelle dell’altro polo, e il nostro era così basso che non spuntava (*non surgëa*) dalla superficie (*suolo*) del mare.",
+  "La luce della luna, nella parte di sotto, si era riaccesa cinque volte e altrettante spenta (*casso*), da quando eravamo entrati nella difficile impresa (*alto passo*),",
+  "quando ci apparve una montagna, scura (*bruna*) per la distanza, e mi sembrò tanto alta quanto non ne avevo mai viste.",
+  "Noi ci rallegrammo, e la gioia diventò presto pianto (*tosto tornò in pianto*); perché dalla nuova terra nacque un vortice di vento (*turbo*), che colpì (*percosse*) la nave sul davanti (*primo canto*).",
+  "Tre volte la fece girare insieme a tutte le acque; alla quarta fece alzare (*levar*) la poppa in su e andare la prua (*prora*) in giù, come volle qualcun altro (*altrui*), Dio,",
+  "finché il mare non si fu richiuso sopra di noi»."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=5GMAwA5SkE0",
+  "b": [
+   [
+    "Tutto Dante, spiegazione e lettura (59 min)",
+    "https://www.dailymotion.com/video/x9m5fei"
+   ],
+   [
+    "Commento e lettura in breve (8 min)",
+    "https://www.youtube.com/watch?v=p-Zuzk_SR8c"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "26-245",
+   46,
+   48,
+   "Virgilio e Dante davanti alla fiamma"
+  ]
+ ],
+ "fig": [
+  [
+   "Apostrofe",
+   1,
+   1,
+   [
+    "_Godi, Fiorenza,_ poi che se’ sì grande"
+   ],
+   "Dante si rivolge a Firenze, Virgilio a due eroi, Ulisse ai suoi compagni. Ogni volta qualcuno viene preso per la giacca."
+  ],
+  [
+   "Ironia",
+   1,
+   3,
+   [
+    "_Godi,_ Fiorenza, poi che se’ _sì grande_",
+    "che per mare e per terra batti l’ali,",
+    "e _per lo ’nferno tuo nome si spande!_"
+   ],
+   "Il complimento è una condanna, e la fama di Firenze arriva fino all’Inferno."
+  ],
+  [
+   "Metafora",
+   2,
+   2,
+   [
+    "che per mare e per terra _batti l’ali,_"
+   ],
+   "Firenze ha le ali, la fiamma ruba il dannato alla vista, la vecchiaia è l’ultima veglia dei sensi, i remi diventano ali e la navigazione un volo."
+  ],
+  [
+   "Litote",
+   6,
+   6,
+   [
+    "e tu _in grande orranza non ne sali._"
+   ],
+   "Dire che non ne sali in onore significa dire che ti copri di vergogna; chi non fu abbandonato ebbe compagni fedeli; non negare l’esperienza è un invito a farla."
+  ],
+  [
+   "Poliptoto",
+   19,
+   19,
+   [
+    "Allor _mi dolsi,_ e ora _mi ridoglio_"
+   ],
+   "Il dolore di allora torna nel presente di chi scrive; la preghiera di Dante si moltiplica da sola, come succede a chi insiste."
+  ],
+  [
+   "Similitudine",
+   25,
+   25,
+   [
+    "_Quante ’l villan_ ch’al poggio si riposa,"
+   ],
+   "Le fiamme si lasciano avvicinare un poco alla volta, prima come lucciole, poi come il carro di Elia, infine come una lingua che parla."
+  ],
+  [
+   "Perifrasi",
+   26,
+   26,
+   [
+    "nel tempo che _colui che ’l mondo schiara_"
+   ],
+   "Il sole, la sera, Eliseo, cinque mesi e Dio sono indicati senza il loro nome. L’ultima perifrasi è la più breve e la più pesante."
+  ],
+  [
+   "Perifrasi",
+   28,
+   28,
+   [
+    "_come la mosca cede a la zanzara,_"
+   ],
+   "Il sole, la sera, Eliseo, cinque mesi e Dio sono indicati senza il loro nome. L’ultima perifrasi è la più breve e la più pesante."
+  ],
+  [
+   "Similitudine",
+   31,
+   31,
+   [
+    "_di tante fiamme_ tutta risplendea"
+   ],
+   "Le fiamme si lasciano avvicinare un poco alla volta, prima come lucciole, poi come il carro di Elia, infine come una lingua che parla."
+  ],
+  [
+   "Similitudine",
+   34,
+   34,
+   [
+    "_E qual colui_ che si vengiò con li orsi"
+   ],
+   "Le fiamme si lasciano avvicinare un poco alla volta, prima come lucciole, poi come il carro di Elia, infine come una lingua che parla."
+  ],
+  [
+   "Perifrasi",
+   34,
+   34,
+   [
+    "E qual _colui che si vengiò con li orsi_"
+   ],
+   "Il sole, la sera, Eliseo, cinque mesi e Dio sono indicati senza il loro nome. L’ultima perifrasi è la più breve e la più pesante."
+  ],
+  [
+   "Similitudine",
+   40,
+   40,
+   [
+    "_tal si move_ ciascuna per la gola"
+   ],
+   "Le fiamme si lasciano avvicinare un poco alla volta, prima come lucciole, poi come il carro di Elia, infine come una lingua che parla."
+  ],
+  [
+   "Metafora",
+   41,
+   42,
+   [
+    "del fosso, ché nessuna mostra _’l furto,_",
+    "e ogne fiamma un peccatore _invola._"
+   ],
+   "Firenze ha le ali, la fiamma ruba il dannato alla vista, la vecchiaia è l’ultima veglia dei sensi, i remi diventano ali e la navigazione un volo."
+  ],
+  [
+   "Poliptoto",
+   65,
+   66,
+   [
+    "parlar», diss’io, «maestro, assai ten _priego_",
+    "e _ripriego,_ che _’l priego_ vaglia mille,"
+   ],
+   "Il dolore di allora torna nel presente di chi scrive; la preghiera di Dante si moltiplica da sola, come succede a chi insiste."
+  ],
+  [
+   "Apostrofe",
+   79,
+   79,
+   [
+    "_«O voi che siete due_ dentro ad un foco,"
+   ],
+   "Dante si rivolge a Firenze, Virgilio a due eroi, Ulisse ai suoi compagni. Ogni volta qualcuno viene preso per la giacca."
+  ],
+  [
+   "Anafora",
+   80,
+   81,
+   [
+    "_s’io meritai di voi_ mentre ch’io vissi,",
+    "_s’io meritai di voi_ assai o poco"
+   ],
+   "Virgilio ripete la formula del merito, e la seconda volta la corregge con modestia."
+  ],
+  [
+   "Similitudine",
+   87,
+   87,
+   [
+    "pur _come quella cui vento affatica;_"
+   ],
+   "Le fiamme si lasciano avvicinare un poco alla volta, prima come lucciole, poi come il carro di Elia, infine come una lingua che parla."
+  ],
+  [
+   "Similitudine",
+   89,
+   89,
+   [
+    "_come fosse la lingua_ che parlasse,"
+   ],
+   "Le fiamme si lasciano avvicinare un poco alla volta, prima come lucciole, poi come il carro di Elia, infine come una lingua che parla."
+  ],
+  [
+   "Enjambement",
+   90,
+   91,
+   [
+    "gittò voce di fuori e disse: _«Quando_",
+    "_mi diparti’_ da Circe, che sottrasse"
+   ],
+   "La voce di Ulisse parte con «Quando» e scavalca la terzina; i compagni, separati dal loro aggettivo, sembrano ancora più pochi."
+  ],
+  [
+   "Polisindeto",
+   94,
+   95,
+   [
+    "_né dolcezza_ di figlio, _né la pieta_",
+    "del vecchio padre, _né ’l debito amore_"
+   ],
+   "Figlio, padre e moglie vengono contati uno per uno, e si sente quanto pesa ciascuno."
+  ],
+  [
+   "Allitterazione",
+   100,
+   100,
+   [
+    "_ma misi me_ per l’alto mare aperto"
+   ],
+   "La «m» stringe insieme tre parole brevi, e mette in primo piano chi si getta in mare."
+  ],
+  [
+   "Metonimia",
+   101,
+   101,
+   [
+    "sol con un _legno_ e con quella compagna"
+   ],
+   "Il legno è il materiale, e sta per la nave. Contro l’oceano sembra ancora più piccola."
+  ],
+  [
+   "Enjambement",
+   101,
+   102,
+   [
+    "sol con un legno e con quella _compagna_",
+    "_picciola_ da la qual non fui diserto."
+   ],
+   "La voce di Ulisse parte con «Quando» e scavalca la terzina; i compagni, separati dal loro aggettivo, sembrano ancora più pochi."
+  ],
+  [
+   "Litote",
+   102,
+   102,
+   [
+    "picciola da la qual _non fui diserto._"
+   ],
+   "Dire che non ne sali in onore significa dire che ti copri di vergogna; chi non fu abbandonato ebbe compagni fedeli; non negare l’esperienza è un invito a farla."
+  ],
+  [
+   "Apostrofe",
+   112,
+   112,
+   [
+    "_‘O frati’,_ dissi, ‘che per cento milia"
+   ],
+   "Dante si rivolge a Firenze, Virgilio a due eroi, Ulisse ai suoi compagni. Ogni volta qualcuno viene preso per la giacca."
+  ],
+  [
+   "Iperbole",
+   112,
+   113,
+   [
+    "‘O frati’, dissi, ‘che per _cento milia_",
+    "_perigli_ siete giunti a l’occidente,"
+   ],
+   "Centomila pericoli già superati fanno sembrare piccolo quello che sta per arrivare."
+  ],
+  [
+   "Metafora",
+   114,
+   115,
+   [
+    "a questa tanto picciola _vigilia_",
+    "_d’i nostri sensi_ ch’è del rimanente"
+   ],
+   "Firenze ha le ali, la fiamma ruba il dannato alla vista, la vecchiaia è l’ultima veglia dei sensi, i remi diventano ali e la navigazione un volo."
+  ],
+  [
+   "Litote",
+   116,
+   116,
+   [
+    "_non vogliate negar_ l’esperïenza,"
+   ],
+   "Dire che non ne sali in onore significa dire che ti copri di vergogna; chi non fu abbandonato ebbe compagni fedeli; non negare l’esperienza è un invito a farla."
+  ],
+  [
+   "Antitesi",
+   119,
+   120,
+   [
+    "fatti non foste a _viver come bruti,_",
+    "ma per _seguir virtute e canoscenza’._"
+   ],
+   "Da una parte le bestie, dall’altra la virtù e la conoscenza; poi, in un verso solo, la gioia e il pianto."
+  ],
+  [
+   "Metafora",
+   125,
+   125,
+   [
+    "_de’ remi facemmo ali_ al folle _volo,_"
+   ],
+   "Firenze ha le ali, la fiamma ruba il dannato alla vista, la vecchiaia è l’ultima veglia dei sensi, i remi diventano ali e la navigazione un volo."
+  ],
+  [
+   "Perifrasi",
+   130,
+   131,
+   [
+    "_Cinque volte racceso_ e tante casso",
+    "_lo lume_ era di sotto da la luna,"
+   ],
+   "Il sole, la sera, Eliseo, cinque mesi e Dio sono indicati senza il loro nome. L’ultima perifrasi è la più breve e la più pesante."
+  ],
+  [
+   "Antitesi",
+   136,
+   136,
+   [
+    "Noi _ci allegrammo,_ e tosto tornò in _pianto;_"
+   ],
+   "Da una parte le bestie, dall’altra la virtù e la conoscenza; poi, in un verso solo, la gioia e il pianto."
+  ],
+  [
+   "Metonimia",
+   138,
+   138,
+   [
+    "e percosse del _legno_ il primo canto."
+   ],
+   "Il legno è il materiale, e sta per la nave. Contro l’oceano sembra ancora più piccola."
+  ],
+  [
+   "Perifrasi",
+   141,
+   141,
+   [
+    "e la prora ire in giù, _com’altrui piacque,_"
+   ],
+   "Il sole, la sera, Eliseo, cinque mesi e Dio sono indicati senza il loro nome. L’ultima perifrasi è la più breve e la più pesante."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c26.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale immagine di Firenze apre il canto?",
+   "o": [
+    "Una città povera, dimenticata da tutti",
+    "Una città prospera e virtuosa",
+    "Una città famosa per i suoi ladri",
+    "Una città distrutta dalla guerra"
+   ],
+   "a": 2,
+   "s": "Firenze è così grande che il suo nome si spande anche all’Inferno (vv. 1-3). La lode è ironica, perché Dante ha appena trovato cinque fiorentini fra i ladri e se ne vergogna (vv. 4-6)."
+  },
+  {
+   "id": "c26.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Come sono puniti i consiglieri fraudolenti?",
+   "o": [
+    "Sono trasformati in serpenti",
+    "Camminano avvolti in una fiamma",
+    "Sono immersi nella pece bollente",
+    "Portano pesanti cappe di piombo dorato"
+   ],
+   "a": 1,
+   "s": "In vita usarono la lingua per ingannare e coprirono le proprie intenzioni. Ora sono coperti da una lingua di fuoco, e per parlare devono muoverne la punta."
+  },
+  {
+   "id": "c26.3",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante, prima di incontrare Ulisse, dice di tenere a freno il proprio ingegno (vv. 21-22)?",
+   "o": [
+    "Perché Virgilio gli ha ordinato di tacere e di ascoltare",
+    "Perché il talento senza virtù porta alla rovina",
+    "Perché teme di annoiare il lettore",
+    "Perché non conosce il greco"
+   ],
+   "a": 1,
+   "s": "«perché non corra che virtù nol guidi» (v. 22). Dante riconosce in Ulisse un pericolo che riguarda anche lui, il talento che corre da solo."
+  },
+  {
+   "id": "c26.4",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa paragona Dante le fiamme della bolgia (vv. 25-31)?",
+   "o": [
+    "Alle candele di una chiesa",
+    "Alle torce di un esercito in marcia nella notte",
+    "Alle lucciole di una sera d’estate",
+    "Alle stelle viste dal mare"
+   ],
+   "a": 2,
+   "s": "Il contadino si riposa sul poggio e guarda giù, dove di giorno vendemmia e ara. La similitudine porta per un momento la pace di una sera d’estate in fondo all’Inferno."
+  },
+  {
+   "id": "c26.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi si trova nella fiamma divisa in due punte?",
+   "o": [
+    "Paolo e Francesca",
+    "Ettore e Achille",
+    "Bruto e Cassio",
+    "Ulisse e Diomede"
+   ],
+   "a": 3,
+   "s": "Commisero insieme gli inganni, e insieme sono puniti (vv. 55-57). Parla Ulisse, dalla punta più alta."
+  },
+  {
+   "id": "c26.6",
+   "k": "mc",
+   "l": 3,
+   "q": "Per quali colpe Ulisse è punito in questa bolgia (vv. 58-63)?",
+   "o": [
+    "Per aver abbandonato moglie e figlio",
+    "Per tre inganni della guerra di Troia",
+    "Per l’ultimo viaggio oltre le colonne d’Ercole",
+    "Per aver sfidato gli dèi in mare"
+   ],
+   "a": 1,
+   "s": "Virgilio elenca tre inganni. L’ultimo viaggio e la famiglia lasciata a Itaca restano fuori dall’elenco, e proprio per questo i critici discutono ancora su come giudicarlo."
+  },
+  {
+   "id": "c26.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa non riuscì a vincere in Ulisse l’«ardore» di conoscere il mondo (vv. 94-99)?",
+   "o": [
+    "L’affetto per la famiglia",
+    "La paura della morte e la stanchezza",
+    "Il divieto di Circe",
+    "Il desiderio di vendetta"
+   ],
+   "a": 0,
+   "s": "I tre affetti sono legati da un polisindeto, «né dolcezza di figlio, né la pieta / del vecchio padre, né ’l debito amore» (vv. 94-95). Il lettore li conta uno per uno e capisce la forza del desiderio. Il figlio è Telemaco, il padre Laerte, la moglie Penelope."
+  },
+  {
+   "id": "c26.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa sono i «riguardi» che Ercole ha posto alla «foce stretta» (vv. 107-109)?",
+   "o": [
+    "Le colonne di un tempio costruito in Sicilia da Ercole",
+    "Le isole Baleari",
+    "Le mura di Troia",
+    "I segnali posti allo stretto di Gibilterra"
+   ],
+   "a": 3,
+   "s": "Sono le colonne d’Ercole, limite del mondo conosciuto, messe «acciò che l’uom più oltre non si metta» (v. 109). Ulisse le supera con pochi compagni, vecchi come lui."
+  },
+  {
+   "id": "c26.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Su quale idea dell’uomo si fonda l’«orazion picciola» (vv. 112-120)?",
+   "o": [
+    "L’uomo è fatto per comandare sul mare",
+    "L’uomo deve accettare il proprio destino",
+    "L’uomo è nato per seguire virtù e conoscenza",
+    "L’uomo può salvarsi soltanto se si affida alla fede"
+   ],
+   "a": 2,
+   "s": "«fatti non foste a viver come bruti, / ma per seguir virtute e canoscenza» (vv. 119-120). Le parole sono nobili e molto abili, e chi le pronuncia sta portando tutti alla morte."
+  },
+  {
+   "id": "c26.10",
+   "k": "mc",
+   "l": 2,
+   "q": "«de’ remi facemmo ali al folle volo» (v. 125). Quale figura riconosci?",
+   "o": [
+    "Un’anafora",
+    "Una litote",
+    "Un’onomatopea",
+    "Una metafora"
+   ],
+   "a": 3,
+   "s": "I remi diventano ali e la navigazione un volo. «Folle» indica l’impresa tentata oltre il limite, con i soli mezzi dell’uomo. Dante teme per sé la stessa parola nel canto II, v. 35."
+  },
+  {
+   "id": "c26.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cos’è la montagna che i marinai vedono dopo cinque mesi (vv. 133-135)?",
+   "o": [
+    "L’Atlante",
+    "Il Purgatorio",
+    "Il monte Olimpo",
+    "L’Etna"
+   ],
+   "a": 1,
+   "s": "È «bruna / per la distanza» (vv. 133-134). Ulisse non sa che cosa sia. Dante arriverà alla stessa spiaggia per un’altra strada, accompagnato e con un permesso che viene dall’alto."
+  },
+  {
+   "id": "c26.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è l’«altrui» di «com’altrui piacque» (v. 141)?",
+   "o": [
+    "Diomede",
+    "Dio",
+    "Circe",
+    "Nettuno"
+   ],
+   "a": 1,
+   "s": "Ulisse è pagano e non può nominarlo. Il mare si richiude sulla nave per volontà di qualcuno che lui non conosce."
+  },
+  {
+   "id": "c26.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Ulisse è punito per avere oltrepassato le colonne d’Ercole.",
+   "a": 0,
+   "s": "Virgilio elenca altre colpe, tre inganni di guerra (vv. 58-63). Il viaggio spiega come morì."
+  },
+  {
+   "id": "c26.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante parla direttamente con Ulisse.",
+   "a": 0,
+   "s": "Parla Virgilio, «Lascia parlare a me» (v. 73)."
+  },
+  {
+   "id": "c26.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Ulisse aveva con sé molti giovani marinai.",
+   "a": 0,
+   "s": "I compagni erano pochi, e «vecchi e tardi» (v. 106) come lui."
+  },
+  {
+   "id": "c26.16",
+   "k": "vf",
+   "l": 1,
+   "q": "La nave affonda davanti a una montagna altissima.",
+   "a": 1,
+   "s": "Dalla nuova terra nasce un turbine, che colpisce la nave e la fa girare tre volte (vv. 137-142)."
+  },
+  {
+   "id": "c26.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali affetti Ulisse dice di avere messo in secondo piano rispetto al desiderio di conoscere?",
+   "o": [
+    [
+     "La dolcezza per il figlio",
+     1
+    ],
+    [
+     "Il rispetto per il vecchio padre",
+     1
+    ],
+    [
+     "La nostalgia di Circe",
+     0
+    ],
+    [
+     "L’amore dovuto a Penelope",
+     1
+    ],
+    [
+     "L’amicizia di Achille",
+     0
+    ]
+   ],
+   "s": "«Né dolcezza di figlio, né la pieta / del vecchio padre, né ’l debito amore / lo qual dovea Penelopè far lieta» (vv. 94-96)."
+  },
+  {
+   "id": "c26.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale bolgia si trovano i consiglieri fraudolenti?",
+   "a": 8,
+   "s": "«Tutta risplendea / l’ottava bolgia» (vv. 31-32)."
+  },
+  {
+   "id": "c26.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il compagno di Ulisse nella fiamma a due punte",
+   "a": [
+    "Diomede",
+    "diomede"
+   ]
+  },
+  {
+   "id": "c26.20",
+   "k": "br",
+   "l": 2,
+   "q": "Le parole che Dante usa per indicare la natura d’origine dell’uomo, al v. 118",
+   "a": [
+    "la semenza",
+    "semenza",
+    "vostra semenza"
+   ]
+  },
+  {
+   "id": "c26.21",
+   "k": "br",
+   "l": 2,
+   "q": "L’animale di legno con cui i Greci entrarono a Troia",
+   "a": [
+    "il cavallo",
+    "cavallo"
+   ]
+  },
+  {
+   "id": "c26.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Un complimento avvelenato",
+    "Frenare l’ingegno",
+    "Le lucciole",
+    "Una fiamma con due punte",
+    "Virgilio chiede un favore",
+    "Verso il mare aperto",
+    "Nove versi per convincere",
+    "Il mare si richiude"
+   ],
+   "y": [
+    "vv. 1-12",
+    "vv. 13-24",
+    "vv. 25-48",
+    "vv. 49-63",
+    "vv. 64-84",
+    "vv. 85-111",
+    "vv. 112-123",
+    "vv. 124-142"
+   ]
+  },
+  {
+   "id": "c26.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 112-120.",
+   "fmt": "v",
+   "a": 112,
+   "b": 120,
+   "v": [
+    "‘O frati’, dissi, ‘che per cento milia",
+    "perigli siete giunti a l’{{occidente}},",
+    "a questa tanto picciola {{vigilia}}",
+    "d’i nostri sensi ch’è del {{rimanente}}",
+    "non vogliate negar l’{{esperïenza}},",
+    "di retro al sol, del mondo sanza gente.",
+    "Considerate la vostra {{semenza}}:",
+    "fatti non foste a viver come bruti,",
+    "ma per seguir virtute e canoscenza’."
+   ],
+   "alt": [
+    [
+     "gente",
+     "inceso"
+    ],
+    [
+     "milia",
+     "zanzara"
+    ],
+    [
+     "gente",
+     "Spagna"
+    ],
+    [
+     "canoscenza",
+     "avviso"
+    ],
+    [
+     "esperïenza",
+     "ascosa"
+    ]
+   ],
+   "ex": [
+    "Gaeta",
+    "morta",
+    "atteso"
+   ]
+  },
+  {
+   "id": "c26.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 136-142.",
+   "fmt": "v",
+   "a": 136,
+   "b": 142,
+   "v": [
+    "Noi ci allegrammo, e tosto tornò in {{pianto}};",
+    "ché de la nova terra un turbo {{nacque}}",
+    "e percosse del legno il primo {{canto}}.",
+    "Tre volte il fé girar con tutte l’{{acque}};",
+    "a la quarta levar la poppa in {{suso}}",
+    "e la prora ire in giù, com’altrui piacque,",
+    "infin che ’l mar fu sovra noi richiuso»."
+   ],
+   "alt": [
+    [
+     "canto",
+     "dirti"
+    ],
+    [
+     "piacque",
+     "Sibilia"
+    ],
+    [
+     "pianto",
+     "basso"
+    ],
+    [
+     "piacque",
+     "inceso"
+    ],
+    [
+     "richiuso",
+     "Spagna"
+    ]
+   ],
+   "ex": [
+    "atteso",
+    "riguardi",
+    "levorsi"
+   ]
+  },
+  {
+   "id": "c26.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-6.",
+   "fmt": "v",
+   "a": 1,
+   "b": 6,
+   "v": [
+    "Godi, Fiorenza, poi che se’ sì {{grande}}",
+    "che per mare e per terra batti l’ali,",
+    "e per lo ’nferno tuo nome si {{spande}}!",
+    "Tra li ladron trovai cinque {{cotali}}",
+    "tuoi cittadini onde mi ven {{vergogna}},",
+    "e tu in grande orranza non ne {{sali}}."
+   ],
+   "alt": [
+    [
+     "spande",
+     "amore"
+    ],
+    [
+     "grande",
+     "Achille"
+    ],
+    [
+     "sali",
+     "parlasse"
+    ],
+    [
+     "bagna",
+     "richiuso"
+    ],
+    [
+     "cotali",
+     "sottrasse"
+    ]
+   ],
+   "ex": [
+    "priego",
+    "loco",
+    "degna"
+   ]
+  },
+  {
+   "id": "c26.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 7-12.",
+   "fmt": "v",
+   "a": 7,
+   "b": 12,
+   "v": [
+    "Ma se presso al mattin del ver si {{sogna}},",
+    "tu sentirai, di qua da picciol {{tempo}},",
+    "di quel che Prato, non ch’altri, t’{{agogna}}.",
+    "E se già fosse, non saria per {{tempo}}.",
+    "Così foss’ei, da che pur esser dee!",
+    "ché più mi graverà, com’ più m’{{attempo}}."
+   ],
+   "alt": [
+    [
+     "bagna",
+     "mille"
+    ],
+    [
+     "attempo",
+     "udirti"
+    ],
+    [
+     "bagna",
+     "bruna"
+    ],
+    [
+     "attempo",
+     "invidi"
+    ],
+    [
+     "tempo",
+     "Setta"
+    ]
+   ],
+   "ex": [
+    "sola",
+    "degna",
+    "esperto"
+   ]
+  },
+  {
+   "id": "c26.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 52-60 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "chi c’è in quel fuoco che arriva così diviso in cima, che sembra alzarsi ({{surger}}) dal rogo ({{pira}}) dove Eteocle fu messo ({{miso}}) con il fratello?». Mi rispose: «Là dentro sono tormentati ({{si martira}}) Ulisse e Diomede, e come furono insieme nell’ira, così sono insieme nella punizione ({{vendetta}}); e nella loro fiamma si piange ({{si geme}}) l’inganno del cavallo, che aprì la porta da cui uscì il nobile antenato dei Romani."
+   ],
+   "alt": [
+    [
+     "gola",
+     "mi diparti’"
+    ],
+    [
+     "ascosa",
+     "cede"
+    ],
+    [
+     "invola",
+     "agguato"
+    ],
+    [
+     "audivi",
+     "concetto"
+    ],
+    [
+     "valore",
+     "tardi"
+    ],
+    [
+     "parea",
+     "gola"
+    ]
+   ],
+   "ex": [
+    "inceso",
+    "per tempo",
+    "alto passo"
+   ],
+   "a": 52,
+   "b": 60
+  },
+  {
+   "id": "c26.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 82-90 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "quando nel mondo scrissi i miei nobili ({{alti}}) versi, fermatevi; e uno di voi dica dove, perdutosi, andò ({{gissi}}) a morire». La punta più grande ({{maggior corno}}) dell’antica fiamma prese ad agitarsi ({{crollarsi}}) mormorando, proprio ({{pur}}) come una fiamma tormentata ({{affatica}}) dal vento; poi, portando la cima di qua e di là, come se fosse una lingua a parlare, gettò fuori una voce e disse: «Quando"
+   ],
+   "alt": [
+    [
+     "rocchi",
+     "surto"
+    ],
+    [
+     "si sostegna",
+     "atteso"
+    ],
+    [
+     "villan",
+     "tante"
+    ],
+    [
+     "catun",
+     "di retro"
+    ],
+    [
+     "pieta",
+     "dolcezza"
+    ],
+    [
+     "villan",
+     "catun"
+    ]
+   ],
+   "ex": [
+    "schiara",
+    "turbo",
+    "frati"
+   ],
+   "a": 82,
+   "b": 90
+  },
+  {
+   "id": "c26.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "come la mosca cede a la zanzara, / vede lucciole giù per la vallea, / forse colà dov’ e’ vendemmia e ara:",
+     "Nell’ora in cui la mosca lascia il posto alla zanzara, quante lucciole giù per la valle, forse proprio dove vendemmia e ara:"
+    ],
+    [
+     "Lascia parlare a me, ch’i’ ho concetto / ciò che tu vuoi; ch’ei sarebbero schivi, / perch’e’ fuor greci, forse del tuo detto».",
+     "Lascia che parli io, che ho capito quello che vuoi; perché loro, che furono greci, forse si mostrerebbero restii alle tue parole»."
+    ],
+    [
+     "né dolcezza di figlio, né la pieta / del vecchio padre, né ’l debito amore / lo qual dovea Penelopè far lieta,",
+     "Né la tenerezza per mio figlio, né il rispetto per il vecchio padre, né l’amore dovuto, che avrebbe fatto felice Penelope"
+    ],
+    [
+     "vincer potero dentro a me l’ardore / ch’i’ ebbi a divenir del mondo esperto / e de li vizi umani e del valore;",
+     "Riuscirono a vincere dentro di me il desiderio bruciante che ebbi di conoscere il mondo, e i vizi e le virtù degli uomini;"
+    ]
+   ],
+   "s": "I versi sono 28-30, 73-75, 94-96, 97-99."
+  },
+  {
+   "id": "c26.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "e volta nostra poppa nel mattino, / de’ remi facemmo ali al folle volo, / sempre acquistando dal lato mancino.",
+    "Tutte le stelle già de l’altro polo / vedea la notte, e ’l nostro tanto basso, / che non surgëa fuor del marin suolo.",
+    "Cinque volte racceso e tante casso / lo lume era di sotto da la luna, / poi che ’ntrati eravam ne l’alto passo,",
+    "quando n’apparve una montagna, bruna / per la distanza, e parvemi alta tanto / quanto veduta non avëa alcuna.",
+    "Noi ci allegrammo, e tosto tornò in pianto; / ché de la nova terra un turbo nacque / e percosse del legno il primo canto."
+   ],
+   "y": [
+    "vv. 124-126",
+    "vv. 127-129",
+    "vv. 130-132",
+    "vv. 133-135",
+    "vv. 136-138"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c26.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "a questa tanto picciola _vigilia_",
+    "_d’i nostri sensi_ ch’è del rimanente"
+   ],
+   "a": 114,
+   "s": "Firenze ha le ali, la fiamma ruba il dannato alla vista, la vecchiaia è l’ultima veglia dei sensi, i remi diventano ali e la navigazione un volo.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c26.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’iperbole.",
+   "v": [
+    "‘O frati’, dissi, ‘che per _cento milia_",
+    "_perigli_ siete giunti a l’occidente,"
+   ],
+   "a": 112,
+   "s": "Centomila pericoli già superati fanno sembrare piccolo quello che sta per arrivare.",
+   "f": "Iperbole"
+  },
+  {
+   "id": "c26.33",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano il poliptoto.",
+   "v": [
+    "Allor _mi dolsi,_ e ora _mi ridoglio_"
+   ],
+   "a": 19,
+   "s": "Il dolore di allora torna nel presente di chi scrive; la preghiera di Dante si moltiplica da sola, come succede a chi insiste.",
+   "f": "Poliptoto"
+  },
+  {
+   "id": "c26.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_Godi,_ Fiorenza, poi che se’ _sì grande_ / che per mare e per terra batti l’ali, / e _per lo ’nferno tuo nome si spande!_ (v. 1)",
+     "Ironia"
+    ],
+    [
+     "_s’io meritai di voi_ mentre ch’io vissi, / _s’io meritai di voi_ assai o poco (v. 80)",
+     "Anafora"
+    ],
+    [
+     "_non vogliate negar_ l’esperïenza, (v. 116)",
+     "Litote"
+    ],
+    [
+     "nel tempo che _colui che ’l mondo schiara_ (v. 26)",
+     "Perifrasi"
+    ],
+    [
+     "_come fosse la lingua_ che parlasse, (v. 89)",
+     "Similitudine"
+    ]
+   ]
+  },
+  {
+   "id": "c26.35",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni espressione al significato che ha nel canto.",
+   "c": [
+    [
+     "«Godi, Fiorenza» (v. 1)",
+     "l’elogio ironico della città corrotta"
+    ],
+    [
+     "«fatti non foste a viver come bruti, / ma per seguir virtute e canoscenza» (vv. 119-120)",
+     "l’argomento finale di Ulisse ai compagni"
+    ],
+    [
+     "«folle volo» (v. 125)",
+     "la navigazione oltre le colonne d’Ercole"
+    ]
+   ]
+  },
+  {
+   "id": "c26.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Nembrot e il suo corno",
+    "Virgilio ferma i diavoli",
+    "Virgilio e Dante davanti alla fiamma",
+    "Gli ipocriti sotto le cappe dorate"
+   ],
+   "a": 2,
+   "im": "26-245",
+   "s": "Canto XXVI, vv. 46-48."
+  },
+  {
+   "id": "c26.37",
+   "k": "cru",
+   "l": 3,
+   "q": "Completa il cruciverba, canti XXIV-XXVII.",
+   "g": {
+    "w": 11,
+    "h": 12,
+    "p": [
+     [
+      4,
+      "FENICE",
+      "L’uccello che muore e rinasce dalle ceneri",
+      5,
+      1,
+      "o"
+     ],
+     [
+      6,
+      "BONIFACIO",
+      "Il papa che gli chiese il consiglio",
+      0,
+      4,
+      "o"
+     ],
+     [
+      7,
+      "ROMAGNA",
+      "La regione di cui Guido chiede notizie",
+      2,
+      6,
+      "o"
+     ],
+     [
+      10,
+      "DIOMEDE",
+      "Il compagno di Ulisse nella fiamma a due punte",
+      3,
+      9,
+      "o"
+     ],
+     [
+      11,
+      "VOLPE",
+      "L’animale a cui Guido paragona le proprie azioni",
+      2,
+      11,
+      "o"
+     ],
+     [
+      1,
+      "VANNI",
+      "Il ladro di Pistoia che profetizza la sconfitta dei Bianchi",
+      3,
+      0,
+      "v"
+     ],
+     [
+      2,
+      "PISTOIA",
+      "La città che Vanni chiama sua «degna tana»",
+      8,
+      0,
+      "v"
+     ],
+     [
+      3,
+      "SEMENZA",
+      "Le parole che Dante usa per indicare la natura d’origine dell’uomo, al v. 118",
+      10,
+      0,
+      "v"
+     ],
+     [
+      5,
+      "CAVALLO",
+      "L’animale di legno con cui i Greci entrarono a Troia",
+      5,
+      3,
+      "v"
+     ],
+     [
+      8,
+      "OVIDIO",
+      "Il poeta latino delle Metamorfosi",
+      3,
+      6,
+      "v"
+     ],
+     [
+      9,
+      "EDERA",
+      "La pianta che si abbarbica all’albero, usata in una similitudine",
+      9,
+      7,
+      "v"
+     ]
+    ]
+   }
+  }
+ ]
+}

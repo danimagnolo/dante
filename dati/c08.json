@@ -1,0 +1,1796 @@
+{
+ "n": 8,
+ "r": "VIII",
+ "t": "Filippo Argenti e le mura di Dite",
+ "br": "Flegiàs traghetta Dante e Virgilio attraverso lo Stige. Dal fango esce Filippo Argenti, un fiorentino arrogante, e fra lui e Dante scoppia un litigio. Virgilio lo respinge e abbraccia il suo allievo, e poco dopo gli altri dannati si avventano su Filippo. I due arrivano davanti alla città di Dite, rossa di fuoco. Più di mille diavoli impediscono il passaggio. Virgilio va a parlare con loro e si vede chiudere la porta in faccia. Dante ha paura, e Virgilio lo rassicura, perché sta arrivando qualcuno.",
+ "pt": [
+  "Filippo Argenti è l’ira in persona, e Dante reagisce con uno sdegno che Virgilio approva.",
+  "Le mura di Dite dividono l’alto Inferno dell’incontinenza dal basso Inferno della violenza e della frode.",
+  "È la prima volta che Virgilio fallisce, e la ragione da sola non basta.",
+  "Il canto si interrompe sull’attesa, come un episodio che continua."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio V, la palude Stigia, poi i fossati e le mura della città di Dite"
+  ],
+  [
+   "Custode",
+   "Flegiàs sulla palude; i diavoli alle porte di Dite"
+  ],
+  [
+   "Peccatori",
+   "Iracondi e accidiosi"
+  ],
+  [
+   "Pena",
+   "Gli iracondi si straziano nudi nel fango; gli accidiosi stanno sepolti sotto, e di loro si vedono solo le bolle"
+  ],
+  [
+   "Tempo",
+   "Notte fra l’8 e il 9 aprile 1300, prime ore di sabato"
+  ]
+ ],
+ "contr": "Gli iracondi continuano a fare quello che facevano in vita, e la loro rabbia, che prima trovava sempre un bersaglio, adesso gira in tondo dentro una pozza. Il fango rende visibile la macchia che l’ira lascia addosso a chi ci vive dentro. La corrispondenza è per analogia, e nel caso di Filippo Argenti arriva fino in fondo, perché quando non ha più nessuno da mordere l’iracondo morde sé stesso.",
+ "intro": [
+  "Il canto VIII è il più movimentato fra quelli letti finora. In centotrenta versi ci sono un segnale d’allarme, una barca velocissima, una rissa, un abbraccio, una città in fiamme e una porta sbattuta in faccia. È anche il canto in cui Virgilio, per la prima volta, perde.",
+  "Il canto VII si era chiuso ai piedi di una torre, e noi ci aspettavamo di sapere subito a che cosa servisse. Dante invece fa un passo indietro e ci racconta che cosa aveva visto prima di arrivarci. Siamo ancora nel quinto cerchio, sulla riva dello Stige, fra gli iracondi che si picchiano e gli altri che sospirano sotto il fango.",
+  "Dall’altra parte della palude c’è una città. Si chiama Dite, uno dei nomi di Lucifero, e ha le mura, i fossati, le torri e una guarnigione, come le città che Dante conosceva. Quelle mura dividono l’Inferno in due. Fuori stanno le persone che hanno peccato perché non si sono sapute trattenere, per amore, per fame, per denaro, per rabbia. Dentro stanno quelle che il male lo hanno voluto, ragionandoci sopra. Passare la porta significa entrare in un’altra categoria di colpa, e i diavoli che la difendono non hanno nessuna intenzione di aprire.",
+  "Vi propongo di seguire un filo, quello della rabbia. Nel canto degli iracondi si arrabbiano tutti. Si arrabbia il barcaiolo, si arrabbia il dannato, si arrabbiano i diavoli, e fin qui ce lo aspettavamo. A un certo punto però si arrabbia Dante, e alla fine si arrabbia perfino Virgilio. Ogni volta ci chiederemo se si tratti della stessa rabbia."
+ ],
+ "parti": [
+  {
+   "t": "I segnali nel buio",
+   "bl": [
+    {
+     "a": 1,
+     "b": 6,
+     "p": "Riprendendo il racconto, dico che molto prima di arrivare ai piedi dell’alta torre i nostri occhi salirono fino alla sua cima, per via di due fiammelle che vedemmo accendere lassù, e di un’altra che rispondeva al segnale da tanto lontano che l’occhio faceva fatica a coglierla.",
+     "c": [
+      "«Io dico, seguitando» è l’inizio di chi riprende il filo, e per la prima volta nel poema il racconto torna indietro nel tempo. Su queste tre parole è nata una storia. Boccaccio riferisce che Dante aveva scritto i primi sette canti prima dell’esilio, che i fogli furono ritrovati per caso qualche anno dopo e fatti arrivare al poeta, ospite in Lunigiana del marchese Moroello Malaspina, e che il marchese lo convinse ad andare avanti. Il «seguitando» sarebbe il segno di quella ripresa. È un bel racconto, e la maggior parte degli studiosi lo ritiene improbabile, anche se qualcuno, come Giovanni Ferretti e Giorgio Padoan, non lo ha scartato del tutto. Per Emilio Bigi la formula ha una ragione di stile, e tiene legati due canti come un grande enjambement narrativo.",
+      "Le due «fiammette» accese in cima alla torre sono un messaggio, e una terza luce, lontanissima, risponde. I primi lettori riconoscevano il sistema, perché le città e i castelli del Medioevo comunicavano così. Anche in Svizzera lo si è fatto a lungo. Nella regione di Berna i fuochi di segnalazione, visibili da una montagna all’altra, furono introdotti a metà del Quattrocento, e più tardi la rete si allargò a molti cantoni, con il fuoco di notte, il fumo di giorno e un colpo di mortaio quando c’era nebbia. Soltanto Berna contava 156 postazioni fra il Reno e il lago di Ginevra, e l’ultima occasione in cui il sistema entrò in funzione fu la guerra del 1870.",
+      "Sul contenuto del messaggio si possono fare soltanto ipotesi. Due fiamme potrebbero significare due nemici in arrivo, oppure una chiamata alla barca. Quello che Dante ci comunica con certezza è una sensazione, messa in rilievo da Saverio Bellomo. Nel buio qualcuno ci ha visti, e sta avvertendo qualcun altro."
+     ]
+    },
+    {
+     "a": 7,
+     "b": 12,
+     "p": "E io mi voltai verso quel mare di ogni saggezza e dissi: «Che cosa dice questo fuoco? E che cosa risponde quell’altro? E chi sono quelli che li hanno accesi?». E lui a me: «Sopra le onde sporche puoi già scorgere quello che stiamo aspettando, se il fumo della palude non te lo nasconde».",
+     "c": [
+      "Dante chiama Virgilio «mar di tutto ’l senno», mare di tutta la saggezza. È una perifrasi e insieme un’iperbole, e vi chiedo di ricordarla, perché alla fine del canto questo mare si troverà davanti a una porta chiusa. Intanto l’allievo fa tre domande di fila, una attaccata all’altra dalla «e», con il fiato corto di chi ha visto qualcosa che non capisce.",
+      "Virgilio non risponde a nessuna delle tre. Indica l’acqua e gli dice di guardare, se il fumo glielo permette. Chi ha fatto un apprendistato con un buon maestro riconosce il metodo, che al momento irrita e dopo qualche anno si apprezza. Notate anche l’aggettivo «sucide», che è «sudicie» con due suoni scambiati di posto. Siamo in un luogo in cui perfino le parole si sporcano."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 12
+  },
+  {
+   "t": "Flegiàs e la barca",
+   "bl": [
+    {
+     "a": 13,
+     "b": 18,
+     "p": "Nessuna corda d’arco scagliò mai una freccia che corresse via nell’aria tanto veloce quanto la piccola barca che in quel momento vidi venire verso di noi sull’acqua, guidata da un solo barcaiolo, che gridava: «Finalmente sei arrivata, anima malvagia!».",
+     "c": [
+      "La similitudine della freccia viene dall’Eneide, e Dante la accelera. Toglie gli articoli, «Corda non pinse mai da sé saetta», e la frase arriva a destinazione prima che il lettore abbia finito di sistemarla. Padoan ha definito la barca di Flegiàs una specie di motoscafo infernale, adatto a inseguire una preda alla volta, mentre quella di Caronte era un traghetto per le folle.",
+      "Il barcaiolo insulta prima di guardare. Grida «Or se’ giunta, anima fella!» al singolare, anche se sulla riva sono in due, e i commentatori antichi si sono divisi, perché Boccaccio pensava che parlasse a Virgilio e Francesco da Buti che parlasse a Dante. Natalino Sapegno ha proposto la soluzione più semplice. Flegiàs urla la sua gioia prima ancora di aver visto chi ha davanti, come fa chi è abituato a dire sempre la stessa frase."
+     ]
+    },
+    {
+     "a": 19,
+     "b": 24,
+     "p": "«Flegiàs, Flegiàs, questa volta gridi per niente», disse il mio signore, «perché ci avrai con te soltanto finché passiamo il fango». Come chi viene a sapere di essere stato ingannato, e poi se ne rammarica, così diventò Flegiàs, con la rabbia tenuta dentro.",
+     "c": [
+      "Nel mito Flegiàs aveva una figlia, Coronide, sedotta dal dio Apollo, e per vendicarsi diede fuoco al tempio del dio a Delfi. Virgilio lo aveva messo nell’aldilà dell’Eneide, dove ammonisce tutti a rispettare gli dèi. Dante lo assume come barcaiolo degli iracondi, e la scelta è coerente, perché uno che incendia un tempio per rabbia conosce bene i suoi passeggeri. I dotti del Medioevo, ricorda Pirovano, collegavano il suo nome a un verbo greco che vuol dire ardere.",
+      "Virgilio lo chiama per nome due volte, «Flegïàs, Flegïàs», con il tono che si usa per calmare un bambino o un cane, e gli comunica che il viaggio sarà un semplice passaggio. La delusione è descritta con un’altra similitudine, quella di chi scopre di essere stato preso in giro. L’ira resta «accolta», trattenuta, e vale la pena confrontarla con il canto precedente. Fra i dannati dello Stige c’è chi la rabbia la butta fuori e c’è, secondo alcuni, chi la tiene dentro, e il loro barcaiolo in pochi versi ha mostrato tutte e due le possibilità."
+     ]
+    },
+    {
+     "a": 25,
+     "b": 30,
+     "p": "La mia guida scese nella barca e poi mi fece entrare dopo di sé; e soltanto quando ci fui dentro io la barca sembrò carica. Appena fummo a bordo tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto faccia di solito con gli altri.",
+     "c": [
+      "Virgilio sale e non succede niente, sale Dante e la barca si abbassa. Chi ha noleggiato un pedalò sul Ceresio sa esattamente che cosa vuol dire. Il particolare comico ha un significato serio, perché ricorda che fra tutte quelle ombre c’è un corpo, e che quel corpo non dovrebbe essere lì. Anche questo viene dall’Eneide, dove la barca di Caronte geme sotto il peso di Enea.",
+      "Dante insiste su questo punto per tutto il canto. Qui lo dice il peso, al v. 34 lo dirà lui stesso, ai vv. 84-85 lo diranno i diavoli. Osservate i due modi in cui la barca viene nominata. È un «legno» al v. 28, e la materia sta per l’oggetto, una metonimia che Dante riuserà per la nave di Ulisse. Al v. 29 invece la prua va «segando» l’acqua, con una metafora da falegname, e l’acqua dello Stige, densa di fango, sembra davvero qualcosa da segare."
+     ]
+    }
+   ],
+   "a": 13,
+   "b": 30
+  },
+  {
+   "t": "Botta e risposta nel fango",
+   "bl": [
+    {
+     "a": 31,
+     "b": 39,
+     "p": "Mentre correvamo sull’acqua ferma, mi si parò davanti uno pieno di fango, e disse: «Chi sei tu, che vieni prima del tempo?». E io a lui: «Se vengo, non mi fermo; ma tu chi sei, che ti sei ridotto così sporco?». Rispose: «Lo vedi, sono uno che piange». E io a lui: «Con il tuo pianto e con il tuo lutto, spirito maledetto, restaci; perché ti conosco, anche se sei tutto imbrattato».",
+     "c": [
+      "Dal fango si alza una figura senza volto, «un pien di fango», e attacca discorso nel modo peggiore. Chiede a Dante chi sia e perché arrivi «anzi ora», prima della sua ora, dando per scontato che l’ora verrà e che il posto sarà questo. Dante risponde colpo su colpo. Riprende il verbo, «S’i’ vegno, non rimango», e restituisce la domanda, «ma tu chi se’», aggiungendoci un insulto.",
+      "Scambi di questo tipo erano un genere letterario. Hollander ricorda la tenzone, in cui due poeti si insultavano in versi e chi rispondeva doveva riprendere le rime dell’altro. Chi ascolta il rap riconosce la regola, perché nelle sfide si vince rovesciando sull’avversario le sue stesse parole. Qui Dante lo fa con precisione. L’altro dice «piango», e lui gli restituisce «Con piangere e con lutto».",
+      "La risposta del dannato, «Vedi che son un che piango», è rimasta proverbiale. Può sembrare una richiesta di compassione, e intanto è un modo di non rispondere, perché l’uomo evita di dire come si chiama. Dante se ne accorge e gli toglie la maschera, «ch’i’ ti conosco». A noi però non rivela niente. Sappiamo che i due si conoscono, che non si sopportano, e che per avere il nome dovremo aspettare.",
+      "Anche la lingua si è indurita. Leggete di seguito le parole in rima, «fango», «rimango», «piango», e poi «brutto», «lutto», «tutto», e più avanti «brago», «broda», «strazio». Sono suoni chiusi e doppi, parole da cortile, e Dante le usa perché la scena lo richiede. In mezzo, quando Virgilio lo abbraccerà, il tono salirà di colpo per tre versi e poi tornerà nel fango.",
+      "Il cambiamento rispetto ai canti precedenti è netto. Per Francesca Dante era svenuto, per Ciacco aveva avuto voglia di piangere, per gli avari aveva sentito il cuore quasi trafitto. Per quest’uomo non prova niente del genere."
+     ]
+    },
+    {
+     "a": 40,
+     "b": 42,
+     "p": "Allora tese tutte e due le mani verso la barca; ma il maestro se ne accorse e lo respinse, dicendo: «Via di qua, sta’ con gli altri cani!».",
+     "c": [
+      "Finite le parole, l’iracondo passa alle mani. Di solito si intende che voglia rovesciare la barca, e con un uomo vivo a bordo la cosa sarebbe grave. Virgilio, «accorto», lo ricaccia in acqua prima che ci riesca. È la prima volta che lo vediamo mettere le mani addosso a un dannato.",
+      "Il «via costà con li altri cani» risponde al gesto con un’immagine adatta. Nei bestiari medievali, i libri che spiegavano il significato degli animali, il cane poteva rappresentare l’ira, e nel canto precedente avevamo visto questa gente strapparsi la carne con i denti."
+     ]
+    }
+   ],
+   "a": 31,
+   "b": 42
+  },
+  {
+   "t": "L’abbraccio di Virgilio e la fine di Filippo Argenti",
+   "bl": [
+    {
+     "a": 43,
+     "b": 51,
+     "p": "Poi mi mise le braccia al collo, mi baciò sul viso e disse: «Anima capace di sdegno, benedetta la donna che ti portò in grembo! Quello nel mondo fu una persona arrogante; niente di buono abbellisce il suo ricordo, e così la sua ombra è qui piena di furia. Quanti lassù si credono adesso dei grandi re, e qui staranno come maiali nella melma, lasciando di sé un disprezzo orribile!».",
+     "c": [
+      "Dopo gli insulti ci aspetteremmo un rimprovero, e arriva un bacio. Virgilio non era mai stato tanto affettuoso, e per lodare Dante usa una frase del Vangelo. Nel racconto di Luca una donna grida a Gesù che è beato il ventre che lo ha portato, e il v. 45, «benedetta colei che ’n te s’incinse», la riprende da vicino. Di sua madre, morta quando era bambino, Dante parla pochissimo, e questo è uno dei rari punti in cui compare.",
+      "La parola da spiegare è «sdegnosa». I teologi, a cominciare da Tommaso d’Aquino, distinguevano due tipi di ira. C’è quella che acceca, e che sta nel fango, e c’è quella che nasce davanti a un’ingiustizia e che spinge a reagire. Pirovano ricorda l’esempio di Gesù che caccia i mercanti dal tempio. Nella lode di Virgilio Dante appartiene al secondo gruppo, e l’avversario al primo.",
+      "Su questo punto i lettori di oggi litigano volentieri. Kleinhenz fa notare che nel Vangelo Gesù corregge quella donna, e le risponde che sono beati piuttosto quelli che ascoltano la parola di Dio. Secondo lui la citazione è un segnale, e ci avverte che Virgilio sbaglia a lodare e che Dante ha ceduto alla vendetta. Hollander non è d’accordo, e obietta che se non possiamo fidarci nemmeno quando la guida e il viaggiatore la pensano allo stesso modo, non potremo fidarci mai. Avete gli elementi per decidere da che parte stare.",
+      "Negli ultimi tre versi il discorso si allarga. Virgilio lascia perdere il singolo e parla di tutti quelli che si credono «gran regi» e che finiranno «come porci in brago», nella melma. L’antitesi mette il trono accanto al porcile, e le rime la sottolineano, perché a «regi» risponde «dispregi». L’orgoglio di chi si sente intoccabile è una qualità diffusa a tutti i livelli, e un regno si può avere anche in un ufficio di quattro persone."
+     ]
+    },
+    {
+     "a": 52,
+     "b": 63,
+     "p": "E io: «Maestro, avrei una gran voglia di vederlo affondare in questa brodaglia, prima che usciamo dal lago». E lui a me: «Prima che tu possa vedere la riva, sarai accontentato; è giusto che un desiderio come questo ti venga esaudito». Poco dopo vidi la gente del fango fare di lui un tale scempio che ancora adesso ne lodo Dio e lo ringrazio. Tutti gridavano: «Addosso a Filippo Argenti!»; e quello spirito fiorentino rabbioso si mordeva da solo.",
+     "c": [
+      "Incoraggiato dalla lode, Dante chiede di più. Vorrebbe vederlo «attuffare in questa broda», e la broda è il liquido torbido che avanza in cucina e che una volta si dava ai maiali. In tedesco esiste una parola precisa per il piacere che si prova davanti ai guai di un altro, Schadenfreude, e qui la proviamo dall’interno. Virgilio dice che questo godimento è giusto, «convien che tu goda», e il poeta, anni dopo, con la penna in mano, ne ringrazia ancora Dio.",
+      "Il nome arriva soltanto adesso, e lo gridano gli altri dannati come si grida durante una caccia, «A Filippo Argenti!». Era un fiorentino della famiglia Adimari, ricco al punto che, secondo Boccaccio, aveva fatto mettere al suo cavallo i ferri d’argento, e da lì gli era rimasto il soprannome. Oggi avrebbe probabilmente i cerchioni dorati. Nel Paradiso Dante descriverà quella famiglia come una stirpe tracotante, che si comporta da drago con chi scappa e da agnello con chi mostra i denti o la borsa (Par. XVI, 115-117).",
+      "Perché tanto odio? I commentatori antichi raccontano che Filippo avesse dato uno schiaffo a Dante, o che un suo fratello si fosse preso i beni del poeta dopo l’esilio. Nessuna di queste notizie è sicura, e vanno prese come voci. Sappiamo però che gli Adimari stavano probabilmente con i guelfi neri, la parte che aveva cacciato Dante da Firenze, e che il poeta considerava gente come loro una delle cause della rovina della città. È prudente pensare a un miscuglio, in cui il rancore personale, l’indignazione morale e la politica sono difficili da separare, come succede anche nelle liti di paese che durano da tre generazioni.",
+      "Di lui ci resta anche un altro ritratto, in una novella di Boccaccio (Decameron IX, 8) in cui compare un Ciacco che di solito si identifica con il goloso del canto VI. Per vendicarsi di un conoscente, Biondello, che gli aveva fatto uno scherzo, Ciacco manda un uomo da Filippo con un fiasco vuoto, a chiedere da parte di Biondello di riempirlo di vino buono. Filippo si sente preso in giro, si infuria, e appena incontra Biondello, che non sa niente di niente, lo riempie di pugni e lo trascina nel fango. Lo scherzo funziona perché Ciacco sapeva benissimo come Filippo avrebbe reagito.",
+      "Boccaccio usa per lui lo stesso aggettivo di Dante, «bizzarro», che nella Firenze del tempo si diceva di chi si infiamma all’improvviso e per un motivo qualsiasi. L’ultima immagine è quella di un uomo che si morde. Benvenuto da Imola la spiegava pensando al superbo che non può vendicarsi di uno più forte e se la prende con sé stesso. La rabbia ha bisogno di un bersaglio, e quando gli altri sono troppi o troppo lontani ne trova sempre uno a portata di mano."
+     ]
+    }
+   ],
+   "a": 43,
+   "b": 63
+  },
+  {
+   "t": "La città di fuoco",
+   "bl": [
+    {
+     "a": 64,
+     "b": 75,
+     "p": "Lo lasciammo lì, e di lui non racconto altro; ma mi colpì le orecchie un suono di dolore, e per questo spalanco gli occhi, attento, davanti a me. Il buon maestro disse: «Ormai, figliolo, si avvicina la città che si chiama Dite, con i suoi cittadini carichi di colpe e con il suo grande esercito». E io: «Maestro, vedo già con chiarezza, laggiù nella valle, le sue torri simili a moschee, rosse come se fossero appena uscite dal fuoco». E lui mi disse: «Il fuoco eterno che le arroventa da dentro le fa apparire rosse, come vedi, in questo basso Inferno».",
+     "c": [
+      "Con Filippo Argenti Dante usa l’arma del silenzio, «più non ne narro». Subito dopo il suo corpo si tende in avanti. Prima arriva un suono che gli colpisce le orecchie, poi gli occhi si spalancano, e il verbo passa al presente, «sbarro», come se il poeta fosse ancora su quella barca.",
+      "La città di Dite riceve una presentazione da guida turistica, con il nome, gli abitanti e la guarnigione. I cittadini sono «gravi», cioè pesanti, schiacciati dalle colpe, e il «grande stuolo» è l’esercito dei diavoli. A colpire Dante è soprattutto il colore. Le torri sono «vermiglie», come il metallo quando lo si toglie dalla fucina, e chi lavora in officina sa che quel rosso annuncia una temperatura alla quale conviene tenersi lontani. I suoni accompagnano la vista, perché nel giro di tre versi si rincorrono «foco», «fossero», «foco», «affoca».",
+      "Le torri sono chiamate «meschite», moschee. Per un cristiano del Trecento, cresciuto con i racconti delle crociate, erano gli edifici della città nemica, e Dante se ne serve per far sentire al lettore che sta entrando in territorio ostile. È lo sguardo di un uomo del suo tempo, e va letto come tale. Lo stesso poeta, quattro canti fa, aveva messo il Saladino, Avicenna e Averroè nel castello luminoso dei grandi."
+     ]
+    },
+    {
+     "a": 76,
+     "b": 81,
+     "p": "Arrivammo finalmente dentro i fossati profondi che difendono quella città senza consolazione; mi sembrava che le mura fossero di ferro. Non senza aver fatto prima un lungo giro, arrivammo in un punto dove il barcaiolo ci gridò forte: «Scendete, l’entrata è qui».",
+     "c": [
+      "Dite è una città medievale fatta a regola d’arte. Ha le torri di guardia, i segnali luminosi, i fossati che la circondano e le mura. Chi ha visitato i castelli di Bellinzona può usarli come modello, sostituendo al granito il ferro. Secondo Hollander il materiale ha un senso, perché da qui in avanti troveremo volontà indurite, gente che ha scelto il male con ostinazione, mentre i peccatori dei primi cerchi avevano ceduto a un desiderio.",
+      "Ai vv. 76 e 78 rimano due parole uguali, «fosse» e «fosse». La prima volta sono i fossati, la seconda è il verbo essere. Nel canto VII avevamo trovato lo stesso gioco con «fummo», e Dante lo usa per mostrare quanto poco basti a cambiare il senso di una parola.",
+      "Flegiàs ha smesso di urlare minacce e si comporta come un autista di corriera al capolinea, «Usciteci», scendete, «qui è l’intrata». Sono le sue ultime parole, e dopo averle dette sparisce dal poema."
+     ]
+    }
+   ],
+   "a": 64,
+   "b": 81
+  },
+  {
+   "t": "I diavoli e la paura di Dante",
+   "bl": [
+    {
+     "a": 82,
+     "b": 93,
+     "p": "Vidi sulle porte più di mille diavoli caduti dal cielo, che dicevano con rabbia: «Chi è questo, che senza essere morto va in giro per il regno dei morti?». E il mio saggio maestro fece segno di voler parlare con loro in disparte. Allora trattennero un poco il loro grande disprezzo e dissero: «Vieni tu solo, e se ne vada quello là, che ha avuto il coraggio di entrare in questo regno. Rifaccia da solo la sua strada da pazzo; ci provi, se ne è capace; perché tu, che gli hai fatto da guida in un paese così buio, resterai qui».",
+     "c": [
+      "Finora i guardiani erano personaggi presi dal mito, e si presentavano uno per volta. Qui compaiono i diavoli veri e propri, quelli della tradizione cristiana, e sono più di mille. Dante li descrive come una pioggia, «da ciel piovuti», perché sono gli angeli che si ribellarono insieme a Lucifero e che l’arcangelo Michele, ricordato nel canto VII, scaraventò giù.",
+      "La loro protesta riguarda il regolamento. In quel regno si entra da morti, e il nuovo arrivato è vivo. Chi ha fatto la coda davanti a una discoteca conosce la scena. I buttafuori guardano la coppia, ne indicano uno e dicono «Vien tu solo», e l’altro può tornare a casa. Qui la cattiveria è più raffinata, perché vogliono tenersi la guida e rimandare indietro Dante da solo, per una strada che da solo non saprebbe rifare, con l’aggiunta di uno scherno, «pruovi, se sa».",
+      "La strada è chiamata «folle», e l’aggettivo ha una storia. Nel canto II era stato Dante a temere che il viaggio fosse «folle» (Inf. II, 35), cioè temerario, contrario alla volontà di Dio. Nel canto XXVI Ulisse chiamerà «folle volo» la propria navigazione (Inf. XXVI, 125). I diavoli hanno trovato il punto debole, e gli ripetono ad alta voce il dubbio che si porta dentro dall’inizio.",
+      "Zygmunt Barański ha osservato che la scena, a pensarci, è assurda. Più di mille soldati si barricano dietro le mura per difendersi da due viandanti disarmati, e questa sproporzione dice già quanto sia irragionevole il male quando si trova davanti a Dio."
+     ]
+    },
+    {
+     "a": 94,
+     "b": 102,
+     "p": "Pensa, lettore, quanto mi scoraggiai al suono di quelle parole maledette, perché credetti che non sarei mai più tornato di qua. «O cara guida mia, che più di sette volte mi hai ridato sicurezza e mi hai tirato fuori da un grave pericolo che mi stava davanti, non lasciarmi», dissi, «così disfatto; e se ci è negato di andare oltre, ripercorriamo in fretta, insieme, i nostri passi».",
+     "c": [
+      "A questo punto Dante fa una cosa che nel poema non aveva mai fatto. Interrompe il racconto, si volta e parla con voi, «Pensa, lettor». È il primo di sette appelli diretti al lettore nell’Inferno. Il personaggio ha paura, il poeta che scrive è sano e salvo, e noi veniamo chiamati nel mezzo, a immaginare quello che le parole non riescono a dire.",
+      "Subito dopo c’è una supplica. Le «sette volte» sono un modo per dire tante volte, come nella Bibbia, e i versi seguenti hanno l’ordine confuso di chi parla in fretta. Dante si sente «disfatto», parola che di solito si usa per le cose che si smontano, e fa una proposta che contraddice tutto il viaggio, «ritroviam l’orme nostre insieme ratto», torniamo indietro di corsa. È la stessa tentazione del canto II. La parola su cui si appoggia è «insieme», perché i diavoli hanno minacciato di separarli, e a lui importa soprattutto quello."
+     ]
+    }
+   ],
+   "a": 82,
+   "b": 102
+  },
+  {
+   "t": "L’attesa e la porta chiusa",
+   "bl": [
+    {
+     "a": 103,
+     "b": 111,
+     "p": "E quel signore che mi aveva portato fin lì mi disse: «Non avere paura, perché il nostro passaggio non può togliercelo nessuno, tanto è grande chi ce l’ha concesso. Tu però aspettami qui, e conforta il tuo spirito stanco nutrendolo di buona speranza, perché non ti lascerò in questo mondo di sotto». Così quel dolce padre se ne va e lì mi abbandona, e io resto nel dubbio, con il sì e il no che litigano nella mia testa.",
+     "c": [
+      "Virgilio rassicura Dante con due argomenti. Il permesso viene da Dio, e nessun diavolo può annullarlo. Quanto a lui, non se ne andrà. La speranza è un cibo, «ciba di speranza buona», e il consiglio è quello che si dà a chi deve aspettare una notizia, di trovare qualcosa con cui tenersi su.",
+      "Il narratore racconta la separazione al presente, «sen va», «m’abbandona», «rimango», e chiama Virgilio «lo dolce padre». È la prima volta che lo chiama padre. Se scorrete il canto trovate che gli ha già dato molti altri nomi, e che ciascuno corrisponde a un momento. È «mar di tutto ’l senno» quando si tratta di capire (v. 7), «duca» quando sale per primo sulla barca (v. 25), «savio mio maestro» quando va a trattare (v. 86), «caro duca» quando Dante lo supplica (v. 97). Nel canto VII era stato Virgilio a chiamarlo figlio, e la risposta arriva nel momento in cui Dante lo vede allontanarsi.",
+      "Il v. 111 descrive un’esperienza che conosciamo tutti. Quando si aspetta l’esito di un esame, una telefonata dopo un colloquio di lavoro, il risultato di una visita, per qualche ora si vive con due risposte in testa. Dante dice che il sì e il no gli fanno tenzone, «nel capo mi tenciona». È lo stesso genere di duello a parole che aveva vinto con Filippo Argenti, trasferito dentro la sua testa, dove non c’è nessuno che possa vincerlo."
+     ]
+    },
+    {
+     "a": 112,
+     "b": 117,
+     "p": "Non riuscii a sentire che cosa propose loro; ma non restò a lungo con quelli, perché tutti corsero dentro facendo a gara. Quei nostri nemici chiusero le porte in faccia al mio signore, che rimase fuori e tornò verso di me a passi lenti.",
+     "c": [
+      "La trattativa si svolge senza audio. Dante vede da lontano la sua guida che parla, non sente niente, e un momento dopo vede i diavoli correre dentro e chiudere. Il testo dice «nel petto», e la porta sembra colpire Virgilio nel corpo. Poi ci sono i passi «rari», radi, lenti, di chi torna indietro con una brutta notizia e cerca le parole per darla.",
+      "Kleinhenz ha notato la progressione. Con Flegiàs a Virgilio era bastato parlare, con Filippo Argenti era bastata una spinta. Davanti alla città di Dite né le parole né la forza servono a qualcosa. Il «mar di tutto ’l senno» dell’inizio ha incontrato una porta, e la porta è rimasta chiusa."
+     ]
+    }
+   ],
+   "a": 103,
+   "b": 117
+  },
+  {
+   "t": "Virgilio sconfitto",
+   "bl": [
+    {
+     "a": 118,
+     "b": 123,
+     "p": "Aveva gli occhi a terra e il viso privo di ogni baldanza, e diceva fra i sospiri: «Guarda chi mi ha negato le case del dolore!». E a me disse: «Se mi vedi in collera tu non spaventarti, perché vincerò la prova, chiunque là dentro si dia da fare per impedirci di entrare».",
+     "c": [
+      "Nel canto IV Dante aveva letto sul viso di Virgilio un pallore e lo aveva preso per paura. Questa volta non c’è possibilità di equivoco. Gli occhi sono bassi, le ciglia sono «rase / d’ogne baldanza», come se la sicurezza gliel’avessero tolta con un rasoio, e le parole escono in mezzo ai sospiri. L’esclamazione «Chi m’ha negate le dolenti case!» contiene umiliazione e stupore, perché a fermarlo sono stati proprio quelli, gli sconfitti per definizione.",
+      "Poi fa una cosa che non tutti i capi sanno fare. Ammette di essere in collera, spiega che la collera non riguarda l’allievo, e lo avvisa che intende vincere. «Perch’io m’adiri» vuol dire anche se mi arrabbio. Avevamo detto di seguire la rabbia lungo tutto il canto, e il filo finisce qui, con una guida ferita che si preoccupa di non spaventare chi dipende da lei.",
+      "Il significato allegorico si vede bene. Virgilio rappresenta la ragione umana, la quale ha potuto spiegare e tenere a bada tutto ciò che abbiamo incontrato nei primi cerchi, dove il male era mancanza di misura. Davanti al male voluto, a chi ha capito e ha scelto lo stesso, spiegare non serve. Chi ha provato a discutere con qualcuno deciso a non ascoltare conosce questa sensazione di parlare a un muro, e qui il muro è di ferro."
+     ]
+    },
+    {
+     "a": 124,
+     "b": 130,
+     "p": "«Questa loro arroganza non è nuova; l’hanno già usata davanti a una porta meno nascosta, che da allora si trova senza serratura. Sopra quella porta hai visto la scritta di morte; e già, al di qua di essa, scende per il pendio, passando di cerchio in cerchio senza bisogno di una guida, uno grazie al quale la città ci sarà aperta».",
+     "c": [
+      "Per ritrovare la calma Virgilio ricorre alla memoria. I diavoli avevano già provato a sbarrare la strada una volta, quando Cristo, dopo la morte, era sceso nel Limbo a liberare i patriarchi. Ne aveva parlato lui stesso nel canto IV, da testimone. La porta d’ingresso dell’Inferno, quella con la «scritta morta», le parole di morte lette nel canto III, era stata scardinata, e da allora è «sanza serrame». Noi l’avevamo attraversata senza chiederci perché fosse spalancata, e la spiegazione arriva cinque canti più tardi.",
+      "Gli ultimi versi spostano lo sguardo in alto. Qualcuno ha già passato quella porta e sta scendendo la china, cerchio dopo cerchio, «sanza scorta», senza bisogno di guide. Chi sia Virgilio non lo dice, lo indica soltanto con un «tal», come si fa con le persone importanti di cui non si pronuncia il nome. Lo incontreremo nel canto IX.",
+      "Osservate le rime finali. A «porta» rispondono «morta» e «scorta», e sembra che si chiuda tutto. Poi «l’erta» porta con sé l’ultima parola del canto, «aperta». Il canto della porta chiusa finisce annunciando che si aprirà."
+     ]
+    }
+   ],
+   "a": 118,
+   "b": 130
+  }
+ ],
+ "dom": [
+  {
+   "q": "Leggete i vv. 1-12. Quali particolari ci fanno capire che i due viaggiatori sono stati avvistati, e come reagiscono Dante e Virgilio?",
+   "r": "Le due fiamme e la risposta da lontano (vv. 4-6). Dante fa tre domande concitate (vv. 8-9), Virgilio resta calmo e sposta l’attenzione su quello che sta per arrivare (vv. 10-12). Nota che Virgilio sa più di quello che dice, e che il lettore ne sa quanto Dante.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Che cosa succede alla barca quando sale Virgilio e che cosa succede quando sale Dante (vv. 25-30)? Perché la differenza è importante per il racconto?",
+   "r": "Con Virgilio niente, con Dante la barca si carica e taglia l’acqua più a fondo. Dante ha un corpo, quindi è vivo, quindi è un’eccezione, e questo spiega l’ostilità che incontrerà fra poco. Chi ha letto il canto III può ricordare che anche Caronte lo aveva respinto perché vivo.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Seguite il dialogo dei vv. 33-39 battuta per battuta. Quali parole passano dall’uno all’altro, e chi vince lo scambio?",
+   "r": "«vieni» diventa «vegno» (vv. 33-34), «Chi se’ tu» diventa «ma tu chi se’» (vv. 33 e 35), «piango» diventa «piangere» (vv. 36-37). Vince Dante, che ha l’ultima parola e soprattutto ha riconosciuto l’altro.",
+   "o": [
+    "Chiediti se vincere uno scambio di insulti sia davvero una vittoria, e lascia la domanda in sospeso fino ai versi dell’abbraccio."
+   ],
+   "i": 2
+  },
+  {
+   "q": "Virgilio chiama Dante «Alma sdegnosa» e Filippo «persona orgogliosa» (vv. 44-46). In che cosa lo sdegno è diverso dall’ira, e vi sembra che Dante, in questi versi, sia sdegnato oppure arrabbiato?",
+   "r": "Lo sdegno ha un motivo giusto e un limite, l’ira esplode per qualsiasi cosa e cerca di fare male. A favore dello sdegno c’è il giudizio di Virgilio; a favore della rabbia ci sono gli insulti dei vv. 35-39 e il desiderio che Dante esprimerà fra poco. Non serve arrivare a una risposta unica, perché gli stessi critici sono divisi.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Filippo Argenti viene nominato soltanto al v. 61. Quali informazioni avevamo su di lui prima del nome, e che effetto fa il ritardo?",
+   "r": "Sapevamo che è coperto di fango (v. 32), che piange (v. 36), che Dante lo conosce (v. 39), che era arrogante e non ha lasciato buoni ricordi (vv. 46-47). Il ritardo crea curiosità e toglie al personaggio il suo bene più caro, la fama. Il suo nome lo conosciamo dalle grida di chi lo aggredisce.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Quali elementi dei vv. 67-81 vengono da una vera città fortificata, e quali appartengono soltanto all’Inferno?",
+   "r": "Sono reali i fossati, le mura, le torri, l’entrata da cercare facendo un lungo giro, la guarnigione. Sono infernali il fuoco eterno che arroventa le torri (vv. 73-74), le mura che sembrano di ferro (v. 78), gli abitanti dannati. Dante costruisce l’aldilà con i materiali che i lettori avevano sotto gli occhi, e per questo lo si riesce a immaginare.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Ai vv. 88-102 i diavoli fanno una proposta e Dante ne fa un’altra. Quali sono, e quale paura rivela la seconda?",
+   "r": "I diavoli vogliono che Virgilio entri da solo e che Dante torni indietro da solo (vv. 89-92); Dante chiede di tornare indietro tutti e due (vv. 101-102). La paura più grande è restare senza guida. Si può ricordare la prima volta in cui ciascuno si è trovato a fare da solo un lavoro che fino al giorno prima faceva con qualcuno accanto.",
+   "o": [],
+   "i": 5
+  },
+  {
+   "q": "Dante non sente la conversazione fra Virgilio e i diavoli (vv. 112-117). Da quali segni capisce com’è andata, e perché secondo voi il poeta ce la racconta così?",
+   "r": "Lo capisce dalla brevità dell’incontro (v. 113), dalla corsa dei diavoli (v. 114), dalle porte chiuse (v. 115), dal modo di camminare di Virgilio (v. 117). Il lettore resta nella posizione di Dante, che guarda e può soltanto indovinare. È una situazione da corridoio d’ospedale o da sala d’aspetto, in cui si legge la notizia sul viso di chi esce dalla porta.",
+   "o": [],
+   "i": 6
+  },
+  {
+   "q": "Virgilio ha appena perso, eppure dice «io vincerò la prova» (v. 122). Su che cosa si fonda la sua sicurezza, e a voi sembra credibile?",
+   "r": "Si fonda su un precedente (vv. 124-127), perché i diavoli hanno già perso contro Cristo, e sulla certezza che un aiuto sta arrivando (vv. 128-130). Chi lo trova poco credibile può citare i vv. 118-120. All’inizio del canto IX lo stesso Virgilio avrà un momento di esitazione.",
+   "o": [],
+   "i": 7
+  },
+  {
+   "q": "In questo canto si arrabbiano quasi tutti. Esiste, secondo voi, una rabbia giusta, e da che cosa la si riconosce?",
+   "r": "Il testo offre molti casi da mettere a confronto, cioè Flegiàs deluso (v. 24), Filippo che aggredisce (v. 40), Dante che insulta e desidera la punizione (vv. 37-39 e 52-54), i diavoli (v. 83), Virgilio umiliato (v. 121). I criteri possibili sono il motivo, la misura e lo scopo. Aiuta un esempio preso dal lavoro, come la reazione davanti a un compagno trattato male.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Virgilio fallisce davanti al suo allievo e glielo dice. Un maestro o un capo che ammette una sconfitta perde autorità o ne guadagna?",
+   "r": "Nei vv. 118-123 Virgilio non nasconde niente, e insieme dà un’indicazione chiara su quello che succederà. Si può distinguere fra chi ammette l’errore e si ferma lì e chi lo ammette e propone come andare avanti. La fiducia di Dante viene messa alla prova e nel resto del poema continuerà.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante ha messo all’Inferno un suo concittadino, con il nome gridato a voce alta, forse per un conto personale. Oggi una cosa simile si potrebbe fare in un romanzo, in una canzone o in un messaggio pubblico. Dove mettereste il limite?",
+   "r": "Conviene partire dai fatti, perché delle offese di Filippo non abbiamo prove e conosciamo soltanto la versione di Dante e dei commentatori. Chi scrive ha un potere, e il personaggio non può rispondere. Si può arrivare al tema delle accuse pubbliche, tenendo la discussione su casi generali e senza nominare persone conosciute.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Io dico, seguitando, ch’assai prima",
+  "che noi fossimo al piè de l’alta torre,",
+  "li occhi nostri n’andar suso a la cima",
+  "per due fiammette che i vedemmo porre,",
+  "e un’altra da lungi render cenno,",
+  "tanto ch’a pena il potea l’occhio tòrre.",
+  "E io mi volsi al mar di tutto ’l senno;",
+  "dissi: «Questo che dice? e che risponde",
+  "quell’altro foco? e chi son quei che ’l fenno?».",
+  "Ed elli a me: «Su per le sucide onde",
+  "già scorgere puoi quello che s’aspetta,",
+  "se ’l fummo del pantan nol ti nasconde».",
+  "Corda non pinse mai da sé saetta",
+  "che sì corresse via per l’aere snella,",
+  "com’io vidi una nave piccioletta",
+  "venir per l’acqua verso noi in quella,",
+  "sotto ’l governo d’un sol galeoto,",
+  "che gridava: «Or se’ giunta, anima fella!».",
+  "«Flegïàs, Flegïàs, tu gridi a vòto»,",
+  "disse lo mio segnore, «a questa volta:",
+  "più non ci avrai che sol passando il loto».",
+  "Qual è colui che grande inganno ascolta",
+  "che li sia fatto, e poi se ne rammarca,",
+  "fecesi Flegïàs ne l’ira accolta.",
+  "Lo duca mio discese ne la barca,",
+  "e poi mi fece intrare appresso lui;",
+  "e sol quand’io fui dentro parve carca.",
+  "Tosto che ’l duca e io nel legno fui,",
+  "segando se ne va l’antica prora",
+  "de l’acqua più che non suol con altrui.",
+  "Mentre noi corravam la morta gora,",
+  "dinanzi mi si fece un pien di fango,",
+  "e disse: «Chi se’ tu che vieni anzi ora?».",
+  "E io a lui: «S’i’ vegno, non rimango;",
+  "ma tu chi se’, che sì se’ fatto brutto?».",
+  "Rispuose: «Vedi che son un che piango».",
+  "E io a lui: «Con piangere e con lutto,",
+  "spirito maladetto, ti rimani;",
+  "ch’i’ ti conosco, ancor sie lordo tutto».",
+  "Allor distese al legno ambo le mani;",
+  "per che ’l maestro accorto lo sospinse,",
+  "dicendo: «Via costà con li altri cani!».",
+  "Lo collo poi con le braccia mi cinse;",
+  "basciommi ’l volto e disse: «Alma sdegnosa,",
+  "benedetta colei che ’n te s’incinse!",
+  "Quei fu al mondo persona orgogliosa;",
+  "bontà non è che sua memoria fregi:",
+  "così s’è l’ombra sua qui furïosa.",
+  "Quanti si tegnon or là sù gran regi",
+  "che qui staranno come porci in brago,",
+  "di sé lasciando orribili dispregi!».",
+  "E io: «Maestro, molto sarei vago",
+  "di vederlo attuffare in questa broda",
+  "prima che noi uscissimo del lago».",
+  "Ed elli a me: «Avante che la proda",
+  "ti si lasci veder, tu sarai sazio:",
+  "di tal disïo convien che tu goda».",
+  "Dopo ciò poco vid’io quello strazio",
+  "far di costui a le fangose genti,",
+  "che Dio ancor ne lodo e ne ringrazio.",
+  "Tutti gridavano: «A Filippo Argenti!»;",
+  "e ’l fiorentino spirito bizzarro",
+  "in sé medesmo si volvea co’ denti.",
+  "Quivi il lasciammo, che più non ne narro;",
+  "ma ne l’orecchie mi percosse un duolo,",
+  "per ch’io avante l’occhio intento sbarro.",
+  "Lo buon maestro disse: «Omai, figliuolo,",
+  "s’appressa la città c’ha nome Dite,",
+  "coi gravi cittadin, col grande stuolo».",
+  "E io: «Maestro, già le sue meschite",
+  "là entro certe ne la valle cerno,",
+  "vermiglie come se di foco uscite",
+  "fossero». Ed ei mi disse: «Il foco etterno",
+  "ch’entro l’affoca le dimostra rosse,",
+  "come tu vedi in questo basso inferno».",
+  "Noi pur giugnemmo dentro a l’alte fosse",
+  "che vallan quella terra sconsolata:",
+  "le mura mi parean che ferro fosse.",
+  "Non sanza prima far grande aggirata,",
+  "venimmo in parte dove il nocchier forte",
+  "«Usciteci», gridò: «qui è l’intrata».",
+  "Io vidi più di mille in su le porte",
+  "da ciel piovuti, che stizzosamente",
+  "dicean: «Chi è costui che sanza morte",
+  "va per lo regno de la morta gente?».",
+  "E ’l savio mio maestro fece segno",
+  "di voler lor parlar segretamente.",
+  "Allor chiusero un poco il gran disdegno",
+  "e disser: «Vien tu solo, e quei sen vada",
+  "che sì ardito intrò per questo regno.",
+  "Sol si ritorni per la folle strada:",
+  "pruovi, se sa; ché tu qui rimarrai,",
+  "che li ha’ iscorta sì buia contrada».",
+  "Pensa, lettor, se io mi sconfortai",
+  "nel suon de le parole maladette,",
+  "ché non credetti ritornarci mai.",
+  "«O caro duca mio, che più di sette",
+  "volte m’hai sicurtà renduta e tratto",
+  "d’alto periglio che ’ncontra mi stette,",
+  "non mi lasciar», diss’io, «così disfatto;",
+  "e se ’l passar più oltre ci è negato,",
+  "ritroviam l’orme nostre insieme ratto».",
+  "E quel segnor che lì m’avea menato,",
+  "mi disse: «Non temer; ché ’l nostro passo",
+  "non ci può tòrre alcun: da tal n’è dato.",
+  "Ma qui m’attendi, e lo spirito lasso",
+  "conforta e ciba di speranza buona,",
+  "ch’i’ non ti lascerò nel mondo basso».",
+  "Così sen va, e quivi m’abbandona",
+  "lo dolce padre, e io rimango in forse,",
+  "che sì e no nel capo mi tenciona.",
+  "Udir non potti quello ch’a lor porse;",
+  "ma ei non stette là con essi guari,",
+  "che ciascun dentro a pruova si ricorse.",
+  "Chiuser le porte que’ nostri avversari",
+  "nel petto al mio segnor, che fuor rimase",
+  "e rivolsesi a me con passi rari.",
+  "Li occhi a la terra e le ciglia avea rase",
+  "d’ogne baldanza, e dicea ne’ sospiri:",
+  "«Chi m’ha negate le dolenti case!».",
+  "E a me disse: «Tu, perch’io m’adiri,",
+  "non sbigottir, ch’io vincerò la prova,",
+  "qual ch’a la difension dentro s’aggiri.",
+  "Questa lor tracotanza non è nova;",
+  "ché già l’usaro a men segreta porta,",
+  "la qual sanza serrame ancor si trova.",
+  "Sovr’essa vedestù la scritta morta:",
+  "e già di qua da lei discende l’erta,",
+  "passando per li cerchi sanza scorta,",
+  "tal che per lui ne fia la terra aperta»."
+ ],
+ "gd": {
+  "q": "Dante augura a Filippo Argenti di soffrire ancora di più, e Virgilio lo loda. Com’è possibile?",
+  "b": "Filippo è stato in vita un prepotente. Dante prova sdegno per il male che ha fatto, e questo per il Medioevo è diverso dall’ira. Virgilio lo abbraccia perché il suo allievo ha smesso di provare compassione per tutti e comincia a giudicare.",
+  "m": "Nel canto V Dante era svenuto per la pietà. Qui risponde a Filippo «Con piangere e con lutto, / spirito maladetto, ti rimani» (vv. 37-38), poi confessa che gli piacerebbe vederlo affondare «in questa broda» (v. 53). Virgilio approva con un abbraccio e un bacio, e con parole che riprendono il Vangelo. La filosofia medievale distingueva l’ira cattiva, che acceca, dallo sdegno giusto, che nasce davanti al male. Filippo è «persona orgogliosa» (v. 46), senza una sola bontà che ne onori la memoria. C’è però anche un elemento personale. I commentatori antichi raccontano di inimicizie fra la famiglia di Filippo, gli Adimari, e Dante, e il lettore può chiedersi se nella scena parli il giudice o il vicino di casa offeso.",
+  "a": "L’episodio mette alla prova il lettore, perché la vendetta soddisfatta di Dante somiglia molto al peccato punito in quel fango. Il testo se ne accorge e costruisce la differenza. Aristotele e Tommaso d’Aquino ammettevano un’ira regolata dalla ragione, rivolta contro l’ingiustizia, e Virgilio, che della ragione è la figura, certifica che qui è di quella che si tratta. La formula «benedetta colei che ’n te s’incinse» (v. 45) ricalca le parole rivolte a Gesù nel Vangelo di Luca (XI, 27), e il peso della citazione è enorme.\n\nIl confronto con Francesca aiuta. Davanti a lei Dante si lasciava vincere dalla pietà, e davanti a Filippo la rifiuta. Il pellegrino sta imparando a leggere le colpe secondo la giustizia di Dio, e il percorso continuerà fino a frate Alberigo, nel canto XXXIII, dove «cortesia fu lui esser villano».\n\nResta il fondo autobiografico. Filippo Cavicciuli, del ramo degli Adimari, era secondo i commentatori così vanitoso da far ferrare d’argento il cavallo, e pare che la sua famiglia si fosse opposta al ritorno di Dante dall’esilio. Boccaccio ne farà il protagonista violento di una novella del Decameron (IX, 8), accanto a Ciacco. La fonte del ritratto è quindi una sola, quella di chi lo detestava. Un lettore di oggi può riconoscere la forza teatrale della scena, con i dannati che gridano «A Filippo Argenti!» (v. 61), e insieme tenere una riserva. Subito dopo, davanti alle porte di Dite, la sicurezza di Dante crolla, e il canto lo riporta alla sua misura di uomo impaurito."
+ },
+ "noti": [
+  {
+   "a": 43,
+   "b": 51,
+   "p": "Poi mi mise le braccia attorno al collo, mi baciò sul viso e disse: «Anima capace di sdegno, benedetta la donna che ti ha portato in grembo! Quello nel mondo fu un uomo arrogante; non c’è niente di buono che abbellisca il suo ricordo, e così la sua ombra è qui furiosa. Quanti lassù si credono adesso dei grandi re, e qui staranno come maiali nel fango, lasciando di sé soltanto disprezzo!».",
+   "s": "Virgilio approva la durezza di Dante verso Filippo Argenti. Distingue fra l’ira, che è un peccato, e lo sdegno, che è la reazione giusta davanti al male. Le parole del v. 45 richiamano il Vangelo di Luca e danno solennità alla lode. Poi il discorso si allarga dai singoli a tutti i potenti arroganti, e l’antitesi fra i «gran regi» e i «porci in brago» capovolge la gerarchia del mondo. Alcuni studiosi trovano la lode eccessiva."
+  },
+  {
+   "a": 115,
+   "b": 123,
+   "p": "Quei nostri nemici chiusero le porte in faccia al mio signore, che restò fuori e tornò verso di me a passi lenti. Aveva gli occhi a terra e il viso senza più traccia di sicurezza, e diceva sospirando: «Guarda chi mi ha negato l’ingresso nelle case del dolore!». E a me disse: «Tu non spaventarti se mi vedi in collera, perché vincerò la prova, chiunque là dentro si dia da fare per impedirci di entrare».",
+   "s": "È la prima sconfitta di Virgilio. Con Caronte, Minosse, Pluto e Flegiàs erano bastate le parole, con i diavoli di Dite non bastano più. Dante descrive la delusione attraverso il corpo, i passi lenti, gli occhi bassi, i sospiri. Virgilio è umiliato e in collera, eppure si preoccupa di rassicurare Dante. Sul piano allegorico la ragione umana, da sola, si ferma davanti al male voluto, e deve aspettare l’aiuto di Dio."
+  }
+ ],
+ "parole": [
+  [
+   "«Vedi che son un che piango» (v. 36)",
+   "la risposta con cui Filippo Argenti evita di dire il suo nome",
+   "si cita, sul serio o con ironia, per dire che si sta male e si chiede un po’ di comprensione"
+  ],
+  [
+   "«rimango in forse» (v. 110)",
+   "Dante resta nel dubbio mentre Virgilio parla con i diavoli",
+   "essere, restare o mettere «in forse» vuol dire nell’incertezza, per esempio «la partita è in forse»"
+  ]
+ ],
+ "aned": [
+  [
+   "I segnali di fuoco nella Confederazione, dalla metà del Quattrocento al 1870; le 156 postazioni bernesi",
+   "Peter Ziegler, «Posto di segnalazione», Dizionario storico della Svizzera"
+  ],
+  [
+   "Filippo Argenti, Ciacco e Biondello nel Decameron (IX, 8); il cavallo con i ferri d’argento",
+   "Decameron Web, Brown University, «Filippo Argenti»; testo inglese della novella, trad. John Payne"
+  ],
+  [
+   "Il pedalò sul Ceresio, il maestro di tirocinio che non risponde, la sfida rap, i cerchioni dorati, la Schadenfreude, il metallo nella fucina, i castelli di Bellinzona, la corriera al capolinea, i buttafuori della discoteca, l’attesa di una telefonata",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dalle note e dalle schede dell’edizione SEI vengono la formula di Bigi sull’enjambement narrativo, la storia di Boccaccio sui primi sette canti, le fonti virgiliane della barca, la discussione sul destinatario dell’insulto (Boccaccio, Buti, Sapegno), il mito di Flegiàs, la metonimia del «legno», il cane come simbolo dell’ira, il doppio senso di «fosse», il tema della fisicità di Dante, il valore proverbiale del v. 36, l’interpretazione dei vv. 124-130. Dalle note di Hollander vengono il giudizio degli studiosi sulla storia di Boccaccio (Ferretti, Padoan), le ipotesi sui segnali, la barca come motoscafo (Padoan), la tenzone, le voci sul fratello di Filippo, la difesa di Virgilio contro Montano, Russell e Kleinhenz, la spiegazione di «bizzarro» secondo Boccaccio e quella del v. 63 secondo Benvenuto, il ferro delle mura, i sette appelli al lettore, le «sette volte». I critici di questo elenco sono citati attraverso Hollander, e le note sono state lette in una sintesi della pagina. Da Pirovano vengono la sensazione di essere osservati (Bellomo), il nome di Flegiàs, lo schiaffo riferito dalle cosiddette Chiose Selmi, la distinzione fra ira e giusto sdegno con l’esempio del tempio, i richiami di «folle», l’osservazione di Barański. Da Kleinhenz il confronto con Luca 11, 27-28, i tipi di ira in Tommaso d’Aquino e la progressione dalle parole alla forza all’insuccesso.",
+ "coll": "Il canto continua senza interruzione nel IX, con l’attesa, le Furie e l’arrivo del messo celeste; la spiegazione della differenza fra dentro e fuori le mura di Dite è in Inf. XI. La porta «sanza serrame» rimanda al canto III, la discesa di Cristo al canto IV, vv. 52-63.",
+ "bib": [
+  "Robert Hollander, note a Inferno VIII, Dante Lab, Dartmouth College (dantelab.dartmouth.edu).",
+  "Donato Pirovano, «Fuoco (Inferno 8)», in Cento parole per cento canti, Università degli Studi di Milano (air.unimi.it).",
+  "Christopher Kleinhenz, lettura di Inferno VIII, Lectura Dantis, 3, autunno 1988 (brown.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Riprendo il racconto (*seguitando*) e dico che, molto prima (*assai prima*) di arrivare ai piedi dell’alta torre, i nostri occhi salirono fino alla sua cima",
+  "per via di due piccole fiamme (*fiammette*) che vedemmo accendere lassù, e di un’altra che rispondeva al segnale da così lontano che l’occhio la coglieva (*tòrre*) a fatica (*a pena*).",
+  "Allora mi girai verso quel mare di ogni sapienza (*senno*) e chiesi: «Che cosa dice questo fuoco? E che cosa risponde quell’altro? E chi li ha accesi?».",
+  "E lui a me: «Sulle onde sporche (*sucide*) puoi già intravedere (*scorgere*) quello che stiamo aspettando, se i vapori (*fummo*) del pantano non te lo coprono».",
+  "Nessuna corda d’arco lanciò (*pinse*) mai una freccia (*saetta*) che volasse nell’aria veloce (*snella*) quanto la piccola barca",
+  "che in quel momento (*in quella*) vidi avvicinarsi a noi sull’acqua, guidata (*sotto ’l governo*) da un solo barcaiolo (*galeoto*), che gridava: «Sei arrivata, finalmente, anima malvagia (*fella*)!».",
+  "«Flegiàs, Flegiàs, stavolta gridi per niente (*a vòto*)», disse il mio signore: «ci terrai con te soltanto il tempo di passare il fango (*loto*)».",
+  "Come chi viene a sapere che gli è stato fatto un grande inganno e se ne affligge (*se ne rammarca*), così diventò Flegiàs, con la rabbia trattenuta dentro (*accolta*).",
+  "Virgilio scese per primo nella barca, e dopo di lui ci salii anch’io; e la barca sembrò avere un carico solo quando ci fui dentro io.",
+  "Appena fummo sul legno tutti e due, l’antica prua (*prora*) partì, tagliando (*segando*) l’acqua più a fondo di quanto fa di solito (*suol*) con gli altri.",
+  "Mentre correvamo su quel canale fermo (*morta gora*), mi si mise davanti uno tutto infangato, e disse: «Chi sei tu, che arrivi prima della tua ora (*anzi ora*)?».",
+  "E io a lui: «Se vengo, non mi fermo (*non rimango*); ma tu chi sei, che ti sei ridotto così sporco (*brutto*)?». Rispose: «Lo vedi, sono uno che piange».",
+  "E io a lui: «Resta, spirito maledetto, con il tuo pianto e il tuo lutto; perché ti riconosco, anche se sei tutto imbrattato (*lordo*)».",
+  "Allora allungò (*distese*) verso la barca tutte e due le mani; ma il maestro, che se n’era accorto (*accorto*), lo respinse (*sospinse*) dicendo: «Via di qua, con gli altri cani!».",
+  "Poi mi mise le braccia attorno al collo, mi baciò sul viso e disse: «Anima che sai sdegnarti, benedetta la donna che ti portò in grembo (*s’incinse*)!",
+  "Quello, da vivo, era un uomo pieno d’orgoglio (*orgogliosa*); di buono non c’è niente che abbellisca (*fregi*) il suo ricordo, e per questo la sua ombra è qui furiosa.",
+  "Quanti lassù si credono grandi re, e qui staranno come maiali nella melma (*brago*), lasciando di sé un disprezzo (*dispregi*) orribile!».",
+  "E io: «Maestro, avrei una gran voglia (*molto sarei vago*) di vederlo affondare (*attuffare*) in questa brodaglia (*broda*), prima di uscire dal lago».",
+  "E lui a me: «Prima che la riva (*proda*) ti si mostri, sarai accontentato (*sazio*): è giusto che un desiderio come questo ti sia esaudito».",
+  "Poco dopo vidi la gente del fango fare di lui un tale strazio che ancora oggi ne lodo e ne ringrazio Dio.",
+  "Gridavano tutti: «Addosso a Filippo Argenti!»; e quello spirito fiorentino rabbioso (*bizzarro*) si prendeva a morsi da solo.",
+  "Lì lo lasciammo, e di lui non dico altro (*più non ne narro*); ma un suono di pianto (*duolo*) mi arrivò alle orecchie, e per questo spalanco (*sbarro*) gli occhi, attento (*intento*), davanti a me.",
+  "Il buon maestro disse: «Ormai, figliolo, è vicina la città chiamata Dite, con i suoi cittadini pesanti (*gravi*) di colpe e di pene, con la sua grande schiera (*stuolo*) di diavoli».",
+  "E io: «Maestro, vedo già (*cerno*) con chiarezza, là nella valle, le sue torri simili a moschee (*meschite*), rosse come se fossero uscite",
+  "dal fuoco». E lui mi disse: «Le fa apparire rosse il fuoco eterno che le arroventa da dentro (*l’affoca*), come vedi in questo basso Inferno».",
+  "Arrivammo infine (*pur*) dentro i fossati profondi (*alte fosse*) che proteggono (*vallan*) quella città senza conforto (*sconsolata*): le mura mi sembravano di ferro.",
+  "Dopo aver fatto un lungo giro (*grande aggirata*), giungemmo in un punto dove il barcaiolo (*nocchier*) ci gridò con forza: «Scendete, l’entrata è qui».",
+  "Sulle porte vidi più di mille diavoli caduti (*piovuti*) dal cielo, che dicevano con rabbia (*stizzosamente*): «Chi è questo che, senza essere morto,",
+  "va in giro per il regno dei morti?». E il mio saggio maestro fece segno di voler parlare con loro in disparte (*segretamente*).",
+  "Allora frenarono (*chiusero*) un poco il loro grande disprezzo (*disdegno*) e dissero: «Vieni tu da solo; se ne vada quello che ha avuto tanto coraggio (*sì ardito*) da entrare in questo regno.",
+  "Rifaccia da solo la sua strada da pazzo (*folle*): ci provi, se ne è capace; perché tu, che gli hai fatto da guida (*scorta*) in un paese così buio, resterai qui».",
+  "Pensa, lettore, se persi la speranza (*mi sconfortai*) sentendo quelle parole maledette, perché credetti che non sarei mai più tornato di qua (*ritornarci*).",
+  "«O cara guida mia, che più di sette volte mi hai ridato sicurezza e mi hai tirato fuori dal profondo pericolo (*alto periglio*) che mi stava contro,",
+  "non lasciarmi così annientato (*disfatto*)», dissi; «e se non ci è concesso (*negato*) di andare avanti, ripercorriamo in fretta (*ratto*), insieme, i nostri passi».",
+  "E quel signore che mi aveva portato fin lì mi disse: «Non avere paura, perché nessuno può toglierci (*tòrre*) questo passaggio: ce l’ha dato uno così grande (*da tal*).",
+  "Tu però aspettami qui, e consola l’animo stanco (*lasso*) nutrendolo di buona speranza, perché non ti abbandonerò in questo mondo di sotto (*basso*)».",
+  "Così se ne va quel dolce padre, e lì mi abbandona (*quivi m’abbandona*), mentre io resto nell’incertezza (*in forse*), con il sì e il no che si combattono (*mi tenciona*) nella testa.",
+  "Non riuscii a sentire che cosa propose (*porse*) loro; ma non rimase a lungo (*guari*) con quelli, perché tutti corsero dentro facendo a gara (*a pruova*).",
+  "Quei nostri nemici (*avversari*) sbatterono le porte in faccia al mio signore, che rimase fuori e tornò verso di me a passi lenti (*rari*).",
+  "Teneva gli occhi bassi e le ciglia senza più traccia (*rase*) di sicurezza (*baldanza*), e diceva fra i sospiri: «Guarda chi mi ha vietato le case del dolore!».",
+  "E a me disse: «Anche se mi arrabbio (*m’adiri*), tu non spaventarti (*sbigottir*), perché vincerò la prova, chiunque là dentro si dia da fare (*s’aggiri*) per impedirlo.",
+  "Questa loro arroganza (*tracotanza*) non è una novità: l’hanno già usata davanti a una porta meno nascosta (*segreta*), che da allora si trova senza serratura (*serrame*).",
+  "Sopra quella porta hai visto la scritta che parla di morte (*scritta morta*): e già, al di qua di essa, sta scendendo il pendio (*l’erta*), passando per i cerchi senza guida (*sanza scorta*),",
+  "uno per merito del quale (*tal che per lui*) la città (*terra*) ci sarà aperta»."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=JsVIoJzA79A",
+  "b": [
+   [
+    "Tutto Dante, spiegazione e lettura (52 min)",
+    "https://www.dailymotion.com/video/x9m5ez6"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "08-087",
+   28,
+   30,
+   "La barca di Flegiàs attraversa lo Stige"
+  ],
+  [
+   "08-089",
+   40,
+   42,
+   "Virgilio respinge Filippo Argenti"
+  ],
+  [
+   "08-093",
+   112,
+   114,
+   "Virgilio va a trattare con i diavoli di Dite"
+  ]
+ ],
+ "fig": [
+  [
+   "Iperbole",
+   7,
+   7,
+   [
+    "E io mi volsi al _mar di tutto ’l senno;_"
+   ],
+   "La saggezza di Virgilio diventa un mare, e nessuna freccia è mai stata veloce come la barca di Flegiàs."
+  ],
+  [
+   "Perifrasi",
+   7,
+   7,
+   [
+    "E io mi volsi al _mar di tutto ’l senno;_"
+   ],
+   "Virgilio, la madre di Dante, i diavoli, l’Inferno, Dio e il soccorritore che sta arrivando sono indicati con un giro di frase, solenne oppure misterioso."
+  ],
+  [
+   "Enjambement",
+   8,
+   9,
+   [
+    "dissi: «Questo che dice? e _che risponde_",
+    "_quell’altro foco?_ e chi son quei che ’l fenno?»."
+   ],
+   "Le domande di Dante si accavallano, le torri escono dal fuoco da un verso all’altro, il numero resta sospeso nella voce spaventata."
+  ],
+  [
+   "Iperbole",
+   13,
+   14,
+   [
+    "_Corda non pinse mai_ da sé saetta",
+    "che _sì corresse via_ per l’aere snella,"
+   ],
+   "La saggezza di Virgilio diventa un mare, e nessuna freccia è mai stata veloce come la barca di Flegiàs."
+  ],
+  [
+   "Similitudine",
+   13,
+   15,
+   [
+    "_Corda_ non pinse mai da sé saetta",
+    "che _sì corresse_ via per l’aere snella,",
+    "_com’io vidi_ una nave piccioletta"
+   ],
+   "La barca vola come una freccia, Flegiàs ci resta male come chi scopre un inganno, i potenti finiranno come maiali nella melma, le torri sembrano appena tolte dal fuoco."
+  ],
+  [
+   "Anafora",
+   19,
+   19,
+   [
+    "_«Flegïàs, Flegïàs,_ tu gridi a vòto»,"
+   ],
+   "Il nome chiamato due volte suona come un rimprovero; «E io a lui» scandisce lo scambio di battute con Filippo Argenti."
+  ],
+  [
+   "Similitudine",
+   22,
+   24,
+   [
+    "_Qual è colui_ che grande inganno ascolta",
+    "che li sia fatto, e poi se ne rammarca,",
+    "_fecesi Flegïàs_ ne l’ira accolta."
+   ],
+   "La barca vola come una freccia, Flegiàs ci resta male come chi scopre un inganno, i potenti finiranno come maiali nella melma, le torri sembrano appena tolte dal fuoco."
+  ],
+  [
+   "Metonimia",
+   28,
+   28,
+   [
+    "Tosto che ’l duca e io _nel legno_ fui,"
+   ],
+   "Il legno, cioè il materiale, sta per la barca."
+  ],
+  [
+   "Metafora",
+   29,
+   29,
+   [
+    "_segando_ se ne va l’antica prora"
+   ],
+   "La prua taglia l’acqua come una sega, i dannati sono cani, gli angeli ribelli cadono come pioggia, la speranza è un cibo, il sì e il no litigano nella testa di Dante."
+  ],
+  [
+   "Anafora",
+   34,
+   34,
+   [
+    "_E io a lui:_ «S’i’ vegno, non rimango;"
+   ],
+   "Il nome chiamato due volte suona come un rimprovero; «E io a lui» scandisce lo scambio di battute con Filippo Argenti."
+  ],
+  [
+   "Figura etimologica",
+   36,
+   37,
+   [
+    "Rispuose: «Vedi che son un che _piango»._",
+    "E io a lui: «Con _piangere_ e con lutto,"
+   ],
+   "Dante rinfaccia al dannato la sua stessa parola; i diavoli mettono un vivo accanto ai morti; il fuoco arroventa ciò che sta dentro il fuoco."
+  ],
+  [
+   "Anafora",
+   37,
+   37,
+   [
+    "_E io a lui:_ «Con piangere e con lutto,"
+   ],
+   "Il nome chiamato due volte suona come un rimprovero; «E io a lui» scandisce lo scambio di battute con Filippo Argenti."
+  ],
+  [
+   "Metonimia",
+   40,
+   40,
+   [
+    "Allor distese _al legno_ ambo le mani;"
+   ],
+   "Il legno, cioè il materiale, sta per la barca."
+  ],
+  [
+   "Metafora",
+   42,
+   42,
+   [
+    "dicendo: «Via costà con _li altri cani!»._"
+   ],
+   "La prua taglia l’acqua come una sega, i dannati sono cani, gli angeli ribelli cadono come pioggia, la speranza è un cibo, il sì e il no litigano nella testa di Dante."
+  ],
+  [
+   "Apostrofe",
+   44,
+   44,
+   [
+    "basciommi ’l volto e disse: _«Alma sdegnosa,_"
+   ],
+   "Virgilio loda Dante, Dante si volta verso chi legge, Dante supplica la sua guida."
+  ],
+  [
+   "Perifrasi",
+   45,
+   45,
+   [
+    "benedetta _colei che ’n te s’incinse!_"
+   ],
+   "Virgilio, la madre di Dante, i diavoli, l’Inferno, Dio e il soccorritore che sta arrivando sono indicati con un giro di frase, solenne oppure misterioso."
+  ],
+  [
+   "Antitesi",
+   49,
+   50,
+   [
+    "Quanti si tegnon or là sù _gran regi_",
+    "che qui staranno come _porci_ in brago,"
+   ],
+   "I gran re della terra e i maiali nel fango, il sì e il no che si combattono, la porta chiusa in faccia e la città che sarà aperta."
+  ],
+  [
+   "Similitudine",
+   50,
+   50,
+   [
+    "che qui staranno _come porci in brago,_"
+   ],
+   "La barca vola come una freccia, Flegiàs ci resta male come chi scopre un inganno, i potenti finiranno come maiali nella melma, le torri sembrano appena tolte dal fuoco."
+  ],
+  [
+   "Similitudine",
+   72,
+   73,
+   [
+    "vermiglie _come se di foco uscite_",
+    "_fossero»._ Ed ei mi disse: «Il foco etterno"
+   ],
+   "La barca vola come una freccia, Flegiàs ci resta male come chi scopre un inganno, i potenti finiranno come maiali nella melma, le torri sembrano appena tolte dal fuoco."
+  ],
+  [
+   "Enjambement",
+   72,
+   73,
+   [
+    "vermiglie come se di foco _uscite_",
+    "_fossero»._ Ed ei mi disse: «Il foco etterno"
+   ],
+   "Le domande di Dante si accavallano, le torri escono dal fuoco da un verso all’altro, il numero resta sospeso nella voce spaventata."
+  ],
+  [
+   "Allitterazione",
+   72,
+   74,
+   [
+    "vermiglie come se di _foco_ uscite",
+    "_fossero»._ Ed ei mi disse: «Il _foco_ etterno",
+    "ch’entro _l’affoca_ le dimostra rosse,"
+   ],
+   "Le effe e le esse della città in fiamme fanno sentire il soffio del fuoco."
+  ],
+  [
+   "Figura etimologica",
+   73,
+   74,
+   [
+    "fossero». Ed ei mi disse: «Il _foco_ etterno",
+    "ch’entro _l’affoca_ le dimostra rosse,"
+   ],
+   "Dante rinfaccia al dannato la sua stessa parola; i diavoli mettono un vivo accanto ai morti; il fuoco arroventa ciò che sta dentro il fuoco."
+  ],
+  [
+   "Litote",
+   79,
+   79,
+   [
+    "_Non sanza prima far grande aggirata,_"
+   ],
+   "Per dire che il giro è stato lungo, Dante nega di essere arrivato senza farlo."
+  ],
+  [
+   "Perifrasi",
+   82,
+   83,
+   [
+    "Io vidi _più di mille_ in su le porte",
+    "_da ciel piovuti,_ che stizzosamente"
+   ],
+   "Virgilio, la madre di Dante, i diavoli, l’Inferno, Dio e il soccorritore che sta arrivando sono indicati con un giro di frase, solenne oppure misterioso."
+  ],
+  [
+   "Metafora",
+   83,
+   83,
+   [
+    "da ciel _piovuti,_ che stizzosamente"
+   ],
+   "La prua taglia l’acqua come una sega, i dannati sono cani, gli angeli ribelli cadono come pioggia, la speranza è un cibo, il sì e il no litigano nella testa di Dante."
+  ],
+  [
+   "Figura etimologica",
+   84,
+   85,
+   [
+    "dicean: «Chi è costui che sanza _morte_",
+    "va per lo regno de la _morta_ gente?»."
+   ],
+   "Dante rinfaccia al dannato la sua stessa parola; i diavoli mettono un vivo accanto ai morti; il fuoco arroventa ciò che sta dentro il fuoco."
+  ],
+  [
+   "Perifrasi",
+   85,
+   85,
+   [
+    "va per _lo regno de la morta gente?»._"
+   ],
+   "Virgilio, la madre di Dante, i diavoli, l’Inferno, Dio e il soccorritore che sta arrivando sono indicati con un giro di frase, solenne oppure misterioso."
+  ],
+  [
+   "Apostrofe",
+   94,
+   94,
+   [
+    "_Pensa, lettor,_ se io mi sconfortai"
+   ],
+   "Virgilio loda Dante, Dante si volta verso chi legge, Dante supplica la sua guida."
+  ],
+  [
+   "Apostrofe",
+   97,
+   97,
+   [
+    "_«O caro duca mio,_ che più di sette"
+   ],
+   "Virgilio loda Dante, Dante si volta verso chi legge, Dante supplica la sua guida."
+  ],
+  [
+   "Enjambement",
+   97,
+   98,
+   [
+    "«O caro duca mio, che _più di sette_",
+    "_volte_ m’hai sicurtà renduta e tratto"
+   ],
+   "Le domande di Dante si accavallano, le torri escono dal fuoco da un verso all’altro, il numero resta sospeso nella voce spaventata."
+  ],
+  [
+   "Perifrasi",
+   105,
+   105,
+   [
+    "non ci può tòrre alcun: _da tal_ n’è dato."
+   ],
+   "Virgilio, la madre di Dante, i diavoli, l’Inferno, Dio e il soccorritore che sta arrivando sono indicati con un giro di frase, solenne oppure misterioso."
+  ],
+  [
+   "Metafora",
+   107,
+   107,
+   [
+    "conforta e _ciba di speranza buona,_"
+   ],
+   "La prua taglia l’acqua come una sega, i dannati sono cani, gli angeli ribelli cadono come pioggia, la speranza è un cibo, il sì e il no litigano nella testa di Dante."
+  ],
+  [
+   "Metafora",
+   111,
+   111,
+   [
+    "che sì e no _nel capo mi tenciona._"
+   ],
+   "La prua taglia l’acqua come una sega, i dannati sono cani, gli angeli ribelli cadono come pioggia, la speranza è un cibo, il sì e il no litigano nella testa di Dante."
+  ],
+  [
+   "Antitesi",
+   111,
+   111,
+   [
+    "che _sì e no_ nel capo mi tenciona."
+   ],
+   "I gran re della terra e i maiali nel fango, il sì e il no che si combattono, la porta chiusa in faccia e la città che sarà aperta."
+  ],
+  [
+   "Antitesi",
+   115,
+   115,
+   [
+    "_Chiuser le porte_ que’ nostri avversari"
+   ],
+   "I gran re della terra e i maiali nel fango, il sì e il no che si combattono, la porta chiusa in faccia e la città che sarà aperta."
+  ],
+  [
+   "Allegoria",
+   115,
+   116,
+   [
+    "_Chiuser le porte_ que’ nostri avversari",
+    "_nel petto al mio segnor,_ che fuor rimase"
+   ],
+   "Virgilio rappresenta la ragione umana. Davanti al male che si è scelto la ragione da sola non basta, e ha bisogno di un aiuto che viene da Dio."
+  ],
+  [
+   "Perifrasi",
+   130,
+   130,
+   [
+    "_tal che per lui_ ne fia la terra aperta»."
+   ],
+   "Virgilio, la madre di Dante, i diavoli, l’Inferno, Dio e il soccorritore che sta arrivando sono indicati con un giro di frase, solenne oppure misterioso."
+  ],
+  [
+   "Antitesi",
+   130,
+   130,
+   [
+    "tal che per lui ne fia la terra _aperta»._"
+   ],
+   "I gran re della terra e i maiali nel fango, il sì e il no che si combattono, la porta chiusa in faccia e la città che sarà aperta."
+  ],
+  [
+   "Allegoria",
+   130,
+   130,
+   [
+    "tal che _per lui ne fia la terra aperta»._"
+   ],
+   "Virgilio rappresenta la ragione umana. Davanti al male che si è scelto la ragione da sola non basta, e ha bisogno di un aiuto che viene da Dio."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c08.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa vedono Dante e Virgilio prima di arrivare alla torre (vv. 1-6)?",
+   "o": [
+    "Le stelle del cielo australe che brillano sopra la palude scura",
+    "Due fiammelle in cima alla torre e una terza che risponde da lontano",
+    "Una barca in fiamme che attraversa lentamente tutta la palude",
+    "I lumi di un villaggio dove abitano gli iracondi che si sono pentiti"
+   ],
+   "a": 1,
+   "s": "Sono segnali militari, come quelli che si scambiavano i castelli. Dante torna indietro nel racconto, perché li ha visti «assai prima» di arrivare (v. 1)."
+  },
+  {
+   "id": "c08.2",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché la barca è paragonata a una freccia (vv. 13-18)?",
+   "o": [
+    "Perché ha la prua lunga e appuntita",
+    "Perché arriva a una velocità fuori dal comune",
+    "Perché trasporta le armi dei diavoli di Dite",
+    "Perché Flegiàs la lancia contro i due viandanti"
+   ],
+   "a": 1,
+   "s": "Nessuna corda d’arco ha mai lanciato una freccia tanto rapida. La fretta della barca è quella di Flegiàs, che crede di venire a prendere un dannato."
+  },
+  {
+   "id": "c08.3",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Flegiàs resta deluso (vv. 19-24)?",
+   "o": [
+    "Perché credeva di avere un’anima in più, e deve solo traghettarli",
+    "Perché la barca è troppo piccola per tre persone e rischia di affondare",
+    "Perché Virgilio si rifiuta di pagargli il passaggio",
+    "Perché Dante lo riconosce e lo insulta davanti agli altri dannati"
+   ],
+   "a": 0,
+   "s": "Virgilio gli dice che li avrà con sé solo per il tempo di passare «il loto», il fango (v. 21). Flegiàs si sente ingannato e trattiene l’ira (vv. 22-24)."
+  },
+  {
+   "id": "c08.4",
+   "k": "mc",
+   "l": 3,
+   "q": "Perché la barca affonda di più nell’acqua (vv. 25-30)?",
+   "o": [
+    "Perché Dante è vivo, e il suo corpo ha un peso",
+    "Perché Virgilio porta con sé tutti i libri che ha scritto",
+    "Perché la palude in quel punto è quasi asciutta e piena di fango",
+    "Perché gli iracondi ci si aggrappano con le mani"
+   ],
+   "a": 0,
+   "s": "La barca sembra carica «sol quand’io fui dentro» (v. 27). Le ombre non pesano. L’immagine viene dall’Eneide, dove Enea sale sulla barca di Caronte."
+  },
+  {
+   "id": "c08.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si presenta Filippo Argenti quando Dante gli chiede chi è (vv. 35-36)?",
+   "o": [
+    "Dice con orgoglio il suo nome e quello della famiglia",
+    "Finge di essere un altro e accusa un vicino",
+    "Chiede perdono a Dante per i torti del passato",
+    "Evita di dire il nome e risponde che è uno che piange"
+   ],
+   "a": 3,
+   "s": "«Vedi che son un che piango» (v. 36). Dante lo ha riconosciuto lo stesso (v. 39), e il lettore saprà il nome soltanto al v. 61, dalle grida degli altri."
+  },
+  {
+   "id": "c08.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa Filippo Argenti dopo le parole di Dante (vv. 40-42)?",
+   "o": [
+    "Si tuffa sotto il fango per la vergogna di essere riconosciuto",
+    "Offre a Flegiàs del denaro perché faccia scendere Dante",
+    "Allunga le mani verso la barca, e Virgilio lo respinge",
+    "Chiama in aiuto gli altri dannati, che circondano la barca"
+   ],
+   "a": 2,
+   "s": "Di solito si intende che voglia rovesciare la barca. Virgilio lo rimanda «con li altri cani» (v. 42), e poi abbraccia Dante."
+  },
+  {
+   "id": "c08.7",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Virgilio abbraccia Dante (vv. 43-51)?",
+   "o": [
+    "Perché stanno per separarsi davanti alla città, e vuole salutarlo",
+    "Perché Dante ha perdonato il suo nemico",
+    "Perché Dante è caduto nella palude ed è stato salvato per miracolo",
+    "Perché approva il suo sdegno contro un uomo arrogante"
+   ],
+   "a": 3,
+   "s": "Lo chiama «Alma sdegnosa» e usa le parole che nel Vangelo di Luca una donna rivolge a Gesù (v. 45). Di Filippo dice che non ha lasciato nessun buon ricordo (v. 47)."
+  },
+  {
+   "id": "c08.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa desidera Dante ai vv. 52-54, e che cosa succede dopo?",
+   "o": [
+    "Vuole scendere dalla barca, e Virgilio glielo impedisce con la forza",
+    "Vuole sapere il suo nome, e Virgilio glielo dice sottovoce nell’orecchio",
+    "Vuole parlare ancora con il dannato, e il dannato si allontana",
+    "Vuole vederlo affondare nel fango, e gli altri dannati lo straziano"
+   ],
+   "a": 3,
+   "s": "Virgilio dice che è giusto che un desiderio come questo sia esaudito (v. 57). Dante, mentre scrive, ne ringrazia ancora Dio (v. 60)."
+  },
+  {
+   "id": "c08.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che aspetto ha la città di Dite (vv. 67-78)?",
+   "o": [
+    "È un castello bianco circondato da un prato verde e da un ruscello",
+    "Ha torri rosse di fuoco, fossati profondi e mura che sembrano di ferro",
+    "È una città in rovina, senza porte, e non ci abita nessuno",
+    "È un villaggio di capanne grigie costruite sul fango"
+   ],
+   "a": 1,
+   "s": "È costruita come una fortezza medievale. Il «foco etterno» la arroventa da dentro (vv. 73-74). Il castello circondato dal prato è quello del Limbo, nel canto IV."
+  },
+  {
+   "id": "c08.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa propongono i diavoli a Virgilio (vv. 88-93)?",
+   "o": [
+    "Di entrare da solo, mentre Dante torna indietro senza guida",
+    "Di entrare tutti e due dopo avere consegnato le armi",
+    "Di lasciare Dante alla porta per un giorno, come ostaggio",
+    "Di tornare tutti e due alla barca e di cercare un’altra entrata"
+   ],
+   "a": 0,
+   "s": "«Vien tu solo» (v. 89). Vogliono separarli, e aggiungono che Virgilio resterà con loro (v. 92). Per questo Dante si spaventa tanto."
+  },
+  {
+   "id": "c08.11",
+   "k": "mc",
+   "l": 1,
+   "q": "A chi si rivolge Dante al v. 94, «Pensa, lettor»?",
+   "o": [
+    "A Dio, per chiedere di essere riportato sulla terra",
+    "A Virgilio, per convincerlo a non abbandonarlo",
+    "A chi legge, per fargli immaginare la sua paura",
+    "Ai diavoli, per ottenere il permesso di passare"
+   ],
+   "a": 2,
+   "s": "È il primo appello diretto al lettore in tutto il poema. Dante personaggio teme di non tornare mai più nel mondo dei vivi (v. 96)."
+  },
+  {
+   "id": "c08.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Come finisce il canto (vv. 112-130)?",
+   "o": [
+    "I diavoli chiudono le porte, e Virgilio annuncia che arriverà un aiuto",
+    "Dante convince i diavoli, parlando con loro meglio di Virgilio",
+    "I diavoli escono dalla città e li inseguono fino alla palude",
+    "Virgilio apre la porta con una parola e i due entrano nella città"
+   ],
+   "a": 0,
+   "s": "Virgilio torna con gli occhi bassi e sospira (vv. 118-120). Promette che vincerà la prova e dice che qualcuno sta già scendendo per aprire la città (vv. 128-130)."
+  },
+  {
+   "id": "c08.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio rimprovera Dante per avere trattato male Filippo Argenti.",
+   "a": 0,
+   "s": "Lo abbraccia e lo loda, «Alma sdegnosa, / benedetta colei che ’n te s’incinse!» (vv. 44-45)."
+  },
+  {
+   "id": "c08.14",
+   "k": "vf",
+   "l": 1,
+   "q": "I diavoli lasciano entrare Virgilio e Dante dopo una breve trattativa.",
+   "a": 0,
+   "s": "«Chiuser le porte que’ nostri avversari / nel petto al mio segnor» (vv. 115-116)."
+  },
+  {
+   "id": "c08.15",
+   "k": "vf",
+   "l": 1,
+   "q": "La barca di Flegiàs si abbassa quando sale Dante.",
+   "a": 1,
+   "s": "«Sol quand’io fui dentro parve carca» (v. 27), perché Dante ha un corpo."
+  },
+  {
+   "id": "c08.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Le torri di Dite sono rosse per il fuoco eterno che le scalda.",
+   "a": 1,
+   "s": "Lo spiega Virgilio ai vv. 73-75."
+  },
+  {
+   "id": "c08.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Che cosa succede a Filippo Argenti?",
+   "o": [
+    [
+     "Gli altri dannati lo aggrediscono",
+     1
+    ],
+    [
+     "Si aggrappa alla barca con le mani",
+     1
+    ],
+    [
+     "Alla fine si morde da solo per la rabbia",
+     1
+    ],
+    [
+     "Chiede perdono a Dante",
+     0
+    ],
+    [
+     "Virgilio lo respinge",
+     1
+    ]
+   ],
+   "s": "Lo si legge ai vv. 40-42 e 58-63, dove «in sé medesmo si volvea co’ denti» (v. 63)."
+  },
+  {
+   "id": "c08.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale cerchio si trova la palude dello Stige?",
+   "a": 5,
+   "s": "Nel quinto. Le mura di Dite segnano il passaggio al sesto."
+  },
+  {
+   "id": "c08.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il barcaiolo dello Stige",
+   "a": [
+    "Flegiàs",
+    "flegias"
+   ]
+  },
+  {
+   "id": "c08.20",
+   "k": "br",
+   "l": 2,
+   "q": "La città circondata da mura infuocate",
+   "a": [
+    "Dite",
+    "dite"
+   ]
+  },
+  {
+   "id": "c08.21",
+   "k": "br",
+   "l": 2,
+   "q": "Il nome di battesimo dell’iracondo Argenti",
+   "a": [
+    "Filippo",
+    "filippo"
+   ]
+  },
+  {
+   "id": "c08.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "I segnali nel buio",
+    "Flegiàs e la barca",
+    "Botta e risposta nel fango",
+    "L’abbraccio di Virgilio e la fine di Filippo Argenti",
+    "La città di fuoco",
+    "I diavoli e la paura di Dante",
+    "L’attesa e la porta chiusa",
+    "Virgilio sconfitto"
+   ],
+   "y": [
+    "vv. 1-12",
+    "vv. 13-30",
+    "vv. 31-42",
+    "vv. 43-63",
+    "vv. 64-81",
+    "vv. 82-102",
+    "vv. 103-117",
+    "vv. 118-130"
+   ]
+  },
+  {
+   "id": "c08.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 43-51.",
+   "fmt": "v",
+   "a": 43,
+   "b": 51,
+   "v": [
+    "Lo collo poi con le braccia mi cinse;",
+    "basciommi ’l volto e disse: «Alma {{sdegnosa}},",
+    "benedetta colei che ’n te s’{{incinse}}!",
+    "Quei fu al mondo persona orgogliosa;",
+    "bontà non è che sua memoria {{fregi}}:",
+    "così s’è l’ombra sua qui {{furïosa}}.",
+    "Quanti si tegnon or là sù gran regi",
+    "che qui staranno come porci in brago,",
+    "di sé lasciando orribili {{dispregi}}!»."
+   ],
+   "alt": [
+    [
+     "orgogliosa",
+     "sconfortai"
+    ],
+    [
+     "cinse",
+     "vòto"
+    ],
+    [
+     "regi",
+     "mani"
+    ],
+    [
+     "orgogliosa",
+     "ricorse"
+    ],
+    [
+     "regi",
+     "porte"
+    ]
+   ],
+   "ex": [
+    "onde",
+    "cani",
+    "brutto"
+   ]
+  },
+  {
+   "id": "c08.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 115-123.",
+   "fmt": "v",
+   "a": 115,
+   "b": 123,
+   "v": [
+    "Chiuser le porte que’ nostri avversari",
+    "nel petto al mio segnor, che fuor rimase",
+    "e rivolsesi a me con passi rari.",
+    "Li occhi a la terra e le ciglia avea rase",
+    "d’ogne baldanza, e dicea ne’ {{sospiri}}:",
+    "«Chi m’ha negate le dolenti {{case}}!».",
+    "E a me disse: «Tu, perch’io m’{{adiri}},",
+    "non sbigottir, ch’io vincerò la {{prova}},",
+    "qual ch’a la difension dentro s’{{aggiri}}."
+   ],
+   "alt": [
+    [
+     "aggiri",
+     "volta"
+    ],
+    [
+     "rase",
+     "ringrazio"
+    ],
+    [
+     "aggiri",
+     "sconsolata"
+    ],
+    [
+     "nova",
+     "morte"
+    ],
+    [
+     "adiri",
+     "rimani"
+    ]
+   ],
+   "ex": [
+    "rimango",
+    "ricorse",
+    "rimase"
+   ]
+  },
+  {
+   "id": "c08.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-6.",
+   "fmt": "v",
+   "a": 1,
+   "b": 6,
+   "v": [
+    "Io dico, seguitando, ch’assai {{prima}}",
+    "che noi fossimo al piè de l’alta {{torre}},",
+    "li occhi nostri n’andar suso a la {{cima}}",
+    "per due fiammette che i vedemmo {{porre}},",
+    "e un’altra da lungi render cenno,",
+    "tanto ch’a pena il potea l’occhio {{tòrre}}."
+   ],
+   "alt": [
+    [
+     "cima",
+     "buona"
+    ],
+    [
+     "porre",
+     "menato"
+    ],
+    [
+     "prima",
+     "sdegnosa"
+    ],
+    [
+     "torre",
+     "porse"
+    ],
+    [
+     "porre",
+     "disfatto"
+    ]
+   ],
+   "ex": [
+    "porte",
+    "ascolta",
+    "rimase"
+   ]
+  },
+  {
+   "id": "c08.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 7-12.",
+   "fmt": "v",
+   "a": 7,
+   "b": 12,
+   "v": [
+    "E io mi volsi al mar di tutto ’l senno;",
+    "dissi: «Questo che dice? e che {{risponde}}",
+    "quell’altro foco? e chi son quei che ’l {{fenno}}?».",
+    "Ed elli a me: «Su per le sucide {{onde}}",
+    "già scorgere puoi quello che s’{{aspetta}},",
+    "se ’l fummo del pantan nol ti {{nasconde}}»."
+   ],
+   "alt": [
+    [
+     "nasconde",
+     "sazio"
+    ],
+    [
+     "cenno",
+     "regno"
+    ],
+    [
+     "risponde",
+     "disfatto"
+    ],
+    [
+     "piccioletta",
+     "lasso"
+    ],
+    [
+     "risponde",
+     "trova"
+    ]
+   ],
+   "ex": [
+    "dispregi",
+    "genti",
+    "sette"
+   ]
+  },
+  {
+   "id": "c08.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 46-54 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Quello, da vivo, era un uomo pieno d’orgoglio ({{orgogliosa}}); di buono non c’è niente che abbellisca ({{fregi}}) il suo ricordo, e per questo la sua ombra è qui furiosa. Quanti lassù si credono grandi re, e qui staranno come maiali nella melma ({{brago}}), lasciando di sé un disprezzo ({{dispregi}}) orribile!». E io: «Maestro, avrei una gran voglia di vederlo affondare ({{attuffare}}) in questa brodaglia ({{broda}}), prima di uscire dal lago»."
+   ],
+   "alt": [
+    [
+     "saetta",
+     "da tal"
+    ],
+    [
+     "m’adiri",
+     "lordo"
+    ],
+    [
+     "mi sconfortai",
+     "sbarro"
+    ],
+    [
+     "a vòto",
+     "basso"
+    ],
+    [
+     "seguitando",
+     "duolo"
+    ],
+    [
+     "galeoto",
+     "meschite"
+    ]
+   ],
+   "ex": [
+    "distese",
+    "segreta",
+    "tòrre"
+   ],
+   "a": 46,
+   "b": 54
+  },
+  {
+   "id": "c08.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 37-45 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "E io a lui: «Resta, spirito maledetto, con il tuo pianto e il tuo lutto; perché ti riconosco, anche se sei tutto imbrattato ({{lordo}})». Allora allungò ({{distese}}) verso la barca tutte e due le mani; ma il maestro, che se n’era accorto ({{accorto}}), lo respinse ({{sospinse}}) dicendo: «Via di qua, con gli altri cani!». Poi mi mise le braccia attorno al collo, mi baciò sul viso e disse: «Anima che sai sdegnarti, benedetta la donna che ti portò in grembo ({{s’incinse}})!"
+   ],
+   "alt": [
+    [
+     "piovuti",
+     "mi sconfortai"
+    ],
+    [
+     "sì ardito",
+     "chiusero"
+    ],
+    [
+     "ritornarci",
+     "fiammette"
+    ],
+    [
+     "gravi",
+     "a pruova"
+    ],
+    [
+     "guari",
+     "rari"
+    ]
+   ],
+   "ex": [
+    "duolo",
+    "proda",
+    "piovuti"
+   ],
+   "a": 37,
+   "b": 45
+  },
+  {
+   "id": "c08.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "E io a lui: «Con piangere e con lutto, / spirito maladetto, ti rimani; / ch’i’ ti conosco, ancor sie lordo tutto».",
+     "E io a lui: «Resta, spirito maledetto, con il tuo pianto e il tuo lutto; perché ti riconosco, anche se sei tutto imbrattato»."
+    ],
+    [
+     "Quivi il lasciammo, che più non ne narro; / ma ne l’orecchie mi percosse un duolo, / per ch’io avante l’occhio intento sbarro.",
+     "Lì lo lasciammo, e di lui non dico altro; ma un suono di pianto mi arrivò alle orecchie, e per questo spalanco gli occhi, attento, davanti a me."
+    ],
+    [
+     "fossero». Ed ei mi disse: «Il foco etterno / ch’entro l’affoca le dimostra rosse, / come tu vedi in questo basso inferno».",
+     "Dal fuoco». E lui mi disse: «Le fa apparire rosse il fuoco eterno che le arroventa da dentro, come vedi in questo basso Inferno»."
+    ],
+    [
+     "Chiuser le porte que’ nostri avversari / nel petto al mio segnor, che fuor rimase / e rivolsesi a me con passi rari.",
+     "Quei nostri nemici sbatterono le porte in faccia al mio signore, che rimase fuori e tornò verso di me a passi lenti."
+    ]
+   ],
+   "s": "I versi sono 37-39, 64-66, 73-75, 115-117."
+  },
+  {
+   "id": "c08.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Allor distese al legno ambo le mani; / per che ’l maestro accorto lo sospinse, / dicendo: «Via costà con li altri cani!».",
+    "Lo collo poi con le braccia mi cinse; / basciommi ’l volto e disse: «Alma sdegnosa, / benedetta colei che ’n te s’incinse!",
+    "Quei fu al mondo persona orgogliosa; / bontà non è che sua memoria fregi: / così s’è l’ombra sua qui furïosa.",
+    "Quanti si tegnon or là sù gran regi / che qui staranno come porci in brago, / di sé lasciando orribili dispregi!».",
+    "E io: «Maestro, molto sarei vago / di vederlo attuffare in questa broda / prima che noi uscissimo del lago»."
+   ],
+   "y": [
+    "vv. 40-42",
+    "vv. 43-45",
+    "vv. 46-48",
+    "vv. 49-51",
+    "vv. 52-54"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c08.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’apostrofe.",
+   "v": [
+    "_«O caro duca mio,_ che più di sette"
+   ],
+   "a": 97,
+   "s": "Virgilio loda Dante, Dante si volta verso chi legge, Dante supplica la sua guida.",
+   "f": "Apostrofe"
+  },
+  {
+   "id": "c08.32",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la figura etimologica.",
+   "v": [
+    "fossero». Ed ei mi disse: «Il _foco_ etterno",
+    "ch’entro _l’affoca_ le dimostra rosse,"
+   ],
+   "a": 73,
+   "s": "Dante rinfaccia al dannato la sua stessa parola; i diavoli mettono un vivo accanto ai morti; il fuoco arroventa ciò che sta dentro il fuoco.",
+   "f": "Figura etimologica"
+  },
+  {
+   "id": "c08.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "benedetta _colei che ’n te s’incinse!_"
+   ],
+   "a": 45,
+   "s": "Virgilio, la madre di Dante, i diavoli, l’Inferno, Dio e il soccorritore che sta arrivando sono indicati con un giro di frase, solenne oppure misterioso.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c08.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "Rispuose: «Vedi che son un che _piango»._ / E io a lui: «Con _piangere_ e con lutto, (v. 36)",
+     "Figura etimologica"
+    ],
+    [
+     "_Qual è colui_ che grande inganno ascolta / che li sia fatto, e poi se ne rammarca, / _fecesi Flegïàs_ ne l’ira accolta. (v. 22)",
+     "Similitudine"
+    ],
+    [
+     "_E io a lui:_ «S’i’ vegno, non rimango; (v. 34)",
+     "Anafora"
+    ],
+    [
+     "_Chiuser le porte_ que’ nostri avversari / _nel petto al mio segnor,_ che fuor rimase (v. 115)",
+     "Allegoria"
+    ],
+    [
+     "dissi: «Questo che dice? e _che risponde_ / _quell’altro foco?_ e chi son quei che ’l fenno?». (v. 8)",
+     "Enjambement"
+    ]
+   ]
+  },
+  {
+   "id": "c08.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Caronte arriva gridando sulla barca",
+    "La barca di Flegiàs attraversa lo Stige",
+    "I Centauri corrono lungo il fiume di sangue",
+    "Minosse giudica le anime"
+   ],
+   "a": 1,
+   "im": "08-087",
+   "s": "Canto VIII, vv. 28-30."
+  },
+  {
+   "id": "c08.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Farinata si alza dalla tomba",
+    "Le tre Furie sopra la torre",
+    "Virgilio respinge Filippo Argenti",
+    "Il bacio e il libro di Lancillotto"
+   ],
+   "a": 2,
+   "im": "08-089",
+   "s": "Canto VIII, vv. 40-42."
+  },
+  {
+   "id": "c08.37",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "08-089",
+   "z": [
+    [
+     "Filippo Argenti",
+     58,
+     46,
+     76,
+     71
+    ],
+    [
+     "Flegiàs",
+     3,
+     43,
+     31,
+     82
+    ],
+    [
+     "I due poeti",
+     32,
+     31,
+     58,
+     70
+    ]
+   ],
+   "s": "Virgilio respinge Filippo Argenti, vv. 40-42."
+  },
+  {
+   "id": "c08.38",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca il dannato che si aggrappa alla barca.",
+   "im": "08-089",
+   "z": [
+    [
+     58,
+     46,
+     76,
+     71
+    ]
+   ],
+   "s": "Filippo Argenti. Virgilio respinge Filippo Argenti, vv. 40-42."
+  },
+  {
+   "id": "c08.39",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "08-093",
+   "z": [
+    [
+     "Virgilio",
+     19,
+     23,
+     33,
+     67
+    ],
+    [
+     "Dante",
+     54,
+     52,
+     66,
+     84
+    ],
+    [
+     "Le mura di Dite",
+     16,
+     14,
+     54,
+     31
+    ],
+    [
+     "Flegiàs",
+     66,
+     41,
+     79,
+     85
+    ]
+   ],
+   "s": "Virgilio va a trattare con i diavoli di Dite, vv. 112-114."
+  },
+  {
+   "id": "c08.40",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca Virgilio, che va a parlare con i diavoli.",
+   "im": "08-093",
+   "z": [
+    [
+     19,
+     23,
+     33,
+     67
+    ]
+   ],
+   "s": "Virgilio. Virgilio va a trattare con i diavoli di Dite, vv. 112-114."
+  },
+  {
+   "id": "c08.41",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "08-087",
+     "La barca di Flegiàs attraversa lo Stige"
+    ],
+    [
+     "08-089",
+     "Virgilio respinge Filippo Argenti"
+    ],
+    [
+     "08-093",
+     "Virgilio va a trattare con i diavoli di Dite"
+    ]
+   ]
+  }
+ ]
+}

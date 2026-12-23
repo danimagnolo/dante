@@ -1,0 +1,1660 @@
+{
+ "n": 13,
+ "r": "XIII",
+ "t": "La selva dei suicidi",
+ "br": "Oltre il Flegetonte comincia un bosco senza sentieri, con rami nodosi e spine velenose, dove fanno il nido le Arpie. Dante sente lamenti e non vede nessuno. Virgilio gli fa spezzare un ramo, e dal legno escono sangue e parole. È Pier della Vigna, che fu il consigliere più fidato di Federico II, accusato per invidia. Spiega come le anime dei suicidi diventano piante. Poi passano correndo due scialacquatori, inseguiti da cagne nere, e un cespuglio spezzato si rivela un fiorentino che si uccise in casa propria.",
+ "pt": [
+  "Chi ha rifiutato il proprio corpo lo ha perso, e ha ricevuto quello di una pianta.",
+  "Pier della Vigna parla con lo stile elaborato della cancelleria, e giura di essere stato fedele.",
+  "La colpa della sua rovina è dell’invidia, «la meretrice» delle corti.",
+  "Gli scialacquatori hanno distrutto i propri beni, e sono sbranati dalle cagne."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VII, secondo girone; una selva senza sentieri, di arbusti secchi e contorti"
+  ],
+  [
+   "Custode",
+   "Le Arpie"
+  ],
+  [
+   "Peccatori",
+   "Violenti contro sé stessi (suicidi) e contro i propri beni (scialacquatori)"
+  ],
+  [
+   "Pena",
+   "I suicidi sono diventati arbusti, che le Arpie feriscono strappandone le foglie; gli scialacquatori corrono nudi, inseguiti e sbranati da cagne nere"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso l’alba"
+  ]
+ ],
+ "contr": "I suicidi hanno respinto il proprio corpo, e lo hanno perduto per sempre; al suo posto ne hanno ricevuto uno inferiore, vegetale, che sente il dolore e non può fare un passo. Gli scialacquatori hanno fatto a pezzi il loro patrimonio, e adesso vengono fatti a pezzi loro. Le due pene si intrecciano, perché chi fugge nella selva spezza i rami degli altri.",
+ "intro": [
+  "Il canto XIII si svolge tutto dentro un bosco in cui gli alberi sanguinano e parlano. Dante vi incontra un uomo potentissimo rovinato dalle chiacchiere dei colleghi, e per la pietà non riesce a fargli nemmeno una domanda. È un canto sulla parola, su quello che può distruggere e su quello che può restituire.",
+  "Nel canto precedente abbiamo attraversato il fiume di sangue in cui sono immersi i violenti contro gli altri, tiranni e predoni. Siamo ancora nel settimo cerchio, quello della violenza, che Dante divide in tre gironi a seconda di chi ne è la vittima. Nel secondo, in cui entriamo adesso, la vittima e il colpevole sono la stessa persona.",
+  "È un canto che parla di suicidio, e ve lo dico prima di cominciare, perché può darsi che l’argomento tocchi qualcuno di voi da vicino. Dante ne parla da uomo del Trecento, per il quale togliersi la vita era una colpa davanti a Dio, e insieme ne parla con un rispetto che ai suoi tempi era tutt’altro che scontato.",
+  "Accanto ai suicidi troveremo gli scialacquatori, cioè quelli che hanno distrutto i propri beni. A noi l’accostamento può sembrare strano, ma Dante aveva letto in Aristotele che chi dilapida quello che possiede rovina sé stesso, dato che i beni sono ciò che permette di vivere. Gli avari e gli spendaccioni del quarto cerchio avevano solo perso la misura, mentre questi hanno distrutto con accanimento."
+ ],
+ "parti": [
+  {
+   "t": "Il bosco al contrario",
+   "bl": [
+    {
+     "a": 1,
+     "b": 9,
+     "p": "Il centauro Nesso doveva ancora raggiungere l’altra riva, e noi stavamo già entrando in un bosco in cui nessuno aveva mai tracciato un sentiero. Le foglie erano scure e non verdi, i rami pieni di nodi e storti e non lisci, e dove ci si aspetterebbe la frutta c’erano spine con il veleno. Nemmeno gli animali selvatici che stanno alla larga dai campi, nella Maremma fra Cecina e Corneto, abitano una macchia così ispida e così fitta.",
+     "c": [
+      "Dante descrive questo bosco dicendoci che cosa gli manca. Per tre versi di seguito comincia con un «Non» e poi aggiunge un «ma», e ogni volta toglie una cosa viva e la sostituisce con una morta o cattiva, il fosco al posto del verde, i nodi al posto dei rami dritti, il veleno al posto della frutta. La figura che apre i tre versi si chiama anafora, i contrasti al loro interno sono antitesi, e l’effetto è quello di una fotografia in negativo. Siamo davanti a un bosco a cui è stato tolto tutto quello per cui si va in un bosco.",
+      "Provate a dire ad alta voce le parole di queste terzine, «nodosi», «stecchi», «tòsco», «aspri sterpi». Si inciampa a ogni sillaba, come camminando in mezzo ai rovi. Il critico Leo Spitzer, che a questo canto ha dedicato un saggio famoso, ha notato che i suoni duri ritornano dal principio alla fine, ogni volta che si tratta di tronchi, di cespugli, di cose spezzate. Teneteli nell’orecchio, perché fra poco a produrli sarà una persona.",
+      "La Maremma, al tempo di Dante, era una terra di paludi e di boscaglia, dove si andava malvolentieri e dove si rischiava di incontrare i briganti. Un lettore toscano capiva subito. Per noi si potrebbe pensare a una valle abbandonata da decenni, in cui i rovi si sono ripresi i sentieri e i terrazzamenti, e immaginarla ancora più fitta e senza un filo di verde."
+     ]
+    },
+    {
+     "a": 10,
+     "b": 21,
+     "p": "È lì che hanno il nido le ripugnanti Arpie, le stesse che costrinsero i Troiani a lasciare le Strofadi predicendo loro una disgrazia futura. Hanno le ali larghe, il collo e la faccia di esseri umani, gli artigli ai piedi e un gran ventre coperto di penne, e dai rami di quelle strane piante mandano lamenti. Il mio buon maestro prese a dirmi: «Prima di inoltrarti sappi che questo è il secondo girone, e che ci rimarrai fino a quando vedrai la spiaggia spaventosa. Perciò fa’ bene attenzione, perché vedrai cose a cui non crederesti, se fossi io a raccontartele».",
+     "c": [
+      "Le Arpie vengono dall’Eneide. Nel terzo libro Enea e i suoi compagni sbarcano sulle isole Strofadi, apparecchiano un banchetto e si vedono piombare addosso questi uccelli con la faccia di donna, che insudiciano tutto il cibo. Una di loro predice ai Troiani che in Italia avranno tanta fame da mangiarsi perfino le tavole. La profezia, per la cronaca, si avverò qualche libro più avanti nel modo meno tragico, perché i Troiani usarono delle focacce come piatti e alla fine mangiarono anche quelle.",
+      "Dante lascia da parte il lato comico e le fa diventare le custodi di questa selva. Come il Minotauro e i centauri del canto precedente, sono creature fatte di due nature che non vanno insieme, una umana e una animale, e preparano l’incontro con dannati che saranno insieme uomini e piante. I commentatori antichi ci hanno visto il rimorso, oppure la disperazione che annuncia soltanto sventure e ci convince che non ci sia niente da fare.",
+      "Fate attenzione, infine, a come parla Virgilio. Gli dice di guardare bene, perché se gli raccontasse quello che c’è in questo posto lui non gli crederebbe. Sembra una raccomandazione qualunque, di quelle che si fanno all’ingresso di un luogo pericoloso. Fra poco scopriremo che gli costerà delle scuse."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 21
+  },
+  {
+   "t": "Il ramo spezzato",
+   "bl": [
+    {
+     "a": 22,
+     "b": 30,
+     "p": "Da ogni lato mi arrivavano gemiti, ma di persone che potessero emetterli non ne scorgevo neanche una, tanto che mi bloccai, disorientato. Io penso che lui pensasse che io pensassi a della gente rintanata fra i cespugli per non farsi vedere da noi, e che fosse lei a fare tutte quelle voci. Così il maestro mi disse: «Rompi un ramoscello qualsiasi di queste piante, e vedrai che anche le tue idee resteranno mozze».",
+     "c": [
+      "La prima cosa che Dante percepisce è un rumore senza origine. Sente piangere da tutte le parti e non vede nessuno, e si ferma «tutto smarrito», con lo stesso aggettivo che aveva usato all’inizio del poema per la via perduta nella selva oscura. Lì era smarrita la strada e qui è smarrito lui.",
+      "Poi arriva un verso che sembra uno scioglilingua, «Cred’ïo ch’ei credette ch’io credesse». Lo stesso verbo compare tre volte in tre forme diverse, e la figura si chiama poliptoto. Rileggetelo con calma e vedrete che il significato è chiaro. Dante pensa che Virgilio abbia pensato che Dante stesse pensando a qualcuno nascosto dietro i tronchi. Succede ogni volta che due persone stanno in silenzio e ciascuna prova a indovinare che cosa passa per la testa dell’altra. Il verso si attorciglia come i rami di questo bosco, e annuncia il modo di parlare del personaggio che stiamo per incontrare.",
+      "Virgilio potrebbe spiegare tutto in una frase. Invece gli dice di spezzare un rametto, e promette che i suoi pensieri si faranno «monchi», cioè mutilati. La parola è scelta con cura, perché fra un momento sarà mutilato qualcun altro."
+     ]
+    },
+    {
+     "a": 31,
+     "b": 45,
+     "p": "Allora stesi un po’ la mano e da un grosso arbusto spinoso staccai un rametto, e il tronco urlò: «Perché mi spezzi?». Quando si fu tutto scurito per il sangue ricominciò: «Perché mi strazi? Di pietà non ne hai proprio per niente? Eravamo uomini, e guarda, ci hanno ridotti a sterpi. La tua mano poteva essere più delicata perfino se fossimo stati serpenti». Pensate a un pezzo di legna ancora verde messo nel fuoco, che da una parte arde e dall’altra perde acqua e fischia per l’aria che scappa; allo stesso modo da quel pezzo rotto venivano fuori parole e sangue insieme. Mi cadde di mano il rametto, e restai immobile, come uno che ha paura.",
+     "c": [
+      "È un gesto da niente. Dante allunga la mano «un poco», con esitazione, e coglie un ramoscello, come facciamo tutti passando accanto a una siepe. La risposta è un grido, «Perché mi schiante?», e subito dopo un secondo, «Perché mi scerpi?». Sono due verbi che si sentono rompere mentre li si pronuncia. Da quella ferita esce sangue scuro.",
+      "L’idea viene ancora dall’Eneide. Enea, appena arrivato in Tracia, strappa dei ramoscelli per ornare un altare e li vede sanguinare, e da sotto terra una voce lo prega di smettere. È Polidoro, un giovane principe troiano ucciso a tradimento, sul cui corpo le lance avevano messo radici. Dante conosceva a memoria quella pagina, ma la cambia in un punto decisivo. Sotto il cespuglio di Virgilio c’era un morto sepolto, mentre qui il cespuglio è il morto.",
+      "«Uomini fummo, e or siam fatti sterpi». In un solo verso ci sono tutta la loro vita e tutta la loro condanna. Il passato remoto chiude la porta, il presente li lascia lì, e le parole sono disposte in croce, gli uomini all’inizio e gli sterpi alla fine, con i due verbi in mezzo. È un chiasmo, e ne incontreremo un altro ancora più importante. Notate anche il plurale. Parla uno solo, e parla per tutto il bosco.",
+      "Guardate poi la similitudine del legno verde. Chiunque abbia acceso un camino con la legna sbagliata ha sentito quel fischio, e ha visto le gocce che escono dall’estremità opposta alla fiamma. Dante ha bisogno di farci credere che un ramo possa parlare e sanguinare, e parte da una cosa che abbiamo visto tutti. Le gocce corrispondono al sangue, il fischio corrisponde alla voce. E quando arriva al punto dice che dalla scheggia «usciva insieme / parole e sangue», con il verbo al singolare. Spitzer osservava che quelle due cose ormai ne formano una sola, come se il sangue stesso parlasse.",
+      "Nella primavera del 2026 un museo di Lecce ha intitolato una mostra con le parole di questo ramo, «Perché mi scerpi?». C’erano quattro sculture ricavate dal legno di ulivo, in una terra in cui una malattia portata da un batterio ha distrutto gli ulivi a milioni. Chi l’ha pensata aveva letto bene il canto. Un albero ferito, di solito, non fa domande, e proprio per questo è facile spezzarlo."
+     ]
+    }
+   ],
+   "a": 22,
+   "b": 45
+  },
+  {
+   "t": "Le scuse di Virgilio e le chiavi del cuore",
+   "bl": [
+    {
+     "a": 46,
+     "b": 54,
+     "p": "E il mio saggio gli rispose: «Povera anima ferita, se a costui fosse bastato quello che ha letto nel mio poema, su di te non avrebbe mai messo le mani. Ma è una cosa a cui non si può credere, e così l’ho spinto io a farlo, e adesso ne ho il peso addosso. Raccontagli però chi eri; così, per riparare almeno in parte, potrà rimettere in vita il tuo buon nome lassù fra gli uomini, dove a lui è consentito ritornare».",
+     "c": [
+      "Virgilio chiede scusa. Lo fa con garbo e prendendosi la responsabilità, perché dice che il gesto è stato di Dante e la decisione è stata sua. La frase contiene anche una piccola punta, da maestro a scolaro. Se questo ragazzo si fosse fidato di ciò che ho scritto nell’Eneide, dice in sostanza, il tuo ramo sarebbe ancora intero. Aveva letto l’episodio di Polidoro e lo aveva preso per una bella invenzione.",
+      "Alle scuse segue un’offerta, e Virgilio sceglie l’unica cosa che a un dannato possa ancora interessare. All’Inferno nessuno può ottenere uno sconto di pena, e tutti possono ancora essere ricordati. Dante tornerà fra i vivi e potrà parlare di lui. Per l’uomo chiuso in quell’albero, come vedremo, il buon nome contava più di qualunque altra cosa."
+     ]
+    },
+    {
+     "a": 55,
+     "b": 63,
+     "p": "E il tronco: «Con parole così gentili mi tenti, e stare zitto mi è impossibile. Abbiate pazienza, se mi lascio catturare dal piacere di conversare un poco. Sono l’uomo che del cuore di Federico possedeva entrambe le chiavi, e le girava per chiuderlo e per aprirlo con tanta delicatezza che dei suoi segreti non rimase a conoscenza quasi nessun altro. In quell’altissimo incarico misi una fedeltà tale da rimetterci prima il sonno e poi la vita».",
+     "c": [
+      "Dal tronco che un momento fa gridava esce adesso la voce di un gran signore. Le parole di Virgilio, dice, sono un’esca, e lui ci resta impigliato come un uccello nella pania, la colla che i cacciatori spalmavano sui rami, e i due verbi, «m’adeschi» e «m’inveschi», vengono proprio da quel mestiere. È buffo che un ramo paragoni sé stesso a un uccello catturato su un ramo, e forse lui lo sa. Chi parla ha passato la vita a scegliere le parole, e le sceglie ancora.",
+      "Il nome non lo dice mai. Dice che teneva le due chiavi del cuore di Federico, e ai lettori di Dante bastava. È Pier della Vigna, nato a Capua intorno al 1190 da una famiglia senza titoli, e diventato per una ventina d’anni l’uomo più vicino a Federico II di Svevia, imperatore e re di Sicilia. Era giurista, diplomatico, autore di lettere ammirate in tutta Europa e anche di poesie, nel gruppo dei siciliani da cui comincia la nostra letteratura. Perfino il cognome sembra fatto apposta per questo bosco.",
+      "L’immagine delle chiavi viene dalla Bibbia, dove il profeta Isaia parla di un uomo che riceve la chiave della casa di Davide, e apre e nessuno chiude, e chiude e nessuno apre. Una chiave serve a dire di sì, l’altra a dire di no. Chi voleva arrivare all’imperatore doveva passare da lui. In ogni azienda, in ogni ufficio comunale, c’è qualcuno che decide quali telefonate arrivano al capo, e chi ci lavora sa che è saggio salutarlo.",
+      "Guardate però quel verso quasi nascosto, «che dal secreto suo quasi ogn’uom tolsi». Lo dice con orgoglio, come un merito. Ha tenuto fuori gli altri, e provate a immaginare come l’hanno presa. Pier della Vigna racconta la propria fortuna e, senza accorgersene, ci sta spiegando perché è caduto. Poi aggiunge che per quell’incarico ha perso «li sonni e’ polsi», il riposo e la vita. Di quella frase, che in fondo è un bilancio tremendo, è fiero."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 63
+  },
+  {
+   "t": "L’incendio dell’invidia",
+   "bl": [
+    {
+     "a": 64,
+     "b": 69,
+     "p": "La donna di malaffare che dal palazzo dell’imperatore non ha mai distolto lo sguardo svergognato, flagello di tutti e malattia tipica delle corti, appiccò il fuoco contro di me nell’animo di ognuno; e quelli che bruciavano fecero bruciare a tal punto il sovrano che la gioia degli onori si cambiò nel dolore del lutto.",
+     "c": [
+      "La prostituta di cui parla è l’invidia. Darle il corpo di una persona è una personificazione, e Dante ne sceglie una precisa, una donna che sta sempre a corte, che va con chiunque e che guarda. Guardare di traverso è proprio il significato originario della parola, dal latino invidere. Dove c’è un potente, c’è chi sta accanto al potente, e c’è chi lo guarda.",
+      "Notate come si propaga la calunnia. «Infiammò», «’nfiammati», «infiammar», tre volte lo stesso verbo in due versi, con lo stesso meccanismo dei tre «credere» di prima. Il fuoco parte da una persona, passa a tutte le altre e alla fine raggiunge l’imperatore. Nessuno, in questo racconto, ha una colpa precisa, e nessuno ha verificato niente. Chi ha lavorato in un posto in cui gira una voce su un collega sa quanto sia difficile trovare chi l’ha detta per primo.",
+      "Che cosa sia successo davvero, gli storici non lo sanno. Nel 1249 Pier della Vigna fu arrestato a Cremona, accusato di tradimento, e morì in prigionia poco tempo dopo. Nei documenti successivi Federico lo chiama sempre traditore, mentre altri lo ritenevano vittima di una montatura. Dante, che scrive una sessantina d’anni più tardi, prende posizione e lo dichiara innocente. Aveva le sue ragioni per farlo, perché anche lui era stato accusato di avere tradito la fiducia della sua città, e anche lui si diceva innocente."
+     ]
+    },
+    {
+     "a": 70,
+     "b": 78,
+     "p": "Nel sapore amaro del mio sdegno, convinto che morendo mi sarei liberato dallo sdegno degli altri, io, che non avevo torti, feci un torto a me stesso. Su queste radici ancora giovani vi do la mia parola che al mio sovrano, il quale meritava ogni onore, non sono venuto meno mai. E se fra voi c’è chi rivedrà il mondo, rimetta in piedi il mio nome, rimasto steso a terra dopo la botta che gli ha dato l’invidia».",
+     "c": [
+      "La terzina che comincia con «L’animo mio» è la più difficile del canto, e conviene smontarla lentamente. Pier era stato disprezzato, e il disprezzo degli altri gli era entrato dentro fino a diventare un sapore, un «disdegnoso gusto». Pensò che l’unico modo per sottrarsi al «disdegno» fosse morire. Le due parole hanno la stessa radice e aprono e chiudono il ragionamento come una stanza senza finestre.",
+      "Poi il verso 72, «ingiusto fece me contra me giusto». Le parole sono disposte a specchio, ingiusto, me, me, giusto, secondo lo schema del chiasmo. Al centro ci sono i due «me», uno di fronte all’altro. Fino a quel momento i suoi nemici erano fuori, e con quel gesto Pier prende il loro posto. Era innocente, e l’unica vera ingiustizia di cui è responsabile l’ha commessa contro un innocente, cioè contro sé stesso. Le antitesi e i giochi di parole che nelle lettere gli erano serviti a convincere re e papi qui gli servono a dire una cosa che non si lascia dire in modo semplice.",
+      "Dice anche «credendo», ed è la parola che ci riguarda di più. Credeva di sfuggire alla vergogna, e si sbagliava. La sua morte fu presa per una confessione, i nemici ebbero l’ultima parola, e chi poteva ancora difenderlo non ebbe più nessuno da difendere. Dante gli mette in bocca questa consapevolezza dopo mezzo secolo, quando vede con chiarezza che il dolore gli aveva nascosto tutte le altre strade.",
+      "Ascoltate poi su che cosa giura. Noi giuriamo sulla testa, sui figli, sul proprio onore, e lui giura «per le nove radici d’esto legno». È un uomo-pianta e giura da uomo-pianta. Difende Federico perfino adesso, lo chiama degno d’onore e sul suo errore tace. Della memoria, invece, parla come di una persona colpita e rimasta a terra, che qualcuno potrebbe rialzare. Dante lo ha fatto, perché stiamo parlando di lui settecento anni dopo, mentre i nomi di chi lo accusava non li ricorda quasi nessuno."
+     ]
+    }
+   ],
+   "a": 64,
+   "b": 78
+  },
+  {
+   "t": "Come nasce un albero",
+   "bl": [
+    {
+     "a": 79,
+     "b": 93,
+     "p": "Il poeta lasciò passare un momento, poi mi disse: «Adesso che è in silenzio non sprecare l’occasione. Se c’è altro che vuoi sapere, chiediglielo tu». Gli risposi: «Continua tu, ti prego, e domandagli ciò che secondo te può servirmi. Io non ce la faccio, ho il cuore troppo stretto dalla pena». Riprese dunque: «Ti auguro che quest’uomo esaudisca di buon grado la tua preghiera, spirito in prigione. Tu, se non ti dispiace, spiegaci anche in che modo un’anima viene legata dentro questi nodi, e se lo sai dicci se da un corpo simile qualcuna riesce prima o poi a uscire». Il tronco mandò fuori un gran soffio, e l’aria si trasformò in una voce: «La risposta sarà breve».",
+     "c": [
+      "C’è un silenzio, e Virgilio aspetta. Poi invita Dante a domandare quello che vuole, e Dante, che in genere domanda anche troppo, gli risponde che non può, «tanta pietà m’accora». Accorare vuol dire stringere il cuore. Era successo qualcosa di simile con Francesca, e là la pietà lo aveva fatto svenire. Qui resta in piedi e senza parole.",
+      "Tenete insieme le due cose, perché il canto le tiene insieme dal principio alla fine. Dante ha messo quest’uomo all’Inferno, e secondo la fede del suo tempo non poteva fare altrimenti, e davanti a lui ha il cuore stretto. Il giudizio riguarda il gesto e la pietà riguarda la persona. Oggi la stessa Chiesa cattolica usa parole diverse da quelle del Trecento. Il suo catechismo riconosce che l’angoscia e la malattia possono diminuire la responsabilità di chi si toglie la vita, e invita a non disperare mai della salvezza di queste persone.",
+      "Alla fine parla Virgilio, e fa una domanda pratica. Vuole sapere come si lega un’anima a un tronco e se qualcuna se ne libera mai. L’albero, prima di rispondere, soffia, e il soffio diventa voce. Dante si ricorda sempre di com’è fatto il personaggio che ha davanti. Un albero non ha bocca, e per parlare deve far passare l’aria da una ferita."
+     ]
+    },
+    {
+     "a": 94,
+     "b": 108,
+     "p": "Quando un’anima, crudele con sé stessa, abbandona il corpo da cui si è sradicata, Minosse la destina al settimo cerchio. Precipita in questa selva senza che le venga assegnato un posto, e nel punto in cui la sorte l’ha lanciata mette il germoglio, come un seme di farro. Diventa un virgulto e poi un arbusto selvatico, e le Arpie, che si cibano delle sue foglie, la fanno soffrire e insieme aprono alla sofferenza uno sfogo. Anche noi, come tutti, andremo a riprendere i nostri corpi, ma senza potercene rivestire, dato che nessuno ha diritto a riavere quello di cui si è privato. Li porteremo fin qui trascinandoli, e in questa foresta dolente ogni corpo resterà appeso all’arbusto dell’anima che gli fu nemica».",
+     "c": [
+      "Pier risponde in quindici versi ordinati, da funzionario che stende una relazione. Minosse legge la colpa e indica il cerchio, come fa con tutti. Poi l’anima cade, e dove cade non lo decide nessuno. La fortuna «la balestra», la lancia a caso come una freccia, e là dove arriva germoglia come un chicco di «spelta», che è una specie di farro. Chi ha scelto da solo quando finire non sceglie più niente, nemmeno il posto. Uno studioso, Carlo Prosperi, ha messo proprio il caso al centro della sua lettura.",
+      "Spesso si parla di metamorfosi, e viene in mente Dafne, che nelle Metamorfosi di Ovidio diventa alloro mentre fugge da Apollo. Donato Pirovano fa notare che qui accade altro. Nessuno si trasforma sotto i nostri occhi, e l’anima nasce una seconda volta, da un seme, dentro un corpo che prima non esisteva. Una pianta, per la scienza di allora, aveva soltanto la vita più semplice, quella che cresce e si nutre. Queste hanno conservato in più il dolore e la parola.",
+      "Le Arpie mangiano le foglie e «fanno dolore, e al dolor fenestra». La ferita fa male ed è l’unica apertura da cui la voce può uscire. Finché l’albero è intero, tace. È una delle immagini più acute del canto, perché dice qualcosa che vale anche fuori dall’Inferno. Chi sta molto male spesso non riesce a dirlo, e chi gli sta vicino vede un albero in silenzio. Non occorre che qualcuno si spezzi, per domandargli come sta.",
+      "L’ultima parte della risposta riguarda il giorno del Giudizio, quando per la dottrina cristiana ogni anima riprenderà il proprio corpo. Torneranno a prenderlo anche loro, e non potranno indossarlo. Dante qui si allontana da ciò che insegnava la Chiesa, che non prevedeva eccezioni, e lo fa per dare forma a un’idea. Anima e corpo erano fatti per stare insieme, e quella separazione voluta resterà visibile per sempre, con ogni corpo accanto alla propria anima e fuori dalla sua portata."
+     ]
+    }
+   ],
+   "a": 79,
+   "b": 108
+  },
+  {
+   "t": "La caccia",
+   "bl": [
+    {
+     "a": 109,
+     "b": 123,
+     "p": "Aspettavamo ancora qualche parola dal tronco, quando ci colse alla sprovvista un fracasso. Sembrava di essere il cacciatore fermo al suo posto, che sente avvicinarsi il cinghiale e chi lo insegue, il verso degli animali e lo schianto del fogliame. Ed ecco due uomini sbucare da sinistra, senza vestiti e coperti di graffi, così veloci nella fuga da sfondare ogni barriera della selva. Il primo urlava: «Morte, sbrigati, vieni!». L’altro, che si vedeva restare indietro, gli gridò: «Lano, al Toppo le tue gambe non erano mica così leste, quando si combatteva!». Poi, forse perché non aveva più fiato, si buttò in un cespuglio e vi si aggrovigliò.",
+     "c": [
+      "Di colpo il canto cambia passo. Per più di cento versi siamo stati fermi davanti a un albero, e adesso arriva qualcosa che corre. Prima lo si sente, poi lo si vede. La similitudine ci mette nei panni di un cacciatore appostato nel bosco, che sente avvicinarsi il cinghiale e i cani e il rumore delle frasche. Chi va a caccia in Ticino conosce quel momento, e conosce anche la differenza. Qui la preda sono due uomini.",
+      "Sono gli scialacquatori. Il primo si chiama Lano ed è un senese che aveva ereditato una fortuna e l’aveva spesa tutta in pochi anni con una compagnia di amici, che a Siena chiamavano la «brigata spendereccia». Nel 1288, ridotto in miseria, andò in guerra contro Arezzo. Alla Pieve al Toppo i senesi caddero in un’imboscata e Boccaccio racconta che Lano, potendo mettersi in salvo, si gettò in mezzo ai nemici. Adesso invoca una morte che non può più venire.",
+      "Il secondo si chiama Iacopo da Sant’Andrea, veniva dal Padovano e aveva mandato in fumo un’altra eredità. Anche mentre scappa trova il tempo per una battuta cattiva. Al Toppo, dice a Lano, le tue gambe non erano così svelte, e chiama «giostre», cioè tornei, quella che era stata una strage. È l’umorismo di chi non ha più niente da perdere e se la prende con chi corre appena un po’ più forte di lui.",
+      "Anche il diritto, per secoli, ha guardato con apprensione a chi dilapida il proprio. Il Dizionario storico della Svizzera ricorda che nel diritto storico i «prodighi» rientravano fra le persone da mettere sotto tutela, accanto a chi era incapace di discernimento. Il nostro sistema della tutela è stato sostituito soltanto nel 2013. L’idea di fondo, che si possa fare violenza a sé stessi anche con il portafoglio, aveva quindi una lunga storia, e Dante la prende alla lettera."
+     ]
+    },
+    {
+     "a": 124,
+     "b": 129,
+     "p": "Alle loro spalle il bosco brulicava di cagne nere, fameliche e rapidissime, simili a cani da corsa a cui hanno appena tolto il guinzaglio. Azzannarono quello che si era rannicchiato e ne fecero brandelli, uno dopo l’altro, e alla fine se ne andarono portando in bocca quei resti che ancora soffrivano.",
+     "c": [
+      "I due uomini sono spariti in sei versi. Le cagne arrivano, affondano i denti, dilaniano, se ne vanno, e nessuno dice una parola. I commentatori antichi hanno provato a dare loro un nome, e le hanno chiamate i creditori, oppure la povertà, oppure la vergogna. Chi ha ricevuto una lettera di richiamo dopo l’altra sa che cosa volevano dire. Il bello dell’immagine è che Dante la lascia muta.",
+      "La caccia infernale era un racconto diffuso nel Medioevo, e Boccaccio ne farà una novella del Decameron, quella di Nastagio degli Onesti. Qui ha un compito preciso, perché tiene insieme le due metà del canto. I suicidi stanno fermi e gli scialacquatori non possono fermarsi, e intanto gli uni fanno male agli altri. Ogni ramo rotto nella fuga è una ferita per qualcuno."
+     ]
+    }
+   ],
+   "a": 109,
+   "b": 129
+  },
+  {
+   "t": "Il cespuglio di Firenze",
+   "bl": [
+    {
+     "a": 130,
+     "b": 138,
+     "p": "A quel punto la mia guida mi prese la mano e mi accompagnò vicino all’arbusto, che dai rami rotti e sanguinanti piangeva senza che servisse a niente. «Iacopo da Sant’Andrea», si lamentava, «che cosa ci hai guadagnato a usarmi come scudo? Se hai vissuto da disgraziato, io che c’entro?». Il maestro gli si fermò accanto e gli domandò: «Tu, che da tante ferite soffi fuori sangue e parole di dolore, che uomo sei stato?».",
+     "c": [
+      "Finita la caccia, resta il cespuglio in cui Iacopo si era nascosto. Nessuno si era accorto che anche quello era qualcuno. Le cagne cercavano un altro, e i rami strappati sono i suoi. Il suo lamento è la protesta di chi ha pagato per una faccenda che non lo riguardava, «che colpa ho io de la tua vita rea?», ed è difficile dargli torto.",
+      "Guardate i gesti di questa pagina. Virgilio prende Dante per mano e lo porta dal ferito. Poi si ferma accanto a lui e gli chiede chi è stato. Con Pier della Vigna c’era voluto un ramo spezzato per cominciare a parlare, e stavolta basta avvicinarsi e domandare."
+     ]
+    },
+    {
+     "a": 139,
+     "b": 151,
+     "p": "E quello rispose: «O anime, che siete arrivate in tempo per vedere la crudeltà con cui mi hanno strappato tutte queste foglie, radunatemele sotto questa povera pianta. La mia città è quella che al posto del suo patrono più antico ha voluto il Battista, e l’altro per dispetto continuerà ad affliggerla con le guerre, che sono il suo mestiere. Se dove si attraversa l’Arno non restasse ancora un pezzo della sua statua, i cittadini che la ricostruirono sopra le macerie di Attila avrebbero faticato per niente. Quanto a me, la mia condanna me la sono data in casa mia».",
+     "c": [
+      "La prima cosa che chiede è che gli raccolgano le foglie. È una preghiera piccola, quasi domestica, e il canto seguente comincerà proprio con Dante che lo accontenta, per amore della città in cui sono nati tutti e due. Il nome, invece, non lo dice. I commentatori antichi ne hanno proposti alcuni, e Boccaccio pensava che Dante lo avesse taciuto di proposito, perché a Firenze i casi simili erano stati parecchi e ognuno potesse riconoscervi il proprio.",
+      "Al posto del nome mette la città, con un giro di parole lungo otto versi. Secondo una leggenda Firenze aveva avuto come primo patrono il dio Marte, e quando divenne cristiana lo scambiò con san Giovanni Battista. Marte si offese, e si vendica con la sola cosa che sa fare, la guerra. Sul Ponte Vecchio c’era ancora un pezzo di una vecchia statua che si credeva la sua, e la gente la guardava con un certo rispetto. L’Arno se la portò via con la piena del 1333, quando Dante era morto da dodici anni.",
+      "La leggenda fa anche confusione fra Attila, che a Firenze non arrivò mai, e Totila, re dei Goti, che la fece assediare nel 542. Dante la riferisce come gliel’hanno raccontata, e sotto la favola c’è un giudizio serio. Una città che si divide in fazioni, che si fa la guerra da sola e che manda in esilio i propri cittadini sta facendo violenza contro sé stessa. Nel bosco di chi si è distrutto con le proprie mani, l’ultimo albero porta il nome di Firenze.",
+      "L’ultimo verso sta da solo, come in tutti i canti, e qui la solitudine si sente. Una casa è il posto in cui si dovrebbe stare al sicuro, e quest’uomo ne ha fatto il luogo della propria condanna. Non spiega perché, e Dante non commenta. Il canto si chiude così, e quello successivo comincerà con un gesto di cura."
+     ]
+    }
+   ],
+   "a": 130,
+   "b": 151
+  }
+ ],
+ "dom": [
+  {
+   "q": "Nei vv. 4-6 cercate le coppie di parole opposte. Che cosa resta di un bosco, se gli si toglie tutto quello che Dante gli toglie?",
+   "r": "Verde e fosco, rami lisci e rami nodosi, frutti e spine velenose. Restano soltanto il groviglio e il pericolo.",
+   "o": [
+    "Chiediti perché Dante scelga di descrivere per sottrazione, e collega la risposta a chi abita la selva, persone che alla vita hanno detto di no."
+   ],
+   "i": 0
+  },
+  {
+   "q": "Perché, secondo voi, Virgilio fa spezzare il rametto a Dante, invece di spiegargli come stanno le cose?",
+   "r": "Dante non gli avrebbe creduto (v. 21), e lo dirà Virgilio stesso fra poco (vv. 46-51). Certe cose si capiscono solo quando si vedono le conseguenze di un proprio gesto. Puoi pensare a un errore sul lavoro che ha insegnato più di molte spiegazioni, e chiedersi se sia giusto lasciare che qualcuno sbagli per imparare.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Pier della Vigna ha dato tutto al suo lavoro e ne va fiero (vv. 58-63). Voi lo ammirate o vi preoccupa?",
+   "r": "Tutte e due le reazioni hanno appoggi nel testo. C’è la fedeltà, ripetuta più volte, e c’è un uomo che esiste soltanto attraverso il suo incarico. Puoi portare esempi di colleghi o di capi che si identificano con il lavoro, e chiedersi che cosa rimane quando il lavoro finisce.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Una voce falsa si diffonde in un posto di lavoro, come ai vv. 67-69. Chi potrebbe fermarla, e a che punto?",
+   "r": "Il testo mostra tre passaggi, chi accende, chi si lascia accendere, chi decide. Chiunque si trovi in mezzo può chiedere da dove viene la notizia e smettere di ripeterla, e chi decide può ascoltare l’accusato prima di credere agli accusatori.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Dante condanna il gesto e prova pietà per la persona (vv. 82-84). Vi sembra una contraddizione?",
+   "r": "Nel testo le due cose convivono senza annullarsi. Si può allargare il discorso a un amico che ha sbagliato, a un familiare, a un imputato in un processo, e chiedere se la pietà indebolisca il giudizio o lo renda più giusto.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Dante mette nello stesso posto chi distrugge sé stesso e chi distrugge quello che possiede. Siete d’accordo con lui?",
+   "r": "Il ragionamento viene da Aristotele, per il quale i beni sono la base del vivere. Puoi obiettare che il denaro si recupera e la vita no, oppure portare casi in cui la rovina economica travolge una famiglia intera.",
+   "o": [
+    "Chiediti perché Dante separi questi dannati dai prodighi del quarto cerchio."
+   ],
+   "i": 5
+  },
+  {
+   "q": "L’ultimo dannato non dice il suo nome e parla a lungo di Firenze (vv. 143-150). Che cosa hanno in comune lui e la sua città?",
+   "r": "Tutti e due si sono fatti del male da soli, lui con un gesto, la città con le guerre fra i suoi cittadini. La colpa data a Marte è una spiegazione comoda, e si può chiedere quali spiegazioni comode si usano oggi, quando un gruppo o un paese non vuole guardare le proprie responsabilità.",
+   "o": [],
+   "i": 6
+  },
+  {
+   "q": "Pier della Vigna chiede una cosa sola, che qualcuno dica la verità su di lui. Che cosa si può fare per chi è stato accusato ingiustamente?",
+   "r": "Si parte dai vv. 76-78, con la memoria che «giace» e può essere rialzata. Si può parlare di chi smentisce una voce, di chi chiede scusa pubblicamente, del fatto che una smentita viaggia più lenta di un’accusa. Nota che Dante lo difende con l’unico mezzo che ha, la scrittura.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "In questo canto chi è ferito può finalmente parlare. Quando, nella vita di tutti i giorni, ci accorgiamo che qualcuno sta male, e che cosa ce lo impedisce?",
+   "r": "L’appoggio è il v. 102, con il dolore che trova una finestra. Le risposte possibili sono molte e possono riguardare il lavoro, lo sport, la famiglia, la fretta, la paura di essere indiscreti.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante difende un uomo che l’imperatore aveva chiamato traditore. Che cosa pensate di questa scelta, sapendo che gli storici non sono sicuri della sua innocenza?",
+   "r": "Dante decide sulla base di quello che sapeva e di quello che aveva vissuto lui stesso, condannato ed esiliato.",
+   "o": [
+    "Prova a discutere se un poeta abbia il diritto di assolvere qualcuno, se l’esperienza personale aiuti a vedere meglio o faccia vedere quello che si vuole, e che cosa cambierebbe nel canto se Pier fosse stato colpevole."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Perché suicidi e scialacquatori sono puniti nello stesso girone?",
+   "r": "Tutti e due hanno usato violenza contro sé stessi, gli uni sul corpo, gli altri sui beni che permettono di vivere. L’idea viene da Aristotele. Anche le pene si intrecciano, perché gli scialacquatori in fuga spezzano i rami dei suicidi.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Non era ancor di là Nesso arrivato,",
+  "quando noi ci mettemmo per un bosco",
+  "che da neun sentiero era segnato.",
+  "Non fronda verde, ma di color fosco;",
+  "non rami schietti, ma nodosi e ’nvolti;",
+  "non pomi v’eran, ma stecchi con tòsco.",
+  "Non han sì aspri sterpi né sì folti",
+  "quelle fiere selvagge che ’n odio hanno",
+  "tra Cecina e Corneto i luoghi cólti.",
+  "Quivi le brutte Arpie lor nidi fanno,",
+  "che cacciar de le Strofade i Troiani",
+  "con tristo annunzio di futuro danno.",
+  "Ali hanno late, e colli e visi umani,",
+  "piè con artigli, e pennuto ’l gran ventre;",
+  "fanno lamenti in su li alberi strani.",
+  "E ’l buon maestro «Prima che più entre,",
+  "sappi che se’ nel secondo girone»,",
+  "mi cominciò a dire, «e sarai mentre",
+  "che tu verrai ne l’orribil sabbione.",
+  "Però riguarda ben; sì vederai",
+  "cose che torrien fede al mio sermone».",
+  "Io sentia d’ogne parte trarre guai",
+  "e non vedea persona che ’l facesse;",
+  "per ch’io tutto smarrito m’arrestai.",
+  "Cred’ïo ch’ei credette ch’io credesse",
+  "che tante voci uscisser, tra quei bronchi,",
+  "da gente che per noi si nascondesse.",
+  "Però disse ’l maestro: «Se tu tronchi",
+  "qualche fraschetta d’una d’este piante,",
+  "li pensier c’hai si faran tutti monchi».",
+  "Allor porsi la mano un poco avante",
+  "e colsi un ramicel da un gran pruno;",
+  "e ’l tronco suo gridò: «Perché mi schiante?».",
+  "Da che fatto fu poi di sangue bruno,",
+  "ricominciò a dir: «Perché mi scerpi?",
+  "non hai tu spirto di pietade alcuno?",
+  "Uomini fummo, e or siam fatti sterpi:",
+  "ben dovrebb’esser la tua man più pia,",
+  "se state fossimo anime di serpi».",
+  "Come d’un stizzo verde ch’arso sia",
+  "da l’un de’ capi, che da l’altro geme",
+  "e cigola per vento che va via,",
+  "sì de la scheggia rotta usciva insieme",
+  "parole e sangue; ond’io lasciai la cima",
+  "cadere, e stetti come l’uom che teme.",
+  "«S’elli avesse potuto creder prima»,",
+  "rispuose ’l savio mio, «anima lesa,",
+  "ciò c’ha veduto pur con la mia rima,",
+  "non averebbe in te la man distesa;",
+  "ma la cosa incredibile mi fece",
+  "indurlo ad ovra ch’a me stesso pesa.",
+  "Ma dilli chi tu fosti, sì che ’n vece",
+  "d’alcun’ammenda tua fama rinfreschi",
+  "nel mondo sù, dove tornar li lece».",
+  "E ’l tronco: «Sì col dolce dir m’adeschi,",
+  "ch’i’ non posso tacere; e voi non gravi",
+  "perch’ïo un poco a ragionar m’inveschi.",
+  "Io son colui che tenni ambo le chiavi",
+  "del cor di Federigo, e che le volsi,",
+  "serrando e diserrando, sì soavi,",
+  "che dal secreto suo quasi ogn’uom tolsi;",
+  "fede portai al glorïoso offizio,",
+  "tanto ch’i’ ne perde’ li sonni e’ polsi.",
+  "La meretrice che mai da l’ospizio",
+  "di Cesare non torse li occhi putti,",
+  "morte comune e de le corti vizio,",
+  "infiammò contra me li animi tutti;",
+  "e li ’nfiammati infiammar sì Augusto,",
+  "che ’ lieti onor tornaro in tristi lutti.",
+  "L’animo mio, per disdegnoso gusto,",
+  "credendo col morir fuggir disdegno,",
+  "ingiusto fece me contra me giusto.",
+  "Per le nove radici d’esto legno",
+  "vi giuro che già mai non ruppi fede",
+  "al mio segnor, che fu d’onor sì degno.",
+  "E se di voi alcun nel mondo riede,",
+  "conforti la memoria mia, che giace",
+  "ancor del colpo che ’nvidia le diede».",
+  "Un poco attese, e poi «Da ch’el si tace»,",
+  "disse ’l poeta a me, «non perder l’ora;",
+  "ma parla, e chiedi a lui, se più ti piace».",
+  "Ond’ïo a lui: «Domandal tu ancora",
+  "di quel che credi ch’a me satisfaccia;",
+  "ch’i’ non potrei, tanta pietà m’accora».",
+  "Perciò ricominciò: «Se l’om ti faccia",
+  "liberamente ciò che ’l tuo dir priega,",
+  "spirito incarcerato, ancor ti piaccia",
+  "di dirne come l’anima si lega",
+  "in questi nocchi; e dinne, se tu puoi,",
+  "s’alcuna mai di tai membra si spiega».",
+  "Allor soffiò il tronco forte, e poi",
+  "si convertì quel vento in cotal voce:",
+  "«Brievemente sarà risposto a voi.",
+  "Quando si parte l’anima feroce",
+  "dal corpo ond’ella stessa s’è disvelta,",
+  "Minòs la manda a la settima foce.",
+  "Cade in la selva, e non l’è parte scelta;",
+  "ma là dove fortuna la balestra,",
+  "quivi germoglia come gran di spelta.",
+  "Surge in vermena e in pianta silvestra:",
+  "l’Arpie, pascendo poi de le sue foglie,",
+  "fanno dolore, e al dolor fenestra.",
+  "Come l’altre verrem per nostre spoglie,",
+  "ma non però ch’alcuna sen rivesta,",
+  "ché non è giusto aver ciò ch’om si toglie.",
+  "Qui le strascineremo, e per la mesta",
+  "selva saranno i nostri corpi appesi,",
+  "ciascuno al prun de l’ombra sua molesta».",
+  "Noi eravamo ancora al tronco attesi,",
+  "credendo ch’altro ne volesse dire,",
+  "quando noi fummo d’un romor sorpresi,",
+  "similemente a colui che venire",
+  "sente ’l porco e la caccia a la sua posta,",
+  "ch’ode le bestie, e le frasche stormire.",
+  "Ed ecco due da la sinistra costa,",
+  "nudi e graffiati, fuggendo sì forte,",
+  "che de la selva rompieno ogne rosta.",
+  "Quel dinanzi: «Or accorri, accorri, morte!».",
+  "E l’altro, cui pareva tardar troppo,",
+  "gridava: «Lano, sì non furo accorte",
+  "le gambe tue a le giostre dal Toppo!».",
+  "E poi che forse li fallia la lena,",
+  "di sé e d’un cespuglio fece un groppo.",
+  "Di rietro a loro era la selva piena",
+  "di nere cagne, bramose e correnti",
+  "come veltri ch’uscisser di catena.",
+  "In quel che s’appiattò miser li denti,",
+  "e quel dilaceraro a brano a brano;",
+  "poi sen portar quelle membra dolenti.",
+  "Presemi allor la mia scorta per mano,",
+  "e menommi al cespuglio che piangea",
+  "per le rotture sanguinenti in vano.",
+  "«O Iacopo», dicea, «da Santo Andrea,",
+  "che t’è giovato di me fare schermo?",
+  "che colpa ho io de la tua vita rea?».",
+  "Quando ’l maestro fu sovr’esso fermo,",
+  "disse: «Chi fosti, che per tante punte",
+  "soffi con sangue doloroso sermo?».",
+  "Ed elli a noi: «O anime che giunte",
+  "siete a veder lo strazio disonesto",
+  "c’ha le mie fronde sì da me disgiunte,",
+  "raccoglietele al piè del tristo cesto.",
+  "I’ fui de la città che nel Batista",
+  "mutò ’l primo padrone; ond’ei per questo",
+  "sempre con l’arte sua la farà trista;",
+  "e se non fosse che ’n sul passo d’Arno",
+  "rimane ancor di lui alcuna vista,",
+  "que’ cittadin che poi la rifondarno",
+  "sovra ’l cener che d’Attila rimase,",
+  "avrebber fatto lavorare indarno.",
+  "Io fei gibetto a me de le mie case»."
+ ],
+ "gd": {
+  "q": "Dante come giudica Pier della Vigna?",
+  "b": "Lo colloca all’Inferno perché si è tolto la vita, e intanto crede alla sua innocenza. Pier non aveva tradito l’imperatore, lo avevano accusato per invidia. Dante prova tanta pietà che non riesce più a fargli domande.",
+  "m": "Il testo distingue due questioni. Sulla fedeltà politica Dante dà ragione a Pier, che giura «per le nove radici d’esto legno» (v. 73) di non avere mai tradito, e gli permette di difendere la sua memoria. Sul gesto finale la condanna rimane, e Pier stesso la formula con parole di grande precisione, «ingiusto fece me contra me giusto» (v. 72). Era giusto, cioè innocente, e uccidendosi ha commesso contro di sé l’ingiustizia che gli altri avevano commesso contro di lui. La pietà di Dante, «tanta pietà m’accora» (v. 84), nasce da questa doppia condizione. C’è anche una vicinanza personale, perché il poeta era stato accusato di baratteria e condannato, e conosceva il peso di un’accusa falsa.",
+  "a": "Pier della Vigna fu protonotaro e logoteta di Federico II, scrittore di lettere ufficiali in un latino molto ornato e poeta della Scuola siciliana. Arrestato nel 1249 con l’accusa di tradimento e accecato, morì in carcere, probabilmente suicida. Dante gli restituisce la lingua. «Infiammò contra me li animi tutti; / e li ’nfiammati infiammar sì Augusto, / che ’ lieti onor tornaro in tristi lutti» (vv. 67-69) imita, con le sue ripetizioni e antitesi, lo stile della cancelleria, e il personaggio si riconosce dalla sintassi. Spitzer ha dedicato a questi versi un saggio famoso, mostrando che anche i suoni aspri della selva, stecchi, sterpi, scheggia, danno forma alla mutilazione.\n\nIl giudizio di Dante si legge nella struttura. Pier ha diritto alla parola, a un giuramento, a una richiesta, che qualcuno «conforti la memoria mia» (v. 77). Dante la esaudisce scrivendo il canto. La riabilitazione politica è completa. La condanna riguarda l’atto, e la teologia medievale, da Agostino a Tommaso, lo considerava un’offesa a Dio, che è il solo padrone della vita.\n\nIl punto in cui i due piani si toccano è il v. 72, dove i poliptoti ingiusto e giusto, me e me fanno sentire una persona divisa in due. La pena prende alla lettera questa divisione. L’anima ha separato sé stessa dal corpo, e nel giorno del Giudizio lo vedrà appeso ai propri rami. Oggi guardiamo al suicidio soprattutto con attenzione per la sofferenza di chi lo compie e di chi resta, e il canto si può leggere tenendo presente questa distanza. Dante, che non rinuncia alla norma del suo tempo, lascia che la compassione abbia l’ultima parola."
+ },
+ "noti": [
+  {
+   "a": 4,
+   "b": 9,
+   "p": "Niente foglie verdi, ma di colore scuro; niente rami dritti, ma nodosi e contorti; niente frutti, ma spine velenose. Arbusti così duri e così fitti non li hanno nemmeno quelle belve selvatiche che fra Cecina e Corneto detestano i campi coltivati.",
+   "s": "La selva è descritta attraverso ciò che le manca. Ogni verso toglie qualcosa di vivo e lo sostituisce con qualcosa di storto o velenoso. L’anafora di «non» e le antitesi fanno sentire un mondo rovesciato, e i suoni duri di «stecchi», «tòsco», «sterpi» si impuntano come rami. È il luogo adatto a chi ha detto di no alla vita."
+  },
+  {
+   "a": 70,
+   "b": 78,
+   "p": "Il mio animo, per il gusto amaro del disprezzo, credendo di sfuggire al disprezzo con la morte, mi rese ingiusto contro di me, che ero giusto. Per le radici recenti di questo albero vi giuro che non ho mai tradito il mio signore, che fu tanto degno d’onore. E se uno di voi ritorna nel mondo, dia sostegno al mio ricordo, che è ancora a terra per il colpo che l’invidia gli ha dato».",
+   "s": "Pier racconta l’errore che lo ha portato qui. Credeva di sfuggire al disprezzo, e ha commesso contro sé stesso l’unica ingiustizia di cui sia colpevole. Il v. 72 mette i due «me» uno di fronte all’altro. Poi giura la propria fedeltà e chiede una cosa sola, che qualcuno ridia onore alla sua memoria."
+  }
+ ],
+ "parole": [
+  [
+   "«tanto ch’i’ ne perde’ li sonni e’ polsi» (v. 63)",
+   "Pier ha sacrificato al suo incarico il riposo e la vita",
+   "«perderci il sonno», per un impegno o una preoccupazione; il verso intero si cita per una dedizione oltre i limiti del dovere"
+  ],
+  [
+   "«tenni ambo le chiavi / del cor di Federigo» (vv. 58-59)",
+   "la fiducia completa dell’imperatore",
+   "«avere le chiavi del cuore di qualcuno», quasi sempre in amore"
+  ],
+  [
+   "«a brano a brano» (v. 128)",
+   "le cagne dilaniano Iacopo pezzo per pezzo",
+   "«fare a brani», «sbranare», anche in senso figurato per una critica feroce"
+  ]
+ ],
+ "aned": [
+  [
+   "La mostra «Perché mi scerpi? La selva ferita, il legno redento», Museo Castromediano di Lecce, 25 marzo – 31 maggio 2026, con quattro sculture in legno d’ulivo; gli ulivi abbattuti per la Xylella",
+   "Il Tacco di Bacco, scheda della mostra; catalogo, Università del Salento; tesi del Politecnico di Torino sul Salento dopo la Xylella"
+  ],
+  [
+   "I prodighi fra le persone sotto tutela nel diritto storico; il nuovo diritto di protezione degli adulti, in vigore dal 2013",
+   "Theodor Bühler, «Tutela», Dizionario storico della Svizzera"
+  ],
+  [
+   "Il Catechismo della Chiesa cattolica sul suicidio (nn. 2282-2283): la responsabilità può essere diminuita, non si deve disperare della salvezza",
+   "Catechismo, articolo sul quinto comandamento, vatican.va; testo dei nn. 2282-2283, USCCB"
+  ],
+  [
+   "Telefono Amico 143 e consulenza 147 di Pro Juventute, 24 ore su 24; parlare-puo-salvare.ch",
+   "Ufficio federale della sanità pubblica, offerte di sostegno"
+  ],
+  [
+   "La valle abbandonata, la siepe, la legna verde nel camino, chi filtra le telefonate del capo, la voce che gira in ufficio, la caccia al cinghiale, le lettere di richiamo",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dalle note e dalle schede dell’edizione SEI vengono le Arpie e le Strofadi, Polidoro, la Maremma, la biografia di Pier, le citazioni di Spitzer (pp. 226-230 dell’edizione italiana del 1967, lette attraverso la SEI), l’immagine delle chiavi in Isaia, Aristotele sugli scialacquatori, il racconto di Boccaccio su Lano, la caccia infernale, la statua di Marte, Attila e Totila, l’ipotesi di Boccaccio sull’anonimato, la deroga alla dottrina sulla resurrezione dei corpi. Da Donato Pirovano vengono la nascita dal seme al posto della metamorfosi, le accuse di Federico e la divisione fra innocentisti e colpevolisti; da Carlo Prosperi il ruolo del caso e il parallelo fra Pier e Dante calunniati; dal Dante Lab il richiamo di «smarrito» a Inf. I e le identità proposte per il fiorentino (Lotto degli Agli, Rocco de’ Mozzi); da Danteworlds l’osservazione sul cognome. I saggi e le note sono stati letti in sintesi. La fine della profezia delle Arpie è in Eneide VII, 107-117.",
+ "aperte": "Al v. 15 «strani» può riferirsi agli alberi oppure ai lamenti. Al v. 63 «polsi» indica la vita, o secondo altri la salute. Al v. 132 «in vano» può legarsi a «piangea» oppure a «sanguinenti».",
+ "coll": "La selva oscura in Inf. I; Minosse in Inf. V; gli avari e i prodighi in Inf. VII; Federico II fra gli eretici in Inf. X, 119; le foglie raccolte in Inf. XIV, 1-3; Catone in Purg. I, dove il suicidio riceve un giudizio diverso; Romeo di Villanova, altro ministro rovinato dall’invidia, in Par. VI, 127-142; l’esilio di Dante in Par. XVII.",
+ "bib": [
+  "Donato Pirovano, «Selva» (Inferno XIII), Università degli Studi di Milano (air.unimi.it).",
+  "Carlo Prosperi, «Il caso e la necessità. Lettura del canto XIII dell’Inferno», in «Mediterranea. International Journal on the Transfer of Knowledge», 7, 2022, pp. 489-502 (journals.uco.es).",
+  "Valter Leonardo Puccetti, «Le voci del bosco: Inferno XIII», nel catalogo della mostra «Perché mi scerpi?», Università del Salento, 2026, pp. 39-46 (iris.unisalento.it).",
+  "Note a Inferno XIII, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Guy Raffa, «Pier della Vigna», Danteworlds, University of Texas (danteworlds.laits.utexas.edu).",
+  "Leo Spitzer, «Speech and Language in Inferno XIII», in «Italica», 1942, citato attraverso le note dell’edizione SEI, il Dante Lab e Puccetti.",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Nesso non era ancora arrivato di là dal fiume, quando ci inoltrammo in un bosco in cui non si vedeva (*era segnato*) nessun (*neun*) sentiero.",
+  "Niente foglie verdi, ma di colore scuro (*fosco*); niente rami dritti (*schietti*), ma nodosi e contorti (*’nvolti*); niente frutti (*pomi*), ma spine velenose (*stecchi con tòsco*).",
+  "Arbusti (*sterpi*) così duri e così fitti non li hanno nemmeno quelle belve selvatiche che fra Cecina e Corneto detestano (*’n odio hanno*) i campi coltivati (*luoghi cólti*).",
+  "Qui fanno il nido le orrende (*brutte*) Arpie, che scacciarono i Troiani dalle Strofadi annunciando loro tristemente la sventura (*danno*) che li attendeva.",
+  "Hanno ali larghe (*late*), collo e viso di donna, zampe con gli artigli e il grande ventre coperto di piume (*pennuto*); dagli alberi mandano strani lamenti.",
+  "E il buon maestro cominciò a dirmi: «Prima di andare più dentro (*più entre*), sappi che sei nel secondo girone, e ci resterai finché (*mentre*)",
+  "non arriverai all’orribile sabbione. Perciò (*Però*) guarda bene; vedrai cose che, se te le dicessi, toglierebbero (*torrien*) ogni fiducia al mio discorso (*sermone*)».",
+  "Da tutte le parti sentivo levarsi gemiti (*guai*), e non vedevo nessuno che li facesse; perciò mi fermai, completamente smarrito.",
+  "Credo che lui credesse che io credessi che tutte quelle voci uscissero, fra quei tronchi (*bronchi*), da gente che si nascondeva per causa nostra (*per noi*).",
+  "Perciò il maestro disse: «Se spezzi un rametto (*fraschetta*) di una di queste piante, anche i pensieri che hai si riveleranno tutti sbagliati (*monchi*)».",
+  "Allora allungai un poco la mano e staccai (*colsi*) un ramoscello da un grande cespuglio spinoso (*pruno*); e il suo tronco gridò: «Perché mi rompi (*schiante*)?».",
+  "Quando poi si fu fatto scuro (*bruno*) di sangue, riprese a dire: «Perché mi strappi (*scerpi*)? Non hai neanche un’ombra di pietà (*spirto di pietade alcuno*)?",
+  "Siamo stati uomini, e adesso ci hanno fatti arbusti (*sterpi*): la tua mano avrebbe dovuto essere più gentile (*pia*) anche se fossimo stati anime di serpenti».",
+  "Come un ceppo (*stizzo*) ancora verde, che brucia da un capo e dall’altro gocciola (*geme*) e stride (*cigola*) per l’aria che ne scappa fuori,",
+  "così dalla scheggia rotta uscivano insieme parole e sangue; e io lasciai cadere la punta (*cima*), e rimasi lì come chi ha paura.",
+  "«Se avesse potuto credere prima», rispose il mio saggio (*savio*), «o anima ferita (*lesa*), ciò che ha visto soltanto (*pur*) nei miei versi (*rima*),",
+  "non avrebbe steso la mano contro di te; ma la cosa è così incredibile che lo spinsi (*indurlo*) a un gesto (*ovra*) che pesa anche a me.",
+  "Digli però chi sei stato, così che, in cambio di una riparazione (*ammenda*), rinnovi (*rinfreschi*) la tua fama su nel mondo, dove gli è permesso (*li lece*) tornare».",
+  "E il tronco: «Mi attiri (*m’adeschi*) tanto con le tue dolci parole che non posso tacere; e a voi non pesi (*non gravi*) se mi lascio prendere un po’ dal discorso (*m’inveschi*).",
+  "Io sono quello che tenne tutte e due le chiavi del cuore di Federico, e che le girai (*volsi*), per chiudere e per aprire (*serrando e diserrando*), con tale dolcezza",
+  "che tolsi quasi a tutti la sua confidenza (*secreto*); fui leale (*fede portai*) al mio glorioso incarico (*offizio*), tanto che ci persi il sonno e la vita (*polsi*).",
+  "La prostituta che non staccò mai gli occhi sfacciati (*putti*) dalla casa (*ospizio*) dell’imperatore, l’invidia, rovina di tutti (*morte comune*) e vizio delle corti,",
+  "accese contro di me tutti gli animi; e loro, così accesi, accesero Augusto, tanto che i felici onori diventarono lutti dolorosi.",
+  "Il mio animo, per il gusto amaro del disprezzo (*disdegnoso gusto*), credendo di sfuggire al disprezzo con la morte, mi rese ingiusto contro di me, che ero giusto.",
+  "Per le radici recenti (*nove*) di questo albero (*legno*) vi giuro che non ho mai tradito (*già mai non ruppi fede*) il mio signore, che fu tanto degno d’onore.",
+  "E se uno di voi ritorna (*riede*) nel mondo, dia sostegno (*conforti*) al mio ricordo, che è ancora a terra per il colpo che l’invidia gli ha dato».",
+  "Virgilio aspettò un poco (*Un poco attese*), e poi: «Visto che tace», mi disse il poeta, «non perdere tempo (*non perder l’ora*); parla, e chiedigli ancora qualcosa, se ti va (*se più ti piace*)».",
+  "E io a lui: «Domandagli ancora tu quello che pensi possa bastarmi (*a me satisfaccia*), perché io non ci riuscirei, tanta pietà mi stringe il cuore (*m’accora*)».",
+  "Così riprese: «Possa essere fatto volentieri (*liberamente*) per te ciò che le tue parole chiedono (*priega*), spirito imprigionato, e a te piaccia ancora",
+  "dirci come l’anima si lega a questi tronchi nodosi (*nocchi*); e dicci, se puoi, se qualcuna si scioglie mai (*si spiega*) da membra come queste».",
+  "Allora il tronco soffiò forte, e poi quel soffio (*vento*) si cambiò (*si convertì*) in questa voce: «Vi risponderò in poche parole (*Brievemente*).",
+  "Quando l’anima feroce se ne va (*si parte*) dal corpo da cui si è strappata (*disvelta*) da sola, Minosse la manda al settimo cerchio (*foce*).",
+  "Cade nella selva, e non ha un posto scelto per lei; ma là dove il caso la scaglia (*balestra*), lì germoglia come un chicco (*gran*) di spelta.",
+  "Cresce (*Surge*) come ramoscello (*vermena*) e poi come pianta selvatica: le Arpie, mangiandone le foglie, le danno dolore, e al dolore aprono una via d’uscita (*fenestra*).",
+  "Come le altre, verremo a cercare i nostri corpi (*spoglie*), ma nessuna potrà rivestirsene, perché non è giusto riavere quello che ci si è tolti da soli (*ch’om si toglie*).",
+  "Li trascineremo qui, e per la triste selva i nostri corpi resteranno appesi, ognuno al cespuglio (*prun*) della sua ombra che gli fu nemica (*molesta*)».",
+  "Eravamo ancora attenti (*attesi*) al tronco, credendo che volesse dire altro (*altro ne volesse dire*), quando ci sorprese un rumore,",
+  "come succede a chi sente il cinghiale (*porco*) e la muta (*caccia*) avvicinarsi al suo appostamento (*posta*), e sente le bestie e i rami (*frasche*) fare rumore (*stormire*).",
+  "Ed ecco due, sul lato (*costa*) sinistro, nudi e graffiati, che scappavano così in fretta (*fuggendo sì forte*) da spezzare ogni intrico di rami (*rosta*) della selva.",
+  "Quello davanti: «Presto, corri qui (*accorri*), corri qui, morte!». E l’altro, a cui sembrava di essere troppo lento (*tardar troppo*), gridava: «Lano, non furono così svelte (*accorte*)",
+  "le tue gambe agli scontri (*giostre*) del Toppo!». E, forse perché gli mancava (*fallia*) il fiato (*lena*), di sé e di un cespuglio fece un solo groviglio (*groppo*).",
+  "Dietro di loro la selva era piena di cagne nere, affamate (*bramose*) e veloci (*correnti*) come levrieri (*veltri*) appena liberati dalla catena.",
+  "Su quello che si era acquattato (*s’appiattò*) affondarono i denti, e lo sbranarono pezzo per pezzo (*a brano a brano*); poi se ne portarono via le membra doloranti.",
+  "La mia guida allora mi prese per mano e mi portò (*menommi*) al cespuglio che piangeva, inutilmente (*in vano*), dalle ferite sanguinanti (*rotture*).",
+  "«O Iacopo da Santo Andrea», diceva, «a che cosa ti è servito (*giovato*) ripararti dietro di me (*fare schermo*)? Che colpa ne ho io della tua vita malvagia (*rea*)?».",
+  "Quando il maestro si fu fermato sopra di lui (*sovr’esso*), disse: «Chi sei stato, tu che da tante punte spezzate soffi insieme al sangue un discorso doloroso (*doloroso sermo*)?».",
+  "E lui a noi: «O anime che siete arrivate a vedere lo scempio (*strazio*) crudele (*disonesto*) che mi ha staccato di dosso le foglie (*fronde*) in questo modo,",
+  "raccoglietele ai piedi del povero cespuglio (*cesto*). Io fui della città che scambiò (*mutò*) il suo primo protettore (*padrone*), Marte, con il Battista; e quello, per tale motivo,",
+  "con la sua arte, la guerra, la renderà sempre infelice (*trista*); e se non fosse che sul ponte (*passo*) dell’Arno rimane ancora qualche sua traccia (*vista*),",
+  "quei cittadini che poi la rifondarono (*rifondarno*) sulle ceneri lasciate da Attila avrebbero lavorato per niente (*indarno*).",
+  "Io della mia casa feci la mia forca (*gibetto*)»."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=j2favJhJ3Co",
+  "b": []
+ },
+ "img": [
+  [
+   "13-135",
+   10,
+   15,
+   "Le Arpie nella selva dei suicidi"
+  ],
+  [
+   "13-137",
+   31,
+   33,
+   "Dante spezza un ramo, e il tronco grida"
+  ],
+  [
+   "13-143",
+   115,
+   118,
+   "La caccia agli scialacquatori"
+  ]
+ ],
+ "fig": [
+  [
+   "Antitesi",
+   4,
+   4,
+   [
+    "Non fronda _verde,_ ma di _color fosco;_"
+   ],
+   "Il bosco è il contrario di un bosco, gli uomini sono diventati sterpi, gli onori lutti. Chi parla ha visto la propria vita rovesciarsi."
+  ],
+  [
+   "Anafora",
+   4,
+   6,
+   [
+    "_Non fronda verde,_ ma di color fosco;",
+    "_non rami schietti,_ ma nodosi e ’nvolti;",
+    "_non pomi_ v’eran, ma stecchi con tòsco."
+   ],
+   "Tre versi di seguito cominciano con «Non», e ogni volta tolgono al bosco qualcosa che un bosco dovrebbe avere."
+  ],
+  [
+   "Poliptoto",
+   25,
+   25,
+   [
+    "_Cred’ïo_ ch’ei _credette_ ch’io _credesse_"
+   ],
+   "Al v. 25 i pensieri di Dante e di Virgilio si rincorrono come rami intrecciati; ai vv. 67-68 il verbo passa da una persona all’altra come una fiamma."
+  ],
+  [
+   "Antitesi",
+   37,
+   37,
+   [
+    "_Uomini fummo,_ e or _siam fatti sterpi:_"
+   ],
+   "Il bosco è il contrario di un bosco, gli uomini sono diventati sterpi, gli onori lutti. Chi parla ha visto la propria vita rovesciarsi."
+  ],
+  [
+   "Chiasmo",
+   37,
+   37,
+   [
+    "_Uomini fummo,_ e or _siam fatti sterpi:_"
+   ],
+   "Al v. 72 i due «me» si trovano faccia a faccia, con «ingiusto» da una parte e «giusto» dall’altra; una sola persona occupa il posto di chi colpisce e quello di chi è colpito."
+  ],
+  [
+   "Similitudine",
+   40,
+   43,
+   [
+    "_Come d’un stizzo verde_ ch’arso sia",
+    "da l’un de’ capi, che da l’altro geme",
+    "e cigola per vento che va via,",
+    "_sì de la scheggia rotta_ usciva insieme"
+   ],
+   "I paragoni vengono dal camino, dai campi e dalla caccia, cioè da esperienze che i lettori di Dante conoscevano bene, e rendono credibile una scena che nessuno ha visto."
+  ],
+  [
+   "Onomatopea",
+   42,
+   42,
+   [
+    "e _cigola_ per vento che va via,"
+   ],
+   "Il rametto verde nel fuoco e le frasche smosse dalla caccia si sentono prima ancora di capire che cosa succede."
+  ],
+  [
+   "Metafora",
+   55,
+   57,
+   [
+    "E ’l tronco: «Sì col dolce dir _m’adeschi,_",
+    "ch’i’ non posso tacere; e voi non gravi",
+    "perch’ïo un poco a ragionar _m’inveschi._"
+   ],
+   "Pier della Vigna parla come un maestro di retorica. Le parole sono un’esca e una pania per uccelli, il cuore è una porta con due chiavi, la ferita è una finestra."
+  ],
+  [
+   "Metafora",
+   58,
+   59,
+   [
+    "Io son colui che _tenni ambo le chiavi_",
+    "_del cor_ di Federigo, e che le volsi,"
+   ],
+   "Pier della Vigna parla come un maestro di retorica. Le parole sono un’esca e una pania per uccelli, il cuore è una porta con due chiavi, la ferita è una finestra."
+  ],
+  [
+   "Perifrasi",
+   64,
+   65,
+   [
+    "La meretrice che mai da _l’ospizio_",
+    "_di Cesare_ non torse li occhi putti,"
+   ],
+   "La corte e Firenze non vengono nominate. Nel secondo caso il giro di parole contiene già l’accusa."
+  ],
+  [
+   "Personificazione",
+   64,
+   66,
+   [
+    "_La meretrice_ che mai da l’ospizio",
+    "di Cesare _non torse li occhi putti,_",
+    "morte comune e de le corti vizio,"
+   ],
+   "L’invidia è una prostituta che si aggira per la corte e guarda tutti, e alla memoria si può ferire il corpo, come a una persona."
+  ],
+  [
+   "Poliptoto",
+   67,
+   68,
+   [
+    "_infiammò_ contra me li animi tutti;",
+    "e li _’nfiammati infiammar_ sì Augusto,"
+   ],
+   "Al v. 25 i pensieri di Dante e di Virgilio si rincorrono come rami intrecciati; ai vv. 67-68 il verbo passa da una persona all’altra come una fiamma."
+  ],
+  [
+   "Antitesi",
+   69,
+   69,
+   [
+    "che ’ _lieti onor_ tornaro in _tristi lutti._"
+   ],
+   "Il bosco è il contrario di un bosco, gli uomini sono diventati sterpi, gli onori lutti. Chi parla ha visto la propria vita rovesciarsi."
+  ],
+  [
+   "Figura etimologica",
+   70,
+   71,
+   [
+    "L’animo mio, per _disdegnoso_ gusto,",
+    "credendo col morir fuggir _disdegno,_"
+   ],
+   "L’aggettivo e il nome tengono il pensiero di Pier chiuso dentro la stessa parola, il disprezzo."
+  ],
+  [
+   "Antitesi",
+   72,
+   72,
+   [
+    "_ingiusto_ fece me contra me _giusto._"
+   ],
+   "Il bosco è il contrario di un bosco, gli uomini sono diventati sterpi, gli onori lutti. Chi parla ha visto la propria vita rovesciarsi."
+  ],
+  [
+   "Chiasmo",
+   72,
+   72,
+   [
+    "_ingiusto fece me contra me giusto._"
+   ],
+   "Al v. 72 i due «me» si trovano faccia a faccia, con «ingiusto» da una parte e «giusto» dall’altra; una sola persona occupa il posto di chi colpisce e quello di chi è colpito."
+  ],
+  [
+   "Personificazione",
+   77,
+   78,
+   [
+    "conforti _la memoria mia, che giace_",
+    "ancor _del colpo_ che ’nvidia le diede»."
+   ],
+   "L’invidia è una prostituta che si aggira per la corte e guarda tutti, e alla memoria si può ferire il corpo, come a una persona."
+  ],
+  [
+   "Similitudine",
+   99,
+   99,
+   [
+    "quivi germoglia _come gran di spelta._"
+   ],
+   "I paragoni vengono dal camino, dai campi e dalla caccia, cioè da esperienze che i lettori di Dante conoscevano bene, e rendono credibile una scena che nessuno ha visto."
+  ],
+  [
+   "Metafora",
+   102,
+   102,
+   [
+    "fanno dolore, e _al dolor fenestra._"
+   ],
+   "Pier della Vigna parla come un maestro di retorica. Le parole sono un’esca e una pania per uccelli, il cuore è una porta con due chiavi, la ferita è una finestra."
+  ],
+  [
+   "Similitudine",
+   112,
+   113,
+   [
+    "_similemente a colui_ che venire",
+    "sente ’l porco e la caccia a la sua posta,"
+   ],
+   "I paragoni vengono dal camino, dai campi e dalla caccia, cioè da esperienze che i lettori di Dante conoscevano bene, e rendono credibile una scena che nessuno ha visto."
+  ],
+  [
+   "Onomatopea",
+   114,
+   114,
+   [
+    "ch’ode le bestie, e le frasche _stormire._"
+   ],
+   "Il rametto verde nel fuoco e le frasche smosse dalla caccia si sentono prima ancora di capire che cosa succede."
+  ],
+  [
+   "Ripetizione",
+   118,
+   118,
+   [
+    "Quel dinanzi: «Or _accorri, accorri,_ morte!»."
+   ],
+   "Nella caccia le parole raddoppiano, perché manca il fiato e perché lo strazio procede un pezzo alla volta."
+  ],
+  [
+   "Similitudine",
+   126,
+   126,
+   [
+    "_come veltri_ ch’uscisser di catena."
+   ],
+   "I paragoni vengono dal camino, dai campi e dalla caccia, cioè da esperienze che i lettori di Dante conoscevano bene, e rendono credibile una scena che nessuno ha visto."
+  ],
+  [
+   "Ripetizione",
+   128,
+   128,
+   [
+    "e quel dilaceraro _a brano a brano;_"
+   ],
+   "Nella caccia le parole raddoppiano, perché manca il fiato e perché lo strazio procede un pezzo alla volta."
+  ],
+  [
+   "Perifrasi",
+   143,
+   144,
+   [
+    "I’ fui de _la città che nel Batista_",
+    "_mutò ’l primo padrone;_ ond’ei per questo"
+   ],
+   "La corte e Firenze non vengono nominate. Nel secondo caso il giro di parole contiene già l’accusa."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c13.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Dove si trovano Dante e Virgilio, e chi è punito qui?",
+   "o": [
+    "Nell’ottavo cerchio, fra i ladri",
+    "Nel settimo cerchio, fra i violenti contro sé stessi",
+    "Nel sesto cerchio, dentro la città di Dite, fra gli eretici",
+    "Nel primo girone del settimo cerchio, fra i tiranni"
+   ],
+   "a": 1,
+   "s": "Il settimo cerchio è diviso in tre gironi, secondo chi subisce la violenza. Nel secondo la vittima e il colpevole sono la stessa persona."
+  },
+  {
+   "id": "c13.2",
+   "k": "mc",
+   "l": 1,
+   "q": "In che modo Dante descrive la selva ai vv. 4-6?",
+   "o": [
+    "Con un elenco di animali feroci",
+    "Raccontando com’era prima che arrivassero i dannati",
+    "Paragonandola alla selva del canto I",
+    "Con una serie di negazioni"
+   ],
+   "a": 3,
+   "s": "«Non fronda verde, ma di color fosco; / non rami schietti, ma nodosi e ’nvolti; / non pomi v’eran, ma stecchi con tòsco» (vv. 4-6). La ripetizione di «non» in testa ai versi è un’anafora, e ogni verso contiene un’antitesi."
+  },
+  {
+   "id": "c13.3",
+   "k": "mc",
+   "l": 3,
+   "q": "Che cosa fanno le Arpie nella selva?",
+   "o": [
+    "Custodiscono la porta del cerchio e giudicano le anime",
+    "Mangiano le foglie e feriscono le anime",
+    "Traghettano i suicidi oltre il fiume di sangue",
+    "Inseguono gli scialacquatori fra i rami"
+   ],
+   "a": 1,
+   "s": "Dante le riprende dall’Eneide. Hanno «ali […] late, e colli e visi umani» (v. 13), e mangiando le foglie «fanno dolore, e al dolor fenestra» (v. 102)."
+  },
+  {
+   "id": "c13.4",
+   "k": "mc",
+   "l": 2,
+   "q": "«Cred’ïo ch’ei credette ch’io credesse» (v. 25). Quale figura riconosci?",
+   "o": [
+    "Un’apostrofe, perché Dante si rivolge direttamente a Virgilio",
+    "Un poliptoto, perché il verbo torna in forme diverse",
+    "Una sinestesia, perché unisce due sensi",
+    "Una litote, perché afferma negando"
+   ],
+   "a": 1,
+   "s": "Dante pensa che Virgilio abbia pensato che lui stesse pensando a qualcuno nascosto fra i tronchi. I tre «credere» si intrecciano come i rami della selva."
+  },
+  {
+   "id": "c13.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa accade quando Dante spezza un ramoscello (vv. 31-44)?",
+   "o": [
+    "Il ramo prende fuoco e illumina la selva",
+    "Dalla ferita escono insieme parole e sangue",
+    "L’albero cade e libera l’anima prigioniera",
+    "Le Arpie si scagliano contro di lui"
+   ],
+   "a": 1,
+   "s": "Il tronco grida «Perché mi schiante?» (v. 33). Poi «usciva insieme / parole e sangue» (vv. 43-44), e Dante lascia cadere il ramo per lo spavento."
+  },
+  {
+   "id": "c13.6",
+   "k": "mc",
+   "l": 3,
+   "q": "Quale episodio dell’Eneide sta dietro alla scena del ramo spezzato?",
+   "o": [
+    "L’incontro di Enea con il traghettatore Caronte",
+    "La storia di Polidoro",
+    "La morte di Didone",
+    "La gara delle navi in Sicilia"
+   ],
+   "a": 1,
+   "s": "Enea strappa dei ramoscelli in Tracia e sente la voce di Polidoro, ucciso a tradimento. Virgilio dice che Dante, se avesse creduto a quella pagina, non avrebbe avuto bisogno della prova (vv. 46-51)."
+  },
+  {
+   "id": "c13.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è l’anima che racconta la propria storia, e che ruolo aveva in vita?",
+   "o": [
+    "Farinata degli Uberti, capo dei ghibellini",
+    "Brunetto Latini, maestro di Dante",
+    "Pier della Vigna, consigliere di Federico II",
+    "Guido Cavalcanti, poeta fiorentino"
+   ],
+   "a": 2,
+   "s": "Tenne «ambo le chiavi / del cor di Federigo» (vv. 58-59), cioè poteva aprirlo e chiuderlo a chi voleva. Fu giurista, diplomatico e poeta della Scuola siciliana."
+  },
+  {
+   "id": "c13.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è la «meretrice» che «infiammò» contro Pier tutti gli animi (vv. 64-67)?",
+   "o": [
+    "L’invidia",
+    "Una dama della corte",
+    "La fortuna",
+    "La Chiesa di Roma"
+   ],
+   "a": 0,
+   "s": "È una personificazione. L’invidia non distoglie mai gli occhi dalla corte, accende i cortigiani, e questi accendono l’imperatore. Gli onori diventano lutti."
+  },
+  {
+   "id": "c13.9",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa significa «ingiusto fece me contra me giusto» (v. 72)?",
+   "o": [
+    "Che da innocente fece un torto a sé stesso",
+    "Che i giudici del processo si erano lasciati corrompere",
+    "Che aveva tradito la fiducia dell’imperatore",
+    "Che Federico lo aveva condannato con ragione"
+   ],
+   "a": 0,
+   "s": "I due «me» stanno uno di fronte all’altro al centro di un chiasmo. Pier era innocente, e l’unica ingiustizia di cui è responsabile l’ha commessa contro un innocente, cioè contro sé stesso."
+  },
+  {
+   "id": "c13.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa chiede Pier a chi tornerà nel mondo dei vivi (vv. 76-78)?",
+   "o": [
+    "Di vendicarlo contro i cortigiani che lo tradirono",
+    "Di ridare onore alla sua memoria",
+    "Di pregare per la sua anima",
+    "Di portare un messaggio a Federico"
+   ],
+   "a": 1,
+   "s": "«conforti la memoria mia, che giace / ancor del colpo che ’nvidia le diede» (vv. 77-78). Ai dannati resta soltanto il ricordo dei vivi, e Dante esaudisce la richiesta scrivendo questo canto."
+  },
+  {
+   "id": "c13.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa accadrà a queste anime dopo il Giudizio universale (vv. 103-108)?",
+   "o": [
+    "Resteranno separate dal proprio corpo",
+    "Riavranno il corpo come tutte le altre anime",
+    "Saranno trasformate in Arpie",
+    "Potranno lasciare la selva"
+   ],
+   "a": 0,
+   "s": "«ché non è giusto aver ciò ch’om si toglie» (v. 105). L’unione di anima e corpo, rifiutata in vita, resta spezzata per sempre. Trascineranno il corpo fin nella selva, e ciascuno resterà appeso al suo albero."
+  },
+  {
+   "id": "c13.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i due dannati che irrompono nella selva inseguiti dalle cagne nere (vv. 109-129)?",
+   "o": [
+    "Due barattieri venuti da Lucca",
+    "Due scialacquatori",
+    "Due suicidi fiorentini",
+    "Paolo e Gianciotto Malatesta"
+   ],
+   "a": 1,
+   "s": "In vita fecero a pezzi il loro patrimonio, e ora le cagne fanno a pezzi loro. Il quarto cerchio punisce chi spese senza misura, questa selva chi distrusse con accanimento i propri beni. Sono Lano da Siena e Iacopo da Sant’Andrea."
+  },
+  {
+   "id": "c13.13",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa dice di sé l’ultimo dannato del canto (vv. 143-151)?",
+   "o": [
+    "L’anno della sua morte",
+    "Il nome di chi lo ha tradito",
+    "La città da cui viene",
+    "Il proprio nome e il mestiere che faceva"
+   ],
+   "a": 2,
+   "s": "«I’ fui de la città che nel Batista / mutò ’l primo padrone» (vv. 143-144). Firenze passò da Marte a san Giovanni Battista, e il dio offeso la tormenta con la guerra. Una città divisa fa violenza a sé stessa, come i dannati di questa selva."
+  },
+  {
+   "id": "c13.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante crede che i lamenti vengano da persone nascoste fra gli alberi.",
+   "a": 1,
+   "s": "«Cred’ïo ch’ei credette ch’io credesse» (v. 25) che le voci uscissero da gente nascosta."
+  },
+  {
+   "id": "c13.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Pier della Vigna ammette di avere tradito l’imperatore.",
+   "a": 0,
+   "s": "Giura il contrario, «già mai non ruppi fede / al mio segnor» (vv. 74-75)."
+  },
+  {
+   "id": "c13.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Dopo il Giudizio i suicidi riavranno il proprio corpo e lo indosseranno.",
+   "a": 0,
+   "s": "Lo andranno a prendere, e resterà appeso all’albero, «ché non è giusto aver ciò ch’om si toglie» (v. 105)."
+  },
+  {
+   "id": "c13.17",
+   "k": "vf",
+   "l": 1,
+   "q": "I dannati della selva possono parlare soltanto quando vengono feriti.",
+   "a": 1,
+   "s": "Le Arpie, mangiando le foglie, «fanno dolore, e al dolor fenestra» (v. 102)."
+  },
+  {
+   "id": "c13.18",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali coppie di opposti usa Dante per descrivere la selva (vv. 4-6)?",
+   "o": [
+    [
+     "Fiori profumati e fango",
+     0
+    ],
+    [
+     "Rami schietti e nodosi",
+     1
+    ],
+    [
+     "Fronde verdi e di colore fosco",
+     1
+    ],
+    [
+     "Frutti e spine velenose",
+     1
+    ],
+    [
+     "Alberi alti e cespugli bassi",
+     0
+    ]
+   ],
+   "s": "Le tre antitesi, costruite con «non… ma», tolgono al bosco tutto quello che lo rende piacevole."
+  },
+  {
+   "id": "c13.19",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale girone del settimo cerchio si trova la selva?",
+   "a": 2,
+   "s": "Nel secondo, quello dei violenti contro sé stessi e contro i propri beni."
+  },
+  {
+   "id": "c13.20",
+   "k": "br",
+   "l": 2,
+   "q": "Gli uccelli con il volto di donna che fanno il nido sui rami",
+   "a": [
+    "le Arpie",
+    "arpie"
+   ]
+  },
+  {
+   "id": "c13.21",
+   "k": "br",
+   "l": 2,
+   "q": "L’imperatore di cui Pier della Vigna teneva le chiavi del cuore",
+   "a": [
+    "Federico II",
+    "federico",
+    "Federigo"
+   ]
+  },
+  {
+   "id": "c13.22",
+   "k": "br",
+   "l": 2,
+   "q": "Il vizio delle corti che ha rovinato Pier della Vigna",
+   "a": [
+    "l'invidia",
+    "invidia"
+   ]
+  },
+  {
+   "id": "c13.23",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Il bosco al contrario",
+    "Il ramo spezzato",
+    "Le scuse di Virgilio e le chiavi del cuore",
+    "L’incendio dell’invidia",
+    "Come nasce un albero",
+    "La caccia",
+    "Il cespuglio di Firenze"
+   ],
+   "y": [
+    "vv. 1-21",
+    "vv. 22-45",
+    "vv. 46-63",
+    "vv. 64-78",
+    "vv. 79-108",
+    "vv. 109-129",
+    "vv. 130-151"
+   ]
+  },
+  {
+   "id": "c13.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 4-9.",
+   "fmt": "v",
+   "a": 4,
+   "b": 9,
+   "v": [
+    "Non fronda verde, ma di color {{fosco}};",
+    "non rami schietti, ma nodosi e ’{{nvolti}};",
+    "non pomi v’eran, ma stecchi con tòsco.",
+    "Non han sì aspri sterpi né sì {{folti}}",
+    "quelle fiere selvagge che ’n odio {{hanno}}",
+    "tra Cecina e Corneto i luoghi {{cólti}}."
+   ],
+   "alt": [
+    [
+     "bosco",
+     "fece"
+    ],
+    [
+     "folti",
+     "rimase"
+    ],
+    [
+     "cólti",
+     "spoglie"
+    ],
+    [
+     "fanno",
+     "guai"
+    ],
+    [
+     "folti",
+     "rifondarno"
+    ]
+   ],
+   "ex": [
+    "tace",
+    "correnti",
+    "giace"
+   ]
+  },
+  {
+   "id": "c13.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 70-78.",
+   "fmt": "v",
+   "a": 70,
+   "b": 78,
+   "v": [
+    "L’animo mio, per disdegnoso {{gusto}},",
+    "credendo col morir fuggir {{disdegno}},",
+    "ingiusto fece me contra me giusto.",
+    "Per le nove radici d’esto {{legno}}",
+    "vi giuro che già mai non ruppi {{fede}}",
+    "al mio segnor, che fu d’onor sì {{degno}}.",
+    "E se di voi alcun nel mondo riede,",
+    "conforti la memoria mia, che giace",
+    "ancor del colpo che ’nvidia le diede»."
+   ],
+   "alt": [
+    [
+     "questo",
+     "rimase"
+    ],
+    [
+     "degno",
+     "case"
+    ],
+    [
+     "degno",
+     "credesse"
+    ],
+    [
+     "riede",
+     "schiante"
+    ],
+    [
+     "disdegno",
+     "tace"
+    ]
+   ],
+   "ex": [
+    "Toppo",
+    "prima",
+    "dolenti"
+   ]
+  },
+  {
+   "id": "c13.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 10-18.",
+   "fmt": "v",
+   "a": 10,
+   "b": 18,
+   "v": [
+    "Quivi le brutte Arpie lor nidi {{fanno}},",
+    "che cacciar de le Strofade i Troiani",
+    "con tristo annunzio di futuro {{danno}}.",
+    "Ali hanno late, e colli e visi {{umani}},",
+    "piè con artigli, e pennuto ’l gran ventre;",
+    "fanno lamenti in su li alberi {{strani}}.",
+    "E ’l buon maestro «Prima che più entre,",
+    "sappi che se’ nel secondo girone»,",
+    "mi cominciò a dire, «e sarai {{mentre}}"
+   ],
+   "alt": [
+    [
+     "danno",
+     "dire"
+    ],
+    [
+     "fanno",
+     "priega"
+    ],
+    [
+     "Troiani",
+     "spiega"
+    ],
+    [
+     "umani",
+     "gusto"
+    ],
+    [
+     "ventre",
+     "sermo"
+    ]
+   ],
+   "ex": [
+    "satisfaccia",
+    "pesa",
+    "catena"
+   ]
+  },
+  {
+   "id": "c13.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 22-30.",
+   "fmt": "v",
+   "a": 22,
+   "b": 30,
+   "v": [
+    "Io sentia d’ogne parte trarre {{guai}}",
+    "e non vedea persona che ’l {{facesse}};",
+    "per ch’io tutto smarrito m’{{arrestai}}.",
+    "Cred’ïo ch’ei credette ch’io {{credesse}}",
+    "che tante voci uscisser, tra quei bronchi,",
+    "da gente che per noi si nascondesse.",
+    "Però disse ’l maestro: «Se tu tronchi",
+    "qualche fraschetta d’una d’este piante,",
+    "li pensier c’hai si faran tutti {{monchi}}»."
+   ],
+   "alt": [
+    [
+     "nvolti",
+     "fece"
+    ],
+    [
+     "nascondesse",
+     "molesta"
+    ],
+    [
+     "riede",
+     "accora"
+    ],
+    [
+     "nascondesse",
+     "tronchi"
+    ],
+    [
+     "tronchi",
+     "scelta"
+    ]
+   ],
+   "ex": [
+    "geme",
+    "indarno",
+    "spiega"
+   ]
+  },
+  {
+   "id": "c13.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 19-27 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "non arriverai all’orribile sabbione. Perciò ({{Però}}) guarda bene; vedrai cose che, se te le dicessi, toglierebbero ({{torrien}}) ogni fiducia al mio discorso ({{sermone}})». Da tutte le parti sentivo levarsi gemiti ({{guai}}), e non vedevo nessuno che li facesse; perciò mi fermai, completamente smarrito. Credo che lui credesse che io credessi che tutte quelle voci uscissero, fra quei tronchi ({{bronchi}}), da gente che si nascondeva per causa nostra ({{per noi}})."
+   ],
+   "alt": [
+    [
+     "m’accora",
+     "late"
+    ],
+    [
+     "giovato",
+     "bramose"
+    ],
+    [
+     "disdegnoso gusto",
+     "schiante"
+    ],
+    [
+     "passo",
+     "strazio"
+    ],
+    [
+     "si spiega",
+     "li lece"
+    ],
+    [
+     "rosta",
+     "rinfreschi"
+    ]
+   ],
+   "ex": [
+    "stormire",
+    "m’adeschi",
+    "disvelta"
+   ],
+   "a": 19,
+   "b": 27
+  },
+  {
+   "id": "c13.29",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 124-132 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Dietro di loro la selva era piena di cagne nere, affamate ({{bramose}}) e veloci ({{correnti}}) come levrieri ({{veltri}}) appena liberati dalla catena. Su quello che si era acquattato ({{s’appiattò}}) affondarono i denti, e lo sbranarono pezzo per pezzo; poi se ne portarono via le membra doloranti. La mia guida allora mi prese per mano e mi portò ({{menommi}}) al cespuglio che piangeva, inutilmente ({{in vano}}), dalle ferite sanguinanti."
+   ],
+   "alt": [
+    [
+     "fede portai",
+     "cigola"
+    ],
+    [
+     "cesto",
+     "costa"
+    ],
+    [
+     "legno",
+     "mutò"
+    ],
+    [
+     "luoghi cólti",
+     "bruno"
+    ],
+    [
+     "indarno",
+     "cima"
+    ],
+    [
+     "vista",
+     "putti"
+    ]
+   ],
+   "ex": [
+    "brutte",
+    "nove",
+    "giovato"
+   ],
+   "a": 124,
+   "b": 132
+  },
+  {
+   "id": "c13.30",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Quivi le brutte Arpie lor nidi fanno, / che cacciar de le Strofade i Troiani / con tristo annunzio di futuro danno.",
+     "Qui fanno il nido le orrende Arpie, che scacciarono i Troiani dalle Strofadi annunciando loro tristemente la sventura che li attendeva."
+    ],
+    [
+     "di dirne come l’anima si lega / in questi nocchi; e dinne, se tu puoi, / s’alcuna mai di tai membra si spiega».",
+     "Dirci come l’anima si lega a questi tronchi nodosi; e dicci, se puoi, se qualcuna si scioglie mai da membra come queste»."
+    ],
+    [
+     "Allor soffiò il tronco forte, e poi / si convertì quel vento in cotal voce: / «Brievemente sarà risposto a voi.",
+     "Allora il tronco soffiò forte, e poi quel soffio si cambiò in questa voce: «Vi risponderò in poche parole."
+    ],
+    [
+     "Cade in la selva, e non l’è parte scelta; / ma là dove fortuna la balestra, / quivi germoglia come gran di spelta.",
+     "Cade nella selva, e non ha un posto scelto per lei; ma là dove il caso la scaglia, lì germoglia come un chicco di spelta."
+    ]
+   ],
+   "s": "I versi sono 10-12, 88-90, 91-93, 97-99."
+  },
+  {
+   "id": "c13.31",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Allor soffiò il tronco forte, e poi / si convertì quel vento in cotal voce: / «Brievemente sarà risposto a voi.",
+    "Quando si parte l’anima feroce / dal corpo ond’ella stessa s’è disvelta, / Minòs la manda a la settima foce.",
+    "Cade in la selva, e non l’è parte scelta; / ma là dove fortuna la balestra, / quivi germoglia come gran di spelta.",
+    "Surge in vermena e in pianta silvestra: / l’Arpie, pascendo poi de le sue foglie, / fanno dolore, e al dolor fenestra.",
+    "Come l’altre verrem per nostre spoglie, / ma non però ch’alcuna sen rivesta, / ché non è giusto aver ciò ch’om si toglie."
+   ],
+   "y": [
+    "vv. 91-93",
+    "vv. 94-96",
+    "vv. 97-99",
+    "vv. 100-102",
+    "vv. 103-105"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c13.32",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano il poliptoto.",
+   "v": [
+    "_Cred’ïo_ ch’ei _credette_ ch’io _credesse_"
+   ],
+   "a": 25,
+   "s": "Al v. 25 i pensieri di Dante e di Virgilio si rincorrono come rami intrecciati; ai vv. 67-68 il verbo passa da una persona all’altra come una fiamma.",
+   "f": "Poliptoto"
+  },
+  {
+   "id": "c13.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_come veltri_ ch’uscisser di catena."
+   ],
+   "a": 126,
+   "s": "I paragoni vengono dal camino, dai campi e dalla caccia, cioè da esperienze che i lettori di Dante conoscevano bene, e rendono credibile una scena che nessuno ha visto.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c13.34",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "che ’ _lieti onor_ tornaro in _tristi lutti._"
+   ],
+   "a": 69,
+   "s": "Il bosco è il contrario di un bosco, gli uomini sono diventati sterpi, gli onori lutti. Chi parla ha visto la propria vita rovesciarsi.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c13.35",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "E ’l tronco: «Sì col dolce dir _m’adeschi,_ / ch’i’ non posso tacere; e voi non gravi / perch’ïo un poco a ragionar _m’inveschi._ (v. 55)",
+     "Metafora"
+    ],
+    [
+     "_Cred’ïo_ ch’ei _credette_ ch’io _credesse_ (v. 25)",
+     "Poliptoto"
+    ],
+    [
+     "_La meretrice_ che mai da l’ospizio / di Cesare _non torse li occhi putti,_ / morte comune e de le corti vizio, (v. 64)",
+     "Personificazione"
+    ],
+    [
+     "quivi germoglia _come gran di spelta._ (v. 99)",
+     "Similitudine"
+    ],
+    [
+     "Non fronda _verde,_ ma di _color fosco;_ (v. 4)",
+     "Antitesi"
+    ]
+   ]
+  },
+  {
+   "id": "c13.36",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni espressione al significato che ha nel canto.",
+   "c": [
+    [
+     "«tanto ch’i’ ne perde’ li sonni e’ polsi» (v. 63)",
+     "Pier ha sacrificato al suo incarico il riposo e la vita"
+    ],
+    [
+     "«tenni ambo le chiavi / del cor di Federigo» (vv. 58-59)",
+     "la fiducia completa dell’imperatore"
+    ],
+    [
+     "«a brano a brano» (v. 128)",
+     "le cagne dilaniano Iacopo pezzo per pezzo"
+    ]
+   ]
+  },
+  {
+   "id": "c13.37",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Le Arpie nella selva dei suicidi",
+    "Farinata si alza dalla tomba",
+    "Gerione si posa sull’orlo del burrone",
+    "La pioggia di fuoco sul deserto di sabbia"
+   ],
+   "a": 0,
+   "im": "13-135",
+   "s": "Canto XIII, vv. 10-15."
+  },
+  {
+   "id": "c13.38",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Dante spezza un ramo, e il tronco grida",
+    "Virgilio indica Taide",
+    "Virgilio respinge Filippo Argenti",
+    "Farinata si alza dalla tomba"
+   ],
+   "a": 0,
+   "im": "13-137",
+   "s": "Canto XIII, vv. 31-33."
+  },
+  {
+   "id": "c13.39",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "13-137",
+   "z": [
+    [
+     "Il cespuglio che parla",
+     50,
+     42,
+     80,
+     95
+    ],
+    [
+     "Dante",
+     39,
+     30,
+     50,
+     78
+    ],
+    [
+     "Un’Arpia",
+     1,
+     63,
+     31,
+     99
+    ]
+   ],
+   "s": "Dante spezza un ramo, e il tronco grida, vv. 31-33."
+  },
+  {
+   "id": "c13.40",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca il punto da cui escono insieme parole e sangue.",
+   "im": "13-137",
+   "z": [
+    [
+     50,
+     42,
+     80,
+     95
+    ]
+   ],
+   "s": "Il cespuglio che parla. Dante spezza un ramo, e il tronco grida, vv. 31-33."
+  },
+  {
+   "id": "c13.41",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "13-135",
+     "Le Arpie nella selva dei suicidi"
+    ],
+    [
+     "13-137",
+     "Dante spezza un ramo, e il tronco grida"
+    ],
+    [
+     "13-143",
+     "La caccia agli scialacquatori"
+    ]
+   ]
+  }
+ ]
+}

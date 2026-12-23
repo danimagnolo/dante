@@ -1,0 +1,1582 @@
+{
+ "n": 22,
+ "r": "XXII",
+ "t": "Ciampolo e la zuffa dei diavoli",
+ "br": "Dante cammina con i dieci diavoli lungo la pece. I dannati affiorano per un attimo, come delfini o come rane, e si rituffano. Uno resta indietro e viene agganciato. È Ciampolo di Navarra, barattiere alla corte del re Tebaldo. Racconta di due colleghi sardi, frate Gomita e Michele Zanche, e propone di far uscire altri dannati se i diavoli si allontanano un poco. Appena quelli voltano le spalle si tuffa. Alichino e Calcabrina, furiosi, si azzuffano in volo e cadono nella pece. Dante e Virgilio se ne vanno.",
+ "pt": [
+  "Il canto è una beffa, in cui un dannato inganna i diavoli.",
+  "Le similitudini vengono dal mondo degli animali, delfini, rane, topo e gatte, anatra e falco.",
+  "Ciampolo mostra come funziona la baratteria, offrire qualcosa per ottenere di più.",
+  "I diavoli finiscono nella pece che dovevano sorvegliare."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), quinta bolgia, sull’argine lungo la pece"
+  ],
+  [
+   "Custode",
+   "I Malebranche, e in particolare la squadra di dieci guidata da Barbariccia"
+  ],
+  [
+   "Peccatori",
+   "Barattieri, cioè chi ha usato le cariche pubbliche per arricchirsi"
+  ],
+  [
+   "Pena",
+   "Immersi nella pece bollente; chi affiora viene preso con gli uncini"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso le sette del mattino"
+  ]
+ ],
+ "contr": "È quello del canto precedente. I barattieri in vita hanno lavorato di nascosto, e adesso stanno sotto una superficie nera che nasconde tutto. Qui però vediamo la pena in azione. Hanno continuato anche da morti a fare quello che sapevano fare, accordarsi sottobanco, mandarsi segnali, imbrogliare chi li sorveglia.",
+ "intro": [
+  "Il canto XXII è la seconda puntata della commedia dei diavoli. I dieci accompagnatori mandati da Malacoda pescano dalla pece un dannato, lo interrogano a colpi di uncino, e lui, uno contro dieci, li imbroglia tutti. Dante e Virgilio fanno da spettatori, e se ne vanno quando la scorta che doveva proteggerli è occupata a ripescare due dei suoi.",
+  "Riprendiamo da dove eravamo rimasti, e cioè da una scoreggia. Barbariccia aveva dato il segnale di partenza nel modo che sapete, e il drappello si era messo in marcia lungo l’argine. Malacoda aveva promesso ai due poeti un ponte che non esiste, Virgilio gli aveva creduto, e Dante no.",
+  "Nel canto di oggi non succede quasi niente di quello che ci aspettiamo. L’inganno preparato per Dante e Virgilio resta in sospeso, e al centro della scena arriva un altro, un dannato senza nome che viene dalla Navarra, un piccolo regno a cavallo dei Pirenei. I commentatori antichi lo hanno chiamato Ciampolo, e così lo chiameremo anche noi. È un uomo che di mestiere imbrogliava, e stavolta, per una volta sola, viene voglia di fare il tifo per lui."
+ ],
+ "parti": [
+  {
+   "t": "Una marcia mai sentita",
+   "bl": [
+    {
+     "a": 1,
+     "b": 15,
+     "p": "Di uomini a cavallo ne ho visti, quando levavano le tende, quando andavano all’assalto, quando sfilavano, e anche quando scappavano per portare a casa la pelle. Ad Arezzo, dalle vostre parti, ho visto gli esploratori e i predoni, e altrove le mischie dei tornei e le sfide con la lancia; una volta al suono delle trombe, un’altra delle campane, o dei tamburi, o dei fuochi accesi sulle torri, con roba di casa nostra e con roba forestiera. Ma a uno strumento così bizzarro non avevo mai visto ubbidire né chi va a cavallo, né chi va a piedi, né una nave che si orienta sulla costa o sulle stelle. Camminavamo in mezzo ai dieci demoni. Bella compagnia, da far paura; ma del resto, in chiesa si sta con i santi e all’osteria con i beoni.",
+     "c": [
+      "Dante si mette in posa. Con l’aria di un vecchio soldato ci elenca tutto quello che ha visto in guerra, accampamenti, assalti, parate, ritirate, e poi i tornei, e poi gli strumenti, trombe, campane, tamburi, segnali di fumo. Si va avanti per nove versi e ci si domanda dove voglia arrivare. Arriva al decimo, quando conclude che uno strumento come quello di Barbariccia non gli era mai capitato. Tutta l’enumerazione, solenne come un proclama, serve a commentare una scoreggia.",
+      "La battuta funziona perché i ricordi sono veri. Gli Aretini, che Dante chiama per nome, avevano combattuto contro Firenze a Campaldino l’11 giugno 1289, e fra i cavalieri fiorentini della prima fila c’era lui, che aveva ventiquattro anni. Prende una cosa che gli era costata paura, l’epica della battaglia, e la usa per misurare un rumore.",
+      "Poi torna al presente con un proverbio. «Ahi fiera compagnia! ma ne la chiesa / coi santi, e in taverna coi ghiottoni». Ghiottone voleva dire furfante, gente da bettola. All’Inferno si viaggia con i diavoli, e non si può pretendere di meglio. Il proverbio piacque. Qualche decennio dopo un mercante fiorentino, Paolo da Certaldo, lo riprese in un suo libro di consigli per vivere bene. Chi ha fatto una gita aziendale sa che non ha perso valore."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 15
+  },
+  {
+   "t": "Delfini, rane e una lontra",
+   "bl": [
+    {
+     "a": 16,
+     "b": 30,
+     "p": "Io avevo occhi soltanto per la pece, perché volevo capire bene com’era la bolgia e chi ci cuoceva dentro. Avete presente i delfini, che curvando il dorso avvisano i naviganti di provvedere a mettere in salvo la barca? Così di tanto in tanto un dannato, per soffrire un po’ meno, tirava fuori la schiena e la faceva sparire più veloce di un fulmine. E avete presente i ranocchi lungo un fossato, che fuori dall’acqua tengono soltanto il muso, mentre le zampe e la pancia non si vedono? Così erano i peccatori, tutt’intorno; e appena arrivava Barbariccia si rimettevano sotto, nel bollore.",
+     "c": [
+      "Dante non si fida dei diavoli e fa una cosa intelligente, guarda da un’altra parte. Nella pece, che nel canto precedente sembrava vuota, comincia a vedere movimento. Le schiene spuntano e spariscono, e gli ricordano i delfini. Nel Medioevo si credeva che quando saltavano fuori dall’acqua avvertissero i marinai di una tempesta in arrivo. È un’immagine bella e persino gentile, e dura tre versi.",
+      "Subito dopo i delfini diventano ranocchi. Non c’è più il mare aperto, c’è un fosso, e dal fosso spuntano dei musi. Guardate come si abbassa il paragone, dal mare allo stagno, da un animale che salva gli uomini a uno che si tuffa appena sente un passo. Quei musi appartenevano a giudici, a vicari, a gente che dava udienza.",
+      "Notate anche che questi dannati hanno imparato a fregare il regolamento. Sarebbero condannati a stare sotto, e stanno a galla finché non passa la ronda. Chi ha fatto il militare, o un turno di notte, ha già visto la scena."
+     ]
+    },
+    {
+     "a": 31,
+     "b": 45,
+     "p": "Ne vidi uno, e mi vengono ancora i brividi, che tardava a muoversi, come quando fra le rane ce n’è una che resta lì e l’altra balza via. Graffiacane, il più vicino, gli infilò l’uncino nei capelli incollati dalla pece e lo sollevò, e a me sembrò di vedere una lontra. Come si chiamavano lo sapevo, perché ero stato attento quando Malacoda li sceglieva e poi quando si davano la voce fra loro. «Forza, Rubicante, affonda le unghie e levagli la pelle!», urlavano in coro quelle canaglie. Dissi allora: «Maestro, guarda se riesci a scoprire chi è quel poveraccio che i suoi nemici hanno catturato».",
+     "c": [
+      "Uno tarda un secondo di troppo. Graffiacane lo aggancia per i capelli e lo tira su, lungo, nero e gocciolante, e a Dante viene in mente una lontra. Chi l’ha vista uscire dall’acqua con il pelo lucido capisce che il paragone è esatto. Da noi per quasi trent’anni è stato difficile verificarlo, perché in Svizzera la lontra era scomparsa. L’ultima era stata vista nel 1989 sul lago di Neuchâtel. Poi è tornata, e nel 2017 le tracce trovate in alta Leventina hanno confermato che c’era di nuovo anche in Ticino.",
+      "La lontra era cacciata per la pelliccia, e infatti i diavoli gridano a Rubicante di scuoiare il prigioniero. Dante confessa che al ricordo gli si accappona ancora la pelle. In questo canto si ride spesso, e ogni tanto ci viene ricordato di che cosa stiamo ridendo."
+     ]
+    }
+   ],
+   "a": 16,
+   "b": 45
+  },
+  {
+   "t": "Il curriculum di Ciampolo",
+   "bl": [
+    {
+     "a": 46,
+     "b": 63,
+     "p": "La mia guida gli andò vicino e s’informò sul suo paese. Quello rispose: «Vengo dal regno di Navarra. Fu mia madre a collocarmi come servitore presso un nobile, dato che mi aveva messo al mondo con un mascalzone che si era mangiato tutto e poi si era tolto di mezzo. Più tardi entrai nella casa del buon re Tebaldo, e fu là che mi diedi alla corruzione; e in questo forno ne sto pagando le spese». Ciriatto, al quale sporgevano dalla bocca due zanne da cinghiale, gli fece sentire quanto tagliava una di quelle. Il topo era caduto in mezzo a gatti spietati; ma Barbariccia lo serrò fra le braccia e ordinò: «Fermi là, lo reggo io». Poi si voltò verso il mio maestro: «Se hai altre domande falle adesso», gli disse, «prima che me lo riducano in pezzi».",
+     "c": [
+      "Con un uncino nei capelli e dieci diavoli intorno, quest’uomo risponde con ordine, come a un colloquio di lavoro. Luogo di nascita, situazione familiare, primo impiego, secondo impiego. La madre lo aveva messo a servizio da ragazzo, perché il padre aveva distrutto «sé» e «sue cose». Era partito dal basso, aveva lavorato, era arrivato nella casa del re. Poi aggiunge l’ultima riga. «Quivi mi misi a far baratteria». Lo dice come si dice che ci si è messi a fare il contabile.",
+      "È la prima volta che un barattiere parla, e vale la pena di notare che non ha scuse. Non racconta di essere stato trascinato, non accusa nessuno. Aveva un padrone buono, «buon re Tebaldo», e lo ha derubato. Dante non sapeva molto di lui, e nemmeno noi. Forse gli interessava così, un funzionario qualunque.",
+      "Intanto Ciriatto lo assaggia con una zanna, e il verbo è «sdruscia», quello che si usa per la stoffa che si strappa. Arriva il secondo proverbio del canto, «Tra male gatte era venuto ’l sorco», il topo era finito tra i gatti sbagliati. Barbariccia lo prende fra le braccia, e il gesto sembra quasi affettuoso. Vuole soltanto essere lui a decidere quando si comincia."
+     ]
+    },
+    {
+     "a": 64,
+     "b": 75,
+     "p": "Allora la guida: «Dimmi, sotto la pece, fra gli altri delinquenti, c’è qualche italiano di tua conoscenza?». E quello: «Poco fa stavo con uno che abitava da quelle parti. Magari fossi ancora là sotto con lui, che di artigli e di ferri non mi importerebbe niente!». «Adesso basta, abbiamo aspettato anche troppo», sbottò Libicocco; gli piantò il gancio nel braccio, diede uno strattone e si prese un brandello di muscolo. Pure Draghignazzo cercò di acchiapparlo, più in basso, alle gambe; sicché il loro caporale girò su sé stesso fulminandoli tutti con lo sguardo.",
+     "c": [
+      "Virgilio fa le domande di Dante, e Dante vuole sapere sempre la stessa cosa, se fra i dannati c’è qualcuno dei nostri. Ciampolo comincia a rispondere e si lascia scappare un sospiro, come vorrebbe essere ancora là sotto. La pece bollente, vista da fuori, è diventata casa.",
+      "Libicocco perde la pazienza, e gli porta via un pezzo di braccio. Draghignazzo mira alle gambe. Il «decurio», come Dante chiama Barbariccia con un grado dell’esercito romano, li ferma con un’occhiata. La squadra è questa, dieci violenti e un capo che fatica a tenerli. Varela-Portas osserva che i diavoli stanno esagerando, perché la pena voluta da Dio è la pece, e tutto il resto lo aggiungono loro per divertimento. Anche le guardie, insomma, fanno un uso privato di una funzione pubblica."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 75
+  },
+  {
+   "t": "Due colleghi sardi",
+   "bl": [
+    {
+     "a": 76,
+     "b": 96,
+     "p": "Tornata un po’ di calma, mentre lui continuava a fissare lo squarcio, la mia guida gli domandò subito: «Chi era l’uomo che hai lasciato, facendo male i tuoi conti, per avvicinarti alla sponda?». Rispose: «Frate Gomita, il gallurese, un pozzo di imbrogli. Gli consegnarono i nemici del suo padrone, e lui li sistemò così bene che ne parlano tutti con affetto. Incassò e li mise fuori senza tante formalità, parole sue; e pure nelle altre cariche, come corrotto, non era un dilettante, era un re. Sta sempre con lui don Michele Zanche del Logudoro, e quando attaccano a parlare della Sardegna non la smettono più. Povero me, guardate quello come mostra i denti! Andrei avanti, ma temo che si stia preparando a darmi una bella ripassata». Il gran comandante si rivolse a Farfarello, che roteava gli occhi pronto a colpire, e lo fulminò: «Via di lì, uccellaccio!».",
+     "c": [
+      "Ciampolo si guarda la ferita, e appena gli fanno una domanda torna a essere un buon conversatore. Il collega che ha lasciato sotto la pece è frate Gomita, vicario di Nino Visconti in Gallura. Gli avevano affidato dei prigionieri, e lui li aveva lasciati scappare dietro pagamento. I prigionieri, spiega Ciampolo, ne parlano benissimo. È ironia di prima qualità, e descrive la corruzione dal punto di vista del cliente soddisfatto.",
+      "C’è anche un’espressione tecnica, «di piano», che nel linguaggio dei tribunali indicava una procedura sbrigativa, senza dibattimento. Ciampolo precisa che sono parole di Gomita, «sì com’e’ dice». L’imbroglione usa la formula giusta, e il documento sarà stato senz’altro in regola. Il suo signore, quando se ne accorse, lo fece impiccare.",
+      "Poi c’è Michele Zanche, che governava il Logudoro. Morirà assassinato dal genero durante un banchetto, e il genero lo incontreremo in fondo all’Inferno, nel ghiaccio. Di questi due signori Ciampolo racconta una cosa che ce li rende quasi simpatici. Sotto la pece, al buio, parlano della Sardegna e la loro lingua non si stanca mai. Chi vive lontano da casa e trova un compaesano al bar sa come va a finire la serata.",
+      "Il racconto si ferma perché Farfarello sta strabuzzando gli occhi. «Ahimè, guardate quello», dice in sostanza Ciampolo, e chiama grattarsi la tigna quello che il diavolo gli vuole fare. Barbariccia caccia il suo soldato chiamandolo uccellaccio, e Dante promuove Barbariccia a «gran proposto», comandante supremo. Sono tutti molto cerimoniosi, per essere dove sono."
+     ]
+    }
+   ],
+   "a": 76,
+   "b": 96
+  },
+  {
+   "t": "La proposta",
+   "bl": [
+    {
+     "a": 97,
+     "b": 111,
+     "p": "«Vi interessa incontrare qualche toscano o qualche lombardo?», ripartì quello ancora tremante. «Posso farli uscire. Basta che i Malebranche si tirino un po’ indietro, se no i miei hanno paura delle rappresaglie. Io rimango qui seduto, e al mio posto ne avrete sette, appena faccio quel fischio che tra noi è il segnale quando uno è di fuori». Cagnazzo, a sentirlo, tirò su il muso e scrollò la testa: «Ma sentitelo, che bel tranello, per tornarsene a mollo!». E l’altro, che di reti da tendere aveva un magazzino: «Eh già, sono proprio un furfante, se vado a cercare guai più grossi per i miei amici».",
+     "c": [
+      "Guardate come lavora un professionista. Ciampolo è ferito, circondato e disarmato, e ha capito due cose. Ai poeti interessano gli italiani, ai diavoli interessano altre vittime. Costruisce allora un’offerta che accontenta tutti. Voi avrete i vostri toscani, voi avrete sette dannati al posto di uno, e io resto seduto qui. In cambio chiede un dettaglio, che i diavoli si spostino un po’, per una ragione di sicurezza.",
+      "Per rendere credibile la proposta consegna perfino un segreto. Sotto la pece i barattieri hanno un sistema di allarme. Chi esce e trova la via libera fischia, e gli altri salgono. Non sappiamo se sia vero. È comunque un bel modo di vendere i compagni, o di fingere di venderli.",
+      "Cagnazzo non ci casca, e dice chiaro e tondo che è un trucco per buttarsi di sotto. A questo punto la trattativa sarebbe finita, se Ciampolo fosse uno che si difende. Invece dà ragione all’accusatore. Certo che sono un malizioso, dice, sto mettendo nei guai i miei compagni. Prende la parola «malizia» e la fa diventare un’altra cosa, il dispiacere di un traditore. Tenete a mente la tecnica, perché vi capiterà di incontrarla."
+     ]
+    },
+    {
+     "a": 112,
+     "b": 117,
+     "p": "Alichino non resistette, e contro il parere degli altri gli ribatté: «Se ti tuffi, sta’ sicuro che non mi metto a rincorrerti a piedi, io la pece la sorvolo. Via tutti dall’altura, e che la scarpata ci copra; voglio proprio vedere se uno come te ne vale dieci come noi».",
+     "c": [
+      "L’esca la prende Alichino, che non sopporta l’idea di essere battuto. Non gli interessano i sette dannati, gli interessa la gara. Io ho le ali, dice, e tu no. È lui che convince i compagni ad allontanarsi dalla cima e a nascondersi dietro l’argine. Ciampolo non ha dovuto fare altro che aspettare il più vanitoso.",
+      "Contate quante volte, in questo canto e nel precedente, qualcuno viene ingannato perché si sente sicuro. Virgilio si fidava della propria esperienza, Alichino delle proprie ali. Cagnazzo, che aveva capito tutto, si adegua alla maggioranza."
+     ]
+    }
+   ],
+   "a": 97,
+   "b": 117
+  },
+  {
+   "t": "Il salto",
+   "bl": [
+    {
+     "a": 118,
+     "b": 132,
+     "p": "Lettore, adesso ascolta che gioco nuovo. Guardarono tutti dall’altra parte, e il primo a farlo fu quello che era stato il più restio. Il Navarrese azzeccò il momento: si piantò bene sui piedi, e in un lampo si tuffò e fu libero da quello che gli preparavano. Se ne sentirono tutti colpevoli, specialmente il responsabile del pasticcio, che gli si avventò dietro strillando: «Sei mio!». Fu inutile, perché la paura corse più in fretta delle ali. Uno scomparve là sotto, e l’altro dovette impennarsi e tornare su; fa così anche l’anatra, che si immerge di colpo quando ha il falco addosso, e a lui non resta che riprendere quota, furioso e malconcio.",
+     "c": [
+      "«O tu che leggi, udirai nuovo ludo». Dante si affaccia dal sipario e annuncia il numero. «Ludo» vuol dire gioco, e nel latino medievale era anche il nome delle rappresentazioni sacre. Paolo Pizzimento ha preso questo verso come titolo di un saggio in cui mostra che l’episodio è costruito come uno spettacolo, con l’argine al posto del palco, le entrate, le uscite, i diavoli che fanno i giullari e il pubblico chiamato per nome.",
+      "Poi tutto accade in un verso e mezzo. I diavoli si voltano, e il primo a voltarsi è Cagnazzo, il sospettoso. Ciampolo punta i piedi, salta, sparisce. Leggete ad alta voce «e in un punto / saltò», e sentirete che il verbo arriva all’inizio della riga, dopo una pausa, quando il piede è già staccato da terra.",
+      "Alichino grida «Tu se’ giunto», ti ho preso, e non ha preso niente. «L’ali al sospetto / non potero avanzar», le ali non poterono superare la paura. Dante la racconta con una scena di caccia che i suoi lettori conoscevano bene, l’anatra che si tuffa e il falco che risale a mani vuote, «crucciato e rotto». Chi tifava per l’anatra può essere contento. Ciampolo ha vinto il diritto di tornare a bollire."
+     ]
+    }
+   ],
+   "a": 118,
+   "b": 132
+  },
+  {
+   "t": "La rissa",
+   "bl": [
+    {
+     "a": 133,
+     "b": 144,
+     "p": "A Calcabrina la presa in giro era andata di traverso, e gli stava volando alle spalle, sperando che il dannato ce la facesse, così da avere una scusa per menare le mani. Appena l’imbroglione non si vide più rivolse le unghie contro il collega, e gli si aggrappò in aria, sopra la pece. Ma nemmeno quello scherzava, era un rapace adulto e sapeva graffiare; e precipitarono insieme nel centro della palude che ribolliva. Con quella temperatura mollarono subito la presa, ma di riprendere il volo non se ne parlava, perché avevano le penne tutte incollate.",
+     "c": [
+      "Calcabrina vola dietro ad Alichino e sta facendo il tifo per il fuggitivo. Vuole che scappi, perché così avrà un motivo per picchiare il compagno. In un gruppo che si regge sulla violenza la colpa di un errore va per forza a qualcuno, e il conto si regola fra colleghi.",
+      "Si afferrano in volo come due rapaci e cadono. Il caldo li separa all’istante, e Dante lo chiama «sghermitor», colui che stacca gli artigli, una parola costruita apposta contro il «ghermito» di sei versi prima. Adesso hanno le ali invischiate e non possono alzarsi. I sorveglianti sono finiti nella pena che sorvegliavano, e nella bolgia in cui ci si invischia si sono invischiati pure loro."
+     ]
+    },
+    {
+     "a": 145,
+     "b": 151,
+     "p": "Barbariccia, avvilito come gli altri, ne spedì in volo quattro sulla riva di fronte, ognuno con il suo ferro, e quelli in un baleno si disposero chi da una parte e chi dall’altra; tesero i ganci ai due incollati, che sotto la scorza erano già ben rosolati. E noi ce ne andammo, lasciandoli in quel guaio.",
+     "c": [
+      "La squadra di soccorso parte, e i diavoli pescano i diavoli con gli stessi uncini con cui pescavano i dannati. Nel canto precedente c’erano i cuochi che spingevano in fondo la carne, e adesso a cuocere sono i cuochi, «cotti dentro da la crosta». Il cerchio si chiude con un certo gusto.",
+      "Pizzimento, riprendendo Borsellino e Spitzer, spiega di chi sia il riso di queste pagine. È quello di un credente, che può ridere dei diavoli perché sa che hanno già perso. Le sacre rappresentazioni in piazza servivano anche a questo, a mostrare al pubblico ciò che temeva di più, e a fargli vedere che inciampa.",
+      "L’ultimo verso è il più silenzioso. «E noi lasciammo lor così ’mpacciati». Non c’è un saluto e non c’è un commento. Dante e Virgilio, dopo avere camminato per due canti in mezzo a una scorta che voleva far loro la pelle, vedono che sono tutti occupati, e se ne vanno. È l’idea migliore che sia venuta a qualcuno in questa bolgia. Resta da sapere se i diavoli, quando si saranno asciugati, la prenderanno con filosofia."
+     ]
+    }
+   ],
+   "a": 133,
+   "b": 151
+  }
+ ],
+ "dom": [
+  {
+   "q": "Leggete l’elenco dei vv. 1-9 e poi i vv. 10-12. Che effetto fa scoprire soltanto alla fine di che cosa si sta parlando?",
+   "r": "Il tono alto prepara una caduta nel ridicolo. È il meccanismo di molte barzellette, che fanno aspettare la conclusione.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Delfini, ranocchi, una lontra (vv. 19-36). Che cosa succede ai barattieri passando da un animale all’altro?",
+   "r": "L’animale è sempre meno libero, dal mare al fosso fino alla preda appesa a un uncino. Le persone che decidevano per gli altri sono ridotte a bestie che si nascondono.",
+   "o": [
+    "Chiediti quale paragone con gli animali usiamo ancora per descrivere qualcuno, e se sia sempre un insulto."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Nel racconto di Ciampolo (vv. 48-54) c’è qualcosa che lo giustifica?",
+   "r": "Un padre violento verso sé stesso e verso i beni, il lavoro da ragazzo, la mancanza di appoggi. Lui però non lo presenta come una scusa.",
+   "o": [
+    "Prova a discutere di quanto contino le condizioni di partenza e di chi, partendo dallo stesso punto, ha scelto diversamente."
+   ],
+   "i": 2
+  },
+  {
+   "q": "«Ciascun se ne loda» (v. 84). Chi è contento del lavoro di frate Gomita, e chi ci ha rimesso?",
+   "r": "Sono contenti i prigionieri che hanno pagato; ci ha rimesso il signore che si fidava, e con lui tutta la comunità.",
+   "o": [
+    "Chiediti di immaginare una situazione in cui un servizio è ottimo per il cliente e pessimo per tutti gli altri, e domandarsi come si faccia a scoprirlo se nessuno dei due si lamenta."
+   ],
+   "i": 3
+  },
+  {
+   "q": "Ciampolo offre qualcosa a ciascuno e chiede in cambio un piccolo spostamento (vv. 97-105). Dove avete già visto una proposta costruita così?",
+   "r": "Nelle vendite, nelle truffe, in certe trattative. La richiesta sembra ragionevole e sta proprio lì il trucco.",
+   "o": [
+    "Chiediti quale domanda avrebbero dovuto farsi i diavoli, per esempio perché un prigioniero si offra di aiutare chi lo tortura."
+   ],
+   "i": 4
+  },
+  {
+   "q": "Alla fine Ciampolo riesce a scappare, e finisce di nuovo nella pece. Ha vinto o ha perso?",
+   "r": "Ha battuto i diavoli con l’astuzia, ma la sua vittoria è tornare alla pena. Puoi notare che il suo talento è lo stesso che lo ha condannato.",
+   "o": [
+    "Chiediti se abbiano provato simpatia per lui, e perché."
+   ],
+   "i": 5
+  },
+  {
+   "q": "Chi ha imbrogliato chi, in questi due canti? Provate a ricostruire la catena.",
+   "r": "Malacoda inganna Virgilio, Ciampolo inganna i diavoli, Calcabrina approfitta dell’errore di Alichino, e i due poeti approfittano della rissa.",
+   "o": [
+    "Chiediti che cosa succede in un ambiente in cui tutti si aspettano un inganno, e se la furbizia basti a vincere."
+   ],
+   "i": 6
+  },
+  {
+   "q": "Ciampolo è intelligente, pronto e coraggioso. Perché tutto questo non basta a renderlo una persona da ammirare?",
+   "r": "Le sue qualità sono al servizio del solo interesse personale, e il piano passa anche attraverso il tradimento dei compagni.",
+   "o": [
+    "Prova a discutere della differenza fra furbizia e intelligenza, e di come un ambiente di lavoro premi l’una o l’altra."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Cagnazzo aveva capito tutto e non lo hanno ascoltato. Perché a volte chi ha ragione non viene creduto?",
+   "r": "Lo dice in modo brusco, Ciampolo ha la risposta pronta, Alichino trascina gli altri con la sfida. Puoi portare esempi di riunioni, di squadre, di gruppi di amici, e pensare a come si può far valere un dubbio.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "In questo canto ridiamo di persone che vengono torturate. Dante ce lo permette o ci mette alla prova?",
+   "r": "Il testo alterna le battute con particolari che fanno rabbrividire (vv. 31, 72). Non c’è una risposta sola. Si può ricordare che i dannati non muoiono, che i diavoli fanno ridere quanto loro, e chiedere in quali film o spettacoli succede qualcosa di simile.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Io vidi già cavalier muover campo,",
+  "e cominciare stormo e far lor mostra,",
+  "e talvolta partir per loro scampo;",
+  "corridor vidi per la terra vostra,",
+  "o Aretini, e vidi gir gualdane,",
+  "fedir torneamenti e correr giostra;",
+  "quando con trombe, e quando con campane,",
+  "con tamburi e con cenni di castella,",
+  "e con cose nostrali e con istrane;",
+  "né già con sì diversa cennamella",
+  "cavalier vidi muover né pedoni,",
+  "né nave a segno di terra o di stella.",
+  "Noi andavam con li diece demoni.",
+  "Ahi fiera compagnia! ma ne la chiesa",
+  "coi santi, e in taverna coi ghiottoni.",
+  "Pur a la pegola era la mia ’ntesa,",
+  "per veder de la bolgia ogne contegno",
+  "e de la gente ch’entro v’era incesa.",
+  "Come i dalfini, quando fanno segno",
+  "a’ marinar con l’arco de la schiena",
+  "che s’argomentin di campar lor legno,",
+  "talor così, ad alleggiar la pena,",
+  "mostrav’alcun de’ peccatori ’l dosso",
+  "e nascondea in men che non balena.",
+  "E come a l’orlo de l’acqua d’un fosso",
+  "stanno i ranocchi pur col muso fuori,",
+  "sì che celano i piedi e l’altro grosso,",
+  "sì stavan d’ogne parte i peccatori;",
+  "ma come s’appressava Barbariccia,",
+  "così si ritraén sotto i bollori.",
+  "I’ vidi, e anco il cor me n’accapriccia,",
+  "uno aspettar così, com’elli ’ncontra",
+  "ch’una rana rimane e l’altra spiccia;",
+  "e Graffiacan, che li era più di contra,",
+  "li arruncigliò le ’mpegolate chiome",
+  "e trassel sù, che mi parve una lontra.",
+  "I’ sapea già di tutti quanti ’l nome,",
+  "sì li notai quando fuorono eletti,",
+  "e poi ch’e’ si chiamaro, attesi come.",
+  "«O Rubicante, fa che tu li metti",
+  "li unghioni a dosso, sì che tu lo scuoi!»,",
+  "gridavan tutti insieme i maladetti.",
+  "E io: «Maestro mio, fa, se tu puoi,",
+  "che tu sappi chi è lo sciagurato",
+  "venuto a man de li avversari suoi».",
+  "Lo duca mio li s’accostò allato;",
+  "domandollo ond’ei fosse, e quei rispuose:",
+  "«I’ fui del regno di Navarra nato.",
+  "Mia madre a servo d’un segnor mi puose,",
+  "che m’avea generato d’un ribaldo,",
+  "distruggitor di sé e di sue cose.",
+  "Poi fui famiglia del buon re Tebaldo;",
+  "quivi mi misi a far baratteria,",
+  "di ch’io rendo ragione in questo caldo».",
+  "E Cirïatto, a cui di bocca uscia",
+  "d’ogne parte una sanna come a porco,",
+  "li fé sentir come l’una sdruscia.",
+  "Tra male gatte era venuto ’l sorco;",
+  "ma Barbariccia il chiuse con le braccia",
+  "e disse: «State in là, mentr’io lo ’nforco».",
+  "E al maestro mio volse la faccia;",
+  "«Domanda», disse, «ancor, se più disii",
+  "saper da lui, prima ch’altri ’l disfaccia».",
+  "Lo duca dunque: «Or dì: de li altri rii",
+  "conosci tu alcun che sia latino",
+  "sotto la pece?». E quelli: «I’ mi partii,",
+  "poco è, da un che fu di là vicino.",
+  "Così foss’io ancor con lui coperto,",
+  "ch’i’ non temerei unghia né uncino!».",
+  "E Libicocco «Troppo avem sofferto»,",
+  "disse; e preseli ’l braccio col runciglio,",
+  "sì che, stracciando, ne portò un lacerto.",
+  "Draghignazzo anco i volle dar di piglio",
+  "giuso a le gambe; onde ’l decurio loro",
+  "si volse intorno intorno con mal piglio.",
+  "Quand’elli un poco rappaciati fuoro,",
+  "a lui, ch’ancor mirava sua ferita,",
+  "domandò ’l duca mio sanza dimoro:",
+  "«Chi fu colui da cui mala partita",
+  "di’ che facesti per venire a proda?».",
+  "Ed ei rispuose: «Fu frate Gomita,",
+  "quel di Gallura, vasel d’ogne froda,",
+  "ch’ebbe i nemici di suo donno in mano,",
+  "e fé sì lor, che ciascun se ne loda.",
+  "Danar si tolse e lasciolli di piano,",
+  "sì com’e’ dice; e ne li altri offici anche",
+  "barattier fu non picciol, ma sovrano.",
+  "Usa con esso donno Michel Zanche",
+  "di Logodoro; e a dir di Sardigna",
+  "le lingue lor non si sentono stanche.",
+  "Omè, vedete l’altro che digrigna;",
+  "i’ direi anche, ma i’ temo ch’ello",
+  "non s’apparecchi a grattarmi la tigna».",
+  "E ’l gran proposto, vòlto a Farfarello",
+  "che stralunava li occhi per fedire,",
+  "disse: «Fatti ’n costà, malvagio uccello!».",
+  "«Se voi volete vedere o udire»,",
+  "ricominciò lo spaürato appresso,",
+  "«Toschi o Lombardi, io ne farò venire;",
+  "ma stieno i Malebranche un poco in cesso,",
+  "sì ch’ei non teman de le lor vendette;",
+  "e io, seggendo in questo loco stesso,",
+  "per un ch’io son, ne farò venir sette",
+  "quand’io suffolerò, com’è nostro uso",
+  "di fare allor che fori alcun si mette».",
+  "Cagnazzo a cotal motto levò ’l muso,",
+  "crollando ’l capo, e disse: «Odi malizia",
+  "ch’elli ha pensata per gittarsi giuso!».",
+  "Ond’ei, ch’avea lacciuoli a gran divizia,",
+  "rispuose: «Malizioso son io troppo,",
+  "quand’io procuro a’ mia maggior trestizia».",
+  "Alichin non si tenne e, di rintoppo",
+  "a li altri, disse a lui: «Se tu ti cali,",
+  "io non ti verrò dietro di gualoppo,",
+  "ma batterò sovra la pece l’ali.",
+  "Lascisi ’l collo, e sia la ripa scudo,",
+  "a veder se tu sol più di noi vali».",
+  "O tu che leggi, udirai nuovo ludo:",
+  "ciascun da l’altra costa li occhi volse,",
+  "quel prima, ch’a ciò fare era più crudo.",
+  "Lo Navarrese ben suo tempo colse;",
+  "fermò le piante a terra, e in un punto",
+  "saltò e dal proposto lor si sciolse.",
+  "Di che ciascun di colpa fu compunto,",
+  "ma quei più che cagion fu del difetto;",
+  "però si mosse e gridò: «Tu se’ giunto!».",
+  "Ma poco i valse: ché l’ali al sospetto",
+  "non potero avanzar; quelli andò sotto,",
+  "e quei drizzò volando suso il petto:",
+  "non altrimenti l’anitra di botto,",
+  "quando ’l falcon s’appressa, giù s’attuffa,",
+  "ed ei ritorna sù crucciato e rotto.",
+  "Irato Calcabrina de la buffa,",
+  "volando dietro li tenne, invaghito",
+  "che quei campasse per aver la zuffa;",
+  "e come ’l barattier fu disparito,",
+  "così volse li artigli al suo compagno,",
+  "e fu con lui sopra ’l fosso ghermito.",
+  "Ma l’altro fu bene sparvier grifagno",
+  "ad artigliar ben lui, e amendue",
+  "cadder nel mezzo del bogliente stagno.",
+  "Lo caldo sghermitor sùbito fue;",
+  "ma però di levarsi era neente,",
+  "sì avieno inviscate l’ali sue.",
+  "Barbariccia, con li altri suoi dolente,",
+  "quattro ne fé volar da l’altra costa",
+  "con tutt’i raffi, e assai prestamente",
+  "di qua, di là discesero a la posta;",
+  "porser li uncini verso li ’mpaniati,",
+  "ch’eran già cotti dentro da la crosta.",
+  "E noi lasciammo lor così ’mpacciati."
+ ],
+ "gd": {
+  "q": "Come riesce Ciampolo a ingannare i diavoli?",
+  "b": "Ciampolo promette di far uscire dalla pece altri dannati toscani e lombardi, se i diavoli si allontanano un poco. Loro sperano di avere più prede e accettano. Appena si girano, lui salta. Li ha vinti usando la loro avidità.",
+  "m": "Il piano ha tre passaggi. Ciampolo si guadagna attenzione rispondendo alle domande di Virgilio, poi lancia l’offerta, «per un ch’io son, ne farò venir sette» (v. 103), infine chiede una cosa piccola, che i Malebranche si facciano «un poco in cesso» (v. 100). Cagnazzo capisce, e Ciampolo rilancia con ironia, dicendosi «malizioso» (v. 110) perché procura guai ai compagni. Alichino, punto sul vivo, trasforma tutto in una gara di velocità. I diavoli voltano gli occhi, e «lo Navarrese ben suo tempo colse» (v. 121). È lo schema della baratteria trasportato nell’Inferno. Un barattiere offre un vantaggio a chi ha il potere e ottiene in cambio di essere lasciato in pace.",
+  "a": "La scena è costruita come una novella, con un ingannatore, una preda che diventa cacciatore, uno spettatore scettico e una rissa finale. Dante la introduce con un appello, «O tu che leggi, udirai nuovo ludo» (v. 118), e la parola «ludo» indica gioco e spettacolo. Il lettore è invitato a guardare la truffa nel momento in cui si compie.\n\nLa psicologia è precisa. Ciampolo fa leva su tre debolezze. L’avidità, perché sette dannati valgono più di uno. La curiosità, perché Virgilio e Dante vorrebbero incontrare degli italiani. L’orgoglio, perché Alichino non sopporta di essere considerato più lento. La richiesta è minima e ragionevole, e proprio per questo funziona. Cagnazzo ha visto giusto, e il gruppo non lo ascolta, un particolare che chi ha partecipato a una riunione riconosce.\n\nIl rapporto fra pena e colpa è evidente. I barattieri hanno trafficato di nascosto, e la pece permette loro di continuare, affiorando e sparendo. Il segnale convenuto, «quand’io suffolerò, com’è nostro uso / di fare allor che fori alcun si mette» (vv. 104-105), rivela una complicità organizzata anche fra i dannati. L’Inferno di questa bolgia funziona come un ufficio corrotto, con regole parallele.\n\nIl finale ribalta le posizioni. Calcabrina, contento di avere un pretesto, assale Alichino, i due si artigliano sopra il lago e cadono dentro. Il caldo li separa subito, e le ali invischiate li trattengono. I custodi condividono la pena dei prigionieri, e la beffa colpisce chi si credeva più furbo. Resta una nota di inquietudine, perché i dieci diavoli sono adesso furiosi, e il canto XXIII comincerà con la paura di essere inseguiti."
+ },
+ "noti": [
+  {
+   "a": 97,
+   "b": 108,
+   "p": "«Se volete vedere o ascoltare Toscani o Lombardi», riprese allora quel poveretto spaventato, «ve ne chiamo qualcuno. Però i Malebranche devono stare un po’ lontani, così che gli altri non abbiano paura di essere puniti; e io, senza muovermi da dove sono seduto, al posto mio che sono uno solo, ne farò venire sette, quando farò il fischio che usiamo noi ogni volta che uno esce». Sentendo questo Cagnazzo alzò il muso e scosse il capo: «Ma guarda che furbata ha escogitato per potersi buttare giù!».",
+   "s": "Ciampolo tende la trappola. Offre ai due poeti dei connazionali e ai diavoli delle nuove vittime, e chiede in cambio una cosa che sembra ragionevole. Tradisce anche i compagni, perché rivela il loro segnale segreto. Cagnazzo capisce tutto, e nessuno lo ascolta."
+  },
+  {
+   "a": 121,
+   "b": 132,
+   "p": "Il Navarrese colse l’attimo giusto; appoggiò bene i piedi per terra, e in un istante spiccò il salto e si sottrasse a ciò che volevano fargli. Tutti si sentirono punti dal rimorso, e più degli altri quello che aveva causato lo sbaglio; perciò si lanciò gridando: «Sei preso!». Ma non servì a niente, perché le ali non poterono essere più rapide della paura. Il dannato finì sotto, e il diavolo, in volo, dovette rialzare il petto, come quando l’anatra si tuffa all’improvviso perché il falco si avvicina, e lui se ne torna in alto stizzito e sconfitto.",
+   "s": "È il momento della beffa. Ciampolo, ferito e circondato, vince con la prontezza, e la sua paura è più veloce delle ali di Alichino. La similitudine con l’anatra e il falco ribalta i ruoli, perché la preda scappa e il cacciatore fa una brutta figura."
+  }
+ ],
+ "parole": [
+  [
+   "«ne la chiesa / coi santi, e in taverna coi ghiottoni» (vv. 14-15)",
+   "all’Inferno si viaggia con i diavoli, e bisogna adattarsi",
+   "si cita per dire che ci si adegua alla compagnia in cui ci si trova"
+  ],
+  [
+   "«in men che non balena» (v. 24)",
+   "i dannati spariscono più in fretta di un lampo",
+   "«in un baleno», «in men che non si dica»"
+  ]
+ ],
+ "aned": [
+  [
+   "Paolo da Certaldo riprende i vv. 13-15 nel «Libro di buoni costumi» (punto 65)",
+   "«Carte Romanze», Università di Milano (letto solo l’estratto)"
+  ],
+  [
+   "La scomparsa della lontra in Svizzera (ultimo avvistamento nel 1989, lago di Neuchâtel) e il ritorno, anche in alta Leventina",
+   "RSI, 5 febbraio 2017; tio.ch, 2026"
+  ],
+  [
+   "La gita aziendale, il turno di notte, il colloquio di lavoro, il cliente soddisfatto, il compaesano al bar, la proposta che accontenta tutti",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dalle note e dalle schede dell’edizione SEI vengono Campaldino, i segnali militari, i delfini, la lontra dei bestiari, le notizie antiche su Ciampolo, Gomita e Michele Zanche, «di piano», «ludo» come rappresentazione sacra, la caduta dei paragoni da un animale all’altro, i due diavoli cotti. Dal Dante Lab vengono la sequenza dell’inganno, l’ordine militare di Barbariccia, la fine di Gomita. Da Paolo Pizzimento vengono la lettura teatrale, i diavoli come giullari, il riso del credente (con Borsellino e Spitzer); da Juan Varela-Portas i diavoli come funzionari che abusano della funzione. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Al v. 123 «proposto» può essere il piano dei diavoli oppure il loro capo, Barbariccia, che teneva fermo Ciampolo. Al v. 98 «spaürato» è di solito inteso come impaurito, e qualcuno lo legge al contrario, senza più paura. Al v. 150 la «crosta» può essere quella della pece oppure la pelle bruciata. Il nome Ciampolo non è nel testo, e viene dai commentatori antichi.",
+ "coll": "Malacoda e la scorta in Inf. XXI; la fine dell’episodio in Inf. XXIII, 1-57; Michele Zanche e Branca Doria in Inf. XXXIII, 134-147; Nino Visconti, amico di Dante, in Purg. VIII; gli scialacquatori in Inf. XIII per il padre di Ciampolo.",
+ "bib": [
+  "Paolo Pizzimento, «\"O tu che leggi, udirai nuovo ludo\": teatro, riso e rito nella \"commedia dei diavoli\" (If XXI-XXIII)», in «Dante e l’arte», 9, 2022, pp. 11-28 (revistes.uab.cat).",
+  "Juan Varela-Portas de Orduña, «I barattieri o la perversione della legge», in «Luogo è in Inferno...». Viaggio a Malebolge, a cura di Guido Cappelli e Margherita De Blasi, Napoli, UniorPress, 2018, pp. 73 sgg. (unora.unior.it).",
+  "Note a Inferno XXII, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Ho visto in passato cavalieri levare il campo, attaccare battaglia (*stormo*), sfilare in parata (*mostra*), e a volte ritirarsi (*partir*) per salvarsi (*per loro scampo*);",
+  "ho visto soldati a cavallo (*corridor*) nella vostra terra, o Aretini, e ho visto fare scorrerie (*gualdane*), scontrarsi (*fedir*) nei tornei e correre nelle giostre,",
+  "ora (*quando*) con trombe e ora con campane, con tamburi e con segnali dai castelli (*cenni di castella*), e con strumenti nostri (*nostrali*) o di altri paesi (*istrane*);",
+  "ma non ho mai visto muoversi cavalieri o fanti (*pedoni*), o una nave che segue un segno di terra o di stella, al suono di un piffero (*cennamella*) così strano (*diversa*).",
+  "Noi camminavamo con i dieci demoni. Ah, che compagnia spaventosa (*fiera*)! Ma si sa: in chiesa con i santi, e all’osteria con i furfanti (*ghiottoni*).",
+  "Io badavo (*era la mia ’ntesa*) soltanto (*Pur*) alla pece (*pegola*), per vedere tutto ciò che la bolgia conteneva (*contegno*), e la gente che ci bruciava dentro (*incesa*).",
+  "Come i delfini, quando inarcando la schiena fanno segno ai marinai di darsi da fare (*s’argomentin*) per salvare (*campar*) la loro nave (*legno*),",
+  "così ogni tanto, per alleviare (*alleggiar*) la pena, qualche peccatore mostrava la schiena (*dosso*) e la rimetteva sotto più in fretta di un lampo (*in men che non balena*).",
+  "E come sul bordo dell’acqua di un fosso i ranocchi stanno con il solo muso fuori (*pur col muso*), e tengono nascosti (*celano*) i piedi e il resto del corpo (*l’altro grosso*),",
+  "così da ogni parte stavano i peccatori; ma non appena si avvicinava (*s’appressava*) Barbariccia, si ritiravano sotto la pece che bolliva (*i bollori*).",
+  "Vidi, e il cuore ne ha ancora i brividi (*me n’accapriccia*), uno che si attardava (*aspettar*), come succede (*’ncontra*) che una rana resta e l’altra schizza via (*spiccia*);",
+  "e Graffiacane, che gli stava più di fronte (*di contra*), gli agganciò (*arruncigliò*) i capelli impeciati (*’mpegolate chiome*) e lo tirò su, tanto che mi sembrò una lontra.",
+  "Sapevo già il nome di tutti, perché li avevo notati quando furono scelti (*eletti*), e poi, quando si chiamavano fra loro, ero stato attento (*attesi*) a come facevano.",
+  "«Rubicante, mettigli addosso gli artigli (*unghioni*) e spellalo (*lo scuoi*)!», gridavano tutti insieme quei maledetti.",
+  "E io: «Maestro mio, se ti è possibile, cerca di sapere chi è quel disgraziato (*sciagurato*) finito in mano (*venuto a man*) ai suoi nemici».",
+  "La mia guida gli si mise accanto (*s’accostò allato*); gli chiese di dove fosse, e quello rispose: «Sono nato nel regno di Navarra.",
+  "Mia madre mi mise a servizio (*a servo*) da un signore, perché mi aveva avuto da un poco di buono (*ribaldo*), che aveva rovinato sé stesso e il suo patrimonio (*sue cose*).",
+  "Poi fui al servizio (*famiglia*) del buon re Tebaldo; lì cominciai con la baratteria, e qui nel caldo ne pago il conto (*rendo ragione*)».",
+  "E Ciriatto, a cui da ogni lato della bocca usciva una zanna (*sanna*) come ai cinghiali (*a porco*), gli fece provare come una sola delle due sapesse squarciare (*sdruscia*).",
+  "Il topo (*sorco*) era capitato fra gatte cattive (*male gatte*); ma Barbariccia lo chiuse fra le braccia e disse: «State lontani, finché lo tengo stretto (*’nforco*)».",
+  "E girò la faccia verso il mio maestro: «Chiedi ancora», disse, «se vuoi sapere altro (*più disii*) da lui, prima che qualcuno lo faccia a pezzi (*’l disfaccia*)».",
+  "La guida allora: «Di’ dunque: fra gli altri colpevoli (*rii*) sotto la pece, conosci qualche italiano (*latino*)?». E lui: «Me ne sono andato,",
+  "poco fa (*poco è*), da uno che era di quelle parti (*di là vicino*). Ah, se fossi ancora coperto insieme a lui! Non avrei paura né di unghie né di uncini».",
+  "E Libicocco disse: «Abbiamo avuto troppa pazienza (*Troppo avem sofferto*)», e gli prese il braccio con l’uncino (*runciglio*), così che, strappando, se ne portò via un pezzo (*lacerto*).",
+  "Anche Draghignazzo volle afferrarlo (*dar di piglio*), giù alle gambe; e allora il loro capo (*decurio*) si guardò tutt’intorno con aria minacciosa (*mal piglio*).",
+  "Quando si furono un po’ calmati (*rappaciati*), a lui, che si guardava ancora la ferita, la mia guida chiese senza perdere tempo (*sanza dimoro*):",
+  "«Chi era quello da cui, a tuo dire, ti sei separato per tua sfortuna (*mala partita*) per venire a riva (*a proda*)?». E lui rispose: «Era frate Gomita,",
+  "quello di Gallura, contenitore (*vasel*) di ogni frode, che ebbe in mano i nemici del suo signore (*donno*), e li trattò in modo che tutti se ne dicono contenti (*se ne loda*).",
+  "Prese i soldi (*Danar si tolse*) e li lasciò andare alla svelta (*di piano*), come dice lui; e anche negli altri incarichi (*offici*) non fu un barattiere piccolo, ma il re dei barattieri (*sovrano*).",
+  "Lo frequenta (*Usa con esso*) don (*donno*) Michele Zanche di Logudoro; e a parlare (*a dir*) di Sardegna le loro lingue non si sentono mai stanche.",
+  "Ahimè, guardate quell’altro che digrigna i denti; direi di più (*direi anche*), ma ho paura che si prepari (*s’apparecchi*) a grattarmi la rogna (*tigna*)».",
+  "E il gran capo (*proposto*), girato verso Farfarello, che strabuzzava (*stralunava*) gli occhi per colpire (*fedire*), disse: «Spostati in là (*Fatti ’n costà*), uccellaccio!».",
+  "«Se volete vedere o sentire», ricominciò allora quello, tutto impaurito (*lo spaürato*), «dei Toscani o dei Lombardi, ve ne farò venire;",
+  "ma i Malebranche stiano un po’ in disparte (*in cesso*), perché gli altri non temano le loro vendette; e io, restando seduto (*seggendo*) in questo stesso punto,",
+  "da solo che sono, ne farò uscire parecchi (*sette*) con un fischio (*quand’io suffolerò*), come è nostra abitudine (*nostro uso*) quando qualcuno viene fuori (*fori alcun si mette*)».",
+  "A queste parole (*A cotal motto*) Cagnazzo alzò il muso, scuotendo (*crollando*) la testa, e disse: «Senti che furbata (*malizia*) si è inventato per buttarsi di sotto (*gittarsi giuso*)!».",
+  "E lui, che di trucchi (*lacciuoli*) ne aveva in gran quantità (*a gran divizia*), rispose: «Sono furbo davvero, se procuro ai miei compagni una pena (*trestizia*) più grande!».",
+  "Alichino non si trattenne (*non si tenne*) e, al contrario degli altri (*di rintoppo a li altri*), gli disse: «Se ti butti giù (*ti cali*), non ti correrò dietro al galoppo,",
+  "ma batterò le ali sopra la pece. Lasciamo la cima (*Lascisi ’l collo*), e l’argine (*ripa*) ci nasconda (*sia... scudo*), così vediamo se tu da solo vali più di noi».",
+  "O tu che leggi, sentirai un gioco mai visto (*nuovo ludo*): tutti girarono gli occhi verso l’altro versante (*costa*), e per primo quello che era più contrario (*più crudo*) a farlo.",
+  "Il Navarrese scelse bene il suo momento (*ben suo tempo colse*); puntò i piedi (*fermò le piante*) a terra, e in un attimo (*in un punto*) saltò e si liberò (*si sciolse*) dai loro piani (*proposto*).",
+  "Ciascuno si sentì pungere dalla colpa (*di colpa fu compunto*), ma più di tutti quello che aveva causato l’errore (*difetto*); perciò si lanciò e gridò: «Ti ho preso (*Tu se’ giunto*)!».",
+  "Ma gli servì a poco (*poco i valse*), perché le ali non riuscirono a superare (*avanzar*) la paura (*sospetto*): l’uno andò sotto, e l’altro, volando, raddrizzò il petto verso l’alto,",
+  "proprio come l’anatra si tuffa di colpo (*di botto*) quando il falco si avvicina, e lui torna su arrabbiato (*crucciato*) e battuto (*rotto*).",
+  "Calcabrina, infuriato per la beffa (*buffa*), gli volò dietro (*volando dietro li tenne*), contento (*invaghito*) che quello la scampasse (*campasse*), per avere il pretesto di una rissa (*zuffa*);",
+  "e quando il barattiere fu sparito, girò subito gli artigli contro il suo compagno, e si avvinghiò (*ghermito*) a lui sopra il fosso.",
+  "Ma l’altro fu un vero sparviero selvatico (*sparvier grifagno*) nell’artigliarlo a dovere, e caddero tutti e due in mezzo allo stagno bollente.",
+  "Il calore li fece staccare (*sghermitor*) subito; ma alzarsi in volo (*levarsi*) era impossibile (*neente*), tanto si erano invischiati le ali (*inviscate l’ali*).",
+  "Barbariccia, scontento (*dolente*) come gli altri suoi, ne fece volare quattro sull’altra sponda (*costa*) con tutti gli uncini (*raffi*), e in gran fretta (*assai prestamente*)",
+  "scesero, di qua e di là, ai loro posti (*a la posta*); allungarono (*porser*) gli uncini verso quei due impiastricciati (*’mpaniati*), che erano già cotti sotto la crosta.",
+  "E noi li lasciammo in quell’impiccio (*così ’mpacciati*)."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=3iJGVgIL6lI",
+  "b": []
+ },
+ "img": [
+  [
+   "22-213",
+   124,
+   126,
+   "Alichino insegue Ciampolo che si tuffa"
+  ],
+  [
+   "22-215",
+   136,
+   141,
+   "La zuffa fra i due diavoli"
+  ]
+ ],
+ "fig": [
+  [
+   "Apostrofe",
+   4,
+   5,
+   [
+    "corridor vidi per _la terra vostra,_",
+    "_o Aretini,_ e vidi gir gualdane,"
+   ],
+   "Prima chiama a testimoni gli Aretini, che quelle battaglie le avevano subite. Poi si gira verso di noi come un presentatore davanti al sipario."
+  ],
+  [
+   "Enumerazione",
+   7,
+   9,
+   [
+    "quando _con trombe,_ e quando _con campane,_",
+    "_con tamburi e con cenni di castella,_",
+    "_e con cose nostrali e con istrane;_"
+   ],
+   "Dante passa in rassegna tutti gli strumenti con cui si può dare un segnale, e l’elenco si allunga fino a diventare comico."
+  ],
+  [
+   "Antitesi",
+   14,
+   15,
+   [
+    "Ahi fiera compagnia! ma _ne la chiesa_",
+    "_coi santi, e in taverna coi ghiottoni._"
+   ],
+   "La chiesa e la taverna, il piccolo e il re, chi scende e chi risale. Il canto procede per coppie di contrari."
+  ],
+  [
+   "Similitudine",
+   19,
+   20,
+   [
+    "_Come i dalfini,_ quando fanno segno",
+    "a’ marinar con l’arco de la schiena"
+   ],
+   "I dannati sono delfini, ranocchi, una lontra, un’anatra. Più si va avanti, più gli uomini assomigliano alla selvaggina."
+  ],
+  [
+   "Similitudine",
+   25,
+   26,
+   [
+    "_E come a l’orlo_ de l’acqua d’un fosso",
+    "stanno _i ranocchi_ pur col muso fuori,"
+   ],
+   "I dannati sono delfini, ranocchi, una lontra, un’anatra. Più si va avanti, più gli uomini assomigliano alla selvaggina."
+  ],
+  [
+   "Similitudine",
+   36,
+   36,
+   [
+    "e trassel sù, che _mi parve una lontra._"
+   ],
+   "I dannati sono delfini, ranocchi, una lontra, un’anatra. Più si va avanti, più gli uomini assomigliano alla selvaggina."
+  ],
+  [
+   "Onomatopea",
+   57,
+   57,
+   [
+    "li fé sentir come l’una _sdruscia._"
+   ],
+   "Nel primo verbo si sente la stoffa che si strappa, nel secondo il fischio."
+  ],
+  [
+   "Metafora",
+   58,
+   58,
+   [
+    "_Tra male gatte era venuto ’l sorco;_"
+   ],
+   "Ciampolo è un topo fra i gatti, Gomita un recipiente pieno di imbrogli, i trucchi sono lacci da cacciatore. Alla fine i diavoli diventano prima uccelli presi nella pania, poi carne da forno."
+  ],
+  [
+   "Metonimia",
+   69,
+   69,
+   [
+    "ch’i’ non temerei _unghia né uncino!»._"
+   ],
+   "Ciampolo non nomina i diavoli, nomina le loro armi."
+  ],
+  [
+   "Metafora",
+   82,
+   82,
+   [
+    "quel di Gallura, _vasel d’ogne froda,_"
+   ],
+   "Ciampolo è un topo fra i gatti, Gomita un recipiente pieno di imbrogli, i trucchi sono lacci da cacciatore. Alla fine i diavoli diventano prima uccelli presi nella pania, poi carne da forno."
+  ],
+  [
+   "Ironia",
+   84,
+   84,
+   [
+    "e fé sì lor, che _ciascun se ne loda._"
+   ],
+   "I prigionieri che hanno pagato parlano bene del loro carceriere, il caporale dei diavoli diventa un gran comandante, la tortura è una grattatina."
+  ],
+  [
+   "Antitesi",
+   87,
+   87,
+   [
+    "barattier fu _non picciol, ma sovrano._"
+   ],
+   "La chiesa e la taverna, il piccolo e il re, chi scende e chi risale. Il canto procede per coppie di contrari."
+  ],
+  [
+   "Ironia",
+   93,
+   94,
+   [
+    "non s’apparecchi a _grattarmi la tigna»._",
+    "E _’l gran proposto,_ vòlto a Farfarello"
+   ],
+   "I prigionieri che hanno pagato parlano bene del loro carceriere, il caporale dei diavoli diventa un gran comandante, la tortura è una grattatina."
+  ],
+  [
+   "Onomatopea",
+   104,
+   104,
+   [
+    "quand’io _suffolerò,_ com’è nostro uso"
+   ],
+   "Nel primo verbo si sente la stoffa che si strappa, nel secondo il fischio."
+  ],
+  [
+   "Figura etimologica",
+   107,
+   107,
+   [
+    "crollando ’l capo, e disse: «Odi _malizia_"
+   ],
+   "Ciampolo prende la parola con cui lo accusano e la rigira a suo favore. Il caldo scioglie in un attimo l’abbraccio dei due diavoli, e il verbo scioglie quello di prima."
+  ],
+  [
+   "Metafora",
+   109,
+   109,
+   [
+    "Ond’ei, ch’avea _lacciuoli_ a gran divizia,"
+   ],
+   "Ciampolo è un topo fra i gatti, Gomita un recipiente pieno di imbrogli, i trucchi sono lacci da cacciatore. Alla fine i diavoli diventano prima uccelli presi nella pania, poi carne da forno."
+  ],
+  [
+   "Figura etimologica",
+   110,
+   110,
+   [
+    "rispuose: _«Malizioso_ son io troppo,"
+   ],
+   "Ciampolo prende la parola con cui lo accusano e la rigira a suo favore. Il caldo scioglie in un attimo l’abbraccio dei due diavoli, e il verbo scioglie quello di prima."
+  ],
+  [
+   "Apostrofe",
+   118,
+   118,
+   [
+    "_O tu che leggi,_ udirai nuovo ludo:"
+   ],
+   "Prima chiama a testimoni gli Aretini, che quelle battaglie le avevano subite. Poi si gira verso di noi come un presentatore davanti al sipario."
+  ],
+  [
+   "Antitesi",
+   128,
+   129,
+   [
+    "non potero avanzar; quelli _andò sotto,_",
+    "e quei _drizzò volando suso_ il petto:"
+   ],
+   "La chiesa e la taverna, il piccolo e il re, chi scende e chi risale. Il canto procede per coppie di contrari."
+  ],
+  [
+   "Similitudine",
+   130,
+   131,
+   [
+    "_non altrimenti l’anitra_ di botto,",
+    "quando _’l falcon_ s’appressa, giù s’attuffa,"
+   ],
+   "I dannati sono delfini, ranocchi, una lontra, un’anatra. Più si va avanti, più gli uomini assomigliano alla selvaggina."
+  ],
+  [
+   "Figura etimologica",
+   138,
+   138,
+   [
+    "e fu con lui sopra ’l fosso _ghermito._"
+   ],
+   "Ciampolo prende la parola con cui lo accusano e la rigira a suo favore. Il caldo scioglie in un attimo l’abbraccio dei due diavoli, e il verbo scioglie quello di prima."
+  ],
+  [
+   "Figura etimologica",
+   142,
+   142,
+   [
+    "Lo caldo _sghermitor_ sùbito fue;"
+   ],
+   "Ciampolo prende la parola con cui lo accusano e la rigira a suo favore. Il caldo scioglie in un attimo l’abbraccio dei due diavoli, e il verbo scioglie quello di prima."
+  ],
+  [
+   "Metafora",
+   149,
+   150,
+   [
+    "porser li uncini verso _li ’mpaniati,_",
+    "ch’eran già _cotti dentro da la crosta._"
+   ],
+   "Ciampolo è un topo fra i gatti, Gomita un recipiente pieno di imbrogli, i trucchi sono lacci da cacciatore. Alla fine i diavoli diventano prima uccelli presi nella pania, poi carne da forno."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c22.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa vuole dire Dante con il lungo elenco iniziale (vv. 1-12)?",
+   "o": [
+    "Che i diavoli sono soldati più coraggiosi degli uomini",
+    "Che gli piacerebbe tornare a combattere accanto agli amici di Firenze",
+    "Che non ha mai sentito un segnale di partenza così strano",
+    "Che la guerra è un male peggiore della corruzione"
+   ],
+   "a": 2,
+   "s": "Ha visto cavalieri partire al suono di trombe, campane e tamburi, «né già con sì diversa cennamella» (v. 10). Si riferisce alla «trombetta» di Barbariccia con cui finisce il canto XXI."
+  },
+  {
+   "id": "c22.2",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa significa «ne la chiesa / coi santi, e in taverna coi ghiottoni» (vv. 14-15)?",
+   "o": [
+    "Che anche i santi, qualche volta, si divertono a bere con gli amici",
+    "Che chi frequenta le osterie non può entrare in chiesa",
+    "Che ci si deve adattare alla compagnia che si trova",
+    "Che i diavoli hanno paura dei luoghi sacri"
+   ],
+   "a": 2,
+   "s": "È un proverbio. All’Inferno si viaggia con i diavoli, e c’è poco da lamentarsi della «fiera compagnia» (v. 14)."
+  },
+  {
+   "id": "c22.3",
+   "k": "mc",
+   "l": 1,
+   "q": "A quali animali sono paragonati i dannati che affiorano (vv. 19-30)?",
+   "o": [
+    "Ai delfini e ai ranocchi",
+    "Ai serpenti e alle anguille",
+    "Ai cani e ai lupi",
+    "Alle anatre e ai cigni"
+   ],
+   "a": 0,
+   "s": "Mostrano la schiena come i delfini «in men che non balena» (v. 24), e stanno con il muso fuori come i ranocchi in un fosso."
+  },
+  {
+   "id": "c22.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Ciampolo viene catturato (vv. 31-36)?",
+   "o": [
+    "Perché si attarda a galla quando gli altri si sono già immersi",
+    "Perché un altro dannato lo denuncia ai diavoli in cambio di un favore",
+    "Perché tenta di rubare l’uncino a uno dei custodi",
+    "Perché cerca di parlare con Dante e si avvicina alla riva"
+   ],
+   "a": 0,
+   "s": "Resta fuori come «una rana rimane e l’altra spiccia» (v. 33), e Graffiacane lo tira su per i capelli, simile a una lontra."
+  },
+  {
+   "id": "c22.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Dove ha commesso la sua colpa (vv. 48-54)?",
+   "o": [
+    "In Sardegna, al servizio di Nino Visconti",
+    "A Roma, durante l’ambasceria al papa",
+    "A Lucca, quando era fra gli anziani della città",
+    "Alla corte del re Tebaldo di Navarra"
+   ],
+   "a": 3,
+   "s": "«Quivi mi misi a far baratteria» (v. 53). Era entrato a servizio presso un signore, e poi presso il re."
+  },
+  {
+   "id": "c22.6",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa significa che «tra male gatte era venuto ’l sorco» (v. 58)?",
+   "o": [
+    "Che i diavoli si comportano da animali domestici",
+    "Che Ciampolo è finito in mano a chi vuole fargli del male",
+    "Che Ciampolo è piccolo, veloce e nessuno riesce a vederlo",
+    "Che nella pece vivono dei topi neri, cacciati dai diavoli"
+   ],
+   "a": 1,
+   "s": "Il «sorco» è il topo. Intorno a lui Ciriatto, Libicocco e Draghignazzo cominciano a ferirlo, e Barbariccia fatica a tenerli lontani."
+  },
+  {
+   "id": "c22.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Di che cosa è colpevole frate Gomita (vv. 81-87)?",
+   "o": [
+    "Di avere lasciato liberi dei prigionieri in cambio di soldi",
+    "Di avere predetto una vittoria che non ci fu",
+    "Di avere ucciso il suo signore durante un banchetto",
+    "Di avere venduto le reliquie del suo convento a un mercante"
+   ],
+   "a": 0,
+   "s": "«Danar si tolse e lasciolli di piano» (v. 85). I nemici del suo signore, naturalmente, parlano bene di lui."
+  },
+  {
+   "id": "c22.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Di che cosa parlano sempre Gomita e Michele Zanche (vv. 88-90)?",
+   "o": [
+    "Della Sardegna",
+    "Dei soldi che hanno nascosto",
+    "Di come ingannare i diavoli che li sorvegliano",
+    "Del giorno in cui potranno uscire dalla pece"
+   ],
+   "a": 0,
+   "s": "«A dir di Sardigna / le lingue lor non si sentono stanche» (vv. 89-90)."
+  },
+  {
+   "id": "c22.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa propone Ciampolo ai diavoli (vv. 97-105)?",
+   "o": [
+    "Di insegnare loro a nuotare sotto la pece senza scottarsi",
+    "Di raccontare una storia in cambio di un’ora di pace",
+    "Di far venire fuori altri dannati con un fischio, se loro si allontanano",
+    "Di prendere il posto di un altro dannato più giovane"
+   ],
+   "a": 2,
+   "s": "Promette di farne «venir sette / quand’io suffolerò» (vv. 103-104), a patto che i Malebranche si mettano in disparte."
+  },
+  {
+   "id": "c22.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi si accorge che è un inganno (vv. 106-108)?",
+   "o": [
+    "Cagnazzo",
+    "Barbariccia",
+    "Virgilio",
+    "Alichino"
+   ],
+   "a": 0,
+   "s": "«Odi malizia / ch’elli ha pensata per gittarsi giuso!» (vv. 107-108). Alichino però accetta la sfida, e gli altri lo seguono."
+  },
+  {
+   "id": "c22.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa Ciampolo quando i diavoli si girano (vv. 121-123)?",
+   "o": [
+    "Chiede a Dante di nasconderlo sotto il mantello",
+    "Punta i piedi e salta nella pece",
+    "Fischia tre volte, e dalla pece escono altri dannati",
+    "Ruba le ali ad Alichino e vola via"
+   ],
+   "a": 1,
+   "s": "«Fermò le piante a terra, e in un punto / saltò» (vv. 122-123). Alichino lo insegue volando, ma arriva tardi."
+  },
+  {
+   "id": "c22.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Come finisce il canto (vv. 133-151)?",
+   "o": [
+    "Due diavoli si azzuffano e cadono nella pece, e i poeti se ne vanno",
+    "I diavoli chiedono scusa a Virgilio e lo accompagnano al ponte",
+    "Dante e Virgilio vengono catturati al posto di Ciampolo",
+    "Malacoda arriva e punisce tutta la squadra con l’uncino"
+   ],
+   "a": 0,
+   "s": "Calcabrina assale Alichino, e finiscono tutti e due «nel mezzo del bogliente stagno» (v. 141). Dante e Virgilio li lasciano «così ’mpacciati» (v. 151)."
+  },
+  {
+   "id": "c22.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Ciampolo riesce a scappare tuffandosi nella pece.",
+   "a": 1,
+   "s": "Fermò le piante a terra, «e in un punto / saltò» (vv. 122-123)."
+  },
+  {
+   "id": "c22.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Tutti i diavoli si fidano subito della proposta di Ciampolo.",
+   "a": 0,
+   "s": "Cagnazzo la riconosce come «malizia» (v. 107). È Alichino a farsi convincere, con una sfida."
+  },
+  {
+   "id": "c22.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Alla fine due diavoli cadono nella pece bollente.",
+   "a": 1,
+   "s": "Alichino e Calcabrina «cadder nel mezzo del bogliente stagno» (v. 141)."
+  },
+  {
+   "id": "c22.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio e Dante aspettano che i diavoli si liberino, per continuare con loro.",
+   "a": 0,
+   "s": "Li lasciano «così ’mpacciati» (v. 151) e se ne vanno."
+  },
+  {
+   "id": "c22.17",
+   "k": "mr",
+   "l": 2,
+   "q": "A quali animali sono paragonati i dannati in questo canto?",
+   "o": [
+    [
+     "Storni",
+     0
+    ],
+    [
+     "Un topo fra le gatte",
+     1
+    ],
+    [
+     "Delfini",
+     1
+    ],
+    [
+     "Rane",
+     1
+    ],
+    [
+     "Una lontra",
+     1
+    ],
+    [
+     "Gru",
+     0
+    ]
+   ],
+   "s": "Gru e storni descrivono i lussuriosi del canto V."
+  },
+  {
+   "id": "c22.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Quanti diavoli cadono nella pece alla fine della zuffa?",
+   "a": 2,
+   "s": "Alichino e Calcabrina."
+  },
+  {
+   "id": "c22.19",
+   "k": "br",
+   "l": 2,
+   "q": "La regione da cui viene Ciampolo",
+   "a": [
+    "Navarra",
+    "navarra"
+   ]
+  },
+  {
+   "id": "c22.20",
+   "k": "br",
+   "l": 2,
+   "q": "L’isola di frate Gomita e di Michele Zanche",
+   "a": [
+    "Sardegna",
+    "sardegna"
+   ]
+  },
+  {
+   "id": "c22.21",
+   "k": "br",
+   "l": 2,
+   "q": "Il diavolo che raccoglie la sfida e insegue Ciampolo",
+   "a": [
+    "Alichino",
+    "alichino"
+   ]
+  },
+  {
+   "id": "c22.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Una marcia mai sentita",
+    "Delfini, rane e una lontra",
+    "Il curriculum di Ciampolo",
+    "Due colleghi sardi",
+    "La proposta",
+    "Il salto",
+    "La rissa"
+   ],
+   "y": [
+    "vv. 1-15",
+    "vv. 16-45",
+    "vv. 46-75",
+    "vv. 76-96",
+    "vv. 97-117",
+    "vv. 118-132",
+    "vv. 133-151"
+   ]
+  },
+  {
+   "id": "c22.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 97-105.",
+   "fmt": "v",
+   "a": 97,
+   "b": 105,
+   "v": [
+    "«Se voi volete vedere o udire»,",
+    "ricominciò lo spaürato {{appresso}},",
+    "«Toschi o Lombardi, io ne farò {{venire}};",
+    "ma stieno i Malebranche un poco in cesso,",
+    "sì ch’ei non teman de le lor {{vendette}};",
+    "e io, seggendo in questo loco stesso,",
+    "per un ch’io son, ne farò venir {{sette}}",
+    "quand’io suffolerò, com’è nostro uso",
+    "di fare allor che fori alcun si {{mette}}»."
+   ],
+   "alt": [
+    [
+     "grosso",
+     "latino"
+    ],
+    [
+     "fedire",
+     "ferita"
+    ],
+    [
+     "mette",
+     "faccia"
+    ],
+    [
+     "mette",
+     "mostra"
+    ],
+    [
+     "vendette",
+     "buffa"
+    ]
+   ],
+   "ex": [
+    "ello",
+    "cennamella",
+    "scampo"
+   ]
+  },
+  {
+   "id": "c22.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 121-129.",
+   "fmt": "v",
+   "a": 121,
+   "b": 129,
+   "v": [
+    "Lo Navarrese ben suo tempo {{colse}};",
+    "fermò le piante a terra, e in un punto",
+    "saltò e dal proposto lor si sciolse.",
+    "Di che ciascun di colpa fu {{compunto}},",
+    "ma quei più che cagion fu del {{difetto}};",
+    "però si mosse e gridò: «Tu se’ giunto!».",
+    "Ma poco i valse: ché l’ali al sospetto",
+    "non potero avanzar; quelli andò {{sotto}},",
+    "e quei drizzò volando suso il {{petto}}:"
+   ],
+   "alt": [
+    [
+     "volse",
+     "contra"
+    ],
+    [
+     "punto",
+     "sette"
+    ],
+    [
+     "petto",
+     "ferita"
+    ],
+    [
+     "petto",
+     "dimoro"
+    ],
+    [
+     "botto",
+     "stanche"
+    ]
+   ],
+   "ex": [
+    "maladetti",
+    "vostra",
+    "stanche"
+   ]
+  },
+  {
+   "id": "c22.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 64-72.",
+   "fmt": "v",
+   "a": 64,
+   "b": 72,
+   "v": [
+    "Lo duca dunque: «Or dì: de li altri rii",
+    "conosci tu alcun che sia latino",
+    "sotto la pece?». E quelli: «I’ mi {{partii}},",
+    "poco è, da un che fu di là {{vicino}}.",
+    "Così foss’io ancor con lui {{coperto}},",
+    "ch’i’ non temerei unghia né {{uncino}}!».",
+    "E Libicocco «Troppo avem {{sofferto}}»,",
+    "disse; e preseli ’l braccio col runciglio,",
+    "sì che, stracciando, ne portò un lacerto."
+   ],
+   "alt": [
+    [
+     "fedire",
+     "crudo"
+    ],
+    [
+     "uncino",
+     "botto"
+    ],
+    [
+     "sofferto",
+     "Gomita"
+    ],
+    [
+     "vicino",
+     "anche"
+    ],
+    [
+     "coperto",
+     "schiena"
+    ]
+   ],
+   "ex": [
+    "legno",
+    "loda",
+    "bollori"
+   ]
+  },
+  {
+   "id": "c22.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 112-117.",
+   "fmt": "v",
+   "a": 112,
+   "b": 117,
+   "v": [
+    "Alichin non si tenne e, di {{rintoppo}}",
+    "a li altri, disse a lui: «Se tu ti {{cali}},",
+    "io non ti verrò dietro di {{gualoppo}},",
+    "ma batterò sovra la pece l’ali.",
+    "Lascisi ’l collo, e sia la ripa {{scudo}},",
+    "a veder se tu sol più di noi {{vali}}»."
+   ],
+   "alt": [
+    [
+     "troppo",
+     "rotto"
+    ],
+    [
+     "vali",
+     "contegno"
+    ],
+    [
+     "troppo",
+     "come"
+    ],
+    [
+     "crudo",
+     "sofferto"
+    ],
+    [
+     "cali",
+     "sospetto"
+    ]
+   ],
+   "ex": [
+    "ribaldo",
+    "disfaccia",
+    "ncontra"
+   ]
+  },
+  {
+   "id": "c22.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 136-144 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "e quando il barattiere fu sparito, girò subito gli artigli contro il suo compagno, e si avvinghiò ({{ghermito}}) a lui sopra il fosso. Ma l’altro fu un vero sparviero selvatico ({{sparvier grifagno}}) nell’artigliarlo a dovere, e caddero tutti e due in mezzo allo stagno bollente. Il calore li fece staccare ({{sghermitor}}) subito; ma alzarsi in volo ({{levarsi}}) era impossibile ({{neente}}), tanto si erano invischiati le ali ({{inviscate l’ali}})."
+   ],
+   "alt": [
+    [
+     "pegola",
+     "sorco"
+    ],
+    [
+     "così ’mpacciati",
+     "ti cali"
+    ],
+    [
+     "poco è",
+     "più crudo"
+    ],
+    [
+     "sospetto",
+     "arruncigliò"
+    ],
+    [
+     "sospetto",
+     "costa"
+    ],
+    [
+     "corridor",
+     "’l disfaccia"
+    ]
+   ],
+   "ex": [
+    "nuovo ludo",
+    "in cesso",
+    "a servo"
+   ],
+   "a": 136,
+   "b": 144
+  },
+  {
+   "id": "c22.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 100-108 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "ma i Malebranche stiano un po’ in disparte ({{in cesso}}), perché gli altri non temano le loro vendette; e io, restando seduto ({{seggendo}}) in questo stesso punto, da solo che sono, ne farò uscire parecchi ({{sette}}) con un fischio ({{quand’io suffolerò}}), come è nostra abitudine ({{nostro uso}}) quando qualcuno viene fuori». A queste parole Cagnazzo alzò il muso, scuotendo ({{crollando}}) la testa, e disse: «Senti che furbata si è inventato per buttarsi di sotto!»."
+   ],
+   "alt": [
+    [
+     "a servo",
+     "pedoni"
+    ],
+    [
+     "sanna",
+     "ti cali"
+    ],
+    [
+     "avanzar",
+     "rappaciati"
+    ],
+    [
+     "fedire",
+     "lacciuoli"
+    ],
+    [
+     "runciglio",
+     "avanzar"
+    ],
+    [
+     "rotto",
+     "incesa"
+    ]
+   ],
+   "ex": [
+    "sia... scudo",
+    "attesi",
+    "celano"
+   ],
+   "a": 100,
+   "b": 108
+  },
+  {
+   "id": "c22.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Tra male gatte era venuto ’l sorco; / ma Barbariccia il chiuse con le braccia / e disse: «State in là, mentr’io lo ’nforco».",
+     "Il topo era capitato fra gatte cattive; ma Barbariccia lo chiuse fra le braccia e disse: «State lontani, finché lo tengo stretto»."
+    ],
+    [
+     "E Libicocco «Troppo avem sofferto», / disse; e preseli ’l braccio col runciglio, / sì che, stracciando, ne portò un lacerto.",
+     "E Libicocco disse: «Abbiamo avuto troppa pazienza», e gli prese il braccio con l’uncino, così che, strappando, se ne portò via un pezzo."
+    ],
+    [
+     "O tu che leggi, udirai nuovo ludo: / ciascun da l’altra costa li occhi volse, / quel prima, ch’a ciò fare era più crudo.",
+     "O tu che leggi, sentirai un gioco mai visto: tutti girarono gli occhi verso l’altro versante, e per primo quello che era più contrario a farlo."
+    ],
+    [
+     "Ma poco i valse: ché l’ali al sospetto / non potero avanzar; quelli andò sotto, / e quei drizzò volando suso il petto:",
+     "Ma gli servì a poco, perché le ali non riuscirono a superare la paura: l’uno andò sotto, e l’altro, volando, raddrizzò il petto verso l’alto"
+    ]
+   ],
+   "s": "I versi sono 58-60, 70-72, 118-120, 127-129."
+  },
+  {
+   "id": "c22.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Ma poco i valse: ché l’ali al sospetto / non potero avanzar; quelli andò sotto, / e quei drizzò volando suso il petto:",
+    "non altrimenti l’anitra di botto, / quando ’l falcon s’appressa, giù s’attuffa, / ed ei ritorna sù crucciato e rotto.",
+    "Irato Calcabrina de la buffa, / volando dietro li tenne, invaghito / che quei campasse per aver la zuffa;",
+    "e come ’l barattier fu disparito, / così volse li artigli al suo compagno, / e fu con lui sopra ’l fosso ghermito.",
+    "Ma l’altro fu bene sparvier grifagno / ad artigliar ben lui, e amendue / cadder nel mezzo del bogliente stagno."
+   ],
+   "y": [
+    "vv. 127-129",
+    "vv. 130-132",
+    "vv. 133-135",
+    "vv. 136-138",
+    "vv. 139-141"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c22.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_E come a l’orlo_ de l’acqua d’un fosso",
+    "stanno _i ranocchi_ pur col muso fuori,"
+   ],
+   "a": 25,
+   "s": "I dannati sono delfini, ranocchi, una lontra, un’anatra. Più si va avanti, più gli uomini assomigliano alla selvaggina.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c22.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’apostrofe.",
+   "v": [
+    "_O tu che leggi,_ udirai nuovo ludo:"
+   ],
+   "a": 118,
+   "s": "Prima chiama a testimoni gli Aretini, che quelle battaglie le avevano subite. Poi si gira verso di noi come un presentatore davanti al sipario.",
+   "f": "Apostrofe"
+  },
+  {
+   "id": "c22.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’ironia.",
+   "v": [
+    "non s’apparecchi a _grattarmi la tigna»._",
+    "E _’l gran proposto,_ vòlto a Farfarello"
+   ],
+   "a": 93,
+   "s": "I prigionieri che hanno pagato parlano bene del loro carceriere, il caporale dei diavoli diventa un gran comandante, la tortura è una grattatina.",
+   "f": "Ironia"
+  },
+  {
+   "id": "c22.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "Lo caldo _sghermitor_ sùbito fue; (v. 142)",
+     "Figura etimologica"
+    ],
+    [
+     "_Come i dalfini,_ quando fanno segno / a’ marinar con l’arco de la schiena (v. 19)",
+     "Similitudine"
+    ],
+    [
+     "quel di Gallura, _vasel d’ogne froda,_ (v. 82)",
+     "Metafora"
+    ],
+    [
+     "barattier fu _non picciol, ma sovrano._ (v. 87)",
+     "Antitesi"
+    ],
+    [
+     "ch’i’ non temerei _unghia né uncino!»._ (v. 69)",
+     "Metonimia"
+    ]
+   ]
+  },
+  {
+   "id": "c22.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Virgilio indica Taide",
+    "I Malebranche arrivano sull’orlo, troppo tardi",
+    "Alichino insegue Ciampolo che si tuffa",
+    "Dante davanti al papa piantato a testa in giù"
+   ],
+   "a": 2,
+   "im": "22-213",
+   "s": "Canto XXII, vv. 124-126."
+  },
+  {
+   "id": "c22.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "I diavoli frustano ruffiani e seduttori",
+    "Gli ipocriti sotto le cappe dorate",
+    "La zuffa fra i due diavoli",
+    "La fossa degli adulatori"
+   ],
+   "a": 2,
+   "im": "22-215",
+   "s": "Canto XXII, vv. 136-141."
+  },
+  {
+   "id": "c22.37",
+   "k": "cru",
+   "l": 2,
+   "q": "Completa il cruciverba, canti XX-XXIII.",
+   "g": {
+    "w": 13,
+    "h": 13,
+    "p": [
+     [
+      2,
+      "CAIFAS",
+      "Il sacerdote crocifisso per terra",
+      0,
+      1,
+      "o"
+     ],
+     [
+      4,
+      "BOLOGNA",
+      "La città dei due frati, Catalano e Loderingo",
+      3,
+      4,
+      "o"
+     ],
+     [
+      8,
+      "TIRESIA",
+      "L’indovino tebano che cambiò sesso due volte",
+      6,
+      7,
+      "o"
+     ],
+     [
+      10,
+      "MINCIO",
+      "Il fiume che esce dal lago di Garda",
+      7,
+      9,
+      "o"
+     ],
+     [
+      11,
+      "ALICHINO",
+      "Il diavolo che raccoglie la sfida e insegue Ciampolo",
+      0,
+      11,
+      "o"
+     ],
+     [
+      1,
+      "MANTO",
+      "L’indovina da cui prende nome la città di Virgilio",
+      4,
+      0,
+      "v"
+     ],
+     [
+      3,
+      "SARDEGNA",
+      "L’isola di frate Gomita e di Michele Zanche",
+      9,
+      3,
+      "v"
+     ],
+     [
+      5,
+      "MALACODA",
+      "Il capo dei Malebranche, che inganna Virgilio",
+      12,
+      4,
+      "v"
+     ],
+     [
+      6,
+      "NAVARRA",
+      "La regione da cui viene Ciampolo",
+      0,
+      5,
+      "v"
+     ],
+     [
+      7,
+      "PIOMBO",
+      "Il metallo che appesantisce le cappe degli ipocriti",
+      7,
+      6,
+      "v"
+     ],
+     [
+      9,
+      "LUCCA",
+      "La città toscana da cui arriva il magistrato portato in spalla",
+      3,
+      8,
+      "v"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1532 @@
+{
+ "n": 21,
+ "r": "XXI",
+ "t": "I barattieri e i Malebranche",
+ "br": "La quinta bolgia è un lago di pece che bolle, come nell’arsenale di Venezia d’inverno. Dentro ci sono i barattieri, che hanno venduto le cariche pubbliche. Un diavolo nero arriva di corsa con un magistrato di Lucca sulle spalle e lo butta giù. I Malebranche, armati di uncini, lo tengono sotto. Virgilio tratta con il loro capo, Malacoda, che promette una scorta e mente su un ponte intatto. Dante ha paura e non si fida. Partono con dieci diavoli, e Barbariccia dà il segnale a modo suo.",
+ "pt": [
+  "La baratteria è la corruzione dei pubblici ufficiali. È la colpa di cui i Neri accusarono Dante.",
+  "La pece nasconde e resta attaccata alle mani, come il denaro sporco.",
+  "Il registro è comico, con diavoli che scherzano e si fanno segnali volgari.",
+  "Virgilio si fida e sbaglia, Dante sente il pericolo."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), quinta bolgia, un fossato buio pieno di pece"
+  ],
+  [
+   "Custode",
+   "I Malebranche, diavoli armati di uncini, guidati da Malacoda"
+  ],
+  [
+   "Peccatori",
+   "Barattieri, cioè chi ha usato le cariche pubbliche per arricchirsi"
+  ],
+  [
+   "Pena",
+   "Immersi nella pece bollente; se spuntano fuori, i diavoli li agganciano e li ricacciano sotto"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso le sette del mattino"
+  ]
+ ],
+ "contr": "I barattieri hanno fatto i loro affari di nascosto, sotto il tavolo, con le mani a cui il denaro restava appiccicato. Adesso vivono sotto una superficie nera e vischiosa, e devono starci, perché chi si fa vedere viene arpionato. La pena prende alla lettera il nostro modo di dire, invischiarsi in un affare.",
+ "intro": [
+  "Nel canto XXI Dante arriva nella bolgia dei politici corrotti, cioè di quelli che avevano commesso proprio il reato per cui Firenze aveva condannato lui. Ci si aspetterebbe una pagina di rabbia, e invece scrive una farsa, con una banda di diavoli bugiardi, un Virgilio che si fa imbrogliare e un ultimo verso che è il più sguaiato della Commedia.",
+  "Nella bolgia precedente c’erano gli indovini, con la testa girata all’indietro, e Dante aveva pianto a vederli. Qui non piangerà nessuno. Stiamo per entrare in una storia che dura due canti e mezzo, con un principio, un inganno, una rissa e una fuga, e che gli studiosi chiamano la commedia dei diavoli. Funziona come una pièce di teatro popolare, di quelle che nel Medioevo si recitavano in piazza, con i diavoli che facevano ridere e paura insieme.",
+  "Prima però bisogna sapere chi c’è nella pece. La baratteria è quello che oggi chiamiamo corruzione. È barattiere chi ha una carica pubblica e la baratta, la scambia, con un favore o una somma di denaro, il giudice che aggiusta una sentenza, il funzionario che fa passare davanti una pratica, il politico che vende il suo voto. Il danno ricade su persone che non sanno nemmeno di averlo subito, perché vedono soltanto che il lavoro è andato a un altro.",
+  "Tenete presente anche un’altra cosa. Il 27 gennaio 1302 un tribunale di Firenze riconobbe Dante colpevole di corruzione, estorsione e cattivo uso del denaro pubblico. Lo condannò a una multa di cinquemila fiorini e gli proibì per sempre di ricoprire cariche. Lui non si presentò e non pagò, e poco dopo la pena diventò il rogo, se lo avessero preso. Gli studiosi considerano in genere l’accusa un pretesto dei suoi avversari politici. Quando scrive questo canto, dunque, Dante descrive il posto che i suoi nemici avrebbero riservato a lui."
+ ],
+ "parti": [
+  {
+   "t": "Il cantiere della pece",
+   "bl": [
+    {
+     "a": 1,
+     "b": 6,
+     "p": "Così ci spostammo da un ponte al successivo, chiacchierando di altre faccende, che il mio poema non ritiene di dover riferire. Eravamo giunti sul punto più alto, e lì sostammo a guardare un’altra crepa di Malebolge, con altra gente che piange per niente, e la trovai buia da restarne stupiti.",
+     "c": [
+      "Il canto comincia come una passeggiata. Due poeti camminano, parlano di altro, e Dante ci fa sapere che di questo altro non ci dirà nulla. È una piccola provocazione, perché nessuno gli aveva chiesto di informarci. Teodolinda Barolini ha notato che in questo modo il racconto sembra più vero, dato che un testimone sincero, quando racconta, lascia fuori qualcosa.",
+      "Nella stessa frase c’è una parola importante, «la mia comedìa». È la seconda volta che Dante chiama per nome il suo libro, e sarà l’ultima. Una commedia, per la cultura del tempo, era un’opera scritta in una lingua che può scendere fino al basso e che si conclude bene, e la parola compare all’inizio di un canto in cui la lingua scende davvero molto in basso. Poco prima Virgilio aveva chiamato «tragedìa» la propria Eneide. Ognuno dei due, potremmo dire, ha presentato il suo biglietto da visita."
+     ]
+    },
+    {
+     "a": 7,
+     "b": 21,
+     "p": "Avete presente l’arsenale di Venezia nei mesi freddi, quando si mette a bollire la pece collosa per rifare la copertura alle navi che fanno acqua? Di navigare non se ne parla, e allora uno si fabbrica la barca nuova, un altro riempie le fessure a quella che ha già viaggiato parecchio, uno pianta chiodi davanti e uno dietro, qualcuno prepara i remi, qualcuno attorciglia i cordami, qualcuno rattoppa le vele, la più piccola e la più grande. Ecco, là sotto ribolliva allo stesso modo, senza nessun fuoco e per opera di Dio, un catrame fitto che si appiccicava a tutta la sponda. Io fissavo il catrame, ma di quello che conteneva distinguevo soltanto le bolle che salivano, e lo vedevo alzarsi tutto insieme e ricadere schiacciato.",
+     "c": [
+      "Chi di voi ha lavorato in un cantiere o in un’officina dovrebbe trovarsi a casa. Per descrivere un fossato nero Dante ci porta nell’arsenale di Venezia, che era una delle più grandi officine d’Europa, e per tre terzine ci mostra gente che lavora. Contate i mestieri. C’è chi costruisce, chi tappa le falle, chi batte i chiodi, chi fa i remi, chi intreccia le corde, chi cuce le vele, e il «chi» ripetuto all’inizio delle frasi è un’anafora che fa entrare un operaio dopo l’altro. I termini sono quelli tecnici, «terzeruolo», «artimon», «sarte». Forse Dante quel posto lo aveva visto con i suoi occhi.",
+      "Già nel Cinquecento un commentatore, Castelvetro, si lamentava che di tutti questi particolari, per spiegare un po’ di pece, ce ne fossero troppi. Però provate a mettere i due luoghi uno accanto all’altro. A Venezia la pece serve a rimettere in mare le navi, e ciascuno fa la propria parte per un lavoro comune. Nella bolgia la stessa pece bolle e non serve a niente, e sotto ci sono persone che avevano in mano la cosa di tutti e l’hanno usata per sé. Il paragone così lungo ci fa vedere, prima dei corrotti, una comunità che funziona.",
+      "Alla fine torniamo a guardare giù insieme a Dante. «I’ vedea lei, ma non vedëa in essa / mai che le bolle». Vede la pece e non vede chi c’è dentro. Chi ha avuto a che fare con un caso di corruzione sa che comincia così, con una superficie scura e qualche bolla che sale."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 21
+  },
+  {
+   "t": "Il diavolo con il fagotto",
+   "bl": [
+    {
+     "a": 22,
+     "b": 33,
+     "p": "Ero tutto preso a guardare là in basso, quando la mia guida gridò: «Sta’ attento!», e mi tirò via dal posto in cui mi trovavo. Mi girai allora come uno che muore dalla voglia di vedere la cosa da cui dovrebbe scappare, e che lo spavento improvviso lascia senza forze, sicché guarda e intanto se la dà a gambe. Alle nostre spalle vidi un diavolo nero che saliva di corsa sul ponte. Che faccia feroce aveva, e come sembrava cattivo in ogni mossa, con quelle ali spalancate e quel passo leggero!",
+     "c": [
+      "Virgilio tira Dante per un braccio, e Dante si descrive con una sincerità che fa sorridere. Scappa e si gira, si gira e scappa. È quello che facciamo tutti quando sentiamo un botto per strada, e la paura e la curiosità tirano ciascuna dalla propria parte.",
+      "Poi appare il primo diavolo che vediamo da vicino. Finora i custodi erano personaggi della mitologia, Caronte, Minosse, Cerbero, e i diavoli li avevamo intravisti da lontano, alla porta di Dite e nella bolgia dei ruffiani. Questo è nero, ha le ali, gli artigli, la spalla appuntita, e corre leggero come un ballerino. È il diavolo degli affreschi e delle prediche, quello che ogni bambino del Trecento aveva visto dipinto in chiesa con i dannati in spalla."
+     ]
+    },
+    {
+     "a": 34,
+     "b": 45,
+     "p": "La spalla era alta e appuntita, e sopra ci stava a cavalcioni un peccatore, che lui teneva stretto per i tendini delle caviglie. Dal ponte su cui eravamo gridò: «Malebranche, ve ne ho portato uno, un anziano di Santa Zita! Ficcatelo sotto, che io riparto a prenderne ancora, perché in quella città c’è l’imbarazzo della scelta. Lì sono tutti corrotti, salvo Bonturo, si intende, e se paghi un no diventa un sì». Lo lasciò cadere, si voltò e via sul ponte di roccia, più svelto di un cane da guardia che viene slegato per rincorrere un ladro.",
+     "c": [
+      "Porta il dannato in spalla come un macellaio porta un quarto di bue, e lo consegna con il nome del prodotto e la provenienza. «Un de li anzïan di Santa Zita». Gli anziani erano i magistrati che governavano la città, e santa Zita era la donna che i lucchesi veneravano come una santa, una domestica morta nel 1272. Dire Santa Zita per dire Lucca è una metonimia, e in bocca a un diavolo suona come una presa in giro.",
+      "Il nome di quest’uomo Dante non lo scrive. Un commentatore antico, Guido da Pisa, lo ha identificato con un certo Martino Bottaio, morto a Lucca nel marzo del 1300, proprio nei giorni in cui sarebbe ambientato il viaggio. Se aveva ragione, il diavolo è andato a prenderlo appena spirato, e i primi lettori potevano riconoscere il servizio a domicilio.",
+      "Segue la battuta migliore. A Lucca sono tutti corrotti, dice il diavolo, «fuor che Bonturo». Bonturo Dati era il capo del partito popolare e, a detta dei commentatori del Trecento, il più corrotto dell’intera città. È ironia, cioè dire una cosa perché si capisca il contrario, e funziona ancora benissimo. Basta mettere un nome al posto del suo, ma questo lo lascio fare a voi, in silenzio.",
+      "Poi arriva la definizione, «del no, per li denar, vi si fa ita». Ita è il sì latino, quello che si scriveva negli atti ufficiali. Guardate com’è costruito il verso. All’inizio c’è il no, alla fine c’è il sì, e in mezzo, a fare da ponte, ci sono i soldi. Lo studioso Juan Varela-Portas osserva che è l’unico punto del canto in cui il peccato viene spiegato, e che per Dante è grave perché deforma una legge. Una decisione pubblica dovrebbe seguire una ragione valida per tutti, e qui segue chi paga.",
+      "Lucca non era scelta a caso. Era alleata dei Neri di Firenze, il partito che aveva cacciato Dante, e qualche conto da regolare lui ce l’aveva. Questo non toglie forza alla frase, che ormai si cita senza pensare a Lucca."
+     ]
+    }
+   ],
+   "a": 22,
+   "b": 45
+  },
+  {
+   "t": "Una lezione di nuoto",
+   "bl": [
+    {
+     "a": 46,
+     "b": 57,
+     "p": "Il lucchese sprofondò, poi riemerse tutto impiastricciato, e i demoni appostati sotto il ponte si misero a urlare: «Guarda che qui il Santo Volto non si prega! E nemmeno si fa il bagno come nel Serchio! Se i nostri uncini non ti piacciono, vedi di non mettere fuori la testa». Gli piantarono addosso un centinaio di ferri e gli dissero: «Da noi si balla al coperto; se sei capace, ruba pure, ma senza farti vedere». È quello che fanno i cuochi, quando ordinano ai garzoni di schiacciare la carne con i forchettoni in fondo al pentolone, se no viene a galla.",
+     "c": [
+      "Il poveretto torna su, piegato in due e coperto di pece, e i diavoli sbucano da sotto il ponte, dove nessuno li aveva notati. Gli dicono che lì il «Santo Volto» non c’è. È un grande crocifisso di legno scuro che si trova ancora oggi nella cattedrale di Lucca, e che i lucchesi invocavano nel pericolo. Il dannato è nero come quel legno, e chinato come uno che prega. La battuta è blasfema e anche molto precisa.",
+      "Del crocifisso, per inciso, si è creduto a lungo che fosse una copia del XII secolo. Nel 2020, per i novecentocinquant’anni della cattedrale, lo hanno analizzato con il radiocarbonio, e il legno risale a un periodo fra la fine dell’VIII e il IX secolo. Viene considerato una delle più antiche sculture in legno dell’Occidente. Quando il diavolo fa la sua battuta, quel volto era già lì da mezzo millennio.",
+      "Poi c’è il Serchio, il fiume in cui a Lucca si andava a nuotare, e qui, dicono i diavoli, si nuota in un altro modo. E c’è il ballo, «coverto convien che qui balli», cioè ti tocca ballare al coperto, e se ci riesci arraffa pure qualcosa di nascosto, come facevi da vivo. I diavoli sono l’unica categoria dell’Inferno che capisca perfettamente il contrappasso e ci trovi da ridere.",
+      "La similitudine finale ci porta in cucina. I cuochi fanno spingere la carne in fondo alla pentola con i forchettoni, perché non galleggi, e i dannati sono il bollito. Nelle prediche e nei poemetti del tempo l’Inferno come cucina era un’immagine comune, e Dante la usa per togliere ai potenti l’ultima cosa che avevano, la dignità. Un magistrato con la sua bella veste è diventato un pezzo di carne che continua a venire a galla."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 57
+  },
+  {
+   "t": "Virgilio tratta",
+   "bl": [
+    {
+     "a": 58,
+     "b": 75,
+     "p": "Il buon maestro mi disse: «Meglio che non sappiano di te. Rannicchiati dietro uno di quei massi, che ti nasconda un po’. Qualsiasi sgarbo facciano a me, tu non avere paura; conosco l’ambiente, una zuffa così l’ho già avuta». Superò quindi il ponte, e una volta sull’argine della sesta bolgia gli servì tutta la sua faccia tosta. Pensate ai cani, quando con rabbia e gran baccano si scagliano su un poveretto che si è fermato a chiedere la carità; in quel modo saltarono fuori da sotto il ponte, con gli uncini tutti girati verso di lui. Ma lui alzò la voce: «Che nessuno faccia il furbo! Prima di infilzarmi, mandate uno dei vostri a sentire che cosa ho da dire, e dopo deciderete se vi conviene».",
+     "c": [
+      "Virgilio prende in mano la situazione. Manda Dante a nascondersi e lo rassicura dicendo che ha esperienza, «altra volta fui a tal baratta». Era già stato in fondo all’Inferno, lo aveva raccontato davanti alla città di Dite. Notate la parola che usa. «Baratta» qui vuol dire mischia, ma assomiglia moltissimo a baratteria. Senza volerlo ci sta dicendo che sta per entrare in un affare sporco.",
+      "I diavoli gli si buttano addosso come i cani di una cascina contro un mendicante che si è fermato sulla strada a chiedere qualcosa. Nella similitudine Virgilio è il poveretto, il più grande poeta latino ridotto a uno straccione davanti a un cancello. Dante lo ha fatto apposta, e forse c’è dell’altro, perché negli anni dell’esilio anche lui aveva bussato a parecchie porte.",
+      "Virgilio però tiene testa. «Nessun di voi sia fello», grida, e chiede che si faccia avanti uno solo, per discutere. Chiunque abbia dovuto trattare con un gruppo agitato sa che la mossa è giusta. C’è anche, al v. 75, un verbo che Dante si è inventato, «arruncigliarmi», da runciglio, l’uncino. Nella Commedia i neologismi sono decine, e questo si sente entrare nella carne."
+     ]
+    },
+    {
+     "a": 76,
+     "b": 87,
+     "p": "Urlarono in coro: «Ci vada Malacoda!». Uno si staccò, e il resto della banda non si mosse. Si avvicinò borbottando: «Tanto, che ci guadagna?». Il mio maestro gli disse: «Pensi forse, Malacoda, che sarei arrivato fin qui, indenne da ogni vostro sbarramento, se Dio non volesse e il destino non fosse dalla mia? Facci passare, perché lassù hanno deciso che io accompagni qualcuno per questa strada impervia». A quel punto gli cadde tutta la boria, tanto che gli scivolò a terra l’uncino, e ordinò ai compagni: «Questo non si tocca più».",
+     "c": [
+      "Il capo si chiama Malacoda, e un vecchio proverbio latino dice che il veleno sta nella coda. Si avvicina brontolando una mezza frase, «Che li approda?», cioè tanto a che gli serve. Virgilio la sente, o forse no, e tira fuori l’argomento che aveva funzionato con Caronte, con Minosse e con Pluto. Il viaggio è voluto da Dio.",
+      "Con gli altri custodi bastava una frase, e la scena finiva lì. Anche qui sembra che basti. Malacoda è così colpito che lascia cadere l’uncino, e dà ordine di non toccare nessuno. È una resa completa, perfino un po’ troppo completa. Se qualcuno vi dà ragione con tanto slancio, dopo avervi appena puntato addosso un forcone, forse conviene chiedersi perché. Virgilio non se lo chiede."
+     ]
+    }
+   ],
+   "a": 58,
+   "b": 87
+  },
+  {
+   "t": "Quatto quatto",
+   "bl": [
+    {
+     "a": 88,
+     "b": 96,
+     "p": "E a me la mia guida disse: «Ehi, tu che te ne stai lì acquattato fra i massi, vieni pure, non c’è più pericolo». Uscii e gli corsi vicino, e tutti i diavoli fecero un passo avanti, così che ebbi il terrore che l’accordo non reggesse. Avevo visto la stessa paura, tempo addietro, sulla faccia dei soldati che lasciavano Caprona con la promessa della vita salva, quando si accorsero di quanti nemici avevano intorno.",
+     "c": [
+      "La parola «quatto quatto» la usiamo ancora, e fa vedere Dante rannicchiato dietro il suo masso. Quando esce va da Virgilio quasi di corsa, e i diavoli, tutti insieme, fanno un passo avanti. Chi ha attraversato un cortile sotto lo sguardo del gruppo sbagliato conosce quella sensazione.",
+      "Per spiegarla Dante tira fuori un ricordo. Nell’agosto del 1289 i guelfi toscani presero ai pisani il castello di Caprona. I soldati che si erano arresi ottennero di uscirne vivi, e dovettero passare in mezzo alle file dei vincitori. Dante aveva ventiquattro anni e, con ogni probabilità, stava dalla parte di chi guardava. Per questo il paragone è così bello. Quella volta la paura l’aveva vista in faccia agli altri, e adesso è la sua.",
+      "Hollander fa notare che il ricordo capita in un punto delicato. Nel canto del reato per cui lo hanno bandito, Dante ci informa di passaggio che per Firenze aveva combattuto. Può essere un caso, e lui stesso invita a non costruirci sopra troppo."
+     ]
+    },
+    {
+     "a": 97,
+     "b": 105,
+     "p": "Mi appiccicai alla mia guida per tutta la lunghezza del corpo, senza perdere di vista quelle facce, che non promettevano niente di bello. Tenevano gli uncini bassi, e uno chiedeva all’altro: «Gliene do una sulla schiena?». E gli altri: «Dai, sistemalo per bene!». Ma il demonio che parlava con la mia guida si voltò di scatto e ordinò: «Buono, Scarmiglione, sta’ buono!».",
+     "c": [
+      "Dante si attacca a Virgilio e non stacca gli occhi dai diavoli, che hanno un aspetto «non buona». La litote, dire una cosa negandone il contrario, è il modo in cui parla chi ha la gola secca. Intorno a lui si bisbiglia. «Vuo’ che ’l tocchi», gli do un colpetto, dice uno, e gli altri lo incoraggiano. Toccare è un eufemismo, come i graffi di prima. Sono le frasi di chi si diverte a spaventare, e contano più gli sguardi delle parole.",
+      "Oggi per una scena così useremmo la parola bullismo. C’è il gruppo, c’è quello che propone, ci sono quelli che ridono, e c’è il capo che al momento giusto interviene con un «Posa, posa, Scarmiglione» e fa la figura della persona ragionevole. Il momento in cui il capo richiama all’ordine i suoi è quello in cui Virgilio si fida di lui definitivamente."
+     ]
+    }
+   ],
+   "a": 88,
+   "b": 105
+  },
+  {
+   "t": "La scorta",
+   "bl": [
+    {
+     "a": 106,
+     "b": 117,
+     "p": "Ci spiegò poi: «Da questa parte il ponte non vi porta più da nessuna parte, perché la sesta arcata è crollata e sta in pezzi sul fondo. Se però volete andare avanti, seguite l’argine; poco lontano c’è un altro passaggio. Sono trascorsi milleduecentosessantasei anni, li hanno compiuti ieri, cinque ore dopo l’ora che è adesso, da quando la via si è interrotta. Sto mandando laggiù una squadra dei miei, a vedere se qualche dannato si è messo a prendere il fresco. Accompagnatevi a loro, non vi faranno niente di male».",
+     "c": [
+      "Malacoda adesso è la cortesia in persona. Dà informazioni, propone un’alternativa, offre degli accompagnatori. Fra le cose che dice, la prima è vera, perché il ponte è crollato davvero. La seconda è falsa, perché di ponti sulla sesta bolgia non ne è rimasto in piedi nemmeno uno. Lo scopriremo due canti più avanti, quando un dannato lo dirà a Virgilio, e Virgilio se ne andrà a grandi passi, con la rabbia dipinta in faccia. Una bugia ben fatta contiene sempre una parte di verità, e Malacoda la mette per prima.",
+      "C’è poi un dettaglio da professionista. Il diavolo precisa anche la data del crollo, al giorno e all’ora. Facciamo il conto insieme. Il ponte cadde per il terremoto che accompagnò la morte di Cristo, che secondo Dante era morto a trentaquattro anni, verso mezzogiorno. Aggiungete milleduecentosessantasei e ottenete il 1300. Ieri era il venerdì santo, mezzogiorno sarà fra cinque ore, e quindi adesso sono le sette del mattino. È il passo su cui gli studiosi si basano per datare tutto il viaggio, e l’informazione più esatta del poema ce la dà il più bugiardo dei suoi personaggi.",
+      "Guardate infine come chiama i dannati che vengono su a respirare, qualcuno che «se ne sciorina». Sciorinare era stendere i panni ad asciugare all’aria. E ascoltate l’ultima garanzia, «gite con lor, che non saranno rei», cioè andate con loro, che non saranno cattivi. Di solito una promessa così la si fa a chi ha già cominciato a preoccuparsi."
+     ]
+    },
+    {
+     "a": 118,
+     "b": 126,
+     "p": "«Fatevi avanti, Alichino e Calcabrina, e anche tu, Cagnazzo», attaccò, «e i dieci li comandi Barbariccia. Con loro Libicocco e Draghignazzo, Ciriatto con le zanne, Graffiacane, Farfarello e quel matto di Rubicante. Fate il giro della colla bollente, e che questi due arrivino sani fino all’altro ponte, quello che attraversa le fosse tutto d’un pezzo».",
+     "c": [
+      "È un appello da caserma, e i nomi sono una festa. Cagnazzo è un cagnaccio, Graffiacane graffia, Draghignazzo viene dal drago, Ciriatto ha le zanne del maiale, Barbariccia ha la barba riccia e, secondo gli antichi, di chi ha la barba riccia non ci si fida. Libicocco sembra fatto con due venti, il libeccio e lo scirocco. Dante prende i soprannomi che si sentivano per strada e li spinge un passo più in là.",
+      "Alichino merita una parola in più. Nelle leggende francesi Hellequin era il capo di una schiera di anime che di notte attraversava le campagne facendo un gran chiasso. Da lui, secondo molti studiosi, discende Arlecchino, e nella maschera nera e nel bernoccolo sulla fronte c’è chi riconosce quello che resta del diavolo. Se avete mai lanciato dei coriandoli vestiti da Arlecchino, eravate in buona compagnia.",
+      "Rileggete gli ultimi due versi dell’ordine di Malacoda. Siano salvi «infino a l’altro scheggio», cioè fino al prossimo ponte, quello intero, che però non esiste. Tradotto, vuol dire che saranno al sicuro fino a nessun posto. I diavoli lo hanno capito benissimo, e Virgilio no. Varela-Portas chiama questi diavoli funzionari corrotti, perché sono al servizio della giustizia divina e la usano per divertirsi. Nella bolgia dei barattieri, insomma, sono corrotte anche le guardie."
+     ]
+    }
+   ],
+   "a": 106,
+   "b": 126
+  },
+  {
+   "t": "Si parte",
+   "bl": [
+    {
+     "a": 127,
+     "b": 135,
+     "p": "«Aiuto, maestro, ma che razza di gente è questa?», gli dissi. «Andiamoci noi due e basta, ti prego, se conosci la via, perché io una scorta così non la voglio. Tu di solito sei così sveglio, possibile che non ti accorga che fanno stridere i denti e ci minacciano con gli occhi?». E lui: «Su, non avere paura. Che li facciano stridere finché gli pare, ce l’hanno con i disgraziati che stanno a bollire».",
+     "c": [
+      "Per una volta l’allievo vede meglio del maestro. Dante ha notato i denti, gli sguardi, le smorfie, e propone la cosa più sensata del mondo, andarci da soli. Lo dice anche con una certa malizia, «se tu se’ sì accorto come suoli», se sei sveglio come al solito. Virgilio gli risponde con la calma di chi ha già deciso. Stanno digrignando per quelli che bollono.",
+      "Perché si sbaglia? Virgilio rappresenta la ragione, e la ragione ha fatto un ragionamento corretto. Gli ordini vengono dal cielo, il capo si è arreso, gli altri obbediscono, quindi siamo al sicuro. Manca soltanto l’ipotesi che qualcuno stia mentendo per il piacere di farlo. Varela-Portas suggerisce che Virgilio ragiona su come le cose sono andate in passato, mentre Dante guarda chi ha davanti. Ci sono colleghi bravissimi che conoscono tutti i regolamenti e non si accorgono dell’aria che tira in una stanza.",
+      "Può anche darsi, come ha pensato più di un lettore, che Virgilio abbia capito tutto e finga, per non spaventare Dante. Il testo non lo dice, e la rabbia con cui reagirà due canti più avanti fa pensare che ci fosse cascato davvero."
+     ]
+    },
+    {
+     "a": 136,
+     "b": 139,
+     "p": "Svoltarono a sinistra lungo l’argine, ma non prima di avere stretto tutti quanti la lingua fra i denti, rivolti al loro capo, per dargli il segnale. E lui con il culo aveva suonato la tromba.",
+     "c": [
+      "La squadra si mette in marcia. Ognuno fa a Barbariccia una pernacchia, o si prepara a farla, e Barbariccia risponde con quello che ha a disposizione. «Ed elli avea del cul fatto trombetta». Il canto finisce così, su un verso isolato, che in ogni canto è il posto d’onore. Il poeta che arriverà a descrivere la luce di Dio ci ha messo una scoreggia.",
+      "Ridere è permesso, ed è proprio quello che voleva. Una volta finito di ridere, guardiamo meglio la scena. Un esercito parte al suono della tromba, e questo è un esercito, con la sua decina, il suo capo e il suo segnale. Dante ne fa la parodia, cioè ne copia la forma e ne abbassa il contenuto. Nel canto seguente fingerà perfino di ragionarci sopra, e dirà che di segnali di partenza nella sua vita ne ha visti tanti, con le trombe, le campane, i tamburi, ma che uno strumento così strano non gli era mai capitato.",
+      "Nel Medioevo, inoltre, la musica era l’immagine dell’ordine dell’universo, e in Paradiso gli angeli cantano. Gian Roberto Sarolli ha parlato di una musica del diavolo, che di quell’ordine è lo sberleffo. E Hollander pensa che ci sia anche un bersaglio preciso. I diavoli si scambiano un segnale d’intesa perché lo scherzo è riuscito, e lo scherzo è Virgilio, che cammina in mezzo a loro convinto di essere protetto.",
+      "Torniamo da dove eravamo partiti. Dante era stato condannato per baratteria, e poteva difendersi in questo canto con un discorso indignato. Di quella condanna non dice una parola. Ci mostra i barattieri come carne da brodo e i loro guardiani come una banda di teppisti con la tromba, e lascia che siamo noi a concludere quanto poco c’entrasse lui con quel posto. Nel 2008 il consiglio comunale di Firenze ha approvato una mozione per riabilitarlo, settecentosei anni dopo, e anche quella volta in aula si è litigato."
+     ]
+    }
+   ],
+   "a": 127,
+   "b": 139
+  }
+ ],
+ "dom": [
+  {
+   "q": "Elencate i lavori che si fanno nell’arsenale (vv. 7-15). Perché Dante mette una scena di lavoro onesto all’inizio del canto dei corrotti?",
+   "r": "Costruire, calafatare, inchiodare, fare remi e corde, rammendare vele. È un luogo in cui ognuno fa la sua parte per tutti, e la corruzione rompe proprio questo. Puoi dire che cosa succede in un cantiere o in un ufficio quando uno solo lavora per il proprio tornaconto.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Leggete il v. 42 e guardate l’ordine delle parole. Che cosa c’è fra il no e il sì?",
+   "r": "Fra il «no» e l’«ita», cioè il sì, ci sono «li denar». Il verso dice «del no, per li denar, vi si fa ita», e il denaro sta al centro della frase come sta al centro dell’affare. L’ordine delle parole riproduce il meccanismo della corruzione, perché si parte da un rifiuto, passano i soldi e si arriva a un consenso.",
+   "o": [
+    "Chiediti quali decisioni, in un Comune o in un’azienda, dovrebbero restare fuori da questo scambio, e come ci si accorge che un no è diventato un sì."
+   ],
+   "i": 1
+  },
+  {
+   "q": "I diavoli fanno tre battute, sul Santo Volto, sul Serchio e sul ballo (vv. 48-54). A che cosa serve, secondo voi, far ridere mentre si racconta una pena?",
+   "r": "Il riso abbassa i corrotti al livello di una pentola e toglie loro ogni grandezza. Può anche creare disagio, perché ridiamo insieme ai diavoli. Si può confrontare questa scena con il canto XIII o con il V, in cui Dante prova pietà, e chiedersi perché qui manchi.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Malacoda lascia cadere l’uncino (vv. 85-87). Che cosa vi farebbe venire un sospetto?",
+   "r": "Il brontolio del v. 78, il cambiamento improvviso, l’eccesso del gesto, il nome stesso del diavolo. Puoi portare l’esempio di una trattativa, di un acquisto, di un cliente, in cui qualcuno ha ceduto troppo in fretta.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Chi parla, chi sta zitto e chi comanda, nei vv. 97-105? Che ruolo ha ciascuno?",
+   "r": "Uno propone, gli altri approvano, Malacoda ferma tutti, Virgilio non dice nulla, Dante osserva. Gli esempi vanno tenuti su situazioni generali.",
+   "o": [
+    "Ragiona su come si comporta un gruppo quando ha davanti qualcuno che ha paura, e su che cosa fa chi resta in silenzio."
+   ],
+   "i": 4
+  },
+  {
+   "q": "Nel discorso di Malacoda trovate una cosa vera e una falsa (vv. 106-126). Perché la bugia funziona?",
+   "r": "Vero è che il ponte è crollato e che è accaduto alla morte di Cristo; falso è che ce ne sia un altro intero. Funziona perché contiene dati precisi, verificabili in parte, e perché è detta con cortesia. Il discorso si può portare sulle truffe telefoniche o sulle notizie false, che spesso cominciano con un’informazione esatta.",
+   "o": [],
+   "i": 5
+  },
+  {
+   "q": "Dante sceglie di rispondere a un’accusa infamante con una farsa. Vi sembra una buona difesa?",
+   "r": "Il riso toglie importanza agli accusatori, ma può anche sembrare un modo per evitare l’argomento. Puoi confrontarlo con chi si difende con i documenti, con chi querela, con chi tace. Ricorda che Dante parla della propria innocenza altrove, e che qui lascia parlare la scena.",
+   "o": [],
+   "i": 6
+  },
+  {
+   "q": "Nel canto i corrotti stanno sotto la superficie e nessuno li vede. Perché la corruzione è così difficile da scoprire?",
+   "r": "Il punto di partenza sono i vv. 19-21 e 53-54. Chi dà e chi riceve hanno lo stesso interesse a tacere, e chi ci rimette spesso non lo sa.",
+   "o": [
+    "Chiediti a chi tocca guardare sotto, ai giudici, ai giornalisti, ai colleghi, ai cittadini, e che cosa rischia chi parla."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Virgilio ragiona bene e si sbaglia, Dante ha paura e vede giusto. Quando conviene fidarsi dell’istinto?",
+   "r": "I versi da citare sono 79-84 e 127-135. La paura di Dante si basa su segnali precisi, i denti e gli sguardi, e quindi è un’osservazione prima di essere un istinto.",
+   "o": [
+    "Prova a discutere di situazioni in cui la paura aiuta e di altre in cui inganna."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Questo è il canto più volgare che abbiamo letto. La volgarità vi è sembrata necessaria?",
+   "r": "La scelta è voluta, perché Dante chiama la sua opera «comedìa» proprio all’inizio del canto e mette il verso più basso nella posizione più in vista.",
+   "o": [
+    "Chiediti che cosa si perderebbe con un finale pulito, e dove passi il confine fra un comico che colpisce i potenti e uno che si accontenta di scandalizzare."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Dante mostra un male quasi comico. In che senso il male può presentarsi in questa forma?",
+   "r": "I Malebranche si danno di gomito, digrignano i denti, si scambiano battute, e la bugia di Malacoda è detta con gentilezza. Il male può nascondersi in un gesto da poco, in uno scherzo, in una procedura. È una forma pericolosa, perché quando qualcosa fa ridere o sembra normale ce ne accorgiamo tardi.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Perché la satira può essere un’arma più forte di un discorso serio?",
+   "r": "Fa vedere in un attimo quello che un discorso dovrebbe dimostrare, e si ricorda. «Ogn’uom v’è barattier, fuor che Bonturo» (v. 41) è una riga sola. Toglie ai potenti la solennità, e chi risponde a una battuta rischia di sembrare ancora più ridicolo. Ha anche un limite, perché semplifica.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Virgilio si fa ingannare. Perché l’uso cieco della ragione può essere pericoloso?",
+   "r": "Virgilio ragiona bene su premesse sbagliate. Sa che il viaggio è voluto dal cielo (vv. 82-84), ricorda di essere già passato di lì (vv. 61-63), e conclude che sono al sicuro. Non considera che Malacoda possa mentire e scarta i segnali che Dante gli indica (vv. 130-135). Si è fidato dello schema più che di quello che aveva davanti.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Così di ponte in ponte, altro parlando",
+  "che la mia comedìa cantar non cura,",
+  "venimmo; e tenavamo ’l colmo, quando",
+  "restammo per veder l’altra fessura",
+  "di Malebolge e li altri pianti vani;",
+  "e vidila mirabilmente oscura.",
+  "Quale ne l’arzanà de’ Viniziani",
+  "bolle l’inverno la tenace pece",
+  "a rimpalmare i legni lor non sani,",
+  "ché navicar non ponno – in quella vece",
+  "chi fa suo legno novo e chi ristoppa",
+  "le coste a quel che più vïaggi fece;",
+  "chi ribatte da proda e chi da poppa;",
+  "altri fa remi e altri volge sarte;",
+  "chi terzeruolo e artimon rintoppa –:",
+  "tal, non per foco ma per divin’arte,",
+  "bollia là giuso una pegola spessa,",
+  "che ’nviscava la ripa d’ogne parte.",
+  "I’ vedea lei, ma non vedëa in essa",
+  "mai che le bolle che ’l bollor levava,",
+  "e gonfiar tutta, e riseder compressa.",
+  "Mentr’ io là giù fisamente mirava,",
+  "lo duca mio, dicendo «Guarda, guarda!»,",
+  "mi trasse a sé del loco dov’io stava.",
+  "Allor mi volsi come l’uom cui tarda",
+  "di veder quel che li convien fuggire",
+  "e cui paura sùbita sgagliarda,",
+  "che, per veder, non indugia ’l partire:",
+  "e vidi dietro a noi un diavol nero",
+  "correndo su per lo scoglio venire.",
+  "Ahi quant’elli era ne l’aspetto fero!",
+  "e quanto mi parea ne l’atto acerbo,",
+  "con l’ali aperte e sovra i piè leggero!",
+  "L’omero suo, ch’era aguto e superbo,",
+  "carcava un peccator con ambo l’anche,",
+  "e quei tenea de’ piè ghermito ’l nerbo.",
+  "Del nostro ponte disse: «O Malebranche,",
+  "ecco un de li anzïan di Santa Zita!",
+  "Mettetel sotto, ch’i’ torno per anche",
+  "a quella terra, che n’è ben fornita:",
+  "ogn’uom v’è barattier, fuor che Bonturo;",
+  "del no, per li denar, vi si fa ita».",
+  "Là giù ’l buttò, e per lo scoglio duro",
+  "si volse; e mai non fu mastino sciolto",
+  "con tanta fretta a seguitar lo furo.",
+  "Quel s’attuffò, e tornò sù convolto;",
+  "ma i demon che del ponte avean coperchio,",
+  "gridar: «Qui non ha loco il Santo Volto!",
+  "qui si nuota altrimenti che nel Serchio!",
+  "Però, se tu non vuo’ di nostri graffi,",
+  "non far sopra la pegola soverchio».",
+  "Poi l’addentar con più di cento raffi,",
+  "disser: «Coverto convien che qui balli,",
+  "sì che, se puoi, nascosamente accaffi».",
+  "Non altrimenti i cuoci a’ lor vassalli",
+  "fanno attuffare in mezzo la caldaia",
+  "la carne con li uncin, perché non galli.",
+  "Lo buon maestro «Acciò che non si paia",
+  "che tu ci sia», mi disse, «giù t’acquatta",
+  "dopo uno scheggio, ch’alcun schermo t’aia;",
+  "e per nulla offension che mi sia fatta,",
+  "non temer tu, ch’i’ ho le cose conte,",
+  "per ch’altra volta fui a tal baratta».",
+  "Poscia passò di là dal co del ponte;",
+  "e com’el giunse in su la ripa sesta,",
+  "mestier li fu d’aver sicura fronte.",
+  "Con quel furore e con quella tempesta",
+  "ch’escono i cani a dosso al poverello",
+  "che di sùbito chiede ove s’arresta,",
+  "usciron quei di sotto al ponticello,",
+  "e volser contra lui tutt’i runcigli;",
+  "ma el gridò: «Nessun di voi sia fello!",
+  "Innanzi che l’uncin vostro mi pigli,",
+  "traggasi avante l’un di voi che m’oda,",
+  "e poi d’arruncigliarmi si consigli».",
+  "Tutti gridaron: «Vada Malacoda!»;",
+  "per ch’un si mosse – e li altri stetter fermi –",
+  "e venne a lui dicendo: «Che li approda?».",
+  "«Credi tu, Malacoda, qui vedermi",
+  "esser venuto», disse ’l mio maestro,",
+  "«sicuro già da tutti vostri schermi,",
+  "sanza voler divino e fato destro?",
+  "Lascian’andar, ché nel cielo è voluto",
+  "ch’i’ mostri altrui questo cammin silvestro».",
+  "Allor li fu l’orgoglio sì caduto,",
+  "ch’e’ si lasciò cascar l’uncino a’ piedi,",
+  "e disse a li altri: «Omai non sia feruto».",
+  "E ’l duca mio a me: «O tu che siedi",
+  "tra li scheggion del ponte quatto quatto,",
+  "sicuramente omai a me ti riedi».",
+  "Per ch’io mi mossi e a lui venni ratto;",
+  "e i diavoli si fecer tutti avanti,",
+  "sì ch’io temetti ch’ei tenesser patto;",
+  "così vid’ïo già temer li fanti",
+  "ch’uscivan patteggiati di Caprona,",
+  "veggendo sé tra nemici cotanti.",
+  "I’ m’accostai con tutta la persona",
+  "lungo ’l mio duca, e non torceva li occhi",
+  "da la sembianza lor ch’era non buona.",
+  "Ei chinavan li raffi e «Vuo’ che ’l tocchi»,",
+  "diceva l’un con l’altro, «in sul groppone?».",
+  "E rispondien: «Sì, fa che gliel’accocchi».",
+  "Ma quel demonio che tenea sermone",
+  "col duca mio, si volse tutto presto",
+  "e disse: «Posa, posa, Scarmiglione!».",
+  "Poi disse a noi: «Più oltre andar per questo",
+  "iscoglio non si può, però che giace",
+  "tutto spezzato al fondo l’arco sesto.",
+  "E se l’andare avante pur vi piace,",
+  "andatevene su per questa grotta;",
+  "presso è un altro scoglio che via face.",
+  "Ier, più oltre cinqu’ore che quest’otta,",
+  "mille dugento con sessanta sei",
+  "anni compié che qui la via fu rotta.",
+  "Io mando verso là di questi miei",
+  "a riguardar s’alcun se ne sciorina;",
+  "gite con lor, che non saranno rei».",
+  "«Tra’ti avante, Alichino, e Calcabrina»,",
+  "cominciò elli a dire, «e tu, Cagnazzo;",
+  "e Barbariccia guidi la decina.",
+  "Libicocco vegn’oltre e Draghignazzo,",
+  "Cirïatto sannuto e Graffiacane",
+  "e Farfarello e Rubicante pazzo.",
+  "Cercate ’ntorno le boglienti pane;",
+  "costor sian salvi infino a l’altro scheggio",
+  "che tutto intero va sovra le tane».",
+  "«Omè, maestro, che è quel ch’i’ veggio?»,",
+  "diss’io, «deh, sanza scorta andianci soli,",
+  "se tu sa’ ir; ch’i’ per me non la cheggio.",
+  "Se tu se’ sì accorto come suoli,",
+  "non vedi tu ch’e’ digrignan li denti",
+  "e con le ciglia ne minaccian duoli?».",
+  "Ed elli a me: «Non vo’ che tu paventi;",
+  "lasciali digrignar pur a lor senno,",
+  "ch’e’ fanno ciò per li lessi dolenti».",
+  "Per l’argine sinistro volta dienno;",
+  "ma prima avea ciascun la lingua stretta",
+  "coi denti, verso lor duca, per cenno;",
+  "ed elli avea del cul fatto trombetta."
+ ],
+ "gd": {
+  "q": "Perché Dante sceglie un tono comico per raccontare la corruzione?",
+  "b": "I diavoli di questo canto fanno ridere. Si danno di gomito, usano gli uncini, fanno pernacchie. Il ridicolo toglie dignità ai corrotti, che in vita erano persone importanti. Ridendo di loro, il lettore li giudica.",
+  "m": "I barattieri in vita erano magistrati e consiglieri, e qui vengono spinti sotto la pece come i cuochi fanno «attuffare in mezzo la caldaia / la carne con li uncin» (vv. 56-57). I diavoli parlano in gergo, prendono in giro il Lucchese ricordandogli il Santo Volto e il Serchio, e alla fine la marcia parte con «avea del cul fatto trombetta» (v. 139). Il registro basso è una scelta. La corruzione si copre di parole serie, e la commedia la spoglia. L’ironia arriva fino al sarcasmo del v. 41, «ogn’uom v’è barattier, fuor che Bonturo», dove l’eccezione è il più corrotto di tutti. C’è un motivo personale, perché con l’accusa di baratteria Dante era stato condannato nel 1302.",
+  "a": "I canti XXI e XXII formano una specie di farsa in due atti, e la critica li ha avvicinati alle sacre rappresentazioni, in cui i diavoli avevano parti comiche. La scelta segue la regola della convenienza fra stile e materia, e va oltre. Dante sperimenta un linguaggio che accoglie il lessico tecnico dell’arsenale, il gergo della cucina, i nomi parlanti dei diavoli, forse ricalcati su cognomi reali di famiglie toscane.\n\nLa corruzione è rappresentata come un mondo in cui nessuno dice la verità. I barattieri ingannano i diavoli restando a galla di nascosto, i diavoli ingannano Virgilio, e la forma della comunicazione è la presa in giro. Malacoda usa il metodo più efficace, mescolare un dato vero, il ponte crollato, datato con precisione («mille dugento con sessanta sei / anni compié», vv. 113-114), a un dato falso, il ponte vicino. Virgilio ragiona bene su un’informazione avvelenata, e il lettore impara qualcosa sul funzionamento delle bugie.\n\nIl tema toccava la vita di chi scrive. La sentenza del 27 gennaio 1302 accusava Dante di baratteria, di avere cioè fatto commercio della sua carica. Nel canto il pellegrino rischia di finire nelle mani dei custodi di quella bolgia, sta «quatto quatto» (v. 89) dietro una roccia, ha paura. Molti hanno visto in questa paura un riflesso della fuga dalla condanna. Dante non si difende mai apertamente, e il testo si limita a mostrare chi sono i veri barattieri.\n\nAl riso si può affidare un giudizio serio. La satira funziona perché chi ride ha già capito, e il verso «del no, per li denar, vi si fa ita» (v. 42) riassume in dieci parole un meccanismo che le cronache di oggi descrivono in molte pagine."
+ },
+ "noti": [
+  {
+   "a": 7,
+   "b": 18,
+   "p": "Come nell’arsenale dei Veneziani d’inverno bolle la pece appiccicosa, per spalmare di nuovo le loro navi malandate, dato che non possono navigare; e intanto c’è chi si costruisce una barca nuova e chi tura i fianchi a quella che ha fatto molti viaggi; chi ribatte i chiodi a prua e chi a poppa; un altro fa remi e un altro avvolge le corde; chi rammenda la vela piccola e chi quella grande: così, non per opera del fuoco ma dell’arte di Dio, laggiù bolliva una pece densa, che impiastrava la riva da ogni lato.",
+   "s": "La pece dell’Inferno viene spiegata con quella di un cantiere navale. L’elenco dei mestieri, legato dall’anafora di «chi», mostra persone che lavorano per uno scopo comune, proprio ciò che i corrotti hanno tradito. A far bollire la pece della bolgia è la giustizia di Dio, «divin’arte»."
+  },
+  {
+   "a": 37,
+   "b": 42,
+   "p": "Dal nostro ponte disse: «O Malebranche, ecco uno degli anziani di Santa Zita! Cacciatelo sotto, perché io torno a prenderne altri in quella città, che ne è ben rifornita: là ognuno è un corrotto, tranne Bonturo; là, per i soldi, il no diventa un sì».",
+   "s": "Un diavolo consegna ai compagni un magistrato di Lucca, come una merce. L’ironia su Bonturo colpisce il più corrotto di tutti, e l’ultimo verso definisce la baratteria meglio di un trattato. Fra il no e il sì c’è soltanto il denaro."
+  }
+ ],
+ "parole": [
+  [
+   "«del no, per li denar, vi si fa ita» (v. 42)",
+   "a Lucca basta pagare perché un no diventi un sì",
+   "si cita per la corruzione e per chi cambia posizione secondo la convenienza"
+  ],
+  [
+   "«quatto quatto» (v. 89)",
+   "Dante nascosto fra le rocce del ponte",
+   "«quatto quatto», in silenzio e senza farsi notare"
+  ],
+  [
+   "«avea del cul fatto trombetta» (v. 139)",
+   "il segnale di partenza di Barbariccia",
+   "si cita scherzando, come esempio della libertà di linguaggio di Dante"
+  ]
+ ],
+ "aned": [
+  [
+   "La sentenza del 27 gennaio 1302 (corruzione, estorsione, uso improprio di fondi pubblici), la multa di 5000 fiorini, l’interdizione dai pubblici uffici, la condanna a morte in contumacia",
+   "Dante Figueroa, Law Library of Congress, 13 aprile 2016"
+  ],
+  [
+   "La datazione del Volto Santo di Lucca con il radiocarbonio (fine VIII – IX secolo), giugno 2020; il restauro, che lo indica come uno dei tre crocifissi lignei più antichi d’Occidente",
+   "Avvenire, 19 giugno 2020; Finestre sull’Arte, il restauro"
+  ],
+  [
+   "La mozione per la riabilitazione di Dante, presentata e approvata dal Consiglio comunale di Firenze nel giugno 2008, e le polemiche che seguirono",
+   "Italy Magazine, 29 luglio 2008; Law Library of Congress"
+  ],
+  [
+   "Il cantiere, il macellaio con il quarto di bue, i cani della cascina, la trattativa con un gruppo agitato, il cortile, le truffe telefoniche, i coriandoli, il collega che conosce i regolamenti",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dalle note e dalle schede dell’edizione SEI vengono l’arsenale, santa Zita, Bonturo (con Buti), il Santo Volto e il Serchio, la cucina infernale, la spiegazione dei nomi dei diavoli, Hellequin, il neologismo, Caprona, la datazione, la divisione in atti della commedia dei diavoli, il doppio discorso di Malacoda. Dal commento nella cartella vengono il paragone con il bullismo, il confronto con la «tragedìa» di Inf. XX, 113, l’ipotesi che Virgilio finga. Dal Dante Lab vengono Martino Bottaio (Guido da Pisa), la critica di Castelvetro, il contrasto fra il lavoro onesto e la corruzione, il brontolio di Malacoda, la lettura del finale (Sarolli, Hollander), la cautela su Caprona. Da Juan Varela-Portas vengono la baratteria come perversione della legge, i diavoli come funzionari corrotti e l’errore di Virgilio. L’osservazione di Barolini viene dalla pagina di Digital Dante sul canto, di cui ho potuto leggere solo l’inizio. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Al v. 46 «convolto» può voler dire imbrattato oppure piegato su sé stesso, e da questo dipende il senso della battuta sul Santo Volto. La data di morte di Martino Bottaio varia secondo i commentatori fra marzo e aprile del 1300. La partecipazione di Dante alla presa di Caprona si ricava solo da questi versi. Sul verso finale si discute se il gesto della lingua sia una pernacchia o una smorfia.",
+ "coll": "«Comedìa» in Inf. XVI, 128; i diavoli alla porta di Dite in Inf. VIII-IX; la discesa precedente di Virgilio in Inf. IX, 19-30; il seguito della storia in Inf. XXII e XXIII, 1-57; la scoperta della bugia in Inf. XXIII, 133-148; l’esilio in Par. XVII.",
+ "bib": [
+  "Juan Varela-Portas de Orduña, «I barattieri o la perversione della legge», in «Luogo è in Inferno...». Viaggio a Malebolge, a cura di Guido Cappelli e Margherita De Blasi, Napoli, UniorPress, 2018, pp. 73 sgg. (unora.unior.it).",
+  "Note a Inferno XXI, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Teodolinda Barolini, «Comedìa and Truth», commento a Inferno 21, Digital Dante, Columbia University (digitaldante.columbia.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Così, di ponte in ponte, parlando d’altro, di cose che la mia commedìa non ha interesse (*non cura*) a cantare, arrivammo; ed eravamo in cima al ponte (*colmo*), quando",
+  "ci fermammo (*restammo*) per vedere l’altra spaccatura (*fessura*) di Malebolge e gli altri pianti inutili (*vani*); e la vidi incredibilmente (*mirabilmente*) scura.",
+  "Come nell’arsenale (*arzanà*) dei Veneziani d’inverno bolle la pece appiccicosa (*tenace*), per spalmare di nuovo (*rimpalmare*) le loro navi (*legni*) malandate (*non sani*),",
+  "dato che non possono navigare; e intanto (*in quella vece*) c’è chi si costruisce una barca nuova e chi tura (*ristoppa*) i fianchi (*coste*) a quella che ha fatto molti viaggi;",
+  "chi ribatte i chiodi a prua (*da proda*) e chi a poppa; un altro fa remi e un altro avvolge le corde (*sarte*); chi rammenda (*rintoppa*) la vela piccola (*terzeruolo*) e chi quella grande (*artimon*):",
+  "così, non per opera del fuoco ma dell’arte di Dio, laggiù bolliva una pece (*pegola*) densa, che impiastrava (*’nviscava*) la riva da ogni lato.",
+  "Io guardavo quella, ma dentro non vedevo altro che (*mai che*) le bolle sollevate dal bollore, e la pece che si gonfiava tutta e poi si abbassava di nuovo, schiacciata (*compressa*).",
+  "Mentre guardavo fisso laggiù, la mia guida, dicendo «Attento, attento!», mi tirò (*trasse*) a sé dal punto in cui stavo.",
+  "Allora mi girai come chi non vede l’ora (*cui tarda*) di vedere ciò da cui deve scappare, e a cui un’improvvisa paura toglie le forze (*sgagliarda*),",
+  "ma che, per guardare, non rinvia la partenza (*non indugia ’l partire*); e vidi dietro di noi un diavolo nero venire di corsa su per il ponte (*scoglio*).",
+  "Ah, com’era spaventoso (*fero*) all’aspetto! E come mi sembrava crudele (*acerbo*) nei modi (*atto*), con le ali aperte e leggero sui piedi!",
+  "La sua spalla (*omero*), aguzza e alta (*superbo*), la caricava un peccatore con tutte e due le anche, e lui ne stringeva con gli artigli (*ghermito*) il tendine (*nerbo*) dei piedi.",
+  "Dal nostro ponte disse: «O Malebranche, ecco uno degli anziani di Santa Zita! Cacciatelo sotto, perché io torno a prenderne altri (*per anche*)",
+  "in quella città (*terra*), che ne è ben rifornita: là ognuno è un corrotto (*barattier*), tranne Bonturo; là, per i soldi, il no diventa un sì (*ita*)».",
+  "Lo scagliò laggiù, e si girò sul ponte di pietra (*scoglio duro*); e mai un mastino lasciato libero (*sciolto*) corse così in fretta dietro a un ladro (*furo*).",
+  "Quello andò a fondo (*s’attuffò*), e tornò su tutto imbrattato (*convolto*); ma i demoni, che stavano riparati sotto il ponte (*coperchio*), gridarono: «Qui non c’è posto per il Santo Volto!",
+  "Qui si nuota in un altro modo che nel Serchio! Perciò, se non vuoi i nostri graffi, non sporgere (*non far... soverchio*) sopra la pece».",
+  "Poi lo addentarono con più di cento uncini (*raffi*), e dissero: «Qui ti tocca ballare al coperto (*coverto*), così, se ci riesci, rubi (*accaffi*) di nascosto».",
+  "I cuochi non fanno altrimenti, quando ai loro sguatteri (*vassalli*) fanno spingere sotto (*attuffare*) la carne in mezzo alla pentola (*caldaia*) con i forconi, perché non galleggi (*non galli*).",
+  "Il buon maestro mi disse: «Perché non si veda (*non si paia*) che ci sei, accovacciati (*t’acquatta*) dietro una roccia (*scheggio*), che ti faccia un po’ da riparo (*schermo*);",
+  "e qualunque offesa mi venga fatta, non avere paura, perché so come vanno queste cose (*ho... conte*), dato che sono già stato in una rissa simile (*baratta*)».",
+  "Poi andò oltre la testa (*co*) del ponte; e quando arrivò sulla sesta riva, ebbe bisogno (*mestier li fu*) di mostrare una faccia sicura.",
+  "Con la furia e con il fracasso (*tempesta*) con cui i cani saltano addosso al poveraccio, che subito, dal punto in cui si ferma, chiede l’elemosina,",
+  "quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini (*runcigli*); ma lui gridò: «Nessuno di voi faccia il cattivo (*fello*)!",
+  "Prima che il vostro uncino mi prenda, si faccia avanti (*traggasi avante*) uno di voi per ascoltarmi, e poi si decida se agganciarmi (*d’arruncigliarmi si consigli*)».",
+  "Gridarono tutti: «Vada Malacoda!»; e uno si mosse, mentre gli altri rimasero fermi (*stetter fermi*), e venne da lui dicendo: «A che cosa gli serve (*Che li approda*)?».",
+  "«Credi, Malacoda, di vedermi arrivato qui», disse il mio maestro, «già al sicuro da tutti i vostri ostacoli (*schermi*),",
+  "senza la volontà di Dio e un destino favorevole (*fato destro*)? Lasciaci andare, perché in cielo si vuole che io mostri a un altro questo cammino selvaggio (*silvestro*)».",
+  "Allora la sua superbia (*orgoglio*) crollò così in basso che si lasciò cascare l’uncino ai piedi, e disse agli altri: «Ormai non sia colpito (*feruto*)».",
+  "E la mia guida a me: «Tu che stai seduto fra gli spuntoni (*scheggion*) del ponte, quatto quatto, ormai puoi tornare da me tranquillo (*sicuramente*)».",
+  "Allora mi mossi e andai da lui in fretta (*ratto*); e i diavoli si fecero tutti avanti, tanto che temetti che non rispettassero l’accordo (*tenesser patto*);",
+  "così in passato (*già*) vidi avere paura i soldati (*fanti*) che dopo la resa (*patteggiati*) uscivano da Caprona, vedendosi in mezzo a così tanti nemici.",
+  "Mi strinsi con tutto il corpo accanto (*lungo*) alla mia guida, e non staccavo (*non torceva*) gli occhi dal loro aspetto (*sembianza*), che non prometteva niente di buono.",
+  "Loro abbassavano gli uncini (*raffi*) e si dicevano l’un l’altro: «Che dici, lo tocco sul groppone?». E si rispondevano: «Sì, piantaglielo per bene (*gliel’accocchi*)».",
+  "Ma quel demonio che stava discutendo (*tenea sermone*) con la mia guida si girò in un lampo (*tutto presto*) e disse: «Fermo (*Posa*), fermo, Scarmiglione!».",
+  "Poi ci disse: «Più avanti, su questo ponte (*iscoglio*), non si potrà andare, perché il sesto arco è a terra (*giace*), tutto a pezzi, là in fondo.",
+  "E se volete (*piace*) comunque proseguire, andate su per questo argine roccioso (*grotta*); qui vicino c’è un altro ponte che fa da strada.",
+  "Ieri, cinque ore più tardi di quest’ora (*otta*), si compirono milleduecentosessantasei anni da quando qui la strada si ruppe.",
+  "Da quella parte mando alcuni dei miei a controllare se qualcuno prende aria (*se ne sciorina*); andate con loro, che non saranno cattivi (*rei*)».",
+  "«Venite avanti (*Tra’ti avante*), Alichino e Calcabrina», cominciò a dire, «e tu, Cagnazzo; e Barbariccia guidi il gruppo di dieci (*decina*).",
+  "Vengano anche Libicocco e Draghignazzo, Ciriatto con le sue zanne (*sannuto*), e Graffiacane, e Farfarello e Rubicante il pazzo.",
+  "Girate a controllare (*Cercate*) intorno alla pece che bolle (*boglienti pane*); costoro siano salvi fino all’altro ponte (*scheggio*), che passa tutto intero sopra le fosse (*tane*)».",
+  "«Ahimè, maestro, che cos’è quello che vedo?», dissi. «Ah, andiamoci da soli, senza scorta, se sai la strada, perché io per me non la voglio (*cheggio*).",
+  "Se sei attento (*accorto*) come al solito, non vedi che digrignano i denti, e che con gli occhi (*ciglia*) ci promettono dolori (*duoli*)?».",
+  "E lui a me: «Non voglio che ti spaventi (*paventi*); lasciali digrignare quanto vogliono (*a lor senno*), perché lo fanno per quelli che bollono e soffrono (*lessi dolenti*)».",
+  "Girarono (*volta dienno*) per l’argine di sinistra; ma prima ciascuno si era stretto la lingua fra i denti, verso il loro capo (*duca*), come segnale (*cenno*);",
+  "e lui del culo aveva fatto una trombetta."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=3PvVyS2E6po",
+  "b": []
+ },
+ "img": [
+  [
+   "21-201",
+   52,
+   54,
+   "I Malebranche spingono sotto un barattiere"
+  ],
+  [
+   "21-205",
+   70,
+   72,
+   "Virgilio ferma i diavoli"
+  ]
+ ],
+ "fig": [
+  [
+   "Similitudine",
+   7,
+   8,
+   [
+    "_Quale ne l’arzanà_ de’ Viniziani",
+    "_bolle l’inverno_ la tenace pece"
+   ],
+   "I paragoni vengono da un cantiere navale, da una cucina, da un cortile con i cani e da un assedio. L’Inferno di questo canto è fatto di cose quotidiane."
+  ],
+  [
+   "Anafora",
+   11,
+   11,
+   [
+    "_chi fa_ suo legno novo e _chi ristoppa_"
+   ],
+   "Ogni «chi» aggiunge un mestiere, e il cantiere si riempie di gente che lavora."
+  ],
+  [
+   "Anafora",
+   13,
+   13,
+   [
+    "_chi ribatte_ da proda e _chi da poppa;_"
+   ],
+   "Ogni «chi» aggiunge un mestiere, e il cantiere si riempie di gente che lavora."
+  ],
+  [
+   "Anafora",
+   15,
+   15,
+   [
+    "_chi terzeruolo_ e artimon rintoppa –:"
+   ],
+   "Ogni «chi» aggiunge un mestiere, e il cantiere si riempie di gente che lavora."
+  ],
+  [
+   "Similitudine",
+   16,
+   16,
+   [
+    "_tal,_ non per foco ma per divin’arte,"
+   ],
+   "I paragoni vengono da un cantiere navale, da una cucina, da un cortile con i cani e da un assedio. L’Inferno di questo canto è fatto di cose quotidiane."
+  ],
+  [
+   "Figura etimologica",
+   20,
+   20,
+   [
+    "mai che le _bolle_ che ’l _bollor_ levava,"
+   ],
+   "Il suono ribolle insieme alla pece, e in superficie si vede soltanto quello."
+  ],
+  [
+   "Ripetizione",
+   23,
+   23,
+   [
+    "lo duca mio, dicendo _«Guarda, guarda!»,_"
+   ],
+   "Sono tre momenti di allarme, e ogni volta la parola raddoppia perché non c’è tempo per costruire una frase."
+  ],
+  [
+   "Metonimia",
+   38,
+   38,
+   [
+    "ecco un de li anzïan di _Santa Zita!_"
+   ],
+   "Santa Zita sta per Lucca, la città in cui era venerata. Detta da un diavolo, la devozione diventa uno sfottò."
+  ],
+  [
+   "Ironia",
+   41,
+   41,
+   [
+    "ogn’uom v’è barattier, _fuor che Bonturo;_"
+   ],
+   "Bonturo era il più corrotto di tutti; il dannato nero di pece viene paragonato a un’immagine sacra e il suo dibattersi a un ballo."
+  ],
+  [
+   "Antitesi",
+   42,
+   42,
+   [
+    "del _no,_ per li denar, vi si fa _ita»._"
+   ],
+   "Fra il no e il sì c’è soltanto il denaro, che nel verso sta proprio in mezzo."
+  ],
+  [
+   "Ironia",
+   48,
+   49,
+   [
+    "gridar: _«Qui non ha loco il Santo Volto!_",
+    "qui si nuota _altrimenti che nel Serchio!_"
+   ],
+   "Bonturo era il più corrotto di tutti; il dannato nero di pece viene paragonato a un’immagine sacra e il suo dibattersi a un ballo."
+  ],
+  [
+   "Eufemismo",
+   50,
+   50,
+   [
+    "Però, se tu non vuo’ di nostri _graffi,_"
+   ],
+   "I diavoli chiamano graffi le ferite degli uncini e parlano di toccare quando intendono colpire. La gentilezza della parola fa parte della minaccia."
+  ],
+  [
+   "Ironia",
+   53,
+   53,
+   [
+    "disser: «Coverto convien che qui _balli,_"
+   ],
+   "Bonturo era il più corrotto di tutti; il dannato nero di pece viene paragonato a un’immagine sacra e il suo dibattersi a un ballo."
+  ],
+  [
+   "Similitudine",
+   55,
+   57,
+   [
+    "_Non altrimenti i cuoci_ a’ lor vassalli",
+    "fanno attuffare in mezzo la caldaia",
+    "la carne con li uncin, perché non galli."
+   ],
+   "I paragoni vengono da un cantiere navale, da una cucina, da un cortile con i cani e da un assedio. L’Inferno di questo canto è fatto di cose quotidiane."
+  ],
+  [
+   "Similitudine",
+   67,
+   68,
+   [
+    "_Con quel furore e con quella tempesta_",
+    "_ch’escono i cani_ a dosso al poverello"
+   ],
+   "I paragoni vengono da un cantiere navale, da una cucina, da un cortile con i cani e da un assedio. L’Inferno di questo canto è fatto di cose quotidiane."
+  ],
+  [
+   "Endiadi",
+   82,
+   82,
+   [
+    "sanza _voler divino e fato destro?_"
+   ],
+   "La volontà di Dio e il destino favorevole sono la stessa cosa detta due volte, per farla pesare di più."
+  ],
+  [
+   "Ripetizione",
+   89,
+   89,
+   [
+    "tra li scheggion del ponte _quatto quatto,_"
+   ],
+   "Sono tre momenti di allarme, e ogni volta la parola raddoppia perché non c’è tempo per costruire una frase."
+  ],
+  [
+   "Similitudine",
+   94,
+   94,
+   [
+    "_così vid’ïo già temer li fanti_"
+   ],
+   "I paragoni vengono da un cantiere navale, da una cucina, da un cortile con i cani e da un assedio. L’Inferno di questo canto è fatto di cose quotidiane."
+  ],
+  [
+   "Litote",
+   99,
+   99,
+   [
+    "da la sembianza lor ch’era _non buona._"
+   ],
+   "Dante dice molto meno di quello che prova, e Malacoda promette molto meno di quello che sembra."
+  ],
+  [
+   "Eufemismo",
+   100,
+   100,
+   [
+    "Ei chinavan li raffi e «Vuo’ che ’l _tocchi»,_"
+   ],
+   "I diavoli chiamano graffi le ferite degli uncini e parlano di toccare quando intendono colpire. La gentilezza della parola fa parte della minaccia."
+  ],
+  [
+   "Ripetizione",
+   105,
+   105,
+   [
+    "e disse: _«Posa, posa,_ Scarmiglione!»."
+   ],
+   "Sono tre momenti di allarme, e ogni volta la parola raddoppia perché non c’è tempo per costruire una frase."
+  ],
+  [
+   "Metafora",
+   116,
+   116,
+   [
+    "a riguardar s’alcun _se ne sciorina;_"
+   ],
+   "I dannati sono biancheria stesa ad asciugare, poi carne lessa. Per i diavoli sono cose, e per Virgilio, che ripete l’immagine, quasi."
+  ],
+  [
+   "Litote",
+   117,
+   117,
+   [
+    "gite con lor, che _non saranno rei»._"
+   ],
+   "Dante dice molto meno di quello che prova, e Malacoda promette molto meno di quello che sembra."
+  ],
+  [
+   "Metafora",
+   135,
+   135,
+   [
+    "ch’e’ fanno ciò per li _lessi dolenti»._"
+   ],
+   "I dannati sono biancheria stesa ad asciugare, poi carne lessa. Per i diavoli sono cose, e per Virgilio, che ripete l’immagine, quasi."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c21.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è punito nella quinta bolgia?",
+   "o": [
+    "I simoniaci, che vendettero le cose sacre",
+    "I barattieri, cioè i politici corrotti",
+    "Gli ipocriti, che finsero virtù che non avevano",
+    "I ladri, che rubarono i beni altrui"
+   ],
+   "a": 1,
+   "s": "La baratteria è ciò che oggi chiamiamo corruzione. Dante stesso fu condannato con questa accusa il 27 gennaio 1302, quando i Neri presero il potere a Firenze."
+  },
+  {
+   "id": "c21.2",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa Dante paragona la pece della bolgia (vv. 7-18)?",
+   "o": [
+    "Al mare in tempesta",
+    "Alla pece dell’arsenale di Venezia",
+    "All’olio bollente di una grande cucina",
+    "Al fango della palude Stigia"
+   ],
+   "a": 1,
+   "s": "Nell’«arzanà de’ Viniziani» (v. 7) ognuno fa la sua parte per un lavoro comune. Nella bolgia la stessa pece copre persone che avevano in mano la cosa pubblica e l’hanno venduta."
+  },
+  {
+   "id": "c21.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Come funziona il contrappasso dei barattieri?",
+   "o": [
+    "Amarono il lusso, e ora sono nudi nella neve",
+    "Fecero affari di nascosto, e ora stanno nascosti nella pece",
+    "Furono pigri, e ora corrono senza sosta",
+    "Parlarono troppo per ingannare, e ora non hanno più la lingua"
+   ],
+   "a": 1,
+   "s": "Il contrappasso è per analogia. Il denaro restava attaccato alle loro mani, e adesso sono invischiati per sempre. Chi si fa vedere viene agganciato dagli uncini."
+  },
+  {
+   "id": "c21.4",
+   "k": "mc",
+   "l": 2,
+   "q": "«Ogn’uom v’è barattier, fuor che Bonturo» (v. 41). Quale figura usa il diavolo?",
+   "o": [
+    "Una sineddoche",
+    "Una similitudine",
+    "Un’ironia",
+    "Un iperbato"
+   ],
+   "a": 2,
+   "s": "Bonturo Dati guidava il partito popolare di Lucca. Il diavolo finge di salvarlo, e così lo accusa più di tutti gli altri."
+  },
+  {
+   "id": "c21.5",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa significa «del no, per li denar, vi si fa ita» (v. 42)?",
+   "o": [
+    "Che chi non paga viene esiliato",
+    "Che i lucchesi rifiutano il denaro",
+    "Che gli anziani parlano soltanto latino",
+    "Che a Lucca, pagando, un no diventa un sì"
+   ],
+   "a": 3,
+   "s": "«Ita» è il sì latino, quello degli atti ufficiali. Nel verso il no sta all’inizio, il sì alla fine, e in mezzo c’è il denaro."
+  },
+  {
+   "id": "c21.6",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché i diavoli parlano al dannato del Santo Volto e del Serchio (vv. 48-49)?",
+   "o": [
+    "Per invitarlo a pregare e a lavarsi",
+    "Per avvertire Virgilio di un pericolo",
+    "Per prenderlo in giro",
+    "Per ricordargli la strada di casa"
+   ],
+   "a": 2,
+   "s": "Il dannato riemerge piegato e nero di pece, come se si inchinasse al crocifisso di legno scuro. «Qui si nuota altrimenti che nel Serchio!» (v. 49)."
+  },
+  {
+   "id": "c21.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale scena quotidiana descrive il modo in cui i diavoli tengono sotto i dannati (vv. 55-57)?",
+   "o": [
+    "I cuochi che affondano la carne nella pentola",
+    "I pescatori che tirano a riva le reti piene di pesci",
+    "I contadini che pestano l’uva",
+    "I fabbri che battono il ferro"
+   ],
+   "a": 0,
+   "s": "I magistrati di Lucca diventano un pezzo di bollito. L’Inferno come cucina era un’immagine comune nelle prediche, e Dante la usa per togliere loro ogni grandezza."
+  },
+  {
+   "id": "c21.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Con quale argomento Virgilio convince Malacoda a lasciarli passare (vv. 79-84)?",
+   "o": [
+    "Gli offre del denaro",
+    "Lo minaccia con una spada",
+    "Gli promette fama nel mondo dei vivi",
+    "Gli dice che il viaggio è voluto da Dio"
+   ],
+   "a": 3,
+   "s": "Virgilio è arrivato fin lì «sanza voler divino e fato destro?» (v. 82). La domanda retorica vale come un lasciapassare, e a Malacoda cade l’uncino ai piedi (vv. 85-86)."
+  },
+  {
+   "id": "c21.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Come è costruita la bugia di Malacoda sul ponte (vv. 106-117)?",
+   "o": [
+    "Mescola una cosa vera e una falsa",
+    "È tutta inventata, e Dante la scopre subito",
+    "Serve a proteggere i due poeti",
+    "Riguarda soltanto il numero dei diavoli"
+   ],
+   "a": 0,
+   "s": "È vero che il sesto arco è crollato. È falso che più avanti ce ne sia uno intero, come Virgilio scoprirà nel canto XXIII. I dati precisi rendono credibile l’inganno."
+  },
+  {
+   "id": "c21.10",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché i vv. 112-114 sono importanti per datare il viaggio?",
+   "o": [
+    "Citano la battaglia di Campaldino, del 1289",
+    "Nominano il papa in carica",
+    "Contano gli anni dalla morte di Cristo",
+    "Descrivono un’eclissi di sole"
+   ],
+   "a": 2,
+   "s": "Malacoda dice che «mille dugento con sessanta sei / anni» (vv. 113-114) sono passati da quando la via fu rotta, cioè dal terremoto che seguì la morte di Cristo. Per Dante Cristo morì nel trentaquattresimo anno di vita, e la somma dà 1300."
+  },
+  {
+   "id": "c21.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Come reagiscono Dante e Virgilio alla scorta dei diavoli (vv. 127-135)?",
+   "o": [
+    "Dante sospetta un inganno, Virgilio si fida",
+    "Virgilio sospetta un inganno, Dante lo rassicura",
+    "Tutti e due si fidano",
+    "Tutti e due vogliono tornare indietro"
+   ],
+   "a": 0,
+   "s": "Dante ha visto i diavoli digrignare i denti e propone di andare da soli. Virgilio risponde che lo fanno per i dannati, «per li lessi dolenti» (v. 135). Per una volta l’allievo vede meglio del maestro."
+  },
+  {
+   "id": "c21.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Che tono ha la chiusura del canto (vv. 136-139)?",
+   "o": [
+    "Solenne, con una preghiera",
+    "Malinconico, con il ricordo di Firenze",
+    "Drammatico, con lo svenimento di Dante",
+    "Volgare e comico"
+   ],
+   "a": 3,
+   "s": "Il canto si apre con la parola «comedìa» (v. 2) e si chiude con il verso più basso del poema. Lo stile segue la materia, ed è un esempio chiaro del pluristilismo di Dante."
+  },
+  {
+   "id": "c21.13",
+   "k": "vf",
+   "l": 1,
+   "q": "La similitudine iniziale paragona la bolgia all’arsenale di Venezia.",
+   "a": 1,
+   "s": "«Quale ne l’arzanà de’ Viniziani / bolle l’inverno la tenace pece» (vv. 7-8)."
+  },
+  {
+   "id": "c21.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante si fida subito dei diavoli.",
+   "a": 0,
+   "s": "Si stringe a Virgilio e gli chiede di andare da soli, «deh, sanza scorta andianci soli» (v. 128)."
+  },
+  {
+   "id": "c21.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Malacoda dice tutta la verità sui ponti.",
+   "a": 0,
+   "s": "È vero che il sesto ponte è crollato, è falso che ce ne sia un altro intero (vv. 106-111). La bugia si scoprirà nel canto XXIII."
+  },
+  {
+   "id": "c21.16",
+   "k": "vf",
+   "l": 1,
+   "q": "I barattieri hanno usato una carica pubblica per arricchirsi.",
+   "a": 1,
+   "s": "A Lucca «del no, per li denar, vi si fa ita» (v. 42), cioè con i soldi il no diventa sì."
+  },
+  {
+   "id": "c21.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali di questi nomi appartengono ai Malebranche?",
+   "o": [
+    [
+     "Malacoda",
+     1
+    ],
+    [
+     "Alichino",
+     1
+    ],
+    [
+     "Caronte",
+     0
+    ],
+    [
+     "Rubicante",
+     1
+    ],
+    [
+     "Gerione",
+     0
+    ],
+    [
+     "Barbariccia",
+     1
+    ]
+   ],
+   "s": "Caronte traghetta le anime sull’Acheronte, Gerione porta i due poeti in Malebolge."
+  },
+  {
+   "id": "c21.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Quanti diavoli compongono la scorta guidata da Barbariccia, lui compreso?",
+   "a": 10,
+   "s": "«E Barbariccia guidi la decina» (v. 120)."
+  },
+  {
+   "id": "c21.19",
+   "k": "br",
+   "l": 2,
+   "q": "La materia bollente in cui sono immersi i barattieri",
+   "a": [
+    "la pece",
+    "pece"
+   ]
+  },
+  {
+   "id": "c21.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il capo dei Malebranche, che inganna Virgilio",
+   "a": [
+    "Malacoda",
+    "malacoda"
+   ]
+  },
+  {
+   "id": "c21.21",
+   "k": "br",
+   "l": 2,
+   "q": "La città toscana da cui arriva il magistrato portato in spalla",
+   "a": [
+    "Lucca",
+    "lucca"
+   ]
+  },
+  {
+   "id": "c21.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Il cantiere della pece",
+    "Il diavolo con il fagotto",
+    "Una lezione di nuoto",
+    "Virgilio tratta",
+    "Quatto quatto",
+    "La scorta",
+    "Si parte"
+   ],
+   "y": [
+    "vv. 1-21",
+    "vv. 22-45",
+    "vv. 46-57",
+    "vv. 58-87",
+    "vv. 88-105",
+    "vv. 106-126",
+    "vv. 127-139"
+   ]
+  },
+  {
+   "id": "c21.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 7-15.",
+   "fmt": "v",
+   "a": 7,
+   "b": 15,
+   "v": [
+    "Quale ne l’arzanà de’ Viniziani",
+    "bolle l’inverno la tenace {{pece}}",
+    "a rimpalmare i legni lor non {{sani}},",
+    "ché navicar non ponno – in quella vece",
+    "chi fa suo legno novo e chi ristoppa",
+    "le coste a quel che più vïaggi {{fece}};",
+    "chi ribatte da proda e chi da {{poppa}};",
+    "altri fa remi e altri volge sarte;",
+    "chi terzeruolo e artimon {{rintoppa}} –:"
+   ],
+   "alt": [
+    [
+     "fece",
+     "grotta"
+    ],
+    [
+     "Viniziani",
+     "pane"
+    ],
+    [
+     "pece",
+     "accocchi"
+    ],
+    [
+     "rintoppa",
+     "pece"
+    ],
+    [
+     "poppa",
+     "suoli"
+    ]
+   ],
+   "ex": [
+    "Viniziani",
+    "Draghignazzo",
+    "Bonturo"
+   ]
+  },
+  {
+   "id": "c21.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 37-42.",
+   "fmt": "v",
+   "a": 37,
+   "b": 42,
+   "v": [
+    "Del nostro ponte disse: «O {{Malebranche}},",
+    "ecco un de li anzïan di Santa {{Zita}}!",
+    "Mettetel sotto, ch’i’ torno per {{anche}}",
+    "a quella terra, che n’è ben {{fornita}}:",
+    "ogn’uom v’è barattier, fuor che {{Bonturo}};",
+    "del no, per li denar, vi si fa ita»."
+   ],
+   "alt": [
+    [
+     "anche",
+     "fanti"
+    ],
+    [
+     "fornita",
+     "pece"
+    ],
+    [
+     "Malebranche",
+     "Cagnazzo"
+    ],
+    [
+     "Zita",
+     "duro"
+    ],
+    [
+     "furo",
+     "stava"
+    ]
+   ],
+   "ex": [
+    "quando",
+    "decina",
+    "fermi"
+   ]
+  },
+  {
+   "id": "c21.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-6.",
+   "fmt": "v",
+   "a": 1,
+   "b": 6,
+   "v": [
+    "Così di ponte in ponte, altro {{parlando}}",
+    "che la mia comedìa cantar non {{cura}},",
+    "venimmo; e tenavamo ’l colmo, quando",
+    "restammo per veder l’altra {{fessura}}",
+    "di Malebolge e li altri pianti {{vani}};",
+    "e vidila mirabilmente {{oscura}}."
+   ],
+   "alt": [
+    [
+     "quando",
+     "raffi"
+    ],
+    [
+     "oscura",
+     "duoli"
+    ],
+    [
+     "oscura",
+     "avanti"
+    ],
+    [
+     "Viniziani",
+     "poppa"
+    ],
+    [
+     "fessura",
+     "fuggire"
+    ]
+   ],
+   "ex": [
+    "caduto",
+    "presto",
+    "stava"
+   ]
+  },
+  {
+   "id": "c21.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 22-30.",
+   "fmt": "v",
+   "a": 22,
+   "b": 30,
+   "v": [
+    "Mentr’ io là giù fisamente mirava,",
+    "lo duca mio, dicendo «Guarda, guarda!»,",
+    "mi trasse a sé del loco dov’io {{stava}}.",
+    "Allor mi volsi come l’uom cui {{tarda}}",
+    "di veder quel che li convien {{fuggire}}",
+    "e cui paura sùbita sgagliarda,",
+    "che, per veder, non indugia ’l {{partire}}:",
+    "e vidi dietro a noi un diavol nero",
+    "correndo su per lo scoglio {{venire}}."
+   ],
+   "alt": [
+    [
+     "mirava",
+     "Malebranche"
+    ],
+    [
+     "sgagliarda",
+     "quando"
+    ],
+    [
+     "venire",
+     "acerbo"
+    ],
+    [
+     "venire",
+     "fessura"
+    ],
+    [
+     "partire",
+     "denti"
+    ]
+   ],
+   "ex": [
+    "vedermi",
+    "presto",
+    "duro"
+   ]
+  },
+  {
+   "id": "c21.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 118-126 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "«Venite avanti ({{Tra’ti avante}}), Alichino e Calcabrina», cominciò a dire, «e tu, Cagnazzo; e Barbariccia guidi il gruppo di dieci ({{decina}}). Vengano anche Libicocco e Draghignazzo, Ciriatto con le sue zanne ({{sannuto}}), e Graffiacane, e Farfarello e Rubicante il pazzo. Girate a controllare ({{Cercate}}) intorno alla pece che bolle ({{boglienti pane}}); costoro siano salvi fino all’altro ponte ({{scheggio}}), che passa tutto intero sopra le fosse»."
+   ],
+   "alt": [
+    [
+     "terzeruolo",
+     "s’attuffò"
+    ],
+    [
+     "non sani",
+     "non cura"
+    ],
+    [
+     "sicuramente",
+     "arzanà"
+    ],
+    [
+     "tenea sermone",
+     "otta"
+    ],
+    [
+     "superbo",
+     "stetter fermi"
+    ],
+    [
+     "convolto",
+     "silvestro"
+    ]
+   ],
+   "ex": [
+    "traggasi avante",
+    "non cura",
+    "gliel’accocchi"
+   ],
+   "a": 118,
+   "b": 126
+  },
+  {
+   "id": "c21.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 88-96 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "E la mia guida a me: «Tu che stai seduto fra gli spuntoni ({{scheggion}}) del ponte, quatto quatto, ormai puoi tornare da me tranquillo ({{sicuramente}})». Allora mi mossi e andai da lui in fretta ({{ratto}}); e i diavoli si fecero tutti avanti, tanto che temetti che non rispettassero l’accordo ({{tenesser patto}}); così in passato ({{già}}) vidi avere paura i soldati ({{fanti}}) che dopo la resa uscivano da Caprona, vedendosi in mezzo a così tanti nemici."
+   ],
+   "alt": [
+    [
+     "orgoglio",
+     "feruto"
+    ],
+    [
+     "otta",
+     "scoglio duro"
+    ],
+    [
+     "sgagliarda",
+     "mai che"
+    ],
+    [
+     "patteggiati",
+     "tenace"
+    ],
+    [
+     "scoglio duro",
+     "grotta"
+    ],
+    [
+     "’nviscava",
+     "sembianza"
+    ]
+   ],
+   "ex": [
+    "accaffi",
+    "attuffare",
+    "volta dienno"
+   ],
+   "a": 88,
+   "b": 96
+  },
+  {
+   "id": "c21.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "a quella terra, che n’è ben fornita: / ogn’uom v’è barattier, fuor che Bonturo; / del no, per li denar, vi si fa ita».",
+     "In quella città, che ne è ben rifornita: là ognuno è un corrotto, tranne Bonturo; là, per i soldi, il no diventa un sì»."
+    ],
+    [
+     "Con quel furore e con quella tempesta / ch’escono i cani a dosso al poverello / che di sùbito chiede ove s’arresta,",
+     "Con la furia e con il fracasso con cui i cani saltano addosso al poveraccio, che subito, dal punto in cui si ferma, chiede l’elemosina"
+    ],
+    [
+     "così vid’ïo già temer li fanti / ch’uscivan patteggiati di Caprona, / veggendo sé tra nemici cotanti.",
+     "Così in passato vidi avere paura i soldati che dopo la resa uscivano da Caprona, vedendosi in mezzo a così tanti nemici."
+    ],
+    [
+     "Libicocco vegn’oltre e Draghignazzo, / Cirïatto sannuto e Graffiacane / e Farfarello e Rubicante pazzo.",
+     "Vengano anche Libicocco e Draghignazzo, Ciriatto con le sue zanne, e Graffiacane, e Farfarello e Rubicante il pazzo."
+    ]
+   ],
+   "s": "I versi sono 40-42, 67-69, 94-96, 121-123."
+  },
+  {
+   "id": "c21.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "ché navicar non ponno – in quella vece / chi fa suo legno novo e chi ristoppa / le coste a quel che più vïaggi fece;",
+    "chi ribatte da proda e chi da poppa; / altri fa remi e altri volge sarte; / chi terzeruolo e artimon rintoppa –:",
+    "tal, non per foco ma per divin’arte, / bollia là giuso una pegola spessa, / che ’nviscava la ripa d’ogne parte.",
+    "I’ vedea lei, ma non vedëa in essa / mai che le bolle che ’l bollor levava, / e gonfiar tutta, e riseder compressa.",
+    "Mentr’ io là giù fisamente mirava, / lo duca mio, dicendo «Guarda, guarda!», / mi trasse a sé del loco dov’io stava."
+   ],
+   "y": [
+    "vv. 10-12",
+    "vv. 13-15",
+    "vv. 16-18",
+    "vv. 19-21",
+    "vv. 22-24"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c21.31",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano l’eufemismo.",
+   "v": [
+    "Ei chinavan li raffi e «Vuo’ che ’l _tocchi»,_"
+   ],
+   "a": 100,
+   "s": "I diavoli chiamano graffi le ferite degli uncini e parlano di toccare quando intendono colpire. La gentilezza della parola fa parte della minaccia.",
+   "f": "Eufemismo"
+  },
+  {
+   "id": "c21.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "a riguardar s’alcun _se ne sciorina;_"
+   ],
+   "a": 116,
+   "s": "I dannati sono biancheria stesa ad asciugare, poi carne lessa. Per i diavoli sono cose, e per Virgilio, che ripete l’immagine, quasi.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c21.33",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la litote.",
+   "v": [
+    "da la sembianza lor ch’era _non buona._"
+   ],
+   "a": 99,
+   "s": "Dante dice molto meno di quello che prova, e Malacoda promette molto meno di quello che sembra.",
+   "f": "Litote"
+  },
+  {
+   "id": "c21.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "disser: «Coverto convien che qui _balli,_ (v. 53)",
+     "Ironia"
+    ],
+    [
+     "_chi fa_ suo legno novo e _chi ristoppa_ (v. 11)",
+     "Anafora"
+    ],
+    [
+     "a riguardar s’alcun _se ne sciorina;_ (v. 116)",
+     "Metafora"
+    ],
+    [
+     "Ei chinavan li raffi e «Vuo’ che ’l _tocchi»,_ (v. 100)",
+     "Eufemismo"
+    ],
+    [
+     "da la sembianza lor ch’era _non buona._ (v. 99)",
+     "Litote"
+    ]
+   ]
+  },
+  {
+   "id": "c21.35",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni espressione al significato che ha nel canto.",
+   "c": [
+    [
+     "«del no, per li denar, vi si fa ita» (v. 42)",
+     "a Lucca basta pagare perché un no diventi un sì"
+    ],
+    [
+     "«quatto quatto» (v. 89)",
+     "Dante nascosto fra le rocce del ponte"
+    ],
+    [
+     "«avea del cul fatto trombetta» (v. 139)",
+     "il segnale di partenza di Barbariccia"
+    ]
+   ]
+  },
+  {
+   "id": "c21.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "La fossa degli adulatori",
+    "I Malebranche spingono sotto un barattiere",
+    "I diavoli frustano ruffiani e seduttori",
+    "Il volo in groppa a Gerione"
+   ],
+   "a": 1,
+   "im": "21-201",
+   "s": "Canto XXI, vv. 52-54."
+  },
+  {
+   "id": "c21.37",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Virgilio ferma i diavoli",
+    "Agnello si fonde con il serpente",
+    "Alichino insegue Ciampolo che si tuffa",
+    "Il volo in groppa a Gerione"
+   ],
+   "a": 0,
+   "im": "21-205",
+   "s": "Canto XXI, vv. 70-72."
+  }
+ ]
+}

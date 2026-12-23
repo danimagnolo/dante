@@ -1,0 +1,1432 @@
+{
+ "n": 16,
+ "r": "XVI",
+ "t": "I tre Fiorentini e la corda",
+ "br": "Mentre si avvicina il rumore di una cascata, tre anime riconoscono Dante dal vestito e si staccano dalla loro schiera. Per non fermarsi girano in cerchio, come lottatori. Sono Guido Guerra, Tegghiaio Aldobrandi e Iacopo Rusticucci, tre grandi fiorentini della generazione precedente. Chiedono se a Firenze ci siano ancora cortesia e valore, e Dante risponde che la gente nuova e i guadagni rapidi l’hanno rovinata. Virgilio getta nel burrone la corda che Dante portava alla vita, e dal buio sale nuotando una figura meravigliosa.",
+ "pt": [
+  "Dante prova rispetto per i tre, e scenderebbe ad abbracciarli se non fosse per il fuoco.",
+  "La crisi di Firenze ha due cause, l’arrivo di «gente nuova» e «i sùbiti guadagni».",
+  "Dante chiama il suo poema «comedìa» e giura su quei versi di dire la verità.",
+  "La corda gettata nel vuoto fa salire Gerione."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VII, terzo girone, fino all’orlo del burrone che scende in Malebolge"
+  ],
+  [
+   "Custode",
+   "Nessuno"
+  ],
+  [
+   "Peccatori",
+   "Violenti contro la natura (sodomiti), in questo gruppo uomini politici e d’armi"
+  ],
+  [
+   "Pena",
+   "Camminano senza potersi fermare sotto la pioggia di fuoco, come nel canto XV"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso l’alba"
+  ]
+ ],
+ "contr": "È quello del canto precedente, il fuoco di Sodoma che cade su chi porta il nome di quella città e l’obbligo di non fermarsi mai. Qui però lo vediamo in azione. Per restare accanto a Dante senza violare la regola, i tre fiorentini camminano in cerchio, e la pena diventa una specie di esercizio ginnico, umiliante per persone abituate a essere ascoltate in piedi e in silenzio.",
+ "intro": [
+  "Il canto XVI comincia con un rumore lontano e finisce con una figura che sale dal buio. In mezzo ci sono tre uomini politici di Firenze, nudi e bruciati, che girano in tondo per non fermarsi e che vogliono sapere una cosa sola, come sta la loro città.",
+  "Brunetto Latini è appena scappato di corsa, come se dovesse vincere il palio di Verona, e Dante è rimasto sull’argine con i suoi ricordi. Non ha il tempo di riprendersi. Dal gruppo che sta arrivando, quello con cui Brunetto non poteva mescolarsi, si staccano altre tre anime, e anche queste sono di Firenze.",
+  "Il girone è lo stesso e la colpa è la stessa, perciò vale quello che abbiamo detto la volta scorsa, e cioè che Dante condivide una condanna del suo tempo che noi non condividiamo. Cambia il mestiere dei dannati. Nel canto XV c’erano maestri, professori e uomini di Chiesa, e il discorso era finito sui libri. Oggi incontriamo due cavalieri e un cittadino di famiglia più modesta, tutti e tre guelfi, che avevano governato o difeso la città negli anni prima della nascita di Dante o quando lui era bambino. Il discorso finirà sulla politica.",
+  "Di due di loro Dante aveva già chiesto notizie. Nel canto VI, sotto la pioggia sporca dei golosi, aveva domandato a Ciacco dove fossero finiti alcuni fiorentini che si erano dati da fare per il bene comune, e fra i nomi c’erano quelli di Tegghiaio e di Iacopo Rusticucci. Ciacco gli aveva risposto che li avrebbe trovati più in basso, fra le anime più nere. Dieci canti dopo, eccoli."
+ ],
+ "parti": [
+  {
+   "t": "Il rimbombo e le tre ombre",
+   "bl": [
+    {
+     "a": 1,
+     "b": 12,
+     "p": "Mi trovavo già in un punto da cui arrivava all’orecchio il rimbombo dell’acqua che precipitava nell’altro cerchio, un suono come quello che fanno le arnie, quando tre ombre, insieme, si allontanarono correndo da un gruppo che stava passando sotto la pioggia del tormento crudele. Si dirigevano verso di noi, e ognuna gridava: «Fermati, tu che dal modo di vestire ci sembri uno della nostra città malvagia». Povero me, quali piaghe vidi sul loro corpo, nuove e vecchie, aperte dalle fiamme! Mi fanno ancora male, se appena ci ripenso.",
+     "c": [
+      "Chiudete gli occhi e immaginate di camminare in montagna senza vedere niente. Da lontano arriva un ronzio basso e continuo, come quello di un alveare, e dopo qualche centinaio di metri capite che è una cascata. Dante racconta esattamente questo. L’acqua rossa, arrivata in fondo al girone, cade nel cerchio di sotto, e per ora ne sentiamo soltanto il brusio. Tenetelo in mente, perché da adesso in poi il volume non farà che aumentare, e Dante lo userà come un regista usa la colonna sonora.",
+      "Poi arrivano tre ombre, di corsa, e gridano in coro. Hanno riconosciuto Dante dal vestito, perché le città italiane avevano ciascuna la propria moda, e un fiorentino si distingueva a colpo d’occhio da un pisano. La prima cosa che dicono di Firenze è un insulto, «nostra terra prava», la nostra città malvagia. Notate però l’aggettivo che viene prima. È malvagia, ed è nostra. Chi parla così di un posto, di solito, gli vuole ancora bene.",
+      "Il v. 12 sposta per un momento il racconto nel presente. Dante che scrive, anni dopo, seduto al suo tavolo, si ricorda di quelle piaghe vecchie e nuove e sta male di nuovo. Le ferite sono «ricenti e vecchie», cioè si riaprono sempre negli stessi punti, e per chi ha fatto un mestiere in cui ci si brucia le mani l’immagine è fin troppo chiara."
+     ]
+    },
+    {
+     "a": 13,
+     "b": 18,
+     "p": "Il mio maestro prestò orecchio ai loro richiami; girò il viso dalla mia parte e disse: «Adesso aspetta; con questi bisogna avere cortesia. E se non fosse per il fuoco, che questo luogo scaglia per sua natura, ti direi che sarebbe giusto che ad avere fretta fossi tu, e non loro».",
+     "c": [
+      "Virgilio di solito taglia corto, e qui invece si ferma, ascolta e dà un consiglio di buone maniere. Se non piovesse fuoco, gli dice, toccherebbe a te correre incontro a loro. Significa che sono persone importanti, e che il rispetto dovuto a una persona non finisce quando la sua fortuna finisce. Il verso contiene la parola che governerà tutto l’incontro, «cortese». In un posto in cui si insulta, si morde e si bestemmia, tre dannati e due viaggiatori si comportano come in un salotto."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 18
+  },
+  {
+   "t": "La ruota dei lottatori",
+   "bl": [
+    {
+     "a": 19,
+     "b": 27,
+     "p": "Come ci fermammo, quelli ripresero il pianto di prima; e quando ci ebbero raggiunti, si misero tutti e tre a fare una ruota. Come i lottatori, nudi e cosparsi d’olio, che cercano con gli occhi la presa e il punto debole prima di colpirsi e ferirsi, così giravano, e ognuno teneva la faccia puntata su di me, in modo che il collo si muoveva di continuo nel senso contrario a quello dei piedi.",
+     "c": [
+      "Il problema è pratico. Vogliono parlare con Dante, che è fermo, e loro fermi non possono stare, perché chi si arresta un istante, lo ha spiegato Brunetto, resta steso cento anni. La soluzione è geometrica. Si mettono in cerchio e girano, e mentre i piedi vanno da una parte la testa resta voltata dall’altra, verso l’argine. Provateci stando seduti, girando il busto e tenendo lo sguardo fisso in avanti, e sentirete il collo.",
+      "Per la similitudine Dante prende i lottatori, nudi e unti, nel momento in cui non si sono ancora toccati e si studiano girando uno attorno all’altro. I commentatori discutono se pensasse agli atleti dell’antichità o agli incontri del suo tempo. Da noi il pensiero va alla lotta svizzera, con la segatura al posto dell’olio e i pantaloni di tela, dove quel momento di attesa, con i due che cercano la presa giusta, dura a volte più del combattimento.",
+      "Tre figure nude che si muovono in cerchio sono anche una scultura, e qualcuno se n’è accorto. Auguste Rodin lavorò quasi quarant’anni, dal 1880 al 1917, a una Porta dell’Inferno ispirata a Dante, alta quasi sette metri, e in cima mise un gruppo di tre ombre. Un esemplare in bronzo sta dal 1949 accanto all’ingresso del Kunsthaus di Zurigo, dove si può guardare senza pagare il biglietto, dalla strada."
+     ]
+    },
+    {
+     "a": 28,
+     "b": 45,
+     "p": "E uno cominciò: «Se la miseria di questo suolo molle e la nostra faccia scura e scorticata rendono disprezzabili noi e le nostre domande, la fama che abbiamo avuto ti convinca a rivelarci il tuo nome, tu che con i piedi vivi cammini così tranquillo per l’Inferno. Costui, di cui mi vedi ricalcare le orme, benché adesso vada nudo e senza più un pelo, ebbe un rango più alto di quanto immagini: fu nipote della virtuosa Gualdrada, si chiamò Guido Guerra, e da vivo fece molto con la saggezza e con la spada. Quest’altro, che pesta la sabbia dietro di me, è Tegghiaio Aldobrandi, la cui voce, lassù nel mondo, si sarebbe dovuta ascoltare. E io, messo in croce insieme a loro, fui Iacopo Rusticucci, e di sicuro la moglie scontrosa mi ha danneggiato più di tutto».",
+     "c": [
+      "Parla Iacopo Rusticucci, e il suo discorso è un modello di educazione. Comincia scusandosi per l’aspetto. Sappiamo di essere ridotti male, dice, e che non veniva voglia di darci retta, ma in vita eravamo qualcuno. Poi presenta gli altri due, e lascia sé stesso per ultimo, come si fa quando si conoscono le buone maniere.",
+      "Il primo è Guido Guerra, un conte, uno dei capi dei guelfi di Toscana, morto nel 1272, uomo di «senno» e di «spada». Il secondo è Tegghiaio Aldobrandi, e su di lui c’è una frase che pesa. La sua voce, dice Rusticucci, «dovria esser gradita», avrebbe dovuto essere ascoltata. Nel 1260 Tegghiaio aveva sconsigliato ai Fiorentini di marciare contro Siena. Non gli diedero retta, marciarono, e finirono massacrati a Montaperti. Qualcuno fra voi, forse, si è già trovato nella sua situazione, di avere detto in anticipo che un lavoro sarebbe andato storto e di avere avuto ragione quando ormai non serviva più.",
+      "Il terzo è lui, Rusticucci, di famiglia meno nobile, che parla della propria moglie con una frase acida. Dice che il suo carattere scontroso gli ha nuociuto più di ogni altra cosa. È la vecchia abitudine di dare la colpa a qualcun altro, e fra i dannati è molto diffusa. La moglie non c’è e non può rispondere, quindi conviene prendere questa versione con prudenza. Notate infine come definisce la pena, «posto son con loro in croce». La croce, per un cristiano, è il supplizio di chi salva gli altri, e nella bocca di un dannato la metafora ha un suono strano."
+     ]
+    }
+   ],
+   "a": 19,
+   "b": 45
+  },
+  {
+   "t": "La risposta di Dante",
+   "bl": [
+    {
+     "a": 46,
+     "b": 63,
+     "p": "Se fossi stato protetto dal fuoco, sarei saltato giù fra loro, e penso che il mio maestro me lo avrebbe concesso; ma siccome mi sarei bruciato e arrostito, la paura vinse il mio buon desiderio, che mi rendeva avido di abbracciarli. Poi cominciai: «La vostra condizione mi ha piantato dentro dolore e non disprezzo, così forte che ci vorrà tempo perché passi del tutto, fin da quando questo mio signore mi ha detto parole da cui ho capito che veniva gente come voi. Sono della vostra città, e da sempre ho ripetuto e sentito raccontare con affetto le vostre imprese e i vostri nomi onorati. Abbandono il fiele e vado in cerca dei frutti dolci che la mia guida sincera mi ha promesso; prima però devo scendere fino al centro».",
+     "c": [
+      "Dante ha voglia di saltare giù e di abbracciarli. Poi guarda la sabbia e cambia idea. «Mi sarei brusciato e cotto», dice, e i due participi suonano come una ricetta. È uno dei momenti in cui il protagonista del poema ci assomiglia di più, perché ha un desiderio generoso e insieme molta paura di scottarsi, e vince la seconda. Guardate la parola con cui descrive il desiderio, «ghiotto». Ha fame di abbracciarli, e così anche l’affetto finisce in cucina, insieme al «cotto» di poco prima.",
+      "Rusticucci temeva il disprezzo, e Dante riprende la sua stessa parola per correggerla, «Non dispetto, ma doglia». Vi ricordate Capaneo, che giaceva «dispettoso»? Lì il disprezzo veniva dal dannato, qui il dannato ha paura di riceverlo. La risposta è costruita con cura. Prima il dolore, poi il motivo, poi la dichiarazione di essere concittadino, e infine un complimento che farebbe piacere a chiunque, da quando sono al mondo sento parlare di voi.",
+      "Alla domanda sul nome, invece, non risponde. Riassume il viaggio in una terzina, con una metafora di sapori. Lascia il «fele», l’amaro del peccato, e va verso i «dolci pomi», i frutti che lo aspettano in alto, ma prima bisogna che scenda fino in fondo. Per dire scendere usa «tomi», che vuol dire cadere a testa in giù. Nel canto XV aveva taciuto il nome di Virgilio, qui tace il proprio, ed è una discrezione che durerà fino in cima al Purgatorio, dove sarà Beatrice a chiamarlo per nome."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 63
+  },
+  {
+   "t": "Gente nuova e guadagni rapidi",
+   "bl": [
+    {
+     "a": 64,
+     "b": 75,
+     "p": "«Possa la tua anima guidare a lungo il tuo corpo», riprese quello, «e possa la tua fama splendere dopo di te, ma dicci se nella nostra città vivono ancora la cortesia e il valore, come una volta, oppure se l’hanno lasciata del tutto; perché Guglielmo Borsiere, che da poco soffre con noi e va là con i suoi compagni, ci affligge molto con i suoi racconti». «La gente appena arrivata e i guadagni fatti in un attimo hanno generato superbia e mancanza di misura dentro di te, Firenze, e già ne versi le lacrime».",
+     "c": [
+      "Provate a mettervi nei panni di Rusticucci. Ha davanti a sé l’eternità, il fuoco gli cade addosso, e finalmente incontra un vivo a cui può fare una domanda. Potrebbe chiedere della famiglia. Chiede se a Firenze ci siano ancora cortesia e valore, la generosità d’animo e la virtù civile, e ne parla come di due vecchie signore che abitavano in centro e che forse hanno dato la disdetta, «se del tutto se n’è gita fora».",
+      "Il dubbio gli è venuto dai racconti di un nuovo arrivato, Guglielmo Borsiere. Boccaccio, nel Decameron, gli dedica una novella. C’era a Genova un riccone avarissimo, Ermino Grimaldi, che si era fatto costruire una casa nuova e voleva farci dipingere qualcosa che non si fosse mai visto. Chiese un’idea a Guglielmo, e quello gli rispose di farci dipingere la Cortesia. L’avaro si vergognò tanto che cambiò vita. Dante e Boccaccio, dunque, conoscevano lo stesso personaggio e lo associavano alla stessa parola.",
+      "La risposta di Dante è un’invettiva di tre versi, e come tutte le invettive ben riuscite ha un ritmo da scandire. Accusa due cose, «la gente nuova e i sùbiti guadagni», chi è arrivato da poco e i soldi fatti in fretta. Ne derivano «orgoglio e dismisura». Dismisura è una bella parola che abbiamo quasi perso, e indica il non sapere più quando basta. Il nome della città arriva soltanto alla fine, con un’apostrofe, e la frase che sembrava una risposta ai tre diventa un rimprovero in faccia a Firenze.",
+      "Su questi versi conviene ragionare, perché contengono una verità e un pregiudizio. Nel Duecento Firenze era cresciuta moltissimo, la campagna si era trasferita in città, e il commercio e le banche avevano fatto ricchi nuovi in pochi anni. Dante vede che il denaro veloce cambia le persone, che chi guadagna in un mese quello che il padre guadagnava in dieci anni fa fatica a conservare il senso delle proporzioni, e questa osservazione regge ancora, dalle criptovalute alle scommesse. Poi però dà la colpa alla «gente nuova», a quelli che vengono da fuori, e qui il ragionamento zoppica, perché anche i Fiorentini antichi erano arrivati da qualche parte.",
+      "Vi do un numero. Secondo l’Ufficio federale di statistica, nel 2025 il 42 per cento della popolazione residente in Svizzera, dai quindici anni in su, aveva un passato migratorio, cioè, in sostanza, era arrivato da un altro Paese oppure aveva i genitori nati altrove. In una classe come questa vuol dire parecchi di voi. Dante la pensava da uomo del suo ceto, affezionato alla piccola città dei nonni, e intanto scriveva questi versi dall’esilio, dove nelle città degli altri il nuovo arrivato era lui."
+     ]
+    },
+    {
+     "a": 76,
+     "b": 90,
+     "p": "Così gridai, con il viso alzato; e i tre, che la intesero come una risposta, si scambiarono uno sguardo, come ci si guarda quando si sente la verità. «Se anche le altre volte ti costa così poca fatica soddisfare chi domanda», risposero in coro, «fortunato te, che parli così come ti pare! Perciò, se uscirai salvo da questi luoghi oscuri e tornerai a rivedere le stelle belle, quando ti farà piacere dire \"Io ci sono stato\", ricordati di parlare di noi alla gente». Poi sciolsero la ruota, e le loro gambe agili, nella fuga, parvero ali. Non si sarebbe potuto dire un amen nel tempo in cui scomparvero; perciò al maestro parve ora di andare.",
+     "c": [
+      "Dante grida «con la faccia levata», rivolto verso l’alto, come se Firenze stesse sopra la sua testa, e in effetti ci sta. I tre si guardano. È uno scambio di sguardi che conosciamo, quello di chi sente confermare una notizia che sperava falsa. Poi gli fanno un complimento, beato te che parli così chiaro, e forse c’è dentro un filo di ironia, perché chi parla così chiaro in politica prima o poi lo paga.",
+      "Anche loro, come Brunetto, chiedono una cosa sola, che si parli di loro. E per dire il mondo dei vivi scelgono una perifrasi che riconoscerete, «riveder le belle stelle». L’Inferno finirà quasi con le stesse parole, quando Dante e Virgilio usciranno a «riveder le stelle». Quaggiù nessuno ha il cielo, e quando pensano alla terra i dannati pensano a quello.",
+      "Poi la ruota si rompe e le gambe diventano ali. Spariscono in meno di un amen, e diciamo ancora oggi che una cosa è successa in un amen. Osservate che tutti e due i congedi di questo girone, Brunetto e i tre cavalieri, sono delle corse velocissime. Dante non sopporta di vederli arrancare, e li fa uscire di scena volando."
+     ]
+    }
+   ],
+   "a": 64,
+   "b": 90
+  },
+  {
+   "t": "L’acqua che assorda",
+   "bl": [
+    {
+     "a": 91,
+     "b": 105,
+     "p": "Io lo seguivo, e avevamo camminato poco, quando il rumore dell’acqua ci fu così vicino che, se avessimo parlato, ci saremmo sentiti a fatica. Come il fiume che per primo ha un suo corso, partendo dal Monviso verso oriente, sul versante sinistro dell’Appennino, e che nella parte alta prende il nome di Acquacheta, prima di scendere nel letto in pianura, e a Forlì quel nome non ce l’ha più, rimbomba lassù sopra San Benedetto dell’Alpe perché precipita in un solo salto, dove dovrebbe trovare posto per mille; così, giù da una rupe a strapiombo, sentimmo rimbombare quell’acqua colorata, tanto che in breve ci avrebbe rovinato l’orecchio.",
+     "c": [
+      "Torniamo al rumore. All’inizio era un ronzio, adesso copre le voci. Per spiegarlo Dante scrive una similitudine lunghissima, la più lunga incontrata finora, e la riempie di nomi e di indicazioni stradali. Se vi siete persi leggendola, siete in buona compagnia. Il senso è questo. C’è un torrente dell’Appennino, fra la Toscana e la Romagna, che in alto si chiama Acquacheta, cioè acqua tranquilla, e più in basso cambia nome. Sopra il paese di San Benedetto in Alpe fa un salto, e lì di tranquillo non ha più niente.",
+      "La cascata esiste ancora, si trova in un parco nazionale e salta per circa settanta metri. Per avere un’idea del fragore non serve andare così lontano. La cascata di Foroglio, in Val Bavona, ne fa centodieci, e chi ci è stato in primavera sa che per parlarsi, sul ponte, bisogna gridare. Dante con ogni probabilità l’Acquacheta l’aveva sentita con le proprie orecchie, perché si trovava sulla strada fra Firenze e la Romagna, proprio dalle parti in cui gli esiliati come lui si riunivano.",
+      "Questa geografia così minuziosa ha uno scopo. Fra poco ci verrà raccontata una cosa impossibile, e il poeta prepara il terreno con una cosa verificabile. Chi sa descrivere con tanta precisione una cascata vera, pensiamo, non può inventarsi tutto il resto. È una tecnica che usano bene anche i romanzieri, e qualche volta i venditori."
+     ]
+    }
+   ],
+   "a": 91,
+   "b": 105
+  },
+  {
+   "t": "La corda e la figura che nuota",
+   "bl": [
+    {
+     "a": 106,
+     "b": 123,
+     "p": "Portavo una corda legata attorno alla vita, e con quella avevo pensato, una volta, di catturare la lonza dalla pelle colorata. Dopo essermela tolta per intero, come la mia guida mi aveva ordinato, gliela porsi arrotolata e stretta in un nodo. Allora lui si voltò verso destra e la gettò, abbastanza lontano dal bordo, giù in quel precipizio profondo. «A un segnale così strano», dicevo fra me, «che il maestro segue tanto attentamente con lo sguardo, dovrà pur rispondere qualcosa di strano». Ah, quanta cautela dovrebbero avere gli uomini vicino a quelli che non vedono solo le azioni, ma con la mente guardano dentro i pensieri! Lui mi disse: «Presto salirà ciò che aspetto e che il tuo pensiero va sognando; presto dovrà mostrarsi ai tuoi occhi».",
+     "c": [
+      "Adesso veniamo a sapere, dopo sedici canti, che Dante ha una corda legata in vita, e che con quella aveva pensato di prendere la lonza, la belva maculata del canto I. Nel canto I non ne aveva fatto parola. Se la toglie, la arrotola, la consegna, e Virgilio la lancia nel vuoto come si lancia un’esca.",
+      "Che cosa significhi quella corda è uno degli enigmi più discussi del poema, e nessuna soluzione ha convinto tutti. Francesco da Buti, nel Trecento, pensava al cordone dei francescani, e immaginava che Dante da giovane avesse avuto contatti con l’ordine. Altri ci vedono la giustizia o la legge, altri il controllo che ci si impone sui propri desideri, il che spiegherebbe la lonza, se la lonza è la lussuria. Francesco Garbelli, un filosofo milanese, ha proposto di recente che rappresenti un controllo troppo rigido, di cui a un certo punto bisogna liberarsi. Per il racconto basta sapere che è un segnale, e che sotto c’è qualcuno che lo raccoglie.",
+      "Intanto seguite gli sguardi. Virgilio fissa il buio, Dante fissa Virgilio e pensa che a un gesto così insolito dovrà pur seguire qualcosa. Lo pensa soltanto, e Virgilio gli risponde come se lo avesse detto ad alta voce. Di qui la raccomandazione divertita dei vv. 118-120, che riguarda tutti quelli che hanno avuto un genitore o un capo capace di leggere in faccia. Davanti a certe persone conviene stare attenti anche a quello che si pensa."
+     ]
+    },
+    {
+     "a": 124,
+     "b": 136,
+     "p": "Davanti a quella verità che ha l’aspetto della bugia bisogna sempre, finché si può, tenere serrate le labbra, perché senza averne colpa ci si copre di vergogna; qui però non riesco a tacere, e sulle parole di questa commedia, lettore, ti giuro, e possano essere a lungo gradite, che per quell’aria fitta e scura vidi salire a nuoto una figura capace di meravigliare ogni cuore coraggioso, nel modo in cui risale chi qualche volta si tuffa per liberare l’àncora che si è impigliata in uno scoglio o in un’altra cosa nascosta nel mare, e si distende in su e raccoglie le gambe.",
+     "c": [
+      "Prima di dirci che cosa ha visto, Dante si ferma e ci parla. Conosce il consiglio della prudenza, per cui una verità che sembra una bugia è meglio tenersela, altrimenti si passa per bugiardi senza esserlo. Chi ha provato a giustificare un ritardo con una storia vera e assurda sa di che cosa parla. Lui però non può tacere, e allora giura.",
+      "Si giura di solito su qualcosa di sacro, e Dante giura sulle «note di questa comedìa». È la prima volta che il poema dice il proprio titolo, e lo fa per garantire che sta per raccontarci la verità. Gli studiosi si dividono su come prenderlo. Secondo alcuni, e fra questi Franco Ferrucci, Dante ammette fra le righe di star inventando; secondo Hollander pretende di essere creduto alla lettera e nello stesso tempo ci strizza l’occhio. Giurare sulla propria opera di fantasia che quello che c’è scritto è vero è un bel nodo, e si può tenerlo annodato.",
+      "Alla fine la figura arriva, e il nome non viene detto. Sappiamo che nuota nell’aria, e che il movimento è quello di un marinaio che si è tuffato per sganciare un’àncora e torna su, allungando le braccia e tirando a sé le gambe. È un gesto esatto, da bracciante del mare, e descrive una cosa che non esiste. L’aria si è trasformata in acqua, il basso Inferno in un fondale. Il canto si interrompe qui, con la sagoma a mezz’aria, come un episodio di una serie che si chiude un attimo prima di mostrare il volto. Chi è lo sapremo la prossima volta."
+     ]
+    }
+   ],
+   "a": 106,
+   "b": 136
+  }
+ ],
+ "dom": [
+  {
+   "q": "Leggete i vv. 7-18. Che cosa sappiamo già di queste tre persone, prima ancora che dicano i loro nomi?",
+   "r": "Sono fiorentini, giudicano male la loro città (v. 9), sono ferite dal fuoco (vv. 10-11), meritano cortesia secondo Virgilio (vv. 15-18). Nota che Dante costruisce l’attesa dando gli indizi uno alla volta.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Rusticucci presenta i suoi compagni ricordando che cosa hanno fatto in vita (vv. 34-42). Quali meriti sottolinea, e perché secondo voi non parla della loro colpa?",
+   "r": "La saggezza, il coraggio, un consiglio giusto che non fu ascoltato. Sulla colpa tace, e tace anche Dante.",
+   "o": [
+    "Prova a discutere se sia giusto ricordare di una persona soltanto il meglio o soltanto il peggio, e fai il confronto con il modo in cui si parla oggi dei personaggi pubblici."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Ai vv. 46-51 Dante racconta che avrebbe voluto abbracciare i tre fiorentini e che non lo ha fatto. Perché, secondo voi, lo confessa al lettore?",
+   "r": "Perché il gesto mancato dice quanto li stimasse, e la paura lo rende credibile. Dante autore poteva inventare un atto eroico e sceglie di mostrarsi prudente.",
+   "o": [
+    "Chiediti in quali situazioni quotidiane una buona intenzione si ferma davanti alla paura di farsi male o di fare brutta figura."
+   ],
+   "i": 2
+  },
+  {
+   "q": "Dante collega la decadenza di Firenze a chi è arrivato da poco e ai guadagni rapidi (vv. 73-75). Siete d’accordo con una delle due cause, con entrambe o con nessuna?",
+   "r": "Conviene separare i due argomenti. Sui guadagni rapidi si possono chiedere esempi e domandare che cosa voglia dire perdere la misura. Sulla gente nuova si può osservare che attribuire i problemi a chi arriva da fuori è un argomento che ritorna in ogni epoca, e chiedere quali prove servirebbero per sostenerlo.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Seguite il rumore dell’acqua dal v. 1 al v. 105. Come cambia, e che effetto ha sul lettore?",
+   "r": "Prima un rimbombo lontano, simile a un ronzio (vv. 1-3), poi un suono che copre le voci (vv. 92-93), infine un fragore che farebbe male all’orecchio (v. 105). Il crescendo segnala che ci si avvicina a qualcosa.",
+   "o": [
+    "Chiediti quali film usano il suono nello stesso modo."
+   ],
+   "i": 4
+  },
+  {
+   "q": "Dante dice di giurare sulla sua «comedìa» (vv. 127-132). Perché ha bisogno di giurare, se il lettore sa che il viaggio è inventato?",
+   "r": "Il giuramento crea attesa e coinvolge il lettore, chiamato per nome al v. 128. Mostra anche che a Dante interessa una verità diversa da quella dei fatti.",
+   "o": [
+    "Chiediti se una storia inventata possa dire qualcosa di vero, con esempi da film, canzoni o romanzi che gli allievi conoscono."
+   ],
+   "i": 5
+  },
+  {
+   "q": "I tre fiorentini chiedono a Dante notizie della città. Se poteste chiedere una sola cosa sul luogo in cui siete cresciuti, dopo cinquant’anni di assenza, che cosa chiedereste?",
+   "r": "La domanda è personale e aperta. Si può partire dalla scelta di Rusticucci, che chiede dei valori e non delle persone (vv. 67-69), e confrontarla con quelle degli allievi. Chi ha cambiato Paese può avere una risposta molto concreta, se vuole condividerla.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Tegghiaio aveva dato un buon consiglio e nessuno lo ascoltò (vv. 41-42). Che cosa rende difficile, in un gruppo, ascoltare chi prevede un problema?",
+   "r": "L’entusiasmo, la fretta, il prestigio di chi parla più forte, la paura di sembrare vigliacchi. Puoi portare esempi dal cantiere, dall’ufficio, dalla squadra.",
+   "o": [
+    "Chiediti come si possa dire una cosa scomoda in modo che venga sentita."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Il canto finisce senza dirci il nome della figura che sale. Che cosa ci guadagna un racconto quando tace qualcosa?",
+   "r": "L’attenzione del lettore, che prova a indovinare, e la paura, perché ciò che non si vede sembra più grande. Si possono cercare nel canto gli altri silenzi, il nome di Dante, la colpa dei tre, il significato della corda.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Già era in loco onde s’udia ’l rimbombo",
+  "de l’acqua che cadea ne l’altro giro,",
+  "simile a quel che l’arnie fanno rombo,",
+  "quando tre ombre insieme si partiro,",
+  "correndo, d’una torma che passava",
+  "sotto la pioggia de l’aspro martiro.",
+  "Venian ver’ noi, e ciascuna gridava:",
+  "«Sòstati tu ch’a l’abito ne sembri",
+  "essere alcun di nostra terra prava».",
+  "Ahimè, che piaghe vidi ne’ lor membri,",
+  "ricenti e vecchie, da le fiamme incese!",
+  "Ancor men duol pur ch’i’ me ne rimembri.",
+  "A le lor grida il mio dottor s’attese;",
+  "volse ’l viso ver’ me, e «Or aspetta»,",
+  "disse, «a costor si vuole esser cortese.",
+  "E se non fosse il foco che saetta",
+  "la natura del loco, i’ dicerei",
+  "che meglio stesse a te che a lor la fretta».",
+  "Ricominciar, come noi restammo, ei",
+  "l’antico verso; e quando a noi fuor giunti,",
+  "fenno una rota di sé tutti e trei.",
+  "Qual sogliono i campion far nudi e unti,",
+  "avvisando lor presa e lor vantaggio,",
+  "prima che sien tra lor battuti e punti,",
+  "così rotando, ciascuno il visaggio",
+  "drizzava a me, sì che ’n contraro il collo",
+  "faceva ai piè continüo vïaggio.",
+  "E «Se miseria d’esto loco sollo",
+  "rende in dispetto noi e nostri prieghi»,",
+  "cominciò l’uno, «e ’l tinto aspetto e brollo,",
+  "la fama nostra il tuo animo pieghi",
+  "a dirne chi tu se’, che i vivi piedi",
+  "così sicuro per lo ’nferno freghi.",
+  "Questi, l’orme di cui pestar mi vedi,",
+  "tutto che nudo e dipelato vada,",
+  "fu di grado maggior che tu non credi:",
+  "nepote fu de la buona Gualdrada;",
+  "Guido Guerra ebbe nome, e in sua vita",
+  "fece col senno assai e con la spada.",
+  "L’altro, ch’appresso me la rena trita,",
+  "è Tegghiaio Aldobrandi, la cui voce",
+  "nel mondo sù dovria esser gradita.",
+  "E io, che posto son con loro in croce,",
+  "Iacopo Rusticucci fui, e certo",
+  "la fiera moglie più ch’altro mi nuoce».",
+  "S’i’ fossi stato dal foco coperto,",
+  "gittato mi sarei tra lor di sotto,",
+  "e credo che ’l dottor l’avria sofferto;",
+  "ma perch’io mi sarei brusciato e cotto,",
+  "vinse paura la mia buona voglia",
+  "che di loro abbracciar mi facea ghiotto.",
+  "Poi cominciai: «Non dispetto, ma doglia",
+  "la vostra condizion dentro mi fisse,",
+  "tanta che tardi tutta si dispoglia,",
+  "tosto che questo mio segnor mi disse",
+  "parole per le quali i’ mi pensai",
+  "che qual voi siete, tal gente venisse.",
+  "Di vostra terra sono, e sempre mai",
+  "l’ovra di voi e li onorati nomi",
+  "con affezion ritrassi e ascoltai.",
+  "Lascio lo fele e vo per dolci pomi",
+  "promessi a me per lo verace duca;",
+  "ma ’nfino al centro pria convien ch’i’ tomi».",
+  "«Se lungamente l’anima conduca",
+  "le membra tue», rispuose quelli ancora,",
+  "«e se la fama tua dopo te luca,",
+  "cortesia e valor dì se dimora",
+  "ne la nostra città sì come suole,",
+  "o se del tutto se n’è gita fora;",
+  "ché Guiglielmo Borsiere, il qual si duole",
+  "con noi per poco e va là coi compagni,",
+  "assai ne cruccia con le sue parole».",
+  "«La gente nuova e i sùbiti guadagni",
+  "orgoglio e dismisura han generata,",
+  "Fiorenza, in te, sì che tu già ten piagni».",
+  "Così gridai con la faccia levata;",
+  "e i tre, che ciò inteser per risposta,",
+  "guardar l’un l’altro com’al ver si guata.",
+  "«Se l’altre volte sì poco ti costa»,",
+  "rispuoser tutti, «il satisfare altrui,",
+  "felice te se sì parli a tua posta!",
+  "Però, se campi d’esti luoghi bui",
+  "e torni a riveder le belle stelle,",
+  "quando ti gioverà dicere ‘I’ fui’,",
+  "fa che di noi a la gente favelle».",
+  "Indi rupper la rota, e a fuggirsi",
+  "ali sembiar le gambe loro isnelle.",
+  "Un amen non saria possuto dirsi",
+  "tosto così com’e’ fuoro spariti;",
+  "per ch’al maestro parve di partirsi.",
+  "Io lo seguiva, e poco eravam iti,",
+  "che ’l suon de l’acqua n’era sì vicino,",
+  "che per parlar saremmo a pena uditi.",
+  "Come quel fiume c’ha proprio cammino",
+  "prima dal Monte Viso ’nver’ levante,",
+  "da la sinistra costa d’Apennino,",
+  "che si chiama Acquacheta suso, avante",
+  "che si divalli giù nel basso letto,",
+  "e a Forlì di quel nome è vacante,",
+  "rimbomba là sovra San Benedetto",
+  "de l’Alpe per cadere ad una scesa",
+  "ove dovea per mille esser recetto;",
+  "così, giù d’una ripa discoscesa,",
+  "trovammo risonar quell’acqua tinta,",
+  "sì che ’n poc’ora avria l’orecchia offesa.",
+  "Io avea una corda intorno cinta,",
+  "e con essa pensai alcuna volta",
+  "prender la lonza a la pelle dipinta.",
+  "Poscia ch’io l’ebbi tutta da me sciolta,",
+  "sì come ’l duca m’avea comandato,",
+  "porsila a lui aggroppata e ravvolta.",
+  "Ond’ei si volse inver’ lo destro lato,",
+  "e alquanto di lunge da la sponda",
+  "la gittò giuso in quell’alto burrato.",
+  "«E’ pur convien che novità risponda»,",
+  "dicea fra me medesmo, «al novo cenno",
+  "che ’l maestro con l’occhio sì seconda».",
+  "Ahi quanto cauti li uomini esser dienno",
+  "presso a color che non veggion pur l’ovra,",
+  "ma per entro i pensier miran col senno!",
+  "El disse a me: «Tosto verrà di sovra",
+  "ciò ch’io attendo e che il tuo pensier sogna;",
+  "tosto convien ch’al tuo viso si scovra».",
+  "Sempre a quel ver c’ha faccia di menzogna",
+  "de’ l’uom chiuder le labbra fin ch’el puote,",
+  "però che sanza colpa fa vergogna;",
+  "ma qui tacer nol posso; e per le note",
+  "di questa comedìa, lettor, ti giuro,",
+  "s’elle non sien di lunga grazia vòte,",
+  "ch’i’ vidi per quell’aere grosso e scuro",
+  "venir notando una figura in suso,",
+  "maravigliosa ad ogne cor sicuro,",
+  "sì come torna colui che va giuso",
+  "talora a solver l’àncora ch’aggrappa",
+  "o scoglio o altro che nel mare è chiuso,",
+  "che ’n sù si stende e da piè si rattrappa."
+ ],
+ "gd": {
+  "q": "Quali sono, per Dante, le cause della decadenza di Firenze?",
+  "b": "Dante indica due cause. A Firenze sono arrivate troppe persone nuove, che non conoscevano le vecchie regole della città, e molti si sono arricchiti troppo in fretta. Da qui sono nati l’orgoglio e la mancanza di misura.",
+  "m": "Rusticucci chiede se «cortesia e valor» (v. 67) abitino ancora in città, e la risposta arriva a testa alta, come un grido, «La gente nuova e i sùbiti guadagni / orgoglio e dismisura han generata, / Fiorenza, in te, sì che tu già ten piagni» (vv. 73-75). La «gente nuova» sono le famiglie venute dal contado nel corso del Duecento e diventate ricche con il commercio e il prestito. I «sùbiti guadagni» sono fortune improvvise. Al posto della cortesia, la generosità di chi ha un’educazione, è entrata la dismisura. Dante guarda la città con gli occhi dell’antica classe dirigente, e i tre dannati, che ne facevano parte, ne sono il simbolo.",
+  "a": "La terzina dei vv. 73-75 contiene un’analisi sociale in tre passaggi, le cause, l’effetto, il risultato. Fra il XII e il XIII secolo Firenze era passata da poche decine di migliaia di abitanti a circa centomila, una delle città più popolose d’Europa. Il fiorino, coniato nel 1252, girava in tutto il continente. Nel giro di due generazioni il potere era passato dalle famiglie dei cavalieri ai mercanti e ai banchieri. Dante legge questo cambiamento con una categoria morale, la perdita della misura, che per la cultura medievale era il cuore di ogni virtù.\n\nIl canto affida il confronto a tre uomini della Firenze di prima. Guido Guerra combatté a Benevento, Tegghiaio aveva sconsigliato la spedizione di Montaperti, Rusticucci fu un negoziatore stimato. Hanno commesso una colpa che Dante condanna, e nella vita pubblica restano esempi. «Di vostra terra sono, e sempre mai / l’ovra di voi e li onorati nomi / con affezion ritrassi e ascoltai» (vv. 58-60) è la dichiarazione di un cittadino che si sente loro erede.\n\nIl punto di vista è conservatore, e si può discutere. La crescita aveva portato lavoro, scuole, la Firenze di Giotto e di Arnolfo, e la famiglia stessa di Dante aveva qualche affare con il prestito. La polemica ritorna nel Paradiso, dove Cacciaguida rimpiange la città «sobria e pudica» dentro le antiche mura. Il lettore di oggi riconosce argomenti che si sentono ancora, sui nuovi arrivati e sui soldi facili, e può chiedersi quanto spieghino i fatti e quanto esprimano la nostalgia di un esule."
+ },
+ "noti": [
+  {
+   "a": 64,
+   "b": 75,
+   "p": "«Possa la tua anima guidare ancora a lungo il tuo corpo», rispose quello, «e possa la tua fama brillare dopo la tua morte, ma dicci se la cortesia e il valore abitano ancora nella nostra città, come una volta, oppure se l’hanno abbandonata del tutto. Guglielmo Borsiere, che soffre con noi da poco e cammina là con i compagni, ci tormenta con quello che racconta». «La gente arrivata da poco e i guadagni rapidi hanno fatto nascere superbia ed eccesso in te, Firenze, tanto che già ne piangi le conseguenze».",
+   "s": "I tre fiorentini, pur in mezzo al fuoco, pensano alla loro città. Cortesia e valore sono le virtù della generosità e del coraggio, e vengono trattate come persone che hanno una casa. Dante risponde a Firenze, e non a loro, con un’apostrofe. Attribuisce la decadenza a chi è arrivato dalla campagna e alla ricchezza fatta in fretta, da cui nascono la superbia e la mancanza di misura. È il giudizio di un uomo legato alla vecchia Firenze, e va letto come un’opinione del suo tempo."
+  },
+  {
+   "a": 124,
+   "b": 132,
+   "p": "Davanti a una verità che sembra una bugia bisognerebbe sempre tenere la bocca chiusa finché si può, perché fa fare brutta figura a chi non ha colpa. Qui però non posso tacere. E ti giuro, lettore, sui versi di questa commedia, e spero che piacciano a lungo, che vidi arrivare, in quell’aria densa e scura, una figura che saliva nuotando, capace di stupire anche il cuore più coraggioso.",
+   "s": "Dante sa che quello che sta per raccontare è incredibile. Invece di nasconderlo lo dichiara, e chiama il lettore a testimone. Giura sulla cosa che ha di più caro, cioè sul poema stesso, di cui qui compare per la prima volta il titolo, «comedìa». Il giuramento crea attesa, perché ci dice che sta arrivando qualcosa di straordinario e intanto non ce ne dà il nome. C’è anche dell’ironia, dato che si giura di dire la verità su un’opera di fantasia."
+  }
+ ],
+ "parole": [
+  [
+   "«La gente nuova e i sùbiti guadagni» (v. 73)",
+   "le due cause della decadenza di Firenze secondo Dante",
+   "si cita a proposito di arricchimenti improvvisi e di chi non sa gestirli, di solito in tono polemico"
+  ],
+  [
+   "«Un amen non saria possuto dirsi / tosto così» (vv. 88-89)",
+   "la velocità con cui spariscono i tre fiorentini",
+   "«in un amen», in un attimo"
+  ],
+  [
+   "«quel ver c’ha faccia di menzogna» (v. 124)",
+   "la verità incredibile che Dante sta per raccontare",
+   "si cita per un fatto vero che sembra inventato"
+  ]
+ ],
+ "aned": [
+  [
+   "La Porta dell’Inferno di Rodin al Kunsthaus di Zurigo, quasi sette metri, dal 1949; il gruppo di tre ombre in cima",
+   "zuerich.com; Kunsthaus Zürich, scheda 2070"
+  ],
+  [
+   "Guglielmo Borsiere ed Ermino Grimaldi, «Fateci dipignere la cortesia»",
+   "Boccaccio, Decameron, I, 8"
+  ],
+  [
+   "Nel 2025 il 42 % della popolazione residente permanente di 15 anni o più aveva un passato migratorio",
+   "Ufficio federale di statistica, 20.11.2026"
+  ],
+  [
+   "La cascata dell’Acquacheta, circa 70 metri; la cascata di Foroglio, 110 metri",
+   "italia.it; ticino.ch"
+  ],
+  [
+   "Il ronzio della cascata, la lotta svizzera, il consiglio non ascoltato, i guadagni con criptovalute e scommesse, la giustificazione vera e assurda, la serie che si interrompe",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dall’edizione SEI vengono la divisione del canto in una parte statica e una di movimento, il contrasto fra crudezza della pena e cortesia del colloquio, la tecnica dell’attesa prima di Gerione, la lettura politica e morale dell’invettiva. Dalle note del Dante Lab vengono le notizie sui tre personaggi e sul consiglio di Tegghiaio, la discussione sui lottatori, il legame con Rodin, la lunghezza della similitudine dell’Acquacheta, la discussione sul giuramento fra Ferrucci e Hollander. Da Francesco Garbelli vengono la rassegna delle interpretazioni della corda e la sua proposta. Del saggio di Simon Gilson è stato letto soltanto il riassunto. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Il v. 102 è oscuro, e «per mille esser recetto» può riferirsi a un salto diviso in mille cascatelle oppure a un luogo che avrebbe dovuto ospitare mille persone; la parafrasi sceglie la prima spiegazione. La corda resta senza un significato sicuro. Che Dante avesse visto di persona l’Acquacheta è un’ipotesi probabile, per la quale non ci sono documenti.",
+ "coll": "Ciacco in Inf. VI, 79-87; la lonza in Inf. I, 31-43; il secondo uso di «comedìa» in Inf. XXI, 2; le stelle in Inf. XXXIV, 139; il tema della Firenze antica in Par. XV-XVI. Gerione è descritto all’inizio del canto XVII.",
+ "bib": [
+  "Note a Inferno XVI, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Francesco Garbelli, «La corda di Dante», Università degli Studi di Milano (air.unimi.it).",
+  "Simon Gilson, «Inferno XVI: from the circling sodomites to Geryon’s cord», in «L’Alighieri», 63, 2024, pp. 89-107 (ora.ox.ac.uk, riassunto).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Ero già in un punto da cui si sentiva il rimbombo dell’acqua che cadeva nell’altro girone, simile al ronzio (*rombo*) che fanno gli alveari (*arnie*),",
+  "quando tre ombre, tutte insieme, si staccarono (*si partiro*) di corsa da una folla (*torma*) che passava sotto la pioggia dell’aspro supplizio (*martiro*).",
+  "Venivano verso di noi, e ciascuna gridava: «Fermati (*Sòstati*) tu, che dal vestito (*abito*) ci sembri uno della nostra città corrotta (*terra prava*)».",
+  "Ahimè, che piaghe vidi sulle loro membra, vecchie e recenti, aperte dal bruciare delle fiamme (*incese*)! Ne soffro ancora al solo ricordo (*pur ch’i’ me ne rimembri*).",
+  "Alle loro grida il mio maestro (*dottor*) si fermò ad ascoltare (*s’attese*); girò il viso verso di me, e disse: «Adesso aspetta: con questi bisogna (*si vuole*) essere cortesi.",
+  "E se questo luogo, per sua natura, non scagliasse giù (*saetta*) il fuoco, direi che la fretta starebbe meglio a te che a loro».",
+  "Appena ci fermammo (*restammo*), ripresero (*Ricominciar*) il lamento di sempre (*antico verso*); e quando furono arrivati da noi, formarono (*fenno*) tutti e tre un cerchio (*rota*).",
+  "Come fanno di solito (*Qual sogliono*) i lottatori (*campion*) nudi e unti, che studiano (*avvisando*) la presa giusta e il momento buono (*lor vantaggio*) prima di scambiarsi colpi e ferite (*battuti e punti*),",
+  "così, girando, ciascuno teneva il viso (*visaggio*) rivolto a me, e il collo faceva di continuo un percorso opposto a quello dei piedi.",
+  "E uno cominciò: «Se la miseria di questo terreno sabbioso (*loco sollo*) e il nostro aspetto annerito (*tinto*) e spellato (*brollo*) portano a disprezzare (*in dispetto*) noi e le nostre preghiere,",
+  "la nostra fama ti convinca (*pieghi*) a rivelarci il tuo nome, visto che strisci così sicuro i piedi vivi (*vivi piedi*) per l’Inferno.",
+  "Questo, di cui mi vedi calpestare (*pestar*) le orme, anche se (*tutto che*) ora va nudo e senza pelo (*dipelato*), fu di un rango (*grado*) più alto di quanto credi:",
+  "fu nipote della buona Gualdrada; si chiamava Guido Guerra, e nella sua vita fece molto con l’intelligenza (*senno*) e con la spada.",
+  "L’altro, che dietro di me pesta (*trita*) la sabbia, è Tegghiaio Aldobrandi, la cui voce, su nel mondo, avrebbe dovuto trovare ascolto (*esser gradita*).",
+  "E io, che sto in croce con loro, fui Iacopo Rusticucci; e di sicuro la moglie scontrosa (*fiera*) mi rovina (*nuoce*) più di ogni altra cosa».",
+  "Se fossi stato al riparo (*coperto*) dal fuoco, mi sarei buttato giù in mezzo a loro, e credo che il maestro l’avrebbe permesso (*sofferto*);",
+  "ma poiché mi sarei bruciato e cotto, la paura ebbe la meglio sulla mia buona volontà, che mi faceva desiderare tanto (*ghiotto*) di abbracciarli.",
+  "Poi cominciai: «La vostra condizione mi ha piantato dentro (*dentro mi fisse*) dolore, e non disprezzo (*dispetto*), tanto che ci vorrà molto perché se ne vada tutto (*tutta si dispoglia*),",
+  "non appena (*tosto che*) questo mio signore mi ha detto parole dalle quali ho immaginato (*mi pensai*) che stesse arrivando gente del vostro valore (*qual voi siete*).",
+  "Sono della vostra città (*terra*), e da sempre (*sempre mai*) ho ascoltato e ripetuto (*ritrassi*) con affetto le vostre azioni (*l’ovra*) e i vostri nomi onorati.",
+  "Lascio l’amaro (*fele*) e vado verso i frutti dolci (*dolci pomi*) che mi ha promesso la mia guida sincera (*verace*); ma prima devo calarmi (*tomi*) fino al centro».",
+  "«Possa la tua anima guidare a lungo le tue membra», rispose ancora lui, «e possa la tua fama splendere (*luca*) dopo di te,",
+  "di’ se cortesia e valore abitano (*dimora*) ancora nella nostra città come in passato (*come suole*), o se ne sono andati via del tutto (*gita fora*);",
+  "perché Guglielmo Borsiere, che da poco (*per poco*) soffre qui con noi e cammina là con i compagni, ci fa star male (*ne cruccia*) con quello che racconta».",
+  "«I nuovi arrivati (*gente nuova*) e i guadagni rapidi (*sùbiti*) hanno fatto nascere in te, Firenze, superbia ed eccesso (*dismisura*), tanto che già ne piangi (*ten piagni*)».",
+  "Così gridai a testa alta (*con la faccia levata*); e i tre, che la presero per una risposta, si guardarono fra loro (*l’un l’altro*) come si fa davanti alla verità (*ver*).",
+  "«Se le altre volte ti costa così poco», risposero tutti, «accontentare (*satisfare*) gli altri, beato te (*felice te*), che sai parlare con tanta franchezza (*a tua posta*)!",
+  "Perciò, se scampi (*campi*) da questi luoghi bui e torni a vedere le belle stelle, quando sarà bello (*ti gioverà*) dire ‘Io ci sono stato’,",
+  "ricordati di parlare (*favelle*) di noi alla gente». Poi ruppero il cerchio, e nella fuga le loro gambe svelte (*isnelle*) sembrarono ali.",
+  "Non si sarebbe riusciti a dire un ‘amen’ nel tempo in cui sparirono; e così al maestro sembrò giusto partire.",
+  "Io gli andavo dietro, e avevamo fatto poca strada (*poco eravam iti*), quando il suono dell’acqua ci fu così vicino che, parlando, ci saremmo sentiti appena (*a pena uditi*).",
+  "Come quel fiume che per primo, dal Monviso (*Monte Viso*) verso oriente (*levante*), sul fianco (*costa*) sinistro dell’Appennino, ha un corso tutto suo (*proprio cammino*),",
+  "e che in alto si chiama Acquacheta, prima di scendere a valle (*si divalli*) nel suo letto più basso, e a Forlì perde quel nome (*è vacante*),",
+  "rimbomba là sopra San Benedetto dell’Alpe, perché cade in un solo salto (*ad una scesa*) dove avrebbe dovuto essere accolto (*esser recetto*) da mille;",
+  "così, giù da una parete scoscesa (*ripa discoscesa*), trovammo a rimbombare quell’acqua scura (*tinta*), tanto che in poco tempo (*’n poc’ora*) ci avrebbe ferito (*offesa*) l’udito.",
+  "Io avevo una corda legata in vita, e con quella avevo pensato una volta (*alcuna volta*) di prendere la lonza dalla pelle a macchie (*dipinta*).",
+  "Dopo che me l’ebbi slacciata tutta, come mi aveva ordinato la guida, gliela diedi raccolta a nodo (*aggroppata*) e arrotolata (*ravvolta*).",
+  "Allora lui si girò sul lato destro e, un po’ discosto dall’orlo (*alquanto di lunge*), la gettò giù in quel burrone profondo (*alto burrato*).",
+  "«Qualcosa di insolito deve pur rispondere», dicevo fra me, «al segnale insolito (*novo cenno*) che il maestro accompagna così con gli occhi (*sì seconda*)».",
+  "Ah, quanto devono (*dienno*) stare attenti gli uomini vicino a chi non vede soltanto i gesti (*non veggion pur l’ovra*), ma con l’intelligenza (*senno*) guarda dentro i pensieri!",
+  "Mi disse: «Fra poco verrà di sopra quello che aspetto (*attendo*) e che la tua mente immagina (*sogna*); fra poco dovrà scoprirsi (*si scovra*) al tuo sguardo».",
+  "Davanti a una verità (*ver*) che ha la faccia di una bugia, bisogna chiudere le labbra finché (*fin ch’el*) si può, perché senza colpa ci fa fare brutta figura (*vergogna*);",
+  "ma qui non posso tacerla (*tacer nol posso*); e ti giuro, lettore, sui versi (*note*) di questa commedìa, e così possano restare a lungo graditi (*di lunga grazia*),",
+  "che vidi, per quell’aria densa (*aere grosso*) e buia, venire in su nuotando (*notando*) una figura da far stupire (*maravigliosa*) anche il cuore più sicuro,",
+  "come torna su chi scende qualche volta (*talora*) a liberare l’ancora impigliata (*ch’aggrappa*) in uno scoglio o in altro che il mare nasconde (*chiuso*),",
+  "e si allunga (*si stende*) verso l’alto e si raccoglie nelle gambe (*da piè si rattrappa*)."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=6iLt1dNvmfg",
+  "b": []
+ },
+ "fig": [
+  [
+   "Similitudine",
+   1,
+   3,
+   [
+    "Già era in loco onde s’udia _’l rimbombo_",
+    "de l’acqua che cadea ne l’altro giro,",
+    "_simile a quel che l’arnie fanno rombo,_"
+   ],
+   "Alveari, lottatori, una cascata dell’Appennino, un marinaio sott’acqua. Dante spiega le cose mai viste con rumori e gesti che il lettore conosce."
+  ],
+  [
+   "Perifrasi",
+   9,
+   9,
+   [
+    "essere alcun di _nostra terra prava»._"
+   ],
+   "Firenze è detta prima con disprezzo, la Terra con nostalgia, per l’unica cosa che da laggiù non si vede."
+  ],
+  [
+   "Similitudine",
+   22,
+   25,
+   [
+    "_Qual sogliono i campion_ far nudi e unti,",
+    "avvisando lor presa e lor vantaggio,",
+    "prima che sien tra lor battuti e punti,",
+    "_così rotando,_ ciascuno il visaggio"
+   ],
+   "Alveari, lottatori, una cascata dell’Appennino, un marinaio sott’acqua. Dante spiega le cose mai viste con rumori e gesti che il lettore conosce."
+  ],
+  [
+   "Sineddoche",
+   32,
+   32,
+   [
+    "a dirne chi tu se’, che _i vivi piedi_"
+   ],
+   "I piedi indicano tutta la persona. I tre dannati notano proprio quelli, perché loro non possono fermarli."
+  ],
+  [
+   "Metafora",
+   43,
+   43,
+   [
+    "E io, che _posto son con loro in croce,_"
+   ],
+   "La pena è una croce, il viaggio va dall’amaro al dolce, il desiderio di abbracciare è una golosità."
+  ],
+  [
+   "Metafora",
+   51,
+   51,
+   [
+    "che di loro abbracciar mi facea _ghiotto._"
+   ],
+   "La pena è una croce, il viaggio va dall’amaro al dolce, il desiderio di abbracciare è una golosità."
+  ],
+  [
+   "Antitesi",
+   52,
+   52,
+   [
+    "Poi cominciai: _«Non dispetto, ma doglia_"
+   ],
+   "Dante corregge subito il sospetto dei tre fiorentini; più avanti contrappone l’amaro del peccato alla dolcezza della salvezza."
+  ],
+  [
+   "Metafora",
+   61,
+   61,
+   [
+    "_Lascio lo fele e vo per dolci pomi_"
+   ],
+   "La pena è una croce, il viaggio va dall’amaro al dolce, il desiderio di abbracciare è una golosità."
+  ],
+  [
+   "Antitesi",
+   61,
+   61,
+   [
+    "Lascio lo _fele_ e vo per _dolci pomi_"
+   ],
+   "Dante corregge subito il sospetto dei tre fiorentini; più avanti contrappone l’amaro del peccato alla dolcezza della salvezza."
+  ],
+  [
+   "Personificazione",
+   67,
+   69,
+   [
+    "_cortesia e valor dì se dimora_",
+    "ne la nostra città sì come suole,",
+    "o _se del tutto se n’è gita fora;_"
+   ],
+   "Le due virtù sono come due vecchie famiglie che abitavano a Firenze e che forse hanno traslocato."
+  ],
+  [
+   "Apostrofe",
+   73,
+   75,
+   [
+    "«La gente nuova e i sùbiti guadagni",
+    "orgoglio e dismisura han generata,",
+    "_Fiorenza, in te,_ sì che tu già ten piagni»."
+   ],
+   "Dante si gira verso Firenze e le parla in faccia; alla fine del canto si gira verso di noi."
+  ],
+  [
+   "Enjambement",
+   73,
+   75,
+   [
+    "«La gente nuova e _i sùbiti guadagni_",
+    "_orgoglio e dismisura_ han generata,",
+    "_Fiorenza, in te,_ sì che tu già ten piagni»."
+   ],
+   "L’invettiva arriva al verbo e al nome di Firenze un verso alla volta; il titolo del poema appare dopo una breve attesa."
+  ],
+  [
+   "Similitudine",
+   78,
+   78,
+   [
+    "guardar l’un l’altro _com’al ver si guata._"
+   ],
+   "Alveari, lottatori, una cascata dell’Appennino, un marinaio sott’acqua. Dante spiega le cose mai viste con rumori e gesti che il lettore conosce."
+  ],
+  [
+   "Perifrasi",
+   83,
+   83,
+   [
+    "e _torni a riveder le belle stelle,_"
+   ],
+   "Firenze è detta prima con disprezzo, la Terra con nostalgia, per l’unica cosa che da laggiù non si vede."
+  ],
+  [
+   "Iperbole",
+   87,
+   89,
+   [
+    "_ali sembiar le gambe loro isnelle._",
+    "_Un amen non saria possuto dirsi_",
+    "tosto così com’e’ fuoro spariti;"
+   ],
+   "I tre spariscono in meno tempo di quello che serve a dire una parola."
+  ],
+  [
+   "Similitudine",
+   94,
+   94,
+   [
+    "_Come quel fiume_ c’ha proprio cammino"
+   ],
+   "Alveari, lottatori, una cascata dell’Appennino, un marinaio sott’acqua. Dante spiega le cose mai viste con rumori e gesti che il lettore conosce."
+  ],
+  [
+   "Similitudine",
+   103,
+   104,
+   [
+    "_così, giù d’una ripa discoscesa,_",
+    "trovammo risonar quell’acqua tinta,"
+   ],
+   "Alveari, lottatori, una cascata dell’Appennino, un marinaio sott’acqua. Dante spiega le cose mai viste con rumori e gesti che il lettore conosce."
+  ],
+  [
+   "Ossimoro",
+   124,
+   124,
+   [
+    "Sempre a _quel ver c’ha faccia di menzogna_"
+   ],
+   "Una verità può avere l’aspetto di una bugia. È il problema di chi racconta cose incredibili e vuole essere creduto."
+  ],
+  [
+   "Anastrofe",
+   127,
+   127,
+   [
+    "ma qui _tacer nol posso;_ e per le note"
+   ],
+   "Il complemento arriva prima del verbo, e il giuramento di Dante acquista solennità."
+  ],
+  [
+   "Enjambement",
+   127,
+   128,
+   [
+    "ma qui tacer nol posso; e _per le note_",
+    "_di questa comedìa,_ lettor, ti giuro,"
+   ],
+   "L’invettiva arriva al verbo e al nome di Firenze un verso alla volta; il titolo del poema appare dopo una breve attesa."
+  ],
+  [
+   "Apostrofe",
+   128,
+   128,
+   [
+    "di questa comedìa, _lettor, ti giuro,_"
+   ],
+   "Dante si gira verso Firenze e le parla in faccia; alla fine del canto si gira verso di noi."
+  ],
+  [
+   "Anastrofe",
+   130,
+   132,
+   [
+    "_ch’i’ vidi per quell’aere_ grosso e scuro",
+    "_venir notando una figura in suso,_",
+    "maravigliosa ad ogne cor sicuro,"
+   ],
+   "Il complemento arriva prima del verbo, e il giuramento di Dante acquista solennità."
+  ],
+  [
+   "Similitudine",
+   133,
+   134,
+   [
+    "_sì come torna colui che va giuso_",
+    "talora a solver l’àncora ch’aggrappa"
+   ],
+   "Alveari, lottatori, una cascata dell’Appennino, un marinaio sott’acqua. Dante spiega le cose mai viste con rumori e gesti che il lettore conosce."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c16.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa si sente all’inizio del canto (vv. 1-3)?",
+   "o": [
+    "Il tuono di un temporale che si avvicina alla landa",
+    "Il ronzio di vere api che difendono il loro alveare",
+    "Il canto di un gruppo di dannati che cammina lontano dall’argine",
+    "Il rumore dell’acqua che cade nel cerchio più in basso"
+   ],
+   "a": 3,
+   "s": "L’acqua del Flegetonte precipita nell’ottavo cerchio. Da lontano il suono somiglia al ronzio di un alveare (v. 3)."
+  },
+  {
+   "id": "c16.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Da che cosa i tre dannati capiscono che Dante è fiorentino (vv. 7-9)?",
+   "o": [
+    "Dal vestito che porta",
+    "Dallo stemma cucito sul mantello della sua famiglia",
+    "Dal modo in cui pronuncia le parole quando parla con Virgilio",
+    "Dal colore dei capelli e dalla forma del naso"
+   ],
+   "a": 0,
+   "s": "«Tu ch’a l’abito ne sembri / essere alcun di nostra terra prava» (vv. 8-9)."
+  },
+  {
+   "id": "c16.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa consiglia Virgilio a Dante (vv. 13-18)?",
+   "o": [
+    "Di nascondersi dietro l’argine finché non saranno passati",
+    "Di non credere alle parole di quei tre dannati",
+    "Di fermarsi e di essere cortese con quelle anime",
+    "Di allontanarsi in fretta prima che arrivi altra gente"
+   ],
+   "a": 2,
+   "s": "«A costor si vuole esser cortese» (v. 15). Virgilio aggiunge che, se non ci fosse il fuoco, sarebbe Dante a doversi affrettare verso di loro."
+  },
+  {
+   "id": "c16.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché i tre fiorentini girano in cerchio (vv. 19-27)?",
+   "o": [
+    "Perché non possono fermarsi e vogliono guardare Dante",
+    "Perché eseguono una danza in onore dei due visitatori",
+    "Perché stanno litigando e ciascuno vuole parlare per primo",
+    "Perché la sabbia è meno calda vicino all’argine del fiume"
+   ],
+   "a": 0,
+   "s": "Chi si ferma resta a terra cent’anni (XV, 37-39). I tre girano come lottatori, con il viso sempre rivolto a Dante e i piedi nella direzione opposta."
+  },
+  {
+   "id": "c16.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i tre dannati (vv. 34-45)?",
+   "o": [
+    "Ciacco, Pier della Vigna e Iacopo da Sant’Andrea",
+    "Guido Guerra, Tegghiaio Aldobrandi e Iacopo Rusticucci",
+    "Brunetto Latini, Guglielmo Borsiere e Andrea de’ Mozzi",
+    "Farinata degli Uberti, Cavalcante e Filippo Argenti"
+   ],
+   "a": 1,
+   "s": "Tre uomini politici fiorentini della generazione precedente a quella di Dante. Di Tegghiaio e di Iacopo aveva chiesto notizie a Ciacco nel canto VI."
+  },
+  {
+   "id": "c16.6",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante non scende ad abbracciarli (vv. 46-51)?",
+   "o": [
+    "Perché i tre hanno il corpo coperto di piaghe contagiose",
+    "Perché ha paura di bruciarsi nella sabbia infuocata",
+    "Perché Virgilio glielo vieta con un gesto molto severo",
+    "Perché non riesce a perdonare il loro peccato"
+   ],
+   "a": 1,
+   "s": "«Vinse paura la mia buona voglia» (v. 50). Dante ammette con sincerità che il fuoco lo trattiene."
+  },
+  {
+   "id": "c16.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa vuole sapere Rusticucci (vv. 64-72)?",
+   "o": [
+    "Se i Fiorentini si ricordano del suo nome e delle sue imprese",
+    "Se a Firenze ci sono ancora cortesia e valore",
+    "Se i suoi figli sono ancora vivi e se abitano nella vecchia casa",
+    "Se la guerra con Siena è finita e chi l’ha vinta"
+   ],
+   "a": 1,
+   "s": "«Cortesia e valor dì se dimora / ne la nostra città» (vv. 67-68). Guglielmo Borsiere, arrivato da poco, ha portato brutte notizie."
+  },
+  {
+   "id": "c16.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale causa dà Dante della decadenza di Firenze (vv. 73-75)?",
+   "o": [
+    "I nuovi arrivati e i guadagni ottenuti troppo in fretta",
+    "Le guerre continue contro le città vicine e il costo delle armi",
+    "Una pestilenza che ha ucciso le famiglie più nobili",
+    "La cattiva amministrazione dei vescovi e dei conventi"
+   ],
+   "a": 0,
+   "s": "«La gente nuova e i sùbiti guadagni / orgoglio e dismisura han generata» (vv. 73-74)."
+  },
+  {
+   "id": "c16.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa chiedono i tre a Dante prima di sparire (vv. 82-85)?",
+   "o": [
+    "Di portare un saluto alle loro mogli e ai loro figli",
+    "Di mettere una lapide con i loro nomi sulle tombe",
+    "Di parlare di loro alla gente quando sarà tornato",
+    "Di pregare per loro in una chiesa di Firenze"
+   ],
+   "a": 2,
+   "s": "«Fa che di noi a la gente favelle» (v. 85). Come Brunetto, desiderano essere ricordati."
+  },
+  {
+   "id": "c16.10",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa è paragonata la cascata del Flegetonte (vv. 94-105)?",
+   "o": [
+    "Alle onde del mare che si rompono contro una diga",
+    "Alla sorgente calda del Bulicame, vicino a Viterbo",
+    "Alla cascata dell’Acquacheta, sull’Appennino",
+    "Alla piena del fiume Brenta durante la primavera"
+   ],
+   "a": 2,
+   "s": "Il torrente cade sopra San Benedetto in Alpe con un solo salto. Il rumore è tanto forte che danneggerebbe l’udito (v. 105)."
+  },
+  {
+   "id": "c16.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa Virgilio con la corda di Dante (vv. 106-114)?",
+   "o": [
+    "La getta nel burrone, come un segnale per qualcuno",
+    "La nasconde sotto la sabbia, perché nessuno la trovi",
+    "La usa per attraversare il fiume senza bagnarsi i vestiti",
+    "Ci lega Dante, perché non cada nel vuoto durante la discesa"
+   ],
+   "a": 0,
+   "s": "La corda è «aggroppata e ravvolta» (v. 111). Con quella Dante aveva pensato di catturare la lonza. Il suo significato è discusso."
+  },
+  {
+   "id": "c16.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa appare alla fine del canto (vv. 130-136)?",
+   "o": [
+    "Una figura che sale nell’aria come se nuotasse",
+    "Un marinaio che cerca la sua nave affondata",
+    "Una barca guidata da un demonio con gli occhi rossi",
+    "Un gigante che risale il burrone aggrappandosi alle rocce"
+   ],
+   "a": 0,
+   "s": "Viene su «notando» (v. 131), come un marinaio che torna a galla dopo avere liberato l’àncora. Il nome, Gerione, si saprà soltanto nel canto XVII."
+  },
+  {
+   "id": "c16.13",
+   "k": "vf",
+   "l": 1,
+   "q": "I tre Fiorentini girano in cerchio per non doversi fermare.",
+   "a": 1,
+   "s": "«Fenno una rota di sé tutti e trei» (v. 21), perché chi si ferma è punito più duramente."
+  },
+  {
+   "id": "c16.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante risponde che a Firenze le cose vanno meglio di prima.",
+   "a": 0,
+   "s": "Dice che «la gente nuova e i sùbiti guadagni» (v. 73) hanno generato orgoglio e dismisura."
+  },
+  {
+   "id": "c16.15",
+   "k": "vf",
+   "l": 1,
+   "q": "È Dante a lanciare la corda nel burrone.",
+   "a": 0,
+   "s": "Dante la scioglie e la porge a Virgilio, che la getta (vv. 109-114)."
+  },
+  {
+   "id": "c16.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Per essere creduto, Dante giura sui versi del suo poema.",
+   "a": 1,
+   "s": "«Per le note / di questa comedìa, lettor, ti giuro» (vv. 127-128)."
+  },
+  {
+   "id": "c16.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali personaggi formano la ruota dei tre dannati?",
+   "o": [
+    [
+     "Iacopo Rusticucci",
+     1
+    ],
+    [
+     "Mosca dei Lamberti",
+     0
+    ],
+    [
+     "Guido Guerra",
+     1
+    ],
+    [
+     "Tegghiaio Aldobrandi",
+     1
+    ],
+    [
+     "Guglielmo Borsiere",
+     0
+    ]
+   ],
+   "s": "Guglielmo Borsiere è arrivato da poco e ha portato cattive notizie da Firenze (vv. 70-72). Mosca si incontra nel canto XXVIII."
+  },
+  {
+   "id": "c16.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Quanti sono i dannati che si staccano dalla schiera per parlare con Dante?",
+   "a": 3,
+   "s": "«Quando tre ombre insieme si partiro, / correndo, d’una torma» (vv. 4-5)."
+  },
+  {
+   "id": "c16.19",
+   "k": "br",
+   "l": 2,
+   "q": "L’oggetto che Dante porta alla vita e che viene gettato nel vuoto",
+   "a": [
+    "la corda",
+    "corda",
+    "una corda"
+   ]
+  },
+  {
+   "id": "c16.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il titolo che Dante dà al suo poema al v. 128",
+   "a": [
+    "comedìa",
+    "comedia",
+    "commedia"
+   ]
+  },
+  {
+   "id": "c16.21",
+   "k": "br",
+   "l": 2,
+   "q": "Il nome di battesimo del dannato Rusticucci, che parla per tutti",
+   "a": [
+    "Iacopo",
+    "iacopo",
+    "Jacopo"
+   ]
+  },
+  {
+   "id": "c16.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Il rimbombo e le tre ombre",
+    "La ruota dei lottatori",
+    "La risposta di Dante",
+    "Gente nuova e guadagni rapidi",
+    "L’acqua che assorda",
+    "La corda e la figura che nuota"
+   ],
+   "y": [
+    "vv. 1-18",
+    "vv. 19-45",
+    "vv. 46-63",
+    "vv. 64-90",
+    "vv. 91-105",
+    "vv. 106-136"
+   ]
+  },
+  {
+   "id": "c16.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 64-72.",
+   "fmt": "v",
+   "a": 64,
+   "b": 72,
+   "v": [
+    "«Se lungamente l’anima conduca",
+    "le membra tue», rispuose quelli ancora,",
+    "«e se la fama tua dopo te {{luca}},",
+    "cortesia e valor dì se {{dimora}}",
+    "ne la nostra città sì come suole,",
+    "o se del tutto se n’è gita fora;",
+    "ché Guiglielmo Borsiere, il qual si {{duole}}",
+    "con noi per poco e va là coi {{compagni}},",
+    "assai ne cruccia con le sue {{parole}}»."
+   ],
+   "alt": [
+    [
+     "duca",
+     "pieghi"
+    ],
+    [
+     "fora",
+     "martiro"
+    ],
+    [
+     "parole",
+     "fuggirsi"
+    ],
+    [
+     "piagni",
+     "volta"
+    ],
+    [
+     "duole",
+     "giro"
+    ]
+   ],
+   "ex": [
+    "collo",
+    "note",
+    "cenno"
+   ]
+  },
+  {
+   "id": "c16.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 124-132.",
+   "fmt": "v",
+   "a": 124,
+   "b": 132,
+   "v": [
+    "Sempre a quel ver c’ha faccia di {{menzogna}}",
+    "de’ l’uom chiuder le labbra fin ch’el {{puote}},",
+    "però che sanza colpa fa {{vergogna}};",
+    "ma qui tacer nol posso; e per le {{note}}",
+    "di questa comedìa, lettor, ti {{giuro}},",
+    "s’elle non sien di lunga grazia vòte,",
+    "ch’i’ vidi per quell’aere grosso e scuro",
+    "venir notando una figura in suso,",
+    "maravigliosa ad ogne cor sicuro,"
+   ],
+   "alt": [
+    [
+     "sogna",
+     "cinta"
+    ],
+    [
+     "note",
+     "trita"
+    ],
+    [
+     "menzogna",
+     "attese"
+    ],
+    [
+     "puote",
+     "aggrappa"
+    ],
+    [
+     "sicuro",
+     "rombo"
+    ]
+   ],
+   "ex": [
+    "vïaggio",
+    "martiro",
+    "luca"
+   ]
+  },
+  {
+   "id": "c16.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "Già era in loco onde s’udia ’l {{rimbombo}}",
+    "de l’acqua che cadea ne l’altro {{giro}},",
+    "simile a quel che l’arnie fanno {{rombo}},",
+    "quando tre ombre insieme si partiro,",
+    "correndo, d’una torma che passava",
+    "sotto la pioggia de l’aspro martiro.",
+    "Venian ver’ noi, e ciascuna {{gridava}}:",
+    "«Sòstati tu ch’a l’abito ne {{sembri}}",
+    "essere alcun di nostra terra prava»."
+   ],
+   "alt": [
+    [
+     "rombo",
+     "cortese"
+    ],
+    [
+     "partiro",
+     "collo"
+    ],
+    [
+     "rimbombo",
+     "vedi"
+    ],
+    [
+     "passava",
+     "sofferto"
+    ],
+    [
+     "rimembri",
+     "cammino"
+    ]
+   ],
+   "ex": [
+    "sponda",
+    "menzogna",
+    "spariti"
+   ]
+  },
+  {
+   "id": "c16.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 13-18.",
+   "fmt": "v",
+   "a": 13,
+   "b": 18,
+   "v": [
+    "A le lor grida il mio dottor s’{{attese}};",
+    "volse ’l viso ver’ me, e «Or {{aspetta}}»,",
+    "disse, «a costor si vuole esser {{cortese}}.",
+    "E se non fosse il foco che {{saetta}}",
+    "la natura del loco, i’ dicerei",
+    "che meglio stesse a te che a lor la {{fretta}}»."
+   ],
+   "alt": [
+    [
+     "incese",
+     "credi"
+    ],
+    [
+     "saetta",
+     "aggrappa"
+    ],
+    [
+     "incese",
+     "duole"
+    ],
+    [
+     "aspetta",
+     "vòte"
+    ],
+    [
+     "saetta",
+     "trei"
+    ]
+   ],
+   "ex": [
+    "rimembri",
+    "sciolta",
+    "fuggirsi"
+   ]
+  },
+  {
+   "id": "c16.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 61-69 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Lascio l’amaro ({{fele}}) e vado verso i frutti dolci ({{dolci pomi}}) che mi ha promesso la mia guida sincera ({{verace}}); ma prima devo calarmi ({{tomi}}) fino al centro». «Possa la tua anima guidare a lungo le tue membra», rispose ancora lui, «e possa la tua fama splendere ({{luca}}) dopo di te, di’ se cortesia e valore abitano ({{dimora}}) ancora nella nostra città come in passato, o se ne sono andati via del tutto;"
+   ],
+   "alt": [
+    [
+     "sì seconda",
+     "ten piagni"
+    ],
+    [
+     "Sòstati",
+     "fenno"
+    ],
+    [
+     "felice te",
+     "notando"
+    ],
+    [
+     "aggroppata",
+     "grado"
+    ],
+    [
+     "felice te",
+     "fenno"
+    ],
+    [
+     "Ricominciar",
+     "dismisura"
+    ]
+   ],
+   "ex": [
+    "torma",
+    "antico verso",
+    "trita"
+   ],
+   "a": 61,
+   "b": 69
+  },
+  {
+   "id": "c16.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 67-75 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "di’ se cortesia e valore abitano ({{dimora}}) ancora nella nostra città come in passato ({{come suole}}), o se ne sono andati via del tutto ({{gita fora}}); perché Guglielmo Borsiere, che da poco ({{per poco}}) soffre qui con noi e cammina là con i compagni, ci fa star male ({{ne cruccia}}) con quello che racconta». «I nuovi arrivati ({{gente nuova}}) e i guadagni rapidi hanno fatto nascere in te, Firenze, superbia ed eccesso, tanto che già ne piangi»."
+   ],
+   "alt": [
+    [
+     "campion",
+     "ghiotto"
+    ],
+    [
+     "abito",
+     "è vacante"
+    ],
+    [
+     "torma",
+     "rombo"
+    ],
+    [
+     "luca",
+     "fele"
+    ],
+    [
+     "aere grosso",
+     "nuoce"
+    ],
+    [
+     "Monte Viso",
+     "saetta"
+    ]
+   ],
+   "ex": [
+    "esser gradita",
+    "avvisando",
+    "ten piagni"
+   ],
+   "a": 67,
+   "b": 75
+  },
+  {
+   "id": "c16.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "ché Guiglielmo Borsiere, il qual si duole / con noi per poco e va là coi compagni, / assai ne cruccia con le sue parole».",
+     "Perché Guglielmo Borsiere, che da poco soffre qui con noi e cammina là con i compagni, ci fa star male con quello che racconta»."
+    ],
+    [
+     "Così gridai con la faccia levata; / e i tre, che ciò inteser per risposta, / guardar l’un l’altro com’al ver si guata.",
+     "Così gridai a testa alta; e i tre, che la presero per una risposta, si guardarono fra loro come si fa davanti alla verità."
+    ],
+    [
+     "«E’ pur convien che novità risponda», / dicea fra me medesmo, «al novo cenno / che ’l maestro con l’occhio sì seconda».",
+     "«Qualcosa di insolito deve pur rispondere», dicevo fra me, «al segnale insolito che il maestro accompagna così con gli occhi»."
+    ],
+    [
+     "El disse a me: «Tosto verrà di sovra / ciò ch’io attendo e che il tuo pensier sogna; / tosto convien ch’al tuo viso si scovra».",
+     "Mi disse: «Fra poco verrà di sopra quello che aspetto e che la tua mente immagina; fra poco dovrà scoprirsi al tuo sguardo»."
+    ]
+   ],
+   "s": "I versi sono 70-72, 76-78, 115-117, 121-123."
+  },
+  {
+   "id": "c16.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "E se non fosse il foco che saetta / la natura del loco, i’ dicerei / che meglio stesse a te che a lor la fretta».",
+    "Ricominciar, come noi restammo, ei / l’antico verso; e quando a noi fuor giunti, / fenno una rota di sé tutti e trei.",
+    "Qual sogliono i campion far nudi e unti, / avvisando lor presa e lor vantaggio, / prima che sien tra lor battuti e punti,",
+    "così rotando, ciascuno il visaggio / drizzava a me, sì che ’n contraro il collo / faceva ai piè continüo vïaggio.",
+    "E «Se miseria d’esto loco sollo / rende in dispetto noi e nostri prieghi», / cominciò l’uno, «e ’l tinto aspetto e brollo,"
+   ],
+   "y": [
+    "vv. 16-18",
+    "vv. 19-21",
+    "vv. 22-24",
+    "vv. 25-27",
+    "vv. 28-30"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c16.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_così, giù d’una ripa discoscesa,_",
+    "trovammo risonar quell’acqua tinta,"
+   ],
+   "a": 103,
+   "s": "Alveari, lottatori, una cascata dell’Appennino, un marinaio sott’acqua. Dante spiega le cose mai viste con rumori e gesti che il lettore conosce.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c16.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "essere alcun di _nostra terra prava»._"
+   ],
+   "a": 9,
+   "s": "Firenze è detta prima con disprezzo, la Terra con nostalgia, per l’unica cosa che da laggiù non si vede.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c16.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "che di loro abbracciar mi facea _ghiotto._"
+   ],
+   "a": 51,
+   "s": "La pena è una croce, il viaggio va dall’amaro al dolce, il desiderio di abbracciare è una golosità.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c16.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "ma qui tacer nol posso; e _per le note_ / _di questa comedìa,_ lettor, ti giuro, (v. 127)",
+     "Enjambement"
+    ],
+    [
+     "e _torni a riveder le belle stelle,_ (v. 83)",
+     "Perifrasi"
+    ],
+    [
+     "_Lascio lo fele e vo per dolci pomi_ (v. 61)",
+     "Metafora"
+    ],
+    [
+     "_così, giù d’una ripa discoscesa,_ / trovammo risonar quell’acqua tinta, (v. 103)",
+     "Similitudine"
+    ],
+    [
+     "«La gente nuova e i sùbiti guadagni / orgoglio e dismisura han generata, / _Fiorenza, in te,_ sì che tu già ten piagni». (v. 73)",
+     "Apostrofe"
+    ]
+   ]
+  },
+  {
+   "id": "c16.35",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni espressione al significato che ha nel canto.",
+   "c": [
+    [
+     "«La gente nuova e i sùbiti guadagni» (v. 73)",
+     "le due cause della decadenza di Firenze secondo Dante"
+    ],
+    [
+     "«Un amen non saria possuto dirsi / tosto così» (vv. 88-89)",
+     "la velocità con cui spariscono i tre fiorentini"
+    ],
+    [
+     "«quel ver c’ha faccia di menzogna» (v. 124)",
+     "la verità incredibile che Dante sta per raccontare"
+    ]
+   ]
+  }
+ ]
+}

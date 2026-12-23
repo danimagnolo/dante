@@ -1,0 +1,1673 @@
+{
+ "n": 1,
+ "r": "I",
+ "t": "La selva, le tre fiere, Virgilio",
+ "br": "A trentacinque anni Dante si accorge di essersi perso in una selva buia. Vede un colle illuminato dal sole e prova a salire, ma una lonza, un leone e una lupa gli sbarrano la strada, e la lupa lo ricaccia verso il buio. Compare allora Virgilio, il poeta dell’Eneide, che gli propone un’altra via, più lunga, attraverso l’Inferno e il Purgatorio. Per il Paradiso servirà un’anima più degna. Dante accetta e gli va dietro.",
+ "pt": [
+  "La selva è lo smarrimento morale, il colle illuminato la vita secondo Dio, il sole la grazia.",
+  "Secondo la lettura più diffusa la lonza è la lussuria, il leone la superbia, la lupa la cupidigia, cioè il desiderio di avere che non si sazia mai.",
+  "Virgilio rappresenta la ragione, e il suo compito si ferma dove comincia la fede.",
+  "La lupa sarà vinta dal veltro, un salvatore annunciato in modo volutamente oscuro."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "La selva oscura, la piaggia deserta, il colle illuminato"
+  ],
+  [
+   "Personaggi",
+   "Dante, la lonza, il leone, la lupa, Virgilio"
+  ],
+  [
+   "Tempo",
+   "Notte fra giovedì 7 e venerdì 8 aprile 1300, poi l’alba del Venerdì santo"
+  ],
+  [
+   "Funzione",
+   "Prologo dell’intera Commedia"
+  ]
+ ],
+ "intro": [
+  "Il Canto I è il prologo di tutto il poema e, con i 33 canti di ogni cantica porta il totale a cento. Siamo ancora sulla terra, fuori dall’oltretomba.",
+  "Prima di aprire il libro, una domanda. Chi di voi si è perso almeno una volta in un bosco? Magari scendendo dal Tamaro o dal Generoso, partiti troppo tardi, con il sentiero che a un certo punto non si vede più e la luce che se ne va. Ricordate che cosa si prova? Per un po’ non ci si accorge di niente. Poi ci si guarda intorno, si capisce di essere fuori strada, e la paura arriva tutta insieme.",
+  "Dante apre il suo poema esattamente lì. Il canto è costruito in modo semplice. Un uomo si perde, prova a uscirne da solo, fallisce, e qualcuno arriva ad aiutarlo. Anna Maria Chiavacci Leonardi fa notare che la prima metà del canto è quasi anonima, potrebbe capitare a chiunque, mentre nella seconda entra la storia, con un poeta vero che ne incontra un altro. Teniamo d’occhio questo passaggio, da ogni uomo a un uomo preciso."
+ ],
+ "parti": [
+  {
+   "t": "La selva",
+   "bl": [
+    {
+     "a": 1,
+     "b": 3,
+     "p": "A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta.",
+     "c": [
+      "Tre versi, e c’è già tutto. Guardate il primo, «nostra vita». Il secondo invece dice «mi ritrovai». Dante comincia al plurale e passa subito al singolare. La vita è di tutti, lo smarrimento è suo, e potrebbe essere di chiunque. Il dantista americano Charles Singleton diceva che quell’uomo smarrito può essere «ogni uomo».",
+      "«Nel mezzo del cammin» significa a trentacinque anni, l’età di Dante nel 1300. Nel Convivio è lui stesso a scrivere che il punto più alto dell’arco della vita, per chi è ben fatto, cade nel trentacinquesimo anno. È l’età dei bilanci.",
+      "Poi il verbo. Dante sceglie «mi ritrovai», quello che si usa quando ci si accorge all’improvviso di essere in un posto. E il terzo verso spiega il perché con un tempo verbale che conviene guardare bene: «la diritta via era smarrita». Era già smarrita. La perdita è avvenuta prima, e lui se ne accorge dopo. Forse vi è capitato, dopo qualche anno in un lavoro scelto un po’ per caso, di svegliarvi una mattina sul treno delle sei e di chiedervi come ci siete finiti. Ecco, è quel momento.",
+      "Un’ultima cosa sulla forma. Sono endecasillabi raggruppati in terzine. Il verso centrale finisce con «oscura» e per ora resta senza rima. La rima arriverà nella terzina successiva."
+     ]
+    },
+    {
+     "a": 4,
+     "b": 9,
+     "p": "Ah, com’è difficile dire com’era quel bosco selvaggio, intricato e impenetrabile, che al solo pensarci fa tornare la paura! È così angoscioso che la morte lo è poco di più; ma per parlare del bene che ci trovai, dirò delle altre cose che ci ho visto.",
+     "c": [
+      "Ecco le rime che mancavano, «dura» e «paura» rispondono a «oscura». La catena è partita.",
+      "«Ahi» è un lamento, e subito arrivano tre aggettivi legati dalla «e» ripetuta, «selvaggia e aspra e forte». La congiunzione ripetuta, il polisindeto, rallenta la frase come un passo che si impiglia nei rovi. «Selva selvaggia» accosta due parole della stessa radice, una figura etimologica, e insiste sull’idea di un luogo che l’uomo non ha mai addomesticato. Ascoltate anche il suono, esta, selva, selvaggia, aspra. La «s» torna di continuo e il verso fruscia e graffia.",
+      "Poi una cosa importante. «Che nel pensier rinova la paura», cioè solo a ripensarci ho di nuovo paura. Chi parla qui? Chi ricorda, cioè il Dante che scrive, a viaggio concluso. Nella Commedia ci sono sempre due Dante. Il personaggio cammina nel buio e non sa come andrà a finire; l’autore sa già tutto e racconta. Imparate a distinguerli, ci serviranno per tutto l’anno.",
+      "La selva è amara quasi quanto la morte. Eppure Dante dice di averci trovato del bene, «il ben ch’i’ vi trovai». Quale bene? Il commento del Nuovo palazzo di Atlante risponde che è Virgilio, e con lui la via d’uscita. L’aiuto arriva dentro la selva, proprio dove ci si è persi."
+     ]
+    },
+    {
+     "a": 10,
+     "b": 12,
+     "p": "Non so spiegare bene come ci entrai, tanto ero pieno di sonno nel momento in cui lasciai la strada della verità.",
+     "c": [
+      "Come è entrato nella selva? Dante non lo sa, «tant’ era pien di sonno». Il sonno, spiegano i commenti, è la ragione che si spegne. Marco Santagata aggiunge una lettura più letterale. Dante sta raccontando un sogno, e secondo Aristotele quando il sonno è profondo i sogni sono confusi e non si ricordano. Le due letture stanno bene insieme.",
+      "C’è però qualcosa di molto vero in questi versi. Nessuno decide una mattina di cominciare a vivere male. Ci si arriva per piccoli slittamenti. Pensate a una bugia detta sul lavoro per coprire un errore. Poi ne serve una seconda per coprire la prima, poi una terza, e a un certo punto non ricordate più quale fosse la verità. Il momento dell’ingresso nella selva non si trova, perché ci si entra dormendo."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 12
+  },
+  {
+   "t": "Il colle e il naufrago",
+   "bl": [
+    {
+     "a": 13,
+     "b": 21,
+     "p": "Poi però giunsi sotto un colle, che chiudeva la valle da cui il mio cuore era stato trafitto di paura; guardai in alto e vidi i suoi fianchi già coperti dai raggi del sole, che guida tutti per la via giusta su ogni sentiero. Allora si calmò un poco la paura che mi era rimasta in fondo al cuore per tutta la notte passata con tanta angoscia.",
+     "c": [
+      "Finalmente qualcosa di diverso dal buio. Dante arriva ai piedi di un colle e alza gli occhi. Le «spalle» del colle sono «vestite» di luce, come se il colle avesse un corpo. La luce viene «del pianeta / che mena dritto altrui per ogne calle», cioè dal sole, che per Dante è un pianeta perché, come gli altri, gira intorno alla Terra. È una perifrasi. Invece di nominare il sole, Dante dice che cosa fa, guidare ognuno sulla strada giusta.",
+      "Che cosa rappresenta il colle? L’edizione SEI lo chiama «colle della Grazia» e legge nel sole la grazia di Dio. Santagata propone una lettura più precisa. Il colle è la felicità che l’uomo può raggiungere in questa vita con la virtù e la ragione, e il sole è la luce di Dio che indica la strada. Tenete presenti tutte e due.",
+      "Poi un’espressione che vi sembrerà strana, «nel lago del cor». Per la medicina del tempo il lago è la cavità del cuore in cui si raccoglie il sangue, soprattutto nei momenti di forte emozione (nota SEI). La paura, per i medici del Trecento, era anche una faccenda idraulica. E «pieta», qui, vuol dire angoscia."
+     ]
+    },
+    {
+     "a": 22,
+     "b": 27,
+     "p": "E come chi, con il respiro affannato, uscito dal mare e arrivato a riva, si gira verso l’acqua pericolosa e la guarda, così il mio animo, che stava ancora scappando, si girò indietro a riguardare il passaggio che nessuno ha mai attraversato restando vivo.",
+     "c": [
+      "Ecco la prima similitudine della Commedia. Notate come è costruita, perché Dante userà lo stesso schema centinaia di volte. Prima l’immagine, introdotta da «come». Un naufrago appena uscito dal mare, ancora senza fiato, «con lena affannata», si volta a fissare l’acqua. «Guata» è più forte di guardare, è fissare quasi senza crederci. Poi il «così» riporta tutto a Dante, il cui animo «ancor fuggiva». Il corpo è uscito dalla selva, la mente sta ancora scappando.",
+      "Chi di voi ha evitato per un soffio un incidente, in moto o in macchina, e una volta fermo si è voltato a guardare il punto in cui poteva finire male? Le gambe tremano dopo, a pericolo passato. Dante descrive proprio questo.",
+      "L’ultimo verso ha due letture, già indicate nel Trecento dal commentatore Benvenuto da Imola (nota SEI). La selva non ha mai lasciato uscire vivo nessuno, oppure nessun vivente è mai riuscito a evitarla del tutto."
+     ]
+    },
+    {
+     "a": 28,
+     "b": 30,
+     "p": "Dopo che ebbi riposato un poco il corpo stanco, ripresi la strada per il pendio deserto, salendo, con il piede fermo sempre più in basso dell’altro.",
+     "c": [
+      "Un verso che sembra solo tecnico, «sì che ’l piè fermo sempre era ’l più basso». Facciamo una prova. [Far salire a uno studente due gradini, o la pedana della cattedra, al rallentatore.] Quando si sale, il piede che regge il peso, quello fermo, è sempre il più basso, e l’altro è già avanti. Alla lettera Dante sta dicendo che sale, e con fatica.",
+      "Eppure su questo solo verso il dantista americano John Freccero ha scritto un saggio di quasi quaranta pagine (1959). Secondo lui il piede fermo è la volontà, che resta indietro e trascina, mentre il piede che avanza è l’intelletto, che vede la meta. Si vede il bene, lo si vuole, e intanto la volontà arranca. Tutti i buoni propositi di gennaio stanno in questo verso."
+     ]
+    }
+   ],
+   "a": 13,
+   "b": 30
+  },
+  {
+   "t": "Le tre fiere",
+   "bl": [
+    {
+     "a": 31,
+     "b": 36,
+     "p": "Ed ecco, quasi dove cominciava la salita, una lonza agile e molto veloce, con la pelle tutta a macchie; non se ne andava da davanti ai miei occhi, anzi mi bloccava tanto la strada che più volte fui sul punto di tornare indietro.",
+     "c": [
+      "«Ed ecco», e il racconto accelera. Appena comincia la salita compare una lonza, «leggiera e presta molto», agile e velocissima, con il pelo maculato. Che animale è? Nessuno lo sa con certezza. Forse una lince, forse un leopardo o una pantera (nota SEI). Nei bestiari medievali era il simbolo della lussuria, e i due aggettivi dicono come si presenta questo vizio, con leggerezza e seduzione.",
+      "La lonza non attacca. Sta lì, davanti al volto, e ostacola. Guardate l’ultimo verso, «ch’i’ fui per ritornar più volte vòlto». «Volte» e «vòlto» suonano quasi uguali e significano cose diverse, ed è una paronomasia. In più «vòlto», girato, rima con «volto» del v. 34, la faccia, ed è una rima equivoca, stessa parola con due significati. La nota SEI osserva che Dante usa di rado questi giochi di parole. Qui il gioco serve a qualcosa, fa sentire Dante che si gira e si rigira senza avanzare."
+     ]
+    },
+    {
+     "a": 37,
+     "b": 45,
+     "p": "Era l’inizio del mattino, e il sole saliva insieme alle stelle che erano con lui quando l’amore di Dio mise in movimento per la prima volta gli astri; così mi davano motivo di sperare bene, davanti a quella belva dalla pelle screziata, l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti.",
+     "c": [
+      "Una pausa di respiro. È l’alba, e il sole sorge nella costellazione dell’Ariete, la stessa in cui si trovava quando, secondo la tradizione medievale, Dio creò il mondo in primavera (nota SEI). Notate il salto fra i vv. 39 e 40, «quando l’amor divino / mosse di prima quelle cose belle». La frase scavalca il verso e perfino la terzina. È un enjambement, che ci lascia sospesi un attimo prima del verbo, «mosse». Le «cose belle» sono le stelle, e Dante le chiamerà così anche nell’ultimo canto dell’Inferno.",
+      "«L’ora del tempo e la dolce stagione», il mattino e la primavera, gli danno speranza. Chi ha passato un inverno grigio conosce il primo mattino tiepido di marzo, quando si esce di casa e sembra che tutto si possa rimettere a posto. Dura poco. Arriva un leone."
+     ]
+    },
+    {
+     "a": 46,
+     "b": 54,
+     "p": "Sembrava venire contro di me a testa alta e con una fame furiosa, tanto che l’aria pareva averne paura. E una lupa, che nella sua magrezza sembrava carica di tutte le voglie, e che ha già fatto vivere infelici molte persone, mi diede una tale oppressione, con la paura che usciva dal suo aspetto, che persi la speranza di arrivare in cima.",
+     "c": [
+      "Il leone avanza «con la test’ alta e con rabbiosa fame», tanto che sembra far tremare l’aria, un’iperbole. Contate però quante volte torna «parea», due volte in tre versi. È la paura di Dante che ingrandisce tutto. Il leone è la superbia, la testa alta di chi si crede superiore.",
+      "Poi la lupa. Leggete bene i vv. 49-50, «che di tutte brame / sembiava carca ne la sua magrezza». È magrissima e insieme carica di tutte le voglie. L’antitesi ritrae la cupidigia, il desiderio di avere sempre di più. Più mangia, più ha fame. «Molte genti fé già viver grame», cioè questo vizio rovina intere comunità. Santagata ricorda che Dante pensa alla società mercantile e finanziaria del suo tempo, di cui Firenze, con il suo fiorino, era il modello.",
+      "È la lupa a far perdere a Dante la speranza «de l’altezza», e il leone, che fa più rumore, non ci era riuscito."
+     ]
+    },
+    {
+     "a": 55,
+     "b": 60,
+     "p": "E come chi è contento finché vince, e quando arriva il momento che lo fa perdere piange e si rattrista in tutti i suoi pensieri, lo stesso fece di me la bestia che non conosce pace: mi veniva incontro, e a poco a poco mi ricacciava là dove il sole non si vede.",
+     "c": [
+      "Seconda similitudine, costruita come la prima, con «qual» e «tal». C’è uno che accumula volentieri, un avaro o un giocatore secondo il commento del Palazzo di Atlante, e poi arriva il giorno in cui perde tutto e non riesce a pensare ad altro. Fate caso a una cosa. Per dire una perdita spirituale Dante sceglie un’immagine economica, proprio davanti alla lupa, il vizio del denaro.",
+      "E chiude con uno dei versi più riusciti del canto. La lupa lo respinge «là dove ’l sol tace». Il sole, che si vede, è detto con un verbo dell’udito, tacere. È una sinestesia, come «d’ogne luce muto» nel canto V (nota SEI). Il buio della selva è anche un silenzio."
+     ]
+    }
+   ],
+   "a": 31,
+   "b": 60
+  },
+  {
+   "t": "Virgilio",
+   "bl": [
+    {
+     "a": 61,
+     "b": 66,
+     "p": "Mentre precipitavo verso il basso, mi si presentò davanti agli occhi qualcuno che per il lungo silenzio sembrava senza voce. Quando lo vidi in quel grande deserto, gli gridai: «Abbi pietà di me, chiunque tu sia, ombra o uomo vero!».",
+     "c": [
+      "Mentre Dante precipita, qualcuno gli compare davanti. Il v. 63 è un piccolo enigma. La figura «per lungo silenzio parea fioco», sembrava debole di voce per il lungo silenzio. Come fa Dante a sentire che una voce è debole, se l’altro non ha ancora parlato? I commentatori ne discutono da secoli. Per alcuni Virgilio è senza voce perché tace dall’antichità, e Dante sta per ridargli la parola (Palazzo di Atlante). Per altri «fioco» vuol dire sbiadito, evanescente come un fantasma. La nota SEI unisce le due cose. La debolezza è quella di tutte le anime, il lungo silenzio è la morte di Virgilio, lontana nel tempo. Quale lettura ti convince di più?",
+      "Poi succede una cosa che merita attenzione. Le prime parole che Dante pronuncia nella Commedia sono «Miserere di me», abbi pietà di me. È latino, il latino dei salmi che tutti sentivano in chiesa. Il protagonista del poema apre bocca per la prima volta per chiedere aiuto, e non sa nemmeno a chi, «od ombra od omo certo», un’anima o un uomo in carne e ossa.",
+      "Chiavacci Leonardi nota anche un altro dettaglio. L’aiuto arriva prima della richiesta. Virgilio «si fu offerto» agli occhi di Dante, e solo dopo Dante grida. Nel canto II scopriremo chi lo ha mandato."
+     ]
+    },
+    {
+     "a": 67,
+     "b": 78,
+     "p": "Mi rispose: «Non sono un uomo, lo sono stato; e i miei genitori erano dell’Italia del nord, tutti e due di Mantova. Nacqui al tempo di Giulio Cesare, anche se tardi, e vissi a Roma sotto il buon Augusto, nell’epoca degli dèi falsi e bugiardi. Fui un poeta, e cantai Enea, il giusto che Anchise ebbe per figlio, e che partì da Troia quando l’orgogliosa rocca di Ilio era ormai bruciata. Ma tu perché torni a una pena così grande? Perché non sali sul monte felice, che è inizio e causa di ogni gioia?».",
+     "c": [
+      "Virgilio si presenta senza dire il suo nome, come in un indovinello. «Non omo, omo già fui», non sono un uomo, lo sono stato. La parola «omo» si ripete subito, a cavallo della virgola, e mette in rilievo il passaggio dalla vita alla morte.",
+      "Poi una specie di carta d’identità, con qualche trappola per noi. «Li parenti miei» sono i genitori, dal latino parentes, un falso amico. «Lombardi» indica l’Italia del Nord, come si diceva nel Medioevo. «Nacqui sub Iulio, ancor che fosse tardi» significa che è nato al tempo di Giulio Cesare, ma troppo tardi per farsi conoscere da lui, ucciso nel 44 a.C. quando Virgilio non era ancora un poeta affermato. Visse sotto «’l buono Augusto», dove buono vuol dire valente. E «poeta fui», ha cantato Enea, indicato con una perifrasi, «quel giusto / figliuol d’Anchise», che lascia l’aggettivo in fondo al verso e il nome sul verso dopo.",
+      "Indovinato chi è? Dante sì.",
+      "Prima però Virgilio fa una domanda, «perché ritorni a tanta noia?». Altro falso amico. La noia di Dante, parola presa dal provenzale, è un dolore forte, un tormento; quella delle domeniche pomeriggio è arrivata secoli dopo. E il colle diventa il «dilettoso monte», principio e causa di ogni gioia."
+     ]
+    },
+    {
+     "a": 79,
+     "b": 90,
+     "p": "«Allora tu sei quel Virgilio, la fonte da cui scorre un fiume di parole così largo?», gli risposi con la fronte bassa per il rispetto. «O onore e luce degli altri poeti, mi servano il lungo studio e il grande amore che mi hanno fatto percorrere da cima a fondo il tuo libro. Tu sei il mio maestro e il mio modello; sei il solo da cui ho preso il bello stile che mi ha fatto onore. Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie».",
+     "c": [
+      "Dante lo riconosce e risponde «con vergognosa fronte», a testa bassa, per rispetto e forse per la vergogna di farsi trovare così. Poi una lode in crescendo. Virgilio è una «fonte» da cui nasce un «largo fiume» di parole, una metafora; è «onore e lume» degli altri poeti. Due volte «tu se’» all’inizio di due versi vicini, un’anafora. «Lo mio maestro e ’l mio autore». E soprattutto «tu se’ solo colui da cu’ io tolsi / lo bello stilo che m’ha fatto onore». Tolsi, cioè presi. In italiano diciamo ancora «rubare il mestiere», imparare guardando lavorare qualcuno più bravo. Chi ha fatto un apprendistato sa che cosa vuol dire.",
+      "Immaginate di essere nei guai, nel momento peggiore, e di veder arrivare in vostro aiuto la persona che ammirate di più nel vostro mestiere. È quello che succede a Dante.",
+      "Il v. 90 è rimasto nella lingua. La lupa gli fa «tremar le vene e i polsi», le vene e le arterie, cioè tutto il corpo."
+     ]
+    }
+   ],
+   "a": 61,
+   "b": 90
+  },
+  {
+   "t": "La lupa e il veltro",
+   "bl": [
+    {
+     "a": 91,
+     "b": 102,
+     "p": "«A te conviene prendere un’altra strada», rispose quando mi vide piangere, «se vuoi uscire vivo da questo luogo selvaggio; perché questa bestia, per la quale chiedi aiuto, non lascia passare nessuno sulla sua via, ma lo ostacola al punto di ucciderlo; per natura è tanto cattiva e crudele da non saziare mai la sua voglia, e dopo mangiato ha più fame di prima. Sono molti gli animali con cui si accoppia, e saranno ancora di più, finché non verrà il Veltro, che la farà morire nel dolore.",
+     "c": [
+      "«A te convien tenere altro vïaggio». Virgilio risponde dopo aver visto Dante piangere, «poi che lagrimar mi vide». Un uomo di trentacinque anni che piange, e la sua guida che se ne accorge. Anche questo sta nel primo canto del poema.",
+      "La risposta è dura. La scorciatoia non esiste. Contro la lupa la salita diretta è impossibile, bisogna fare il giro lungo, attraverso l’Inferno e il Purgatorio, cioè conoscere il male e pentirsene (Chiavacci Leonardi). Chi ha imparato un mestiere sa che nessuno diventa bravo saltando gli anni di apprendistato.",
+      "Poi Virgilio descrive la lupa con un verso diventato proverbiale, «dopo ’l pasto ha più fame che pria». E aggiunge che «molti son li animali a cui s’ammoglia», cioè la cupidigia si accoppia con molti altri vizi (Palazzo di Atlante). Per denaro si mente, si tradisce, si corrompe. Finché verrà un «veltro», un cane da caccia, un levriero, a farla morire."
+     ]
+    },
+    {
+     "a": 103,
+     "b": 111,
+     "p": "Lui non si nutrirà di terre né di denaro, ma di sapienza, amore e virtù, e nascerà fra gente umile. Sarà la salvezza di quella povera Italia per cui morirono di ferite la vergine Camilla, Eurialo, Turno e Niso. Lui le darà la caccia in ogni città, finché non l’avrà rimessa nell’Inferno, da dove l’invidia del diavolo la fece uscire la prima volta.",
+     "c": [
+      "Chi è il veltro? È uno dei gialli più lunghi della letteratura italiana, sette secoli di indagini e nessun nome sicuro. Raccogliamo gli indizi.",
+      "Primo indizio, «non ciberà terra né peltro». Non vorrà terre né denaro. Il peltro era una lega usata per battere moneta e qui sta per i soldi, una metonimia. Si nutrirà di «sapïenza, amore e virtute», che secondo molti commentatori richiamano le tre persone della Trinità.",
+      "Secondo indizio, «sua nazion sarà tra feltro e feltro». Qui le ipotesi si moltiplicano. Il feltro era un panno povero, e allora il veltro nascerà umile (così un commento antico, l’Ottimo, citato dalla SEI). Oppure vestirà il saio ruvido di un ordine religioso povero, come i francescani. Oppure «Feltro» è un luogo, e il veltro nascerà tra Feltre e il Montefeltro, cioè nella zona di Cangrande della Scala, il signore di Verona che ospitò Dante.",
+      "Fra i sospettati ci sono quindi Cangrande, l’imperatore Arrigo VII e un papa riformatore. Santagata conclude che probabilmente Dante non pensava a nessuno in particolare. La profezia conta per le qualità che descrive più che per il nome.",
+      "Ancora due dettagli. L’«umile Italia» è quella per cui morirono Camilla, Eurialo, Turno e Niso, personaggi dell’Eneide che combattevano su fronti opposti, Troiani e Latini. Nemici morti per la stessa terra. E la lupa tornerà all’Inferno, «là onde ’nvidia prima dipartilla». L’invidia è quella di Lucifero, il primo invidioso (nota SEI), come dice il libro biblico della Sapienza: «per l’invidia del diavolo la morte è entrata nel mondo» (Sap 2, 24)."
+     ]
+    }
+   ],
+   "a": 91,
+   "b": 111
+  },
+  {
+   "t": "L’altro viaggio",
+   "bl": [
+    {
+     "a": 112,
+     "b": 123,
+     "p": "Perciò, per il tuo bene, penso e giudico che tu debba seguirmi; sarò la tua guida, e ti porterò via da qui attraverso un luogo eterno, dove sentirai le urla disperate, e vedrai gli spiriti di chi soffre da tanto tempo, e ciascuno grida per la sua dannazione; e vedrai quelli che stanno nel fuoco e sono contenti, perché sperano di arrivare, prima o poi, fra le anime beate. E se poi vorrai salire da loro, per farlo ci sarà un’anima più degna di me: andandomene, ti lascerò con lei;",
+     "c": [
+      "Virgilio presenta il programma del viaggio. Prima l’Inferno, «loco etterno», con le «disperate strida» e gli spiriti che invocano la «seconda morte», cioè la dannazione, come la chiama l’Apocalisse (Ap 20, 14). Poi il Purgatorio, con «color che son contenti / nel foco», felici dentro la pena perché sanno che arriveranno in Paradiso. In questo paradosso c’è già tutto il secondo regno.",
+      "E il Paradiso? Lì Virgilio non può andare. Ci sarà un’«anima... più di me degna», Beatrice, anche lei non nominata. «Con lei ti lascerò nel mio partire». Virgilio annuncia la propria uscita di scena già al primo incontro."
+     ]
+    },
+    {
+     "a": 124,
+     "b": 129,
+     "p": "Perché l’imperatore che regna lassù, dato che fui ribelle alla sua legge, non vuole che nella sua città si entri per mezzo mio. Comanda dappertutto, ma è lì che governa; lì sono la sua città e il suo alto trono: felice chi viene scelto per starci!».",
+     "c": [
+      "Perché Virgilio non può salire? «Quello imperador che là sù regna» è Dio, detto con una perifrasi che usa il linguaggio dell’Impero, un tema che a Dante sta molto a cuore. Virgilio è stato «ribellante a la sua legge» perché è vissuto prima di Cristo e non ha ricevuto il battesimo. Dio «in tutte parti impera e quivi regge», governa ovunque, ma lassù ha la sua città e il suo trono.",
+      "Poi un sospiro, «oh felice colui cu’ ivi elegge!». Felice chi Dio sceglie per quel luogo. Virgilio guiderà Dante fin quasi alla soglia di un posto in cui lui non entrerà mai. Pensate a chi vi ha accompagnati dove lui non è potuto arrivare. Genitori che vi hanno pagato una formazione che loro non hanno potuto fare, un formatore che vi ha insegnato tutto sapendo che lo avreste superato. Virgilio appartiene a questa famiglia di persone."
+     ]
+    },
+    {
+     "a": 130,
+     "b": 136,
+     "p": "E io a lui: «Poeta, te lo chiedo in nome di quel Dio che non hai conosciuto, perché io sfugga a questo male e a uno peggiore: portami là dove hai detto adesso, a vedere la porta di san Pietro, e quelli che descrivi tanto infelici». Allora si mosse, e io gli andai dietro.",
+     "c": [
+      "Dante accetta subito. Lo prega «per quello Dio che tu non conoscesti», un’espressione gentile e insieme dolorosa per Virgilio. Vuole vedere «la porta di san Pietro», che per molti commentatori, fra cui Santagata, è la porta del Purgatorio custodita dall’angelo, e i dannati.",
+      "E l’ultimo verso, «Allor si mosse, e io li tenni dietro». Niente discorsi solenni. Uno si muove, l’altro gli va dietro. «Dietro» rima con «Pietro» del v. 134 e chiude l’ultima rima rimasta aperta. La catena delle terzine si ferma qui, su un verso isolato.",
+      "Ricordate il primo giorno di apprendistato? Si capisce poco, e si segue qualcuno che sa dove andare. Il viaggio della Commedia comincia così. La sicurezza però durerà poco. Nel canto II Dante avrà paura e dirà a Virgilio «io non Enëa, io non Paulo sono» (Inf. II, 32), non sono un eroe come Enea né un santo come Paolo. Lo leggeremo la prossima volta."
+     ]
+    }
+   ],
+   "a": 112,
+   "b": 136
+  }
+ ],
+ "dom": [
+  {
+   "q": "Perché Dante non dice come è entrato nella selva? Non sarebbe stato più efficace raccontare un peccato preciso?",
+   "r": "Un peccato preciso avrebbe fatto della selva una storia privata di Dante, mentre il sonno la rende un’esperienza di tutti. Inoltre il male, come lo descrive Dante, è uno scivolamento lento della coscienza, che si riconosce solo dopo. Puoi aggiungere la lettura di Santagata, secondo cui è un sogno, e dei sogni si ricorda male l’inizio.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Perché Dante si volta indietro, invece di correre subito verso il colle?",
+   "r": "Chi scampa a un pericolo ha bisogno di guardarlo per credere di esserne uscito. Il testo però dice che l’animo «ancor fuggiva». Dante è fuori dalla selva con il corpo, non ancora con la mente, e per questo il tentativo che segue fallirà. Si può collegare all’esperienza di chi è uscito da un periodo difficile e si porta ancora addosso la paura.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Il leone fa più paura, eppure è la lupa a far perdere la speranza. Perché?",
+   "r": "Il testo lo suggerisce con «a poco a poco» (v. 59). Il leone attacca in modo visibile, la lupa avanza piano e fa arretrare senza che ce ne si accorga. Il vizio più pericoloso lavora lentamente e non finisce mai, e infatti Virgilio dirà che «dopo ’l pasto ha più fame che pria».",
+   "o": [
+    "Chiediti dove vedono oggi questa fame che cresce mangiando, dal primo stipendio dopo l’AFC all’auto in leasing, fino ai grandi scandali finanziari."
+   ],
+   "i": 2
+  },
+  {
+   "q": "Perché Virgilio si presenta senza dire il proprio nome?",
+   "r": "Per Dante un poeta coincide con la sua opera. Virgilio si fa riconoscere dalla patria, dall’epoca e dall’Eneide, e il lettore colto del Trecento lo riconosceva prima ancora di Dante personaggio. È anche un modo per dare a Dante la parte di chi riconosce il proprio maestro.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Descrivete il «veltro» di cui avrebbe bisogno il nostro tempo. Che cosa non dovrebbe volere, e di che cosa dovrebbe nutrirsi?",
+   "r": "L’esercizio rifà la struttura dei vv. 103-104, una negazione («terra né peltro») seguita da tre qualità. Conta meno il nome del criterio. Dante descrive il salvatore attraverso il suo rapporto con il denaro, e la stessa domanda si può fare a chiunque chieda il nostro voto o diriga un’azienda.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "La selva di Dante nasce da un «sonno». In quali situazioni della vita adulta, sul lavoro o fuori, è più facile addormentarsi in questo modo?",
+   "r": "Il sonno di Dante è una perdita di attenzione che avviene un poco alla volta. Succede quando un lavoro diventa automatico, quando si rimanda una decisione per mesi, quando si continua una relazione o una spesa per abitudine. Il testo offre due segnali, il «pien di sonno» del v. 11, cioè la coscienza spenta mentre si cammina, e il «mi ritrovai» del v. 2, cioè il momento in cui ci si sveglia. Una buona risposta collega il proprio esempio a questi due momenti, come ci si addormenta e che cosa fa aprire gli occhi.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Lonza, leone e lupa. Quale delle tre fiere vi sembra oggi più diffusa intorno a voi, e da quali segni la riconoscete?",
+   "r": "Chi sceglie la lupa può partire dal v. 99, dove si dice che dopo il pasto ha più fame di prima, e pensare agli acquisti continui o alla corsa al guadagno. Chi sceglie il leone può pensare all’arroganza di chi vuole sempre avere ragione. Chi sceglie la lonza, leggera e maculata, può pensare a ciò che attira e distrae. L’importante è descrivere un segno concreto e spiegare quale verso lo ricorda.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante chiede aiuto alla prima figura che incontra, senza sapere chi sia. Che cosa rende difficile, per un adulto, chiedere aiuto?",
+   "r": "Chiedere aiuto significa ammettere di non farcela, e un adulto teme di sembrare debole o incompetente. Contano anche l’orgoglio, la paura di disturbare, l’abitudine a cavarsela da soli. Dante grida «Miserere di me» (v. 65) prima ancora di sapere se ha davanti un’ombra o un uomo, e la sua salvezza comincia da lì. Il canto suggerisce che riconoscere il bisogno sia già un passo fuori dalla selva.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Virgilio dice che la scorciatoia non esiste. Siete d’accordo? Raccontate un caso in cui la strada lunga si è rivelata l’unica possibile.",
+   "r": "Dante aveva provato la via diretta, salire il colle, e la lupa lo aveva respinto. «A te convien tenere altro vïaggio» (v. 91) propone una strada più lunga, che passa dalla conoscenza del male. Un esempio possibile è la formazione professionale, in cui certe competenze si acquistano soltanto con la pratica e con gli errori. Si può anche essere in disaccordo, purché si spieghi in quali casi una scorciatoia funziona e che cosa si rischia di perdere.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Quali aggettivi descrivono la selva, e che cosa dicono di essa?",
+   "r": "«Oscura» (v. 2), «selvaggia e aspra e forte» (v. 5), «amara» (v. 7). Parlano di mancanza di luce, di disordine, di un groviglio da cui è difficile uscire. «Dura» (v. 4) riguarda invece la fatica di raccontarla.",
+   "o": [],
+   "i": -2
+  },
+  {
+   "q": "Spiega la similitudine del naufrago (vv. 22-27).",
+   "r": "Dante è come chi, appena scampato al mare in tempesta e giunto a riva con il fiato corto, si volta a guardare l’acqua che ha rischiato di ucciderlo. Il corpo è salvo, l’animo «ancor fuggiva» (v. 25). La similitudine rende la paura di chi ancora non crede di essersi salvato.",
+   "o": [],
+   "i": -2
+  },
+  {
+   "q": "Spiega la seconda similitudine (vv. 55-60) e il punto in cui si trova.",
+   "r": "Dante si paragona a chi accumula volentieri e poi, quando arriva il momento di perdere, piange e si dispera. Arriva subito dopo la lupa e segna il momento di massima sfiducia, prima che compaia Virgilio.",
+   "o": [],
+   "i": -2
+  },
+  {
+   "q": "Perché il ruolo di Virgilio è limitato ai primi due regni?",
+   "r": "Virgilio è vissuto prima di Cristo e non ha avuto la fede. Rappresenta la ragione, che può capire il male e la via per liberarsene, e si ferma davanti ai misteri della fede. In Paradiso Dante sarà guidato da un’anima «più di me degna» (v. 122), Beatrice.",
+   "o": [],
+   "i": -2
+  },
+  {
+   "q": "Perché in «Tant’è amara che poco è più morte» (v. 7) e «che mena dritto altrui per ogne calle» (v. 18) Dante usa il presente?",
+   "r": "Perché passa dal racconto a una verità che vale sempre. L’amarezza della selva dura ancora mentre scrive, e il sole, immagine di Dio, guida gli uomini in ogni tempo.",
+   "o": [],
+   "i": -2
+  },
+  {
+   "q": "Perché Dante non dice come è entrato nella selva? Non sarebbe stato più efficace raccontare un peccato preciso?",
+   "r": "Un peccato preciso avrebbe fatto della selva una storia privata di Dante, mentre il sonno la rende un’esperienza di tutti. Inoltre il male, come lo descrive Dante, è uno scivolamento lento della coscienza, che si riconosce solo dopo.",
+   "o": [
+    "vv. 10-12"
+   ],
+   "i": -2
+  },
+  {
+   "q": "Perché Dante si volta indietro, invece di correre subito verso il colle?",
+   "r": "Chi scampa a un pericolo ha bisogno di guardarlo per credere di esserne uscito. Il testo però dice che l’animo «ancor fuggiva». Dante è fuori dalla selva con il corpo, non ancora con la mente, e per questo il tentativo che segue fallirà.",
+   "o": [
+    "vv. 28-30"
+   ],
+   "i": -2
+  },
+  {
+   "q": "Il leone fa più paura, eppure è la lupa a far perdere la speranza. Perché?",
+   "r": "Il testo lo suggerisce con «a poco a poco» (v. 59). Il leone attacca in modo visibile, la lupa avanza piano e fa arretrare senza che ce ne si accorga. Il vizio più pericoloso lavora lentamente e non finisce mai, e infatti Virgilio dirà che «dopo ’l pasto ha più fame che pria».",
+   "o": [
+    "vv. 55-60"
+   ],
+   "i": -2
+  },
+  {
+   "q": "Perché Virgilio si presenta senza dire il proprio nome?",
+   "r": "Per Dante un poeta coincide con la sua opera. Virgilio si fa riconoscere dalla patria, dall’epoca e dall’Eneide, e il lettore colto del Trecento lo riconosceva prima ancora di Dante personaggio. È anche un modo per dare a Dante la parte di chi riconosce il proprio maestro.",
+   "o": [
+    "vv. 79-90"
+   ],
+   "i": -2
+  }
+ ],
+ "vv": [
+  "Nel mezzo del cammin di nostra vita",
+  "mi ritrovai per una selva oscura,",
+  "ché la diritta via era smarrita.",
+  "Ahi quanto a dir qual era è cosa dura",
+  "esta selva selvaggia e aspra e forte",
+  "che nel pensier rinova la paura!",
+  "Tant’ è amara che poco è più morte;",
+  "ma per trattar del ben ch’i’ vi trovai,",
+  "dirò de l’altre cose ch’i’ v’ho scorte.",
+  "Io non so ben ridir com’ i’ v’intrai,",
+  "tant’era pien di sonno a quel punto",
+  "che la verace via abbandonai.",
+  "Ma poi ch’i’ fui al piè d’un colle giunto,",
+  "là dove terminava quella valle",
+  "che m’avea di paura il cor compunto,",
+  "guardai in alto e vidi le sue spalle",
+  "vestite già de’ raggi del pianeta",
+  "che mena dritto altrui per ogne calle.",
+  "Allor fu la paura un poco queta,",
+  "che nel lago del cor m’era durata",
+  "la notte ch’i’ passai con tanta pieta.",
+  "E come quei che con lena affannata,",
+  "uscito fuor del pelago a la riva,",
+  "si volge a l’acqua perigliosa e guata,",
+  "così l’animo mio, ch’ancor fuggiva,",
+  "si volse a retro a rimirar lo passo",
+  "che non lasciò già mai persona viva.",
+  "Poi ch’èi posato un poco il corpo lasso,",
+  "ripresi via per la piaggia diserta,",
+  "sì che ’l piè fermo sempre era ’l più basso.",
+  "Ed ecco, quasi al cominciar de l’erta,",
+  "una lonza leggiera e presta molto,",
+  "che di pel macolato era coverta;",
+  "e non mi si partia dinanzi al volto,",
+  "anzi ’mpediva tanto il mio cammino,",
+  "ch’i’ fui per ritornar più volte vòlto.",
+  "Temp’era dal principio del mattino,",
+  "e ’l sol montava ’n sù con quelle stelle",
+  "ch’eran con lui quando l’amor divino",
+  "mosse di prima quelle cose belle;",
+  "sì ch’a bene sperar m’era cagione",
+  "di quella fiera a la gaetta pelle",
+  "l’ora del tempo e la dolce stagione;",
+  "ma non sì che paura non mi desse",
+  "la vista che m’apparve d’un leone.",
+  "Questi parea che contra me venisse",
+  "con la test’alta e con rabbiosa fame,",
+  "sì che parea che l’aere ne tremesse.",
+  "Ed una lupa, che di tutte brame",
+  "sembiava carca ne la sua magrezza,",
+  "e molte genti fé già viver grame,",
+  "questa mi porse tanto di gravezza",
+  "con la paura ch’uscia di sua vista,",
+  "ch’io perdei la speranza de l’altezza.",
+  "E qual è quei che volontieri acquista,",
+  "e giugne ’l tempo che perder lo face,",
+  "che ’n tutti suoi pensier piange e s’attrista;",
+  "tal mi fece la bestia sanza pace,",
+  "che, venendomi ’ncontro, a poco a poco",
+  "mi ripigneva là dove ’l sol tace.",
+  "Mentre ch’i’ rovinava in basso loco,",
+  "dinanzi a li occhi mi si fu offerto",
+  "chi per lungo silenzio parea fioco.",
+  "Quando vidi costui nel gran diserto,",
+  "«Miserere di me», gridai a lui,",
+  "«qual che tu sii, od ombra od omo certo!».",
+  "Rispuosemi: «Non omo, omo già fui,",
+  "e li parenti miei furon lombardi,",
+  "mantoani per patrïa ambedui.",
+  "Nacqui sub Iulio, ancor che fosse tardi,",
+  "e vissi a Roma sotto ’l buono Augusto",
+  "nel tempo de li dèi falsi e bugiardi.",
+  "Poeta fui, e cantai di quel giusto",
+  "figliuol d’Anchise che venne di Troia,",
+  "poi che ’l superbo Ilïón fu combusto.",
+  "Ma tu perché ritorni a tanta noia?",
+  "perché non sali il dilettoso monte",
+  "ch’è principio e cagion di tutta gioia?».",
+  "«Or se’ tu quel Virgilio e quella fonte",
+  "che spandi di parlar sì largo fiume?»,",
+  "rispuos’io lui con vergognosa fronte.",
+  "«O de li altri poeti onore e lume,",
+  "vagliami ’l lungo studio e ’l grande amore",
+  "che m’ha fatto cercar lo tuo volume.",
+  "Tu se’ lo mio maestro e ’l mio autore,",
+  "tu se’ solo colui da cu’ io tolsi",
+  "lo bello stilo che m’ha fatto onore.",
+  "Vedi la bestia per cu’ io mi volsi;",
+  "aiutami da lei, famoso saggio,",
+  "ch’ella mi fa tremar le vene e i polsi».",
+  "«A te convien tenere altro vïaggio»,",
+  "rispuose, poi che lagrimar mi vide,",
+  "«se vuo’ campar d’esto loco selvaggio;",
+  "ché questa bestia, per la qual tu gride,",
+  "non lascia altrui passar per la sua via,",
+  "ma tanto lo ’mpedisce che l’uccide;",
+  "e ha natura sì malvagia e ria,",
+  "che mai non empie la bramosa voglia,",
+  "e dopo ’l pasto ha più fame che pria.",
+  "Molti son li animali a cui s’ammoglia,",
+  "e più saranno ancora, infin che ’l veltro",
+  "verrà, che la farà morir con doglia.",
+  "Questi non ciberà terra né peltro,",
+  "ma sapïenza, amore e virtute,",
+  "e sua nazion sarà tra feltro e feltro.",
+  "Di quella umile Italia fia salute",
+  "per cui morì la vergine Cammilla,",
+  "Eurialo e Turno e Niso di ferute.",
+  "Questi la caccerà per ogne villa,",
+  "fin che l’avrà rimessa ne lo ’nferno,",
+  "là onde ’nvidia prima dipartilla.",
+  "Ond’ io per lo tuo me’ penso e discerno",
+  "che tu mi segui, e io sarò tua guida,",
+  "e trarrotti di qui per loco etterno;",
+  "ove udirai le disperate strida,",
+  "vedrai li antichi spiriti dolenti,",
+  "ch’a la seconda morte ciascun grida;",
+  "e vederai color che son contenti",
+  "nel foco, perché speran di venire",
+  "quando che sia a le beate genti.",
+  "A le quai poi se tu vorrai salire,",
+  "anima fia a ciò più di me degna:",
+  "con lei ti lascerò nel mio partire;",
+  "ché quello imperador che là sù regna,",
+  "perch’i’ fu’ ribellante a la sua legge,",
+  "non vuol che ’n sua città per me si vegna.",
+  "In tutte parti impera e quivi regge;",
+  "quivi è la sua città e l’alto seggio:",
+  "oh felice colui cu’ ivi elegge!».",
+  "E io a lui: «Poeta, io ti richeggio",
+  "per quello Dio che tu non conoscesti,",
+  "a ciò ch’io fugga questo male e peggio,",
+  "che tu mi meni là dov’ or dicesti,",
+  "sì ch’io veggia la porta di san Pietro",
+  "e color cui tu fai cotanto mesti».",
+  "Allor si mosse, e io li tenni dietro."
+ ],
+ "gd": {
+  "q": "Che cosa rappresentano la selva, il colle e le tre fiere, e perché Dante non riesce a salire da solo?",
+  "b": "La selva è la confusione morale in cui Dante è caduto senza rendersene conto. Il colle illuminato è la vita giusta. Le tre fiere sono le tendenze che trascinano al male, la lussuria (lonza), la superbia (leone) e la cupidigia (lupa). Da solo non ce la fa, perché la lupa è troppo forte, e gli serve una guida.",
+  "m": "La selva «selvaggia e aspra e forte» (v. 5) è l’immagine di una vita che ha perso la direzione. Dante ci è entrato «pien di sonno» (v. 11), cioè con la coscienza addormentata. Il colle, vestito dei raggi del sole, indica la vita secondo Dio. Fra i due stanno le fiere, che la lettura più comune identifica con la lussuria, la superbia e la cupidigia. La lonza e il leone spaventano, la lupa fa di più, perché toglie a Dante «la speranza de l’altezza» (v. 54) e lo respinge «là dove ’l sol tace» (v. 60). La cupidigia è un male che riguarda tutta la società, e un uomo solo non la può sconfiggere. Virgilio, che è la ragione, propone allora di conoscere il male da vicino prima di cercare il bene, e per questo il viaggio passa dall’Inferno.",
+  "a": "Il primo canto funziona su due piani che restano sempre insieme. Alla lettera c’è un uomo in un bosco, con il fiato corto e la paura addosso; nell’allegoria c’è l’anima che si accorge del proprio smarrimento. L’aggettivo «nostra» accanto a «vita» (v. 1) allarga la storia a chi legge, «mi ritrovai» (v. 2) la riporta a un individuo. La selva è il peccato e, per molti commentatori, anche il disordine politico dell’Italia del Trecento. Il sonno del v. 11 spiega perché Dante non sappia dire come ci è entrato, dato che il male, qui, somiglia a uno scivolamento più che a una scelta.\n\nLe tre fiere vengono da un passo del profeta Geremia (V, 6). L’identificazione con lussuria, superbia e cupidigia è quella dei commentatori antichi; altri le collegano alle tre zone dell’Inferno, incontinenza, violenza e frode, e il testo lascia aperta la discussione. Più sicuro è il loro peso. La lupa «molte genti fé già viver grame» (v. 51), ha una fame che cresce mangiando e si accoppia con altri vizi. È un male collettivo, e infatti chi la caccerà «per ogne villa» (v. 109) sarà il veltro, un riformatore di tutta l’Italia.\n\nIl tentativo di salire il colle fallisce perché Dante cerca la scorciatoia. Virgilio lo corregge con un verbo netto, «A te convien tenere altro vïaggio» (v. 91). La strada passa attraverso la conoscenza del male e la fatica del Purgatorio, e la ragione basta solo per i primi due regni. Il colle, che sembrava a due passi, si raggiungerà alla fine di un percorso di sessantasette canti."
+ },
+ "noti": [
+  {
+   "a": 1,
+   "b": 9,
+   "p": "A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta. Ah, com’è difficile dire com’era quel bosco selvaggio, intricato e impenetrabile, che al solo pensarci fa tornare la paura! È così angoscioso che la morte lo è poco di più; ma per parlare del bene che ci trovai, dirò delle altre cose che ci ho visto.",
+   "s": "Il viaggio comincia con un uomo che si accorge di essersi perso. «Nostra vita» coinvolge tutti, «mi ritrovai» riguarda lui solo, e i due livelli, universale e personale, restano insieme per tutto il poema. La selva è lo smarrimento nel peccato. L’amarezza è vicina alla morte dell’anima, eppure Dante racconta, perché in quella selva ha trovato anche un bene, l’incontro con Virgilio."
+  },
+  {
+   "a": 94,
+   "b": 102,
+   "p": "perché questa bestia, per la quale chiedi aiuto, non lascia passare nessuno sulla sua via, ma lo ostacola al punto di ucciderlo; per natura è tanto cattiva e crudele da non saziare mai la sua voglia, e dopo mangiato ha più fame di prima. Sono molti gli animali con cui si accoppia, e saranno ancora di più, finché non verrà il Veltro, che la farà morire nel dolore.",
+   "s": "Virgilio descrive la lupa come una fame che cresce mangiando. È la cupidigia, il desiderio di possedere che non si sazia mai e che si allea con altri vizi. Un uomo da solo non può vincerla, perché è un male che riguarda tutta la società. Per questo servirà il veltro."
+  },
+  {
+   "a": 112,
+   "b": 123,
+   "p": "Perciò, per il tuo bene, penso e giudico che tu debba seguirmi; sarò la tua guida, e ti porterò via da qui attraverso un luogo eterno, dove sentirai le urla disperate, e vedrai gli spiriti di chi soffre da tanto tempo, e ciascuno grida per la sua dannazione; e vedrai quelli che stanno nel fuoco e sono contenti, perché sperano di arrivare, prima o poi, fra le anime beate. E se poi vorrai salire da loro, per farlo ci sarà un’anima più degna di me: andandomene, ti lascerò con lei;",
+   "s": "Virgilio propone la strada lunga e ne anticipa le tappe. Nell’Inferno le grida di chi ha perso la speranza, nel Purgatorio coloro che sono «contenti / nel foco» perché sanno che un giorno saliranno. Per il Paradiso ci vorrà un’altra guida, Beatrice, dato che la ragione si ferma davanti alla fede."
+  }
+ ],
+ "parole": [
+  [
+   "«nel mezzo del cammin» (v. 1)",
+   "a trentacinque anni",
+   "a metà della vita, l’età dei bilanci"
+  ],
+  [
+   "«selva oscura» (v. 2)",
+   "il luogo dello smarrimento",
+   "una situazione confusa da cui non si sa come uscire"
+  ],
+  [
+   "«la diritta via» (v. 3)",
+   "la strada del bene",
+   "la retta via"
+  ],
+  [
+   "«tremar le vene e i polsi» (v. 90)",
+   "la paura della lupa",
+   "un compito o un pericolo che fa paura"
+  ],
+  [
+   "«dopo ’l pasto ha più fame che pria» (v. 99)",
+   "la lupa insaziabile",
+   "chi non si accontenta mai"
+  ]
+ ],
+ "bib": [
+  "Dante Alighieri, Divina Commedia, edizione SEI, Inferno, Canto I: testo, note e parafrasi (documento «Canto I (ed. SEI)» e cartella «Canto I»).",
+  "R. Buscagli, G. Tellini, Il nuovo palazzo di Atlante, Inferno, Canto I (documento «2.1.2 Inferno, I»).",
+  "M. Santagata, Il racconto della Commedia, Mondadori 2017, Canto I (documenti «2.1.3 Inferno, I (Santagata)» e «2.2 Introduzione all’opera e al Canto I»).",
+  "A. M. Chiavacci Leonardi (a cura di), Dante, Divina Commedia, Inferno, Mondadori 1991, introduzione al Canto I (documento «2.2»).",
+  "Dante, Convivio IV, XXIII, 9-10, citato in L. Spagnolo, I conti che non tornano. L’età del mondo nella Comedìa, Università per Stranieri di Siena.",
+  "J. Freccero, Dante’s Firm Foot and the Journey without a Guide, Harvard Theological Review 52, 1959, pp. 245-281.",
+  "Bibbia: Sapienza 2, 24; Apocalisse 20, 14.",
+  "Murubutu e Claver Gold, Infernum, Glory Hole Records, 2020."
+ ],
+ "ter": [
+  "A metà del cammino della vita di noi uomini (*nostra vita*) mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta (*diritta via*).",
+  "Ah, com’è difficile (*cosa dura*) dire com’era quel bosco selvaggio, intricato (*aspra*) e impenetrabile (*forte*), che al solo pensarci fa tornare la paura!",
+  "È così angoscioso (*amara*) che la morte lo è poco di più; ma per parlare (*trattar*) del bene che ci trovai, dirò delle altre cose che ci ho visto (*scorte*).",
+  "Non so spiegare bene come ci entrai, tanto ero pieno di sonno nel momento (*punto*) in cui lasciai la strada della verità (*verace via*).",
+  "Poi però giunsi sotto (*al piè*) un colle, che chiudeva la valle da cui il mio cuore era stato trafitto (*compunto*) di paura;",
+  "guardai in alto e vidi i suoi fianchi (*spalle*) già coperti (*vestite*) dai raggi del sole (*pianeta*), che guida tutti (*altrui*) per la via giusta su ogni sentiero (*calle*).",
+  "Allora si calmò (*fu... queta*) un poco la paura che mi era rimasta in fondo al cuore (*lago del cor*) per tutta la notte passata con tanta angoscia (*pieta*).",
+  "E come chi, con il respiro (*lena*) affannato, uscito dal mare (*pelago*) e arrivato a riva, si gira verso l’acqua pericolosa (*perigliosa*) e la guarda,",
+  "così il mio animo, che stava ancora scappando, si girò indietro a riguardare (*rimirar*) il passaggio che nessuno ha mai attraversato restando vivo.",
+  "Dopo che ebbi (*èi*) riposato un poco il corpo stanco (*lasso*), ripresi la strada per il pendio (*piaggia*) deserto, salendo, con il piede fermo sempre più in basso dell’altro.",
+  "Ed ecco, quasi dove cominciava la salita (*erta*), una lonza agile (*leggiera*) e molto veloce (*presta*), con la pelle tutta a macchie (*macolato*);",
+  "non se ne andava da davanti ai miei occhi (*volto*), anzi mi bloccava tanto la strada che più volte fui sul punto (*vòlto*) di tornare indietro.",
+  "Era l’inizio del mattino, e il sole saliva insieme alle stelle che erano con lui quando l’amore di Dio",
+  "mise in movimento (*mosse*) per la prima volta gli astri (*quelle cose belle*); così mi davano motivo di sperare bene, davanti a quella belva dalla pelle screziata (*gaetta*),",
+  "l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti.",
+  "Sembrava venire contro di me a testa alta e con una fame furiosa (*rabbiosa*), tanto che l’aria (*aere*) pareva averne paura.",
+  "E una lupa, che nella sua magrezza sembrava (*sembiava*) carica di tutte le voglie (*brame*), e che ha già fatto vivere infelici (*grame*) molte persone,",
+  "mi diede una tale oppressione (*gravezza*), con la paura che usciva dal suo aspetto (*vista*), che persi la speranza di arrivare in cima (*altezza*).",
+  "E come chi è contento finché vince (*acquista*), e quando arriva il momento che lo fa perdere piange e si rattrista in tutti i suoi pensieri,",
+  "lo stesso fece di me la bestia che non conosce pace (*sanza pace*): mi veniva incontro, e a poco a poco mi ricacciava (*ripigneva*) là dove il sole non si vede (*tace*).",
+  "Mentre precipitavo (*rovinava*) verso il basso, mi si presentò (*mi si fu offerto*) davanti agli occhi qualcuno che per il lungo silenzio sembrava senza voce (*fioco*).",
+  "Quando lo vidi in quel grande deserto, gli gridai: «Abbi pietà (*Miserere*) di me, chiunque (*qual*) tu sia, ombra o uomo vero (*certo*)!».",
+  "Mi rispose: «Non sono un uomo, lo sono stato; e i miei genitori (*parenti*) erano dell’Italia del nord (*lombardi*), tutti e due di Mantova.",
+  "Nacqui al tempo di Giulio Cesare (*sub Iulio*), anche se (*ancor che*) tardi, e vissi a Roma sotto il buon Augusto, nell’epoca degli dèi falsi e bugiardi.",
+  "Fui un poeta, e cantai Enea, il giusto che Anchise ebbe per figlio, e che partì da Troia quando l’orgogliosa rocca di Ilio (*Ilïón*) era ormai bruciata (*combusto*).",
+  "Ma tu perché torni a una pena (*noia*) così grande? Perché non sali sul monte felice (*dilettoso*), che è inizio e causa di ogni (*tutta*) gioia?».",
+  "«Allora tu sei quel Virgilio, la fonte da cui scorre (*spandi*) un fiume di parole così largo?», gli risposi con la fronte bassa per il rispetto (*vergognosa*).",
+  "«O onore e luce degli altri poeti, mi servano (*vagliami*) il lungo studio e il grande amore che mi hanno fatto percorrere da cima a fondo (*cercar*) il tuo libro (*volume*).",
+  "Tu sei il mio maestro e il mio modello (*autore*); sei il solo da cui ho preso (*tolsi*) il bello stile che mi ha fatto onore.",
+  "Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie (*polsi*)».",
+  "«A te conviene prendere un’altra strada», rispose quando mi vide piangere, «se vuoi uscire vivo (*campar*) da questo luogo selvaggio;",
+  "perché questa bestia, per la quale chiedi aiuto (*gride*), non lascia passare nessuno (*altrui*) sulla sua via, ma lo ostacola al punto di ucciderlo;",
+  "per natura è tanto cattiva (*malvagia*) e crudele (*ria*) da non saziare (*empie*) mai la sua voglia, e dopo mangiato ha più fame di prima.",
+  "Sono molti gli animali con cui si accoppia (*s’ammoglia*), e saranno ancora di più, finché non verrà il Veltro, che la farà morire nel dolore (*doglia*).",
+  "Lui non si nutrirà (*ciberà*) di terre né di denaro (*peltro*), ma di sapienza, amore e virtù, e nascerà fra gente umile (*tra feltro e feltro*).",
+  "Sarà la salvezza (*salute*) di quella povera (*umile*) Italia per cui morirono di ferite la vergine Camilla, Eurialo, Turno e Niso.",
+  "Lui le darà la caccia in ogni città (*villa*), finché non l’avrà rimessa nell’Inferno, da dove l’invidia del diavolo la fece uscire (*dipartilla*) la prima volta.",
+  "Perciò, per il tuo bene (*per lo tuo me’*), penso e giudico (*discerno*) che tu debba seguirmi; sarò la tua guida, e ti porterò via da qui attraverso un luogo eterno,",
+  "dove sentirai le urla (*strida*) disperate, e vedrai gli spiriti di chi soffre da tanto tempo (*antichi*), e ciascuno grida per la sua dannazione (*seconda morte*);",
+  "e vedrai quelli che stanno nel fuoco e sono contenti, perché sperano di arrivare, prima o poi (*quando che sia*), fra le anime beate.",
+  "E se poi vorrai salire da loro, per farlo (*a ciò*) ci sarà un’anima più degna di me: andandomene, ti lascerò con lei;",
+  "perché l’imperatore che regna lassù, dato che fui ribelle alla sua legge, non vuole che nella sua città si entri per mezzo mio (*per me si vegna*).",
+  "Comanda dappertutto, ma è lì che governa (*regge*); lì sono la sua città e il suo alto trono (*seggio*): felice chi viene scelto (*elegge*) per starci!».",
+  "E io a lui: «Poeta, te lo chiedo in nome di quel Dio che non hai conosciuto, perché io sfugga a questo male e a uno peggiore:",
+  "portami là dove hai detto adesso (*or*), a vedere la porta di san Pietro, e quelli che descrivi (*fai*) tanto infelici (*mesti*)».",
+  "Allora si mosse, e io gli andai dietro."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=aBGq11ODudA",
+  "b": [
+   [
+    "Tutto Dante, spettacolo con spiegazione e lettura (64 min)",
+    "https://www.dailymotion.com/video/x9m5eia"
+   ],
+   [
+    "Solo la lettura del canto (7 min)",
+    "https://www.youtube.com/watch?v=igC8UcnAZHE"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "01-002",
+   1,
+   3,
+   "Dante si ritrova nella selva oscura"
+  ],
+  [
+   "01-005",
+   31,
+   33,
+   "La lonza sbarra la strada a Dante"
+  ],
+  [
+   "01-007",
+   45,
+   48,
+   "Il leone avanza a testa alta"
+  ],
+  [
+   "01-011",
+   88,
+   91,
+   "Virgilio soccorre Dante davanti alla lupa"
+  ],
+  [
+   "01-015",
+   136,
+   136,
+   "Virgilio si muove, e Dante lo segue"
+  ]
+ ],
+ "fig": [
+  [
+   "Figura etimologica",
+   5,
+   5,
+   [
+    "_esta selva selvaggia e aspra e forte_"
+   ],
+   "«Selva selvaggia» ripete la stessa radice, e il bosco sembra fatto soltanto di bosco."
+  ],
+  [
+   "Polisindeto",
+   5,
+   5,
+   [
+    "_esta selva selvaggia e aspra e forte_"
+   ],
+   "Le «e» rallentano il verso, e ogni aggettivo aggiunge fatica."
+  ],
+  [
+   "Allitterazione",
+   5,
+   5,
+   [
+    "_esta selva selvaggia e aspra_ e forte"
+   ],
+   "Suono aspro e sibilante."
+  ],
+  [
+   "Metafora",
+   16,
+   17,
+   [
+    "guardai in alto e vidi le sue _spalle_",
+    "_vestite già de’ raggi_ del pianeta"
+   ],
+   "Il colle come un corpo vestito di luce."
+  ],
+  [
+   "Perifrasi",
+   17,
+   18,
+   [
+    "_vestite già de’ raggi del pianeta_",
+    "_che mena dritto altrui per ogne calle._"
+   ],
+   "Il pianeta che guida gli uomini su ogni strada è il sole, immagine della grazia di Dio."
+  ],
+  [
+   "Metafora",
+   20,
+   20,
+   [
+    "che nel _lago del cor_ m’era durata"
+   ],
+   "La paura come un liquido raccolto nel cuore."
+  ],
+  [
+   "Similitudine",
+   22,
+   24,
+   [
+    "_E come quei che con lena affannata,_",
+    "_uscito fuor del pelago a la riva,_",
+    "_si volge a l’acqua perigliosa e guata,_"
+   ],
+   "Dante, uscito dalla selva, è come un naufrago che si volta a guardare il mare da cui si è salvato."
+  ],
+  [
+   "Similitudine",
+   22,
+   27,
+   [
+    "E come quei che con lena affannata,",
+    "uscito fuor del pelago a la riva,",
+    "si volge a l’acqua perigliosa e guata,",
+    "_così_ l’animo mio, ch’ancor fuggiva,",
+    "si volse a retro a rimirar lo passo",
+    "che non lasciò già mai persona viva."
+   ],
+   "Sollievo e paura che restano dopo il pericolo."
+  ],
+  [
+   "Paronomasia",
+   36,
+   36,
+   [
+    "_ch’i’ fui per ritornar più volte vòlto._"
+   ],
+   "«Volte» e «vòlto» suonano quasi uguali, e il verso si gira su sé stesso come chi vorrebbe tornare indietro."
+  ],
+  [
+   "Enjambement",
+   39,
+   40,
+   [
+    "ch’eran con lui quando _l’amor divino_",
+    "_mosse_ di prima quelle cose belle;"
+   ],
+   "Sospensione fra due terzine."
+  ],
+  [
+   "Iperbole",
+   48,
+   48,
+   [
+    "sì che _parea che l’aere ne tremesse._"
+   ],
+   "La paura ingrandisce il leone."
+  ],
+  [
+   "Ossimoro",
+   49,
+   50,
+   [
+    "_Ed una lupa, che di tutte brame_",
+    "_sembiava carca ne la sua magrezza,_"
+   ],
+   "La lupa è carica e magra insieme, perché la cupidigia si riempie di desideri e non si sazia mai. C’è chi preferisce parlare di antitesi."
+  ],
+  [
+   "Antitesi",
+   49,
+   50,
+   [
+    "Ed una lupa, che _di tutte brame_",
+    "sembiava _carca ne la sua magrezza,_"
+   ],
+   "La cupidigia che consuma."
+  ],
+  [
+   "Similitudine",
+   55,
+   57,
+   [
+    "_E qual è quei che volontieri acquista,_",
+    "_e giugne ’l tempo che perder lo face,_",
+    "_che ’n tutti suoi pensier piange e s’attrista;_"
+   ],
+   "Dante perde la speranza a poco a poco, come chi ha accumulato e vede arrivare il momento di perdere tutto."
+  ],
+  [
+   "Similitudine",
+   55,
+   60,
+   [
+    "E qual è quei che volontieri acquista,",
+    "e giugne ’l tempo che perder lo face,",
+    "che ’n tutti suoi pensier piange e s’attrista;",
+    "_tal_ mi fece la bestia sanza pace,",
+    "che, venendomi ’ncontro, a poco a poco",
+    "mi ripigneva là dove ’l sol tace."
+   ],
+   "La speranza perduta come un fallimento economico."
+  ],
+  [
+   "Sinestesia",
+   60,
+   60,
+   [
+    "_mi ripigneva là dove ’l sol tace._"
+   ],
+   "Il sole si vede, e «tace» appartiene all’udito. Il buio della selva è anche un silenzio."
+  ],
+  [
+   "Anadiplosi",
+   67,
+   67,
+   [
+    "Rispuosemi: _«Non omo, omo già fui,_"
+   ],
+   "Il passaggio dalla vita alla morte."
+  ],
+  [
+   "Perifrasi",
+   73,
+   74,
+   [
+    "Poeta fui, e cantai di _quel giusto_",
+    "_figliuol d’Anchise_ che venne di Troia,"
+   ],
+   "Enea indicato attraverso la sua storia."
+  ],
+  [
+   "Metafora",
+   79,
+   80,
+   [
+    "«Or se’ tu quel Virgilio e quella _fonte_",
+    "_che spandi di parlar sì largo fiume?»,_"
+   ],
+   "L’eloquenza come acqua che scorre."
+  ],
+  [
+   "Sineddoche",
+   84,
+   84,
+   [
+    "_che m’ha fatto cercar lo tuo volume._"
+   ],
+   "Il «volume» sta per tutta l’opera di Virgilio."
+  ],
+  [
+   "Anafora",
+   85,
+   86,
+   [
+    "_Tu se’_ lo mio maestro e ’l mio autore,",
+    "_tu se’_ solo colui da cu’ io tolsi"
+   ],
+   "Lode in crescendo."
+  ],
+  [
+   "Metonimia",
+   103,
+   103,
+   [
+    "Questi non ciberà terra né _peltro,_"
+   ],
+   "Il metallo delle monete per il denaro."
+  ],
+  [
+   "Perifrasi",
+   124,
+   124,
+   [
+    "_ché quello imperador che là sù regna,_"
+   ],
+   "L’imperatore che regna lassù è Dio, detto con le parole del potere terreno."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c01.1",
+   "k": "mc",
+   "l": 3,
+   "q": "Che cosa rappresenta, sul piano allegorico, la «selva oscura»?",
+   "o": [
+    "Lo smarrimento di chi vive nel peccato",
+    "La città di Firenze, dopo la vittoria dei guelfi neri",
+    "Un bosco reale nei dintorni di Firenze",
+    "Il Limbo, dove Virgilio aspetta Dante"
+   ],
+   "a": 0,
+   "s": "I commentatori collocano la selva nei pressi di Gerusalemme, ma conta il senso allegorico, la vita priva della luce della ragione e della grazia. L’aggettivo «oscura» va letto proprio così, come mancanza di luce."
+  },
+  {
+   "id": "c01.2",
+   "k": "mc",
+   "l": 3,
+   "q": "In quale ordine compaiono le tre fiere e che cosa rappresentano, secondo la lettura più diffusa?",
+   "o": [
+    "Lonza (invidia), leone (ira), lupa (gola)",
+    "Leone (lussuria), lonza (superbia), lupa (invidia)",
+    "Lonza (lussuria), leone (superbia), lupa (cupidigia)",
+    "Lupa (superbia), leone (ira), lonza (avarizia)"
+   ],
+   "a": 2,
+   "s": "I commenti più diffusi leggono la lonza come lussuria, il leone come superbia e la lupa come cupidigia, il vizio più grave, quello che Virgilio descrive ai vv. 94-99. Per la lonza alcuni interpreti propongono l’invidia."
+  },
+  {
+   "id": "c01.3",
+   "k": "mc",
+   "l": 2,
+   "q": "«E come quei che con lena affannata, / uscito fuor del pelago a la riva, / si volge a l’acqua perigliosa e guata» (vv. 22-24). Quale figura retorica riconosci, e che cosa paragona?",
+   "o": [
+    "Un’allegoria del viaggio per mare verso il Purgatorio",
+    "Una metafora, perché la selva diventa un mare in tempesta",
+    "Una similitudine, perché Dante è come un naufrago che guarda il mare",
+    "Una similitudine, perché Dante è come un giocatore che perde tutto quello che aveva vinto"
+   ],
+   "a": 2,
+   "s": "È la prima similitudine del poema. Il primo termine è il naufrago, il secondo è Dante, i nessi sono «come» e «così». La B descrive la seconda similitudine (vv. 55-60), quella di chi perde al gioco, che arriva dopo la lupa."
+  },
+  {
+   "id": "c01.4",
+   "k": "mc",
+   "l": 2,
+   "q": "«mi ripigneva là dove ’l sol tace» (v. 60). Quale figura riconosci?",
+   "o": [
+    "Una figura etimologica, come in «selva selvaggia»",
+    "Un’anafora, perché il verso ripete una parola già usata",
+    "Un ossimoro, come in «carca ne la sua magrezza»",
+    "Una sinestesia, perché unisce la vista e l’udito"
+   ],
+   "a": 3,
+   "s": "Il sole, che si vede, «tace», con un verbo dell’udito. Si può accostare a «d’ogne luce muto» (V, 28). L’ossimoro della B esiste davvero nel canto, al v. 50."
+  },
+  {
+   "id": "c01.5",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Virgilio non potrà accompagnare Dante in Paradiso (vv. 124-126)?",
+   "o": [
+    "Perché è stanco e vuole tornare a Mantova",
+    "Perché Beatrice gli ha proibito di accompagnarlo oltre l’Inferno",
+    "Perché visse senza la fede in Cristo",
+    "Perché è condannato a restare per sempre nel vestibolo con gli ignavi"
+   ],
+   "a": 2,
+   "s": "Virgilio si definisce «ribellante» alla legge di Dio perché, vissuto prima di Cristo, non ebbe la fede. Resta nel Limbo e non può entrare nella «città» di Dio, e lo sostituirà Beatrice, l’anima «più di me degna» del v. 122. La D confonde il Limbo con il vestibolo degli ignavi."
+  },
+  {
+   "id": "c01.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa annuncia la profezia del Veltro (vv. 100-111)?",
+   "o": [
+    "La venuta di un cane da caccia che libererà Dante dalle tre fiere",
+    "L’arrivo di un riformatore che caccerà la lupa",
+    "Il ritorno di Dante a Firenze dopo l’esilio",
+    "La nascita di Cristo, come nella IV Egloga di Virgilio"
+   ],
+   "a": 1,
+   "s": "Il Veltro è un cane da caccia soltanto alla lettera. È un restauratore morale e politico, contrapposto alla lupa perché non si nutrirà di «terra né peltro». Le identificazioni proposte (Cangrande, Arrigo VII, un papa riformatore) non convincono del tutto, e molti preferiscono pensare a una figura ideale."
+  },
+  {
+   "id": "c01.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Dante racconta di essersi «ritrovato» nella selva senza saper dire come vi fosse entrato. Che cosa vuol dire?",
+   "o": [
+    "Che è stato portato lì dai suoi nemici",
+    "Che ha dimenticato la strada di casa",
+    "Che la selva è soltanto un sogno, privo di significato",
+    "Che l’uomo scivola nel peccato senza accorgersene"
+   ],
+   "a": 3,
+   "s": "Era «pien di sonno» (v. 11), cioè con la coscienza offuscata. Il sonno indica una ragione che non vigila, e quando ci si sveglia la strada è già persa."
+  },
+  {
+   "id": "c01.8",
+   "k": "mc",
+   "l": 3,
+   "q": "Perché Dante sceglie come guida proprio Virgilio, un poeta pagano?",
+   "o": [
+    "Perché era stato battezzato prima di morire",
+    "Perché era fiorentino come lui",
+    "Perché era l’unico poeta latino che conoscesse bene",
+    "Perché rappresenta la ragione umana"
+   ],
+   "a": 3,
+   "s": "Nel Medioevo Virgilio era considerato un sapiente, quasi un profeta. Nell’Eneide Enea scende fra i morti, e Dante lo chiama «lo mio maestro e ’l mio autore» (v. 85)."
+  },
+  {
+   "id": "c01.9",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante rinuncia a salire direttamente sul colle?",
+   "o": [
+    "Perché vuole tornare a Firenze",
+    "Perché è scesa la notte",
+    "Perché Virgilio gli blocca il passo e lo rimprovera",
+    "Perché la lupa lo ricaccia verso il buio"
+   ],
+   "a": 3,
+   "s": "La lupa «non lascia altrui passar per la sua via» (v. 95). Virgilio propone la strada lunga, che passa attraverso i regni dei morti (vv. 91-93)."
+  },
+  {
+   "id": "c01.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale fiera toglie a Dante «la speranza de l’altezza» (v. 54)?",
+   "o": [
+    "La lonza",
+    "Tutte e tre insieme",
+    "Il leone",
+    "La lupa"
+   ],
+   "a": 3,
+   "s": "La lupa, magra e carica «di tutte brame» (v. 49), rappresenta la cupidigia. Il leone spaventa di più, ma lei avanza «a poco a poco» (v. 59) e fa arretrare Dante senza che se ne accorga."
+  },
+  {
+   "id": "c01.11",
+   "k": "vf",
+   "l": 1,
+   "q": "Quando Dante si accorge di essere nella selva, la strada giusta è già perduta.",
+   "a": 1,
+   "s": "Il verbo «era smarrita» (v. 3) dice che la perdita è avvenuta prima. Lui se ne accorge dopo."
+  },
+  {
+   "id": "c01.12",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante ricorda con precisione come è entrato nella selva.",
+   "a": 0,
+   "s": "Era «pien di sonno» (v. 11), e non sa ridire bene come ci sia entrato."
+  },
+  {
+   "id": "c01.13",
+   "k": "vf",
+   "l": 1,
+   "q": "La fiera che spaventa di più Dante è il leone.",
+   "a": 0,
+   "s": "È la lupa a fargli perdere «la speranza de l’altezza» (v. 54)."
+  },
+  {
+   "id": "c01.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio dice che accompagnerà Dante fino al Paradiso.",
+   "a": 0,
+   "s": "Si fermerà prima, e lascerà Dante a un’anima «più di me degna» (v. 122). Virgilio è vissuto prima di Cristo e non può entrare nella città di Dio."
+  },
+  {
+   "id": "c01.15",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali di queste cose accadono nel canto?",
+   "o": [
+    [
+     "Beatrice scende di persona a liberarlo dalla selva",
+     0
+    ],
+    [
+     "Dante chiede aiuto a una figura che non riconosce",
+     1
+    ],
+    [
+     "Virgilio uccide la lupa davanti a lui",
+     0
+    ],
+    [
+     "Una lupa magra gli toglie la speranza di arrivare in cima",
+     1
+    ],
+    [
+     "Dante prova a salire un colle illuminato dal sole",
+     1
+    ]
+   ],
+   "s": "Beatrice è nominata nel canto II, e la lupa verrà uccisa in futuro dal veltro (vv. 101-102)."
+  },
+  {
+   "id": "c01.16",
+   "k": "nu",
+   "l": 1,
+   "q": "Quanti anni ha Dante quando comincia il viaggio?",
+   "a": 35,
+   "s": "«Nel mezzo del cammin di nostra vita» (v. 1). La vita, per la Bibbia e per Dante, dura settant’anni, e la metà fa trentacinque. Nato nel 1265, Dante li compie nel 1300."
+  },
+  {
+   "id": "c01.17",
+   "k": "br",
+   "l": 2,
+   "q": "Animale maculato e veloce, la prima fiera che Dante incontra",
+   "a": [
+    "la lonza",
+    "lonza"
+   ]
+  },
+  {
+   "id": "c01.18",
+   "k": "br",
+   "l": 2,
+   "q": "Il cane da caccia che un giorno ucciderà la lupa",
+   "a": [
+    "il veltro",
+    "veltro"
+   ]
+  },
+  {
+   "id": "c01.19",
+   "k": "br",
+   "l": 2,
+   "q": "La città natale di Virgilio",
+   "a": [
+    "Mantova",
+    "mantova"
+   ]
+  },
+  {
+   "id": "c01.20",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "La selva",
+    "Il colle e il naufrago",
+    "Le tre fiere",
+    "Virgilio",
+    "La lupa e il veltro",
+    "L’altro viaggio"
+   ],
+   "y": [
+    "vv. 1-12",
+    "vv. 13-30",
+    "vv. 31-60",
+    "vv. 61-90",
+    "vv. 91-111",
+    "vv. 112-136"
+   ]
+  },
+  {
+   "id": "c01.21",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "Nel mezzo del cammin di nostra {{vita}}",
+    "mi ritrovai per una selva oscura,",
+    "ché la diritta via era smarrita.",
+    "Ahi quanto a dir qual era è cosa dura",
+    "esta selva selvaggia e aspra e {{forte}}",
+    "che nel pensier rinova la {{paura}}!",
+    "Tant’ è amara che poco è più {{morte}};",
+    "ma per trattar del ben ch’i’ vi trovai,",
+    "dirò de l’altre cose ch’i’ v’ho {{scorte}}."
+   ],
+   "alt": [
+    [
+     "smarrita",
+     "vegna"
+    ],
+    [
+     "morte",
+     "poco"
+    ],
+    [
+     "oscura",
+     "voglia"
+    ],
+    [
+     "forte",
+     "tardi"
+    ],
+    [
+     "forte",
+     "discerno"
+    ]
+   ],
+   "ex": [
+    "bugiardi",
+    "molto",
+    "Augusto"
+   ]
+  },
+  {
+   "id": "c01.22",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 94-102.",
+   "fmt": "v",
+   "a": 94,
+   "b": 102,
+   "v": [
+    "ché questa bestia, per la qual tu {{gride}},",
+    "non lascia altrui passar per la sua via,",
+    "ma tanto lo ’mpedisce che l’uccide;",
+    "e ha natura sì malvagia e ria,",
+    "che mai non empie la bramosa {{voglia}},",
+    "e dopo ’l pasto ha più fame che {{pria}}.",
+    "Molti son li animali a cui s’ammoglia,",
+    "e più saranno ancora, infin che ’l {{veltro}}",
+    "verrà, che la farà morir con {{doglia}}."
+   ],
+   "alt": [
+    [
+     "uccide",
+     "smarrita"
+    ],
+    [
+     "ammoglia",
+     "pieta"
+    ],
+    [
+     "diserto",
+     "vide"
+    ],
+    [
+     "feltro",
+     "erta"
+    ],
+    [
+     "ammoglia",
+     "legge"
+    ]
+   ],
+   "ex": [
+    "diserto",
+    "gravezza",
+    "Cammilla"
+   ]
+  },
+  {
+   "id": "c01.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 112-120.",
+   "fmt": "v",
+   "a": 112,
+   "b": 120,
+   "v": [
+    "Ond’ io per lo tuo me’ penso e {{discerno}}",
+    "che tu mi segui, e io sarò tua guida,",
+    "e trarrotti di qui per loco etterno;",
+    "ove udirai le disperate {{strida}},",
+    "vedrai li antichi spiriti dolenti,",
+    "ch’a la seconda morte ciascun grida;",
+    "e vederai color che son {{contenti}}",
+    "nel foco, perché speran di {{venire}}",
+    "quando che sia a le beate {{genti}}."
+   ],
+   "alt": [
+    [
+     "nferno",
+     "vïaggio"
+    ],
+    [
+     "guida",
+     "dipartilla"
+    ],
+    [
+     "genti",
+     "virtute"
+    ],
+    [
+     "salire",
+     "amore"
+    ],
+    [
+     "contenti",
+     "onore"
+    ]
+   ],
+   "ex": [
+    "fuggiva",
+    "vegna",
+    "intrai"
+   ]
+  },
+  {
+   "id": "c01.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 13-21.",
+   "fmt": "v",
+   "a": 13,
+   "b": 21,
+   "v": [
+    "Ma poi ch’i’ fui al piè d’un colle giunto,",
+    "là dove terminava quella {{valle}}",
+    "che m’avea di paura il cor {{compunto}},",
+    "guardai in alto e vidi le sue spalle",
+    "vestite già de’ raggi del {{pianeta}}",
+    "che mena dritto altrui per ogne calle.",
+    "Allor fu la paura un poco {{queta}},",
+    "che nel lago del cor m’era durata",
+    "la notte ch’i’ passai con tanta {{pieta}}."
+   ],
+   "alt": [
+    [
+     "stelle",
+     "voglia"
+    ],
+    [
+     "punto",
+     "morte"
+    ],
+    [
+     "queta",
+     "punto"
+    ],
+    [
+     "pieta",
+     "altezza"
+    ],
+    [
+     "queta",
+     "guida"
+    ]
+   ],
+   "ex": [
+    "legge",
+    "abbandonai",
+    "cammino"
+   ]
+  },
+  {
+   "id": "c01.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 49-57 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "E una lupa, che nella sua magrezza sembrava ({{sembiava}}) carica di tutte le voglie ({{brame}}), e che ha già fatto vivere infelici ({{grame}}) molte persone, mi diede una tale oppressione ({{gravezza}}), con la paura che usciva dal suo aspetto ({{vista}}), che persi la speranza di arrivare in cima ({{altezza}}). E come chi è contento finché vince, e quando arriva il momento che lo fa perdere piange e si rattrista in tutti i suoi pensieri,"
+   ],
+   "alt": [
+    [
+     "sub Iulio",
+     "parenti"
+    ],
+    [
+     "mesti",
+     "a ciò"
+    ],
+    [
+     "sub Iulio",
+     "parenti"
+    ],
+    [
+     "seconda morte",
+     "qual"
+    ],
+    [
+     "s’ammoglia",
+     "doglia"
+    ],
+    [
+     "nostra vita",
+     "polsi"
+    ]
+   ],
+   "ex": [
+    "rabbiosa",
+    "tutta",
+    "calle"
+   ],
+   "a": 49,
+   "b": 57
+  },
+  {
+   "id": "c01.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 94-102 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "perché questa bestia, per la quale chiedi aiuto ({{gride}}), non lascia passare nessuno ({{altrui}}) sulla sua via, ma lo ostacola al punto di ucciderlo; per natura è tanto cattiva ({{malvagia}}) e crudele ({{ria}}) da non saziare ({{empie}}) mai la sua voglia, e dopo mangiato ha più fame di prima. Sono molti gli animali con cui si accoppia ({{s’ammoglia}}), e saranno ancora di più, finché non verrà il Veltro, che la farà morire nel dolore."
+   ],
+   "alt": [
+    [
+     "fu... queta",
+     "punto"
+    ],
+    [
+     "elegge",
+     "calle"
+    ],
+    [
+     "leggiera",
+     "polsi"
+    ],
+    [
+     "fu... queta",
+     "lombardi"
+    ],
+    [
+     "fioco",
+     "grame"
+    ],
+    [
+     "noia",
+     "piaggia"
+    ]
+   ],
+   "ex": [
+    "umile",
+    "doglia",
+    "volto"
+   ],
+   "a": 94,
+   "b": 102
+  },
+  {
+   "id": "c01.27",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Allor fu la paura un poco queta, / che nel lago del cor m’era durata / la notte ch’i’ passai con tanta pieta.",
+     "Allora si calmò un poco la paura che mi era rimasta in fondo al cuore per tutta la notte passata con tanta angoscia."
+    ],
+    [
+     "Ed una lupa, che di tutte brame / sembiava carca ne la sua magrezza, / e molte genti fé già viver grame,",
+     "E una lupa, che nella sua magrezza sembrava carica di tutte le voglie, e che ha già fatto vivere infelici molte persone"
+    ],
+    [
+     "tal mi fece la bestia sanza pace, / che, venendomi ’ncontro, a poco a poco / mi ripigneva là dove ’l sol tace.",
+     "Lo stesso fece di me la bestia che non conosce pace: mi veniva incontro, e a poco a poco mi ricacciava là dove il sole non si vede."
+    ],
+    [
+     "In tutte parti impera e quivi regge; / quivi è la sua città e l’alto seggio: / oh felice colui cu’ ivi elegge!».",
+     "Comanda dappertutto, ma è lì che governa; lì sono la sua città e il suo alto trono: felice chi viene scelto per starci!»."
+    ]
+   ],
+   "s": "I versi sono 19-21, 49-51, 58-60, 127-129."
+  },
+  {
+   "id": "c01.28",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Ma tu perché ritorni a tanta noia? / perché non sali il dilettoso monte / ch’è principio e cagion di tutta gioia?».",
+    "«Or se’ tu quel Virgilio e quella fonte / che spandi di parlar sì largo fiume?», / rispuos’io lui con vergognosa fronte.",
+    "«O de li altri poeti onore e lume, / vagliami ’l lungo studio e ’l grande amore / che m’ha fatto cercar lo tuo volume.",
+    "Tu se’ lo mio maestro e ’l mio autore, / tu se’ solo colui da cu’ io tolsi / lo bello stilo che m’ha fatto onore.",
+    "Vedi la bestia per cu’ io mi volsi; / aiutami da lei, famoso saggio, / ch’ella mi fa tremar le vene e i polsi»."
+   ],
+   "y": [
+    "vv. 76-78",
+    "vv. 79-81",
+    "vv. 82-84",
+    "vv. 85-87",
+    "vv. 88-90"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c01.29",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "«Or se’ tu quel Virgilio e quella _fonte_",
+    "_che spandi di parlar sì largo fiume?»,_"
+   ],
+   "a": 79,
+   "s": "L’eloquenza come acqua che scorre.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c01.30",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano l’anadiplosi.",
+   "v": [
+    "Rispuosemi: _«Non omo, omo già fui,_"
+   ],
+   "a": 67,
+   "s": "Il passaggio dalla vita alla morte.",
+   "f": "Anadiplosi"
+  },
+  {
+   "id": "c01.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’anafora.",
+   "v": [
+    "_Tu se’_ lo mio maestro e ’l mio autore,",
+    "_tu se’_ solo colui da cu’ io tolsi"
+   ],
+   "a": 85,
+   "s": "Lode in crescendo.",
+   "f": "Anafora"
+  },
+  {
+   "id": "c01.32",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "Rispuosemi: _«Non omo, omo già fui,_ (v. 67)",
+     "Anadiplosi"
+    ],
+    [
+     "sì che _parea che l’aere ne tremesse._ (v. 48)",
+     "Iperbole"
+    ],
+    [
+     "«Or se’ tu quel Virgilio e quella _fonte_ / _che spandi di parlar sì largo fiume?»,_ (v. 79)",
+     "Metafora"
+    ],
+    [
+     "_vestite già de’ raggi del pianeta_ / _che mena dritto altrui per ogne calle._ (v. 17)",
+     "Perifrasi"
+    ],
+    [
+     "_Tu se’_ lo mio maestro e ’l mio autore, / _tu se’_ solo colui da cu’ io tolsi (v. 85)",
+     "Anafora"
+    ]
+   ]
+  },
+  {
+   "id": "c01.33",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni espressione al significato che ha nel canto.",
+   "c": [
+    [
+     "«nel mezzo del cammin» (v. 1)",
+     "a trentacinque anni"
+    ],
+    [
+     "«selva oscura» (v. 2)",
+     "il luogo dello smarrimento"
+    ],
+    [
+     "«la diritta via» (v. 3)",
+     "la strada del bene"
+    ],
+    [
+     "«tremar le vene e i polsi» (v. 90)",
+     "la paura della lupa"
+    ],
+    [
+     "«dopo ’l pasto ha più fame che pria» (v. 99)",
+     "la lupa insaziabile"
+    ]
+   ]
+  },
+  {
+   "id": "c01.34",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Avari e prodighi spingono i massi",
+    "Dante si ritrova nella selva oscura",
+    "Le anime del Limbo, che vivono nel desiderio",
+    "La porta dell’Inferno"
+   ],
+   "a": 1,
+   "im": "01-002",
+   "s": "Canto I, vv. 1-3."
+  },
+  {
+   "id": "c01.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "La bufera trascina i lussuriosi",
+    "Le anime si gettano verso la barca",
+    "Le anime del Limbo, che vivono nel desiderio",
+    "La lonza sbarra la strada a Dante"
+   ],
+   "a": 3,
+   "im": "01-005",
+   "s": "Canto I, vv. 31-33."
+  },
+  {
+   "id": "c01.36",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "01-005",
+   "z": [
+    [
+     "La lonza",
+     22,
+     48,
+     36,
+     69
+    ],
+    [
+     "Dante",
+     53,
+     44,
+     66,
+     81
+    ]
+   ],
+   "s": "La lonza sbarra la strada a Dante, vv. 31-33."
+  },
+  {
+   "id": "c01.37",
+   "k": "seg",
+   "l": 1,
+   "q": "Dove si trova la lonza che sbarra la strada?",
+   "im": "01-005",
+   "z": [
+    [
+     22,
+     48,
+     36,
+     69
+    ]
+   ],
+   "s": "La lonza. La lonza sbarra la strada a Dante, vv. 31-33."
+  },
+  {
+   "id": "c01.38",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "01-002",
+     "Dante si ritrova nella selva oscura"
+    ],
+    [
+     "01-005",
+     "La lonza sbarra la strada a Dante"
+    ],
+    [
+     "01-007",
+     "Il leone avanza a testa alta"
+    ],
+    [
+     "01-011",
+     "Virgilio soccorre Dante davanti alla lupa"
+    ]
+   ]
+  }
+ ]
+}

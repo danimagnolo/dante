@@ -1,0 +1,1592 @@
+{
+ "n": 10,
+ "r": "X",
+ "t": "Farinata e Cavalcante",
+ "br": "Fra le tombe degli eretici una voce riconosce Dante dalla parlata toscana. È Farinata degli Uberti, il capo ghibellino, che si alza dritto dalla cintola in su, come se disprezzasse l’Inferno. I due discutono delle guerre di Firenze. Li interrompe Cavalcante, che cerca suo figlio Guido, amico di Dante, e lo crede morto per un verbo al passato. Farinata riprende come se niente fosse, annuncia a Dante l’esilio e gli spiega che i dannati vedono il futuro e ignorano il presente.",
+ "pt": [
+  "In queste tombe ci sono gli epicurei, che «l’anima col corpo morta fanno».",
+  "Farinata è grande nella dignità politica, e nel concilio di Empoli salvò Firenze dalla distruzione.",
+  "Cavalcante è un padre, e il suo dolore interrompe il dialogo fra due uomini di parte.",
+  "I dannati vedono lontano come chi ha la vista difettosa, e dopo il Giudizio non sapranno più nulla."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VI, la pianura di tombe subito dentro le mura della città di Dite"
+  ],
+  [
+   "Custode",
+   "Nessuno fra le tombe; diavoli e Furie sono rimasti sulle mura"
+  ],
+  [
+   "Peccatori",
+   "Eretici; in questa zona gli epicurei, per i quali l’anima muore con il corpo"
+  ],
+  [
+   "Pena",
+   "Sepolti in arche infuocate e scoperchiate, che dopo il Giudizio verranno chiuse; vedono il futuro e ignorano il presente"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso le quattro del mattino"
+  ]
+ ],
+ "contr": "Gli epicurei pensavano che tutto finisse nella tomba, e la tomba è diventata la loro casa. La corrispondenza procede per analogia, e ha una coda che Farinata spiegherà verso la fine del canto. Chi ha creduto soltanto nella vita di adesso, adesso è l’unica cosa che non riesce più a vedere.",
+ "intro": [
+  "Nel canto X due fiorentini che in vita sarebbero stati nemici discutono di politica in mezzo alle fiamme, e nessuno dei due sembra accorgersi del posto in cui si trovano. Fra loro, a metà della discussione, spunta la testa di un padre che vuole sapere soltanto dov’è suo figlio.",
+  "Nel canto scorso Dante e Virgilio hanno aspettato davanti alle mura di Dite finché un messo del cielo non ha aperto la porta toccandola con una verghetta. Adesso sono dentro, e la prima cosa che vedono è un cimitero. È una pianura intera di tombe scoperchiate, con il fuoco che le arroventa e i lamenti che escono dall’apertura.",
+  "Vi abita chi ha sbagliato su una questione sola, e la più grossa di tutte. Gli eretici sostenevano idee contrarie a quelle della Chiesa, e quelli che incontriamo oggi pensavano che dopo la morte non ci fosse niente. Dante era severo su questo punto. Nel Convivio aveva scritto che fra tutte le sciocchezze umane credere che non ci sia un’altra vita è la più stupida e la più dannosa.",
+  "Eppure di eresia, in questo canto, si parla pochissimo. Si parla di Firenze, di chi ha cacciato chi, di un figlio lontano, di un esilio che sta per arrivare. Tenete d’occhio due cose, la posizione dei corpi e i tempi dei verbi, perché Dante affida quasi tutto a queste due cose, e una parola al passato remoto basterà a far cadere un uomo."
+ ],
+ "parti": [
+  {
+   "t": "Un sentiero fra il muro e le tombe",
+   "bl": [
+    {
+     "a": 1,
+     "b": 9,
+     "p": "Il maestro si è rimesso in marcia su una stradina nascosta, stretta fra le mura e i sepolcri roventi, e io cammino dietro di lui. «Tu che sei la saggezza in persona e mi porti in giro per questi cerchi spietati come meglio credi», gli dico, «toglimi una curiosità. Chi sta sdraiato là dentro si può vedere? I coperchi sono già spostati, e non c’è nessuno di guardia».",
+     "c": [
+      "La prima terzina è costruita come una fila indiana. Ci sono il movimento, poi la strada, poi il muro da una parte e le tombe dall’altra, e soltanto al terzo verso scopriamo chi sta camminando, «lo mio maestro, e io dopo le spalle». Dante avrebbe potuto mettere il soggetto all’inizio, e invece ci fa percorrere il sentiero prima di mostrarci le persone.",
+      "Quell’aggettivo, «secreto», vuol dire appartato, fuori mano. Dopo il chiasso del canto precedente, con i diavoli sulle mura e le Furie che gridavano, qui regna un silenzio da cimitero, e il silenzio serve, perché fra poco una voce dovrà farci sobbalzare.",
+      "Dante prende la domanda alla larga. Si rivolge a Virgilio chiamandolo «virtù somma», con un’apostrofe molto cerimoniosa, e chiede se si può dare un’occhiata alla gente nelle tombe, come se la cosa gli interessasse in generale. Nel canto VI, però, aveva domandato a Ciacco che fine avessero fatto alcuni fiorentini importanti, e il primo nome della lista era quello di Farinata. Chi di voi ha mai chiesto a un collega «ma alla festa chi ci sarà?», sperando in un nome solo, conosce la tecnica."
+     ]
+    },
+    {
+     "a": 10,
+     "b": 21,
+     "p": "Mi rispose: «I sepolcri verranno sigillati il giorno in cui questa gente rientrerà dalla valle di Giosafat, riportandosi dietro il corpo che adesso è rimasto di sopra. Il settore in cui ci troviamo è riservato a Epicuro e a chi la pensa come lui, cioè che morto il corpo è morta anche l’anima. La risposta alla tua domanda la avrai a momenti, e insieme verrà soddisfatta la voglia che non hai avuto il coraggio di confessare». Protestai: «Maestro caro, se ti tengo nascosto qualcosa è per non essere invadente, e sei stato tu a insegnarmelo».",
+     "c": [
+      "Virgilio comincia dalla fine dei tempi. Giosafat è la valle vicino a Gerusalemme dove, secondo la tradizione, tutti si ritroveranno per il Giudizio universale. I dannati torneranno indietro con il loro corpo, e a quel punto i coperchi si chiuderanno. Le tombe di oggi sono quindi una sistemazione provvisoria, e quella definitiva sarà peggiore.",
+      "Epicuro era un filosofo greco vissuto tre secoli prima di Cristo. Insegnava a vivere sereni, senza la paura della morte e degli dèi, e sosteneva che l’anima è fatta di atomi che si separano insieme a quelli del corpo. Nella Firenze del Duecento quasi nessuno lo aveva letto, ma «epicureo» era diventata un’accusa comoda, che i guelfi lanciavano volentieri contro i ghibellini. Era un modo per dire che un avversario politico era anche un senza Dio.",
+      "Guardate come parla il verso 15, «l’anima col corpo morta fanno». Gli epicurei fanno morire l’anima, come se a ucciderla bastasse un’opinione. Dante, che cammina vivo in mezzo a migliaia di anime che si lamentano, ha sotto gli occhi la smentita.",
+      "Poi Virgilio gli legge nel pensiero, o forse lo conosce abbastanza bene da non averne bisogno, e gli dice che saprà presto anche «al disio ancor che tu mi taci». Dante si giustifica come fa un apprendista sorpreso dal formatore. Se sto zitto, risponde, è perché più di una volta mi hai fatto capire che parlavo troppo. Era successo davvero, sulla riva dell’Acheronte."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 21
+  },
+  {
+   "t": "Farinata, dalla cintola in su",
+   "bl": [
+    {
+     "a": 22,
+     "b": 30,
+     "p": "«Ehi, tu che sei toscano e te ne vai a spasso vivo in mezzo al fuoco, con quel modo di parlare così compito: fammi il piacere, fermati un momento. Appena apri bocca si capisce dove sei nato, nella nobile città alla quale forse ho dato qualche fastidio di troppo». La voce era saltata fuori da una tomba senza nessun preavviso, e io, spaventato, andai a mettermi più vicino a Virgilio.",
+     "c": [
+      "Dante non ci avverte. Virgilio e lui stanno ancora parlando, le virgolette si chiudono, e al verso dopo se ne aprono altre che appartengono a uno sconosciuto. Soltanto sei versi più tardi il poeta spiega che la voce veniva da un’arca. A leggere per la prima volta ci si spaventa con lui.",
+      "La voce ha riconosciuto l’accento. «La tua loquela ti fa manifesto», il tuo modo di parlare ti tradisce, e i commentatori antichi, a partire da Guido da Pisa, vi hanno sentito il Vangelo di Matteo, dove i presenti dicono a Pietro quasi le stesse parole per dimostrargli che è un compagno di Gesù. In Ticino bastano due frasi per capire se uno viene da Biasca o da Chiasso, e la reazione, secondo i casi, è la simpatia o la battuta sul derby. Farinata, in quella pianura rovente, ha appena sentito casa, e chiede a uno sconosciuto di fermarsi.",
+      "Guardate la frase con cui ammette di avere qualcosa sulla coscienza, «a la qual forse fui troppo molesto». Quest’uomo ha guidato una guerra contro la propria città, e parla di fastidio. Attenuare in questo modo un’idea pesante si chiama eufemismo, e quel «forse» messo davanti la alleggerisce ancora. Uno studioso, Anthony Cassell, vi legge una falsa modestia, quasi compiaciuta. Voi decidete dopo averlo ascoltato fino in fondo.",
+      "C’è poi una parola di complimento, «parlando onesto». Oggi pensiamo alla sincerità, mentre nella lingua dei poeti di quel tempo «onesto» era chi si comportava con decoro, come la donna di Dante che «tanto gentile e tanto onesta pare». Farinata è stato un uomo di guerra, e apprezza la buona educazione."
+     ]
+    },
+    {
+     "a": 31,
+     "b": 36,
+     "p": "Virgilio mi riprese: «Ma che cosa combini? Voltati! Quello che si è alzato è Farinata, lo puoi vedere per intero dalla vita in su». Io non gli staccavo già più gli occhi di dosso, e lui stava lì impettito, la testa alta, con l’aria di chi trova l’Inferno un posto indegno di lui.",
+     "c": [
+      "Virgilio lo sgrida, e ha ragione. Dante ha sperato in questo incontro per quattro canti, e appena l’uomo si presenta gli volta le spalle.",
+      "Poi arriva l’immagine. «Da la cintola in sù tutto ’l vedrai», e quel «tutto» sta nel mezzo del verso, anche se del corpo se ne vede la metà. Farinata si alza «col petto e con la fronte», e il verbo scelto, «s’ergea», di solito si usa per le torri e per le montagne. La similitudine chiude il ritratto, «com’avesse l’inferno a gran dispitto». Non lo abbiamo ancora sentito discutere, e sappiamo già che nessuna fiamma gli farà abbassare la testa.",
+      "Francesco De Sanctis, nell’Ottocento, scrisse un saggio intero su questa figura, e generazioni di lettori hanno ammirato il ribelle che tiene testa a Dio. Altri critici guardano la scena con più sospetto. Robert Durling e Anthony Cassell, ciascuno per conto suo, hanno notato che nei dipinti dell’epoca c’era già una figura che sporgeva da un sepolcro fino alla cintura, ed era Cristo. Se hanno ragione, l’uomo che negava la risurrezione è costretto a recitarne la parodia per sempre, e il petto in fuori diventa un segno di superbia.",
+      "Il testo permette tutte e due le letture, e conviene tenerle insieme. Dante può ammirare un uomo e trovare che abbia torto, e nella vita capita più spesso di quanto si ammetta."
+     ]
+    },
+    {
+     "a": 37,
+     "b": 42,
+     "p": "Le mani di Virgilio, svelte e incoraggianti, mi sospinsero fra i sepolcri verso di lui, con una raccomandazione: «Pesa quello che dici». Quando gli fui davanti mi squadrò, poi volle sapere, con un tono un po’ altezzoso: «Di che famiglia sei?».",
+     "c": [
+      "Il maestro spinge l’allievo e gli dà un consiglio che vale per qualsiasi colloquio di lavoro, «le parole tue sien conte». Scegli bene le parole, perché quello che hai di fronte sa usarle.",
+      "E Farinata fa la sua domanda, «Chi fuor li maggior tui?». Chi erano i tuoi vecchi. Davanti a lui c’è un uomo vivo che cammina nell’Inferno, la cosa più strana che gli sia capitata in trentasei anni di morte, e a lui preme soltanto sapere la famiglia. Per un nobile del Duecento la famiglia diceva tutto, il quartiere, le alleanze, il partito.",
+      "Non è una mentalità così lontana. Nei nostri villaggi, fino a poche generazioni fa, a un ragazzo si chiedeva «da chi ti see?», e dal cognome spesso si sapeva già per chi votavano in casa, se per i liberali o per i conservatori. Con il cognome si ereditavano anche la banda musicale, l’osteria e il negozio."
+     ]
+    },
+    {
+     "a": 43,
+     "b": 51,
+     "p": "Non vedevo l’ora di accontentarlo, e gli raccontai ogni cosa senza tralasciare niente. Le sue sopracciglia salirono di un dito. «Gente che ci ha combattuti con ferocia», commentò, «me, i miei, il mio partito. Infatti li ho buttati fuori due volte». Gli risposi: «Buttati fuori, sì, ma sono rientrati da ogni direzione, prima e seconda volta. È un mestiere, quello, che dalle vostre parti hanno imparato poco».",
+     "c": [
+      "Farinata ascolta i nomi degli Alighieri e alza un sopracciglio. Erano guelfi, e lui guidava i ghibellini. Poi parla da generale che rilegge il proprio stato di servizio. «A me e ai miei primi e a mia parte», e a ogni «e» l’offesa si allarga, dalla persona agli antenati e dagli antenati al partito intero. Si chiama polisindeto, e suona come una lista di conti in sospeso. L’elenco finisce con due vittorie, «per due fïate li dispersi», nel 1248 e nel 1260.",
+      "Dante, che un minuto prima si nascondeva dietro a Virgilio, ribatte colpo su colpo. I miei saranno anche stati cacciati, ma sono sempre tornati, nel 1251 e dopo il 1266. I vostri quell’arte non l’hanno imparata bene. La parola «arte», qui, vuol dire mestiere, come quello che avete imparato voi in quattro anni di apprendistato. Tornare dall’esilio sarebbe una professione, e gli Uberti sono stati bocciati agli esami. È un’ironia molto tagliente, perché la famiglia di Farinata era ancora fuori da Firenze, esclusa anche dalle paci che avevano fatto rientrare gli altri.",
+      "Fermatevi sul pronome. Dante dice «i vostri», gli dà del voi. Nell’Inferno riserva questo riguardo a tre persone soltanto, tutte di Firenze, e le altre due sono l’uomo che sta per spuntare dalla stessa tomba e il suo maestro Brunetto Latini. Si possono dire cose durissime a qualcuno senza smettere di portargli rispetto.",
+      "Litigano su fatti successi in buona parte prima che Dante nascesse. Anche il Ticino ha avuto le sue famiglie divise per generazioni fra due partiti, con brogli, vendette e qualche morto. L’undici settembre 1890 un gruppo di liberali armati assalì il palazzo del governo a Bellinzona, e il consigliere di Stato Luigi Rossi, conservatore, fu ucciso da un colpo di pistola. Poi la Confederazione mandò un commissario e si trovò una soluzione poco eroica e molto efficace, il sistema proporzionale, che obbligò i due partiti a governare insieme. A Firenze nessuno ebbe un’idea del genere, e le torri degli Uberti stavano dove oggi i turisti fotografano piazza della Signoria."
+     ]
+    }
+   ],
+   "a": 22,
+   "b": 51
+  },
+  {
+   "t": "Un padre in ginocchio",
+   "bl": [
+    {
+     "a": 52,
+     "b": 60,
+     "p": "In quel momento, dall’apertura, spuntò di fianco a lui una seconda anima, che si vedeva fino al mento: doveva essersi messa in ginocchio. Mi cercò qualcuno intorno, sembrava sperare in una compagnia; quando la speranza si spense, scoppiò a piangere. «Se quello che ti fa girare per questa prigione buia è la forza dell’intelligenza, allora mio figlio dov’è? Come mai non siete insieme?».",
+     "c": [
+      "Mettete i due uno accanto all’altro, perché sono nella stessa tomba e Dante vuole che li confrontiamo. Il primo si è alzato in piedi e mostra il petto, il secondo arriva al bordo con il mento, probabilmente in ginocchio. Uno guarda dritto davanti a sé, l’altro guarda intorno, e ha già capito che manca la persona che cercava.",
+      "Si chiama Cavalcante de’ Cavalcanti, e suo figlio è Guido, poeta, il più brillante della sua generazione. Dante nella Vita nova lo chiama il primo dei suoi amici. Cavalcante ragiona come ragionano molti genitori. Se si entra qui per merito, per «altezza d’ingegno», un posto spettava anche al mio, e se c’è il suo amico e lui no, dev’essere successo qualcosa.",
+      "«Cieco carcere» viene da Virgilio, che nel sesto libro dell’Eneide chiama così il corpo in cui l’anima resta rinchiusa, e qui diventa una metafora dell’Inferno. La frase si spezza proprio lì, fra un verso e l’altro, «cieco / carcere», e l’enjambement ci fa sentire il singhiozzo. Un commentatore del Cinquecento, Bernardino Daniello, ricorda anche Andromaca, la vedova di Ettore, che vedendo arrivare Enea vivo gli chiede per prima cosa dov’è il suo Ettore.",
+      "I due vicini di tomba sono anche parenti. Bice, figlia di Farinata, aveva sposato Guido nel 1267, in uno di quei matrimoni che servivano a mettere pace fra i partiti. Un suocero ghibellino e un padre guelfo, sepolti insieme per l’eternità, e nessuno dei due rivolge una parola all’altro in tutto il canto."
+     ]
+    },
+    {
+     "a": 61,
+     "b": 66,
+     "p": "Gli spiegai: «Il merito non è mio. Vede quell’uomo che mi aspetta? È lui ad accompagnarmi, e forse la meta è una persona che il vostro Guido non ha voluto considerare». Avevo indovinato subito con chi parlavo, da quello che diceva e dal castigo che scontava, e per questo fui così esauriente.",
+     "c": [
+      "Dante risponde con umiltà, «Da me stesso non vegno», e poi pronuncia uno dei versi più discussi di tutto il poema, «forse cui Guido vostro ebbe a disdegno». Il problema è quel «cui», che in italiano antico può riferirsi a persone diverse. Chi è stato disprezzato da Guido?",
+      "Per i commentatori più antichi è Virgilio, la poesia classica e la ragione che accetta di farsi guidare dalla fede. Per molti moderni è Beatrice, verso la quale Virgilio sta conducendo l’amico, e Guido l’avrebbe respinta perché si fidava soltanto della propria testa. Qualcuno pensa direttamente a Dio. La critica è ancora divisa, e conviene diffidare di chi la dà per risolta.",
+      "Il senso, in tutti e tre i casi, regge la scena. L’intelligenza da sola non basta per fare questo viaggio, serve qualcuno da cui lasciarsi guidare, e a Guido questo non piaceva. Dante lo dice a un padre, con un «forse» davanti, e intanto ha messo il verbo al passato."
+     ]
+    },
+    {
+     "a": 67,
+     "b": 72,
+     "p": "Balzò in piedi con un grido: «Che cosa? “Non ha voluto”? Parli di lui al passato! Allora è morto? I suoi occhi non la vedono più, questa bella luce?». Io tardai un attimo a rispondere, lui se ne accorse, e crollò di schiena. Fuori non si fece più vedere.",
+     "c": [
+      "Adesso si capisce perché bisognava guardare i verbi. Dante ha detto «ebbe», passato remoto, e Cavalcante ha sentito una notizia di morte. Scatta in piedi, lui che non era riuscito ad alzarsi, e infila tre domande in crescendo. «Come?», e siamo allo stupore. «Non viv’elli ancora?», e siamo alla paura. «Non fiere li occhi suoi lo dolce lume?», e qui la paura si è trovata un’immagine, quella del sole che non tocca più gli occhi di suo figlio. Questa è una climax, e chi la pronuncia abita al buio.",
+      "Dante esita. Passa un secondo, forse due, e per un padre bastano. «Supin ricadde e più non parve fora.» Sono sette parole, e il personaggio esce dal poema.",
+      "Antonio Gramsci lesse e rilesse questa scena mentre era in un carcere vero, rinchiuso dal regime fascista, e fra il 1930 e il 1932 le dedicò alcune pagine dei suoi quaderni. Gli altri lettori vedevano soltanto Farinata, e lui si fermò sul vicino. Il vero tormento dei dannati, scriveva, si vede in Cavalcante, che sa molto del passato e molto del futuro e non può sapere se in questo momento suo figlio è vivo. «Ebbe» gli sembrava la parola più importante del verso.",
+      "Anni dopo Gianfranco Contini ha aggiunto una sfumatura. Quel passato remoto racconta qualcosa che si è concluso fra i due amici, una rottura, e Dante parlava di quella. Il padre ha capito un’altra fine. Succede anche a noi, quando un verbo scritto in fretta in un messaggio fa credere a chi legge una cosa che non avevamo detto."
+     ]
+    }
+   ],
+   "a": 52,
+   "b": 72
+  },
+  {
+   "t": "L’arte di tornare",
+   "bl": [
+    {
+     "a": 73,
+     "b": 81,
+     "p": "L’altro, il grande spirito che mi aveva fatto fermare, era rimasto com’era. Espressione, collo, schiena, tutto immobile. Riprese esattamente da dove avevamo interrotto: «Il fatto che i miei non sappiano tornare mi brucia più di questa tomba. Però quella che è regina quaggiù, la luna, non avrà ancora cinquanta facce piene che anche tu avrai capito quanto costa, quell’arte».",
+     "c": [
+      "Un uomo è appena crollato nella sua stessa tomba, per di più è il suocero di sua figlia, e Farinata «non mutò aspetto, / né mosse collo, né piegò sua costa». La negazione ripetuta tre volte, con quell’anafora di «né», lo trasforma in una statua. Dante lo chiama «magnanimo», di animo grande, e gli studiosi discutono se sia un elogio pieno. Nella filosofia di Aristotele il magnanimo è chi si ritiene degno di cose grandi e lo è davvero, ma il confine con la superbia è sottile, e chi pensa soltanto alle cose grandi rischia di non accorgersi di chi piange accanto a lui.",
+      "Per tutto il tempo ha masticato la battuta di Dante. Riparte da lì, «S’elli han quell’arte... male appresa», e confessa che questa notizia lo tormenta più del «letto» di fuoco in cui è sdraiato. Riconoscete la metafora, e riconoscete anche il carattere. Ha perso la vita, la salvezza e la pace, e quello che non sopporta è che la sua famiglia abbia perso Firenze.",
+      "Poi restituisce il colpo, e lo fa con una profezia. «La donna che qui regge» è una perifrasi per Proserpina, la regina degli inferi, che nel mito è anche la luna. Cinquanta lune fanno poco più di quattro anni, e dalla primavera del 1300 si arriva al 1304, quando i fiorentini in esilio tentarono di rientrare con le armi e furono sconfitti alla Lastra. Dante era un esule anche lui, e da qualche mese si era staccato dal gruppo. Quell’arte non riuscì a impararla mai.",
+      "Chi scrive, dunque, conosce già la risposta. Il Dante personaggio aveva fatto lo spiritoso su chi non sa tornare a casa, e il Dante scrittore, esule da anni, si fa rispondere dal suo avversario. Ha scritto un dialogo in cui il colpo migliore lo dà l’altro."
+     ]
+    },
+    {
+     "a": 82,
+     "b": 87,
+     "p": "«E adesso rispondimi, ti auguro di rivedere il bel mondo: com’è che i fiorentini, ogni volta che fanno una legge, infieriscono sulla mia gente?». Io: «Per il massacro, per tutto quel sangue che cambiò colore all’Arbia. Di lì vengono le preghiere che si recitano nella nostra chiesa».",
+     "c": [
+      "Anche le minacce finiscono con un augurio, «se tu mai nel dolce mondo regge», che tu possa tornare. E poi una domanda vera, quella che Farinata voleva fare dall’inizio. Le altre famiglie ghibelline col tempo erano state perdonate, gli Uberti no. Nel 1283 un inquisitore aveva processato lui e sua moglie per eresia, li aveva condannati e aveva ordinato di confiscare i beni e di dissotterrare le ossa. Farinata era morto da diciannove anni.",
+      "Dante risponde con un fiume. Il 4 settembre 1260, a Montaperti, vicino a Siena, i ghibellini sconfissero l’esercito di Firenze e fecero una strage. L’acqua dell’Arbia, dice il verso, si colorò di rosso, e l’iperbole racconta come i fiorentini ricordavano quella giornata quarant’anni dopo.",
+      "Il verso 87 è sarcastico. Le assemblee cittadine si tenevano spesso in chiesa, e Dante chiama «orazion» le leggi contro gli Uberti e «tempio» il luogo dove si votavano. A Firenze, insomma, l’odio per quella famiglia si recitava come una preghiera. Siamo nel cerchio degli eretici, e la politica di Firenze assomiglia a una religione deformata, con le sue preghiere e i suoi scomunicati."
+     ]
+    },
+    {
+     "a": 88,
+     "b": 93,
+     "p": "Scosse il capo, con un sospiro. «Laggiù non c’ero soltanto io», disse, «e se mi ero mosso insieme agli altri una ragione c’era. Ero da solo, invece, il giorno in cui tutti quanti erano d’accordo di cancellare Firenze, e io la difesi a viso aperto».",
+     "c": [
+      "La statua si muove. È un sospiro e un cenno del capo, e ce ne accorgiamo perché poco fa non si era mosso per nessuno. Firenze riesce dove non era riuscito il dolore di un padre.",
+      "La difesa di Farinata è costruita su una parola sola, «solo», rovesciata da una frase all’altra. «A ciò non fu’ io sol», «Ma fu’ io solo». La colpa la divide con gli altri, il merito lo tiene per sé, e l’antitesi lo dice con le stesse sillabe. Si riferisce a un’assemblea che si sarebbe tenuta a Empoli dopo la battaglia, dove i vincitori proposero di radere al suolo la città. Si alzò lui e disse di no.",
+      "Il Dizionario Biografico avverte che di quell’assemblea non resta nessun documento, e che chi ce la racconta, Giovanni Villani, scriveva mezzo secolo più tardi. Forse andò così, forse la memoria ha abbellito la scena. Per noi conta che Dante, guelfo e figlio di guelfi, abbia voluto mettere nella bocca di un nemico la frase più bella che un fiorentino potesse dire della propria città.",
+      "«A viso aperto» era un’espressione dei cavalieri, e si diceva di chi combatteva con la visiera alzata, facendosi riconoscere. La usiamo ancora, e vale la pena di chiedersi quante delle opinioni che leggiamo ogni giorno siano espresse a viso aperto."
+     ]
+    }
+   ],
+   "a": 73,
+   "b": 93
+  },
+  {
+   "t": "Che cosa vedono i dannati",
+   "bl": [
+    {
+     "a": 94,
+     "b": 108,
+     "p": "«I vostri discendenti trovino finalmente pace», gli augurai, «ma scioglietemi un dubbio in cui mi sono impigliato. Mi pare di capire che voi prevediate quello che deve ancora succedere, mentre sul presente vi trovate in difficoltà». «Siamo come chi da vicino non ci vede», rispose. «Distinguiamo le cose quando sono distanti, e questa luce Dio ce la concede ancora. Man mano che arrivano si confondono, e quando sono arrivate siamo ciechi: di voi vivi, se nessuno ci porta notizie, non sappiamo niente. Per cui ti sarà chiaro che il giorno in cui il futuro chiuderà i battenti, la nostra mente resterà senza più nulla da conoscere».",
+     "c": [
+      "Dante ha fatto i suoi conti. Farinata gli ha appena annunciato l’esilio, quindi vede il futuro. Cavalcante non sapeva se suo figlio fosse vivo, quindi ignora il presente. Come stanno insieme le due cose? È un «nodo», dice, e la metafora torna nel verbo «’nviluppata», aggrovigliata, come un filo che non si riesce più a sbrogliare.",
+      "La spiegazione arriva con un paragone preso dalla vita di tutti. I dannati vedono il tempo «come quei c’ha mala luce», come chi ha la vista difettosa. Pensate a vostro nonno che allontana il giornale con il braccio teso, e quando il braccio non basta più tira fuori gli occhiali. Gli oculisti la chiamano presbiopia. Le anime dell’Inferno sono presbiti del tempo, e quello che dista quattro anni lo leggono benissimo, mentre quello che succede oggi è una macchia.",
+      "C’è una crudeltà precisa, in questa legge. Vedono arrivare da lontano le disgrazie di chi amano, le seguono mentre si avvicinano, e nel momento in cui accadono non le vedono più. Cavalcante poteva sapere molte cose di suo figlio, e gli mancava l’unica che voleva sapere.",
+      "Il verso 108 va letto piano. «Del futuro fia chiusa la porta», e il giorno del Giudizio il tempo si fermerà. Senza un futuro da guardare, la mente dei dannati resterà vuota per sempre. Ripensate all’inizio del canto, quando Virgilio diceva che i coperchi sarebbero stati chiusi. Nello stesso giorno si chiuderanno le tombe e si chiuderà l’ultima finestra che gli eretici avevano sul mondo.",
+      "I critici discutono se questa regola valga soltanto per gli epicurei o per tutti i dannati. Ciacco, nel sesto canto, sembrava informatissimo sulla Firenze del momento. Dante forse ha avuto l’idea scrivendo questa scena, e l’ha lasciata qui perché qui funzionava."
+     ]
+    },
+    {
+     "a": 109,
+     "b": 114,
+     "p": "Mi presi la mia colpa e gli chiesi un favore: «Allora riferite a quello che è caduto giù che il suo ragazzo sta ancora fra chi respira. Ditegli anche perché poco fa non ho aperto bocca: stavo ragionando sul dubbio che mi avete appena tolto».",
+     "c": [
+      "Ecco spiegati i due secondi di silenzio. Dante era convinto che i morti sapessero già tutto, la domanda di Cavalcante lo aveva disorientato, e mentre lui cercava di capire una questione di dottrina un uomo moriva di dolore per la seconda volta. Adesso se ne accorge, «come di mia colpa compunto», e prova a rimediare.",
+      "Guardate a chi affida il messaggio. Deve portarlo Farinata, l’unico che può farlo, e che per tutto il canto ha finto di non vedere il vicino. Se lo abbia riferito non lo sapremo, perché il testo tace.",
+      "Anche «co’ vivi ancor congiunto» ha un peso che i primi lettori sentivano subito. Nell’aprile del 1300 Guido era vivo. A giugno, però, i priori di Firenze mandarono al confino i capi delle due fazioni per calmare gli animi, e fra i capi c’era lui, e fra i priori c’era Dante. Guido tornò da Sarzana già malato, e ad agosto morì. Quando Dante scrive questi versi l’amico non c’è più da anni, e lui sa quale parte ha avuto in quella partenza. Nella finzione riesce ancora a far dire a un padre che suo figlio è vivo."
+     ]
+    }
+   ],
+   "a": 94,
+   "b": 114
+  },
+  {
+   "t": "Il cammino riprende",
+   "bl": [
+    {
+     "a": 115,
+     "b": 120,
+     "p": "Virgilio mi stava già chiamando, e allora pregai l’anima di sbrigarsi a dirmi con chi divideva la tomba. «Siamo oltre mille», rispose. «C’è il secondo Federico, c’è il Cardinale. Sugli altri non dico una parola».",
+     "c": [
+      "C’è poco tempo, e Farinata fa due nomi. Il primo è Federico II di Svevia, imperatore, l’uomo alla cui corte era nata la Scuola siciliana, quella di Jacopo da Lentini. Fra poco, nel canto XIII, un suo ministro lo chiamerà degno d’onore. Il secondo è Ottaviano degli Ubaldini, così potente che a quel tempo bastava dire «il Cardinale» e tutti capivano. Benvenuto da Imola racconta che un giorno, deluso dagli alleati ghibellini che non gli prestavano dei soldi, sbottò che se l’anima esisteva lui l’aveva persa mille volte per loro.",
+      "Nella stessa tomba riposano, per modo di dire, un imperatore, un cardinale, un capopartito e il padre di un poeta. Per sostenere che dopo la morte non ci sia niente, sembra dire il canto, bisognava essere gente importante. Sul resto Farinata chiude la bocca, «e de li altri mi taccio», e la reticenza lascia il lettore a contare i fantasmi."
+     ]
+    },
+    {
+     "a": 121,
+     "b": 136,
+     "p": "Poi sparì dentro la tomba. Tornai da Virgilio con quella profezia minacciosa nelle orecchie. Ci avviammo, e dopo un po’ lui mi domandò: «Come mai hai quella faccia?». Glielo raccontai. «Le cose che ti sono state dette contro non le dimenticare», mi ordinò, «e adesso stai bene attento». Alzò un dito. «Un giorno ti troverai di fronte alla luce dolce di una donna che con i suoi occhi belli vede ogni cosa. Sarà lei a spiegarti come andrà la tua vita». Quindi prese a sinistra. Ci staccammo dalle mura e ci dirigemmo verso l’interno, per una stradina che sbocca in una valle da cui saliva, fino a noi, un odore insopportabile.",
+     "c": [
+      "Farinata esce di scena com’era entrato, all’improvviso. Dante resta con la frase sulle cinquanta lune, e Virgilio lo trova «smarrito». La parola la conoscete dal terzo verso del poema. Allora era smarrita la strada, adesso è smarrito lui, perché ha saputo che perderà la casa.",
+      "Virgilio non lo consola e non minimizza. Gli dice di tenere a mente quello che ha sentito, e poi gli indica un momento, più avanti, in cui tutto avrà un senso, quando sarà davanti a Beatrice. Intanto alza il dito, come fanno i maestri quando la frase va ricordata. Nel Paradiso le cose andranno in modo un po’ diverso, perché a spiegargli l’esilio sarà un antenato, Cacciaguida, e Beatrice starà a guardare. Virgilio vede lontano, e anche lui non vede tutto.",
+      "Si può leggere questo finale pensando a chi riceve una notizia che gli cambierà la vita, la chiusura di una ditta, la fine di un contratto, una diagnosi. Qualcuno ti dice che capirai più avanti, e sul momento serve a poco. Virgilio fa la cosa più utile che si possa fare in quei casi, ricomincia a camminare e aspetta che l’altro lo segua.",
+      "L’ultimo verso è una puzza. «Spiacer suo lezzo», e dal basso arriva l’odore del settimo cerchio. Dopo la politica, la poesia e le profezie, Dante ci riporta con il naso dentro l’Inferno, e nel canto prossimo i due dovranno fermarsi proprio per abituarsi al fetore."
+     ]
+    }
+   ],
+   "a": 115,
+   "b": 136
+  }
+ ],
+ "dom": [
+  {
+   "q": "Rileggete i versi 7-9 e il verso 18. Che cosa chiede Dante, e che cosa vorrebbe chiedere?",
+   "r": "Chiede se si possono vedere le anime in generale, e vorrebbe sapere se c’è Farinata, di cui aveva domandato a Ciacco nel canto VI. Virgilio risponde a tutte e due le domande. Nota che il lettore capisce il segreto soltanto al v. 32, quando il nome viene pronunciato.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Seguite il dialogo dal v. 42 al v. 51. Chi vince questo primo scontro, e con quale parola?",
+   "r": "Farinata punta sulle due vittorie («per due fïate li dispersi»), Dante sui due ritorni («l’una e l’altra fïata») e sull’ironia di «arte». Per ora il punto è di Dante. Nota che i due si danno sulla voce senza insultarsi, e chiediti che cosa cambierebbe in un dibattito di oggi.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Cavalcante si affaccia al v. 53 e scompare al v. 72. Elencate tutto quello che fa con il corpo, e confrontatelo con Farinata.",
+   "r": "Sorge fino al mento, sta in ginocchio, guarda intorno, piange, scatta in piedi, grida, cade all’indietro. Farinata si alza una volta e poi resta fermo. Uno è fatto di movimenti e domande, l’altro di immobilità e affermazioni; il confronto prepara i vv. 73-75.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Farinata ha combattuto contro Firenze e poi l’ha salvata (vv. 85-93). Che giudizio ne dà Dante, e quale ne date voi?",
+   "r": "Dante gli ricorda la strage e gli lascia l’ultima parola; lo chiama magnanimo e lo tiene all’Inferno, per l’eresia.",
+   "o": [
+    "Chiediti se un gesto giusto compensi una guerra, e porta esempi di chi si è opposto al proprio gruppo quando il gruppo era tutto d’accordo, in un’azienda, in una squadra, in una classe."
+   ],
+   "i": 3
+  },
+  {
+   "q": "Perché Dante aveva esitato (vv. 70-71)? Cercate la spiegazione nei vv. 112-114, e dite se a voi sembra una scusa sufficiente.",
+   "r": "Credeva che i dannati conoscessero il presente e si era perso nel dubbio. C’è chi la trova convincente e chi osserva che davanti a un padre in lacrime si poteva rispondere subito. Si può allargare a situazioni di lavoro in cui un silenzio viene interpretato come una cattiva notizia, al telefono, in un ospedale, dopo un colloquio.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Virgilio ordina a Dante di conservare la profezia «contra te» (vv. 127-128). Voi preferireste saperla, una cosa così, o ignorarla?",
+   "r": "La domanda è personale, e basta che ciascuno dica una ragione. Si può tornare ai vv. 97-108 e osservare che i dannati conoscono il futuro e non ne ricavano nessuna consolazione, mentre Dante può ancora farne qualcosa, perché è vivo.",
+   "o": [],
+   "i": 5
+  },
+  {
+   "q": "Farinata e Cavalcante stanno nella stessa tomba e non si parlano mai. Con chi dei due vi sentite più in sintonia?",
+   "r": "Chi sceglie Farinata può citare la coerenza, l’amore per la città, il «viso aperto»; chi sceglie Cavalcante può citare il pianto e le tre domande. Tutti e due sono chiusi in una sola preoccupazione, e questo forse è un altro modo in cui Dante racconta il loro peccato.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante discute con un avversario, gli dà del voi e gli lascia dire la frase migliore. Che cosa manca, di questo, alle discussioni che sentite in giro?",
+   "r": "Possono emergere il rispetto, l’ascolto, la conoscenza dei fatti, il coraggio di firmare quello che si dice.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Cavalcante è convinto che basti l’ingegno (v. 59). Nella vostra esperienza di formazione e di lavoro, che cosa serve oltre al talento?",
+   "r": "Dante risponde «Da me stesso non vegno» (v. 61). Puoi nominare la costanza, un buon maestro, la fortuna, l’umiltà di chiedere aiuto, e collegare la risposta alla figura di Virgilio.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Ora sen va per un secreto calle,",
+  "tra ’l muro de la terra e li martìri,",
+  "lo mio maestro, e io dopo le spalle.",
+  "«O virtù somma, che per li empi giri",
+  "mi volvi», cominciai, «com’a te piace,",
+  "parlami, e sodisfammi a’ miei disiri.",
+  "La gente che per li sepolcri giace",
+  "potrebbesi veder? già son levati",
+  "tutt’i coperchi, e nessun guardia face».",
+  "E quelli a me: «Tutti saran serrati",
+  "quando di Iosafàt qui torneranno",
+  "coi corpi che là sù hanno lasciati.",
+  "Suo cimitero da questa parte hanno",
+  "con Epicuro tutti suoi seguaci,",
+  "che l’anima col corpo morta fanno.",
+  "Però a la dimanda che mi faci",
+  "quinc’entro satisfatto sarà tosto,",
+  "e al disio ancor che tu mi taci».",
+  "E io: «Buon duca, non tegno riposto",
+  "a te mio cuor se non per dicer poco,",
+  "e tu m’hai non pur mo a ciò disposto».",
+  "«O Tosco che per la città del foco",
+  "vivo ten vai così parlando onesto,",
+  "piacciati di restare in questo loco.",
+  "La tua loquela ti fa manifesto",
+  "di quella nobil patrïa natio,",
+  "a la qual forse fui troppo molesto».",
+  "Subitamente questo suono uscìo",
+  "d’una de l’arche; però m’accostai,",
+  "temendo, un poco più al duca mio.",
+  "Ed el mi disse: «Volgiti! Che fai?",
+  "Vedi là Farinata che s’è dritto:",
+  "da la cintola in sù tutto ’l vedrai».",
+  "Io avea già il mio viso nel suo fitto;",
+  "ed el s’ergea col petto e con la fronte",
+  "com’avesse l’inferno a gran dispitto.",
+  "E l’animose man del duca e pronte",
+  "mi pinser tra le sepulture a lui,",
+  "dicendo: «Le parole tue sien conte».",
+  "Com’io al piè de la sua tomba fui,",
+  "guardommi un poco, e poi, quasi sdegnoso,",
+  "mi dimandò: «Chi fuor li maggior tui?».",
+  "Io ch’era d’ubidir disideroso,",
+  "non gliel celai, ma tutto gliel’apersi;",
+  "ond’ei levò le ciglia un poco in suso;",
+  "poi disse: «Fieramente furo avversi",
+  "a me e ai miei primi e a mia parte,",
+  "sì che per due fïate li dispersi».",
+  "«S’ei fur cacciati, ei tornar d’ogne parte»,",
+  "rispuos’io lui, «l’una e l’altra fïata;",
+  "ma i vostri non appreser ben quell’arte».",
+  "Allor surse a la vista scoperchiata",
+  "un’ombra, lungo questa, infino al mento:",
+  "credo che s’era in ginocchie levata.",
+  "Dintorno mi guardò, come talento",
+  "avesse di veder s’altri era meco;",
+  "e poi che ’l sospecciar fu tutto spento,",
+  "piangendo disse: «Se per questo cieco",
+  "carcere vai per altezza d’ingegno,",
+  "mio figlio ov’è? e perché non è teco?».",
+  "E io a lui: «Da me stesso non vegno:",
+  "colui ch’attende là, per qui mi mena",
+  "forse cui Guido vostro ebbe a disdegno».",
+  "Le sue parole e ’l modo de la pena",
+  "m’avean di costui già letto il nome;",
+  "però fu la risposta così piena.",
+  "Di sùbito drizzato gridò: «Come?",
+  "dicesti ‘elli ebbe’? non viv’elli ancora?",
+  "non fiere li occhi suoi lo dolce lume?».",
+  "Quando s’accorse d’alcuna dimora",
+  "ch’io facëa dinanzi a la risposta,",
+  "supin ricadde e più non parve fora.",
+  "Ma quell’altro magnanimo, a cui posta",
+  "restato m’era, non mutò aspetto,",
+  "né mosse collo, né piegò sua costa;",
+  "e sé continüando al primo detto,",
+  "«S’elli han quell’arte», disse, «male appresa,",
+  "ciò mi tormenta più che questo letto.",
+  "Ma non cinquanta volte fia raccesa",
+  "la faccia de la donna che qui regge,",
+  "che tu saprai quanto quell’arte pesa.",
+  "E se tu mai nel dolce mondo regge,",
+  "dimmi: perché quel popolo è sì empio",
+  "incontr’a’ miei in ciascuna sua legge?».",
+  "Ond’io a lui: «Lo strazio e ’l grande scempio",
+  "che fece l’Arbia colorata in rosso,",
+  "tal orazion fa far nel nostro tempio».",
+  "Poi ch’ebbe sospirando il capo mosso,",
+  "«A ciò non fu’ io sol», disse, «né certo",
+  "sanza cagion con li altri sarei mosso.",
+  "Ma fu’ io solo, là dove sofferto",
+  "fu per ciascun di tòrre via Fiorenza,",
+  "colui che la difesi a viso aperto».",
+  "«Deh, se riposi mai vostra semenza»,",
+  "prega’ io lui, «solvetemi quel nodo",
+  "che qui ha ’nviluppata mia sentenza.",
+  "El par che voi veggiate, se ben odo,",
+  "dinanzi quel che ’l tempo seco adduce,",
+  "e nel presente tenete altro modo».",
+  "«Noi veggiam, come quei c’ha mala luce,",
+  "le cose», disse, «che ne son lontano;",
+  "cotanto ancor ne splende il sommo duce.",
+  "Quando s’appressano o son, tutto è vano",
+  "nostro intelletto; e s’altri non ci apporta,",
+  "nulla sapem di vostro stato umano.",
+  "Però comprender puoi che tutta morta",
+  "fia nostra conoscenza da quel punto",
+  "che del futuro fia chiusa la porta».",
+  "Allor, come di mia colpa compunto,",
+  "dissi: «Or direte dunque a quel caduto",
+  "che ’l suo nato è co’ vivi ancor congiunto;",
+  "e s’i’ fui, dianzi, a la risposta muto,",
+  "fate i saper che ’l fei perché pensava",
+  "già ne l’error che m’avete soluto».",
+  "E già ’l maestro mio mi richiamava;",
+  "per ch’i’ pregai lo spirto più avaccio",
+  "che mi dicesse chi con lu’ istava.",
+  "Dissemi: «Qui con più di mille giaccio:",
+  "qua dentro è ’l secondo Federico",
+  "e ’l Cardinale; e de li altri mi taccio».",
+  "Indi s’ascose; e io inver’ l’antico",
+  "poeta volsi i passi, ripensando",
+  "a quel parlar che mi parea nemico.",
+  "Elli si mosse; e poi, così andando,",
+  "mi disse: «Perché se’ tu sì smarrito?».",
+  "E io li sodisfeci al suo dimando.",
+  "«La mente tua conservi quel ch’udito",
+  "hai contra te», mi comandò quel saggio;",
+  "«e ora attendi qui», e drizzò ’l dito:",
+  "«quando sarai dinanzi al dolce raggio",
+  "di quella il cui bell’occhio tutto vede,",
+  "da lei saprai di tua vita il vïaggio».",
+  "Appresso mosse a man sinistra il piede:",
+  "lasciammo il muro e gimmo inver’ lo mezzo",
+  "per un sentier ch’a una valle fiede,",
+  "che ’nfin là sù facea spiacer suo lezzo."
+ ],
+ "gd": {
+  "q": "Confronta Farinata e Cavalcante. Perché Dante li mette nella stessa tomba?",
+  "b": "Farinata pensa alla politica, Cavalcante pensa al figlio. Il primo resta immobile e fiero, il secondo si affaccia, piange e ricade. Dante li mette vicini per far vedere due modi diversi di essere legati alla vita passata.",
+  "m": "Farinata «s’ergea col petto e con la fronte / com’avesse l’inferno a gran dispitto» (vv. 35-36), la prima cosa che chiede è chi fossero gli antenati di Dante, e ragiona per famiglie e per parti. Cavalcante spunta fino al mento, guarda se c’è qualcuno accanto a Dante e domanda «mio figlio ov’è? e perché non è teco?» (v. 60). Un verbo al passato, «elli ebbe» (v. 68), gli fa credere che Guido sia morto, e ricade supino. Farinata, che è suo consuocero, non muove il collo e riprende la frase dal punto in cui l’aveva lasciata. Lo stesso accostamento serve a mostrare la grandezza e il limite del primo, e la fragilità del secondo. Sono uniti dalla colpa, avere creduto che tutto finisse con la morte, e tutti e due restano incatenati a ciò che hanno lasciato.",
+  "a": "La scena è costruita come un dialogo teatrale con un’interruzione. Farinata entra con una voce improvvisa e con il voi reciproco, Cavalcante con un movimento in ginocchio e con domande spezzate. Auerbach, in uno dei saggi più noti di Mimesis, ha mostrato come il cambio di tono avvenga senza preparazione, con lo stacco di una sola battuta, e come i due personaggi conservino all’Inferno il carattere che avevano sulla Terra, reso più netto dall’eternità.\n\nIl legame fra i due è storico. Guido Cavalcanti aveva sposato Bice, figlia di Farinata, in uno di quei matrimoni che dovevano riconciliare guelfi e ghibellini. Farinata assiste quindi al dolore di un parente e «non mutò aspetto, / né mosse collo, né piegò sua costa» (vv. 74-75). La grandezza d’animo che Dante gli riconosce, «magnanimo» (v. 73), comprende anche questa durezza. Il suo tormento è un altro, che i suoi non abbiano imparato l’arte di tornare, e lo dice, «ciò mi tormenta più che questo letto» (v. 78).\n\nL’equivoco di Cavalcante prepara la spiegazione dottrinale. I dannati vedono «come quei c’ha mala luce» (v. 100), distinguono il futuro lontano e perdono ciò che si avvicina. Cavalcante sa che cosa accadrà fra anni e non sa se il figlio respira. Chi ha creduto soltanto alla vita terrena è escluso proprio dalla conoscenza di quella. Farinata chiude con una profezia sull’esilio di Dante (vv. 79-81), e il lettore si accorge che lui e il poeta, avversari in vita, si somigliano, perché tutti e due hanno amato una città che li ha cacciati."
+ },
+ "noti": [
+  {
+   "a": 67,
+   "b": 75,
+   "p": "Scattato subito in piedi, gridò: «Come? Hai detto \"ebbe\"? Non vive più? I suoi occhi non vedono più la dolce luce?». Quando si rese conto che io tardavo un po’ a rispondere, cadde all’indietro e non si fece più vedere. Ma quell’altro spirito grande, per il quale mi ero fermato, non cambiò espressione, non girò il collo e non piegò il busto.",
+   "s": "Cavalcante ha sentito un verbo al passato e conclude che suo figlio Guido è morto. Il silenzio di Dante, che dipende da un dubbio, gli sembra una conferma. Accanto a lui Farinata resta immobile come una statua, anche se Guido era suo genero. Dante mette vicini due modi opposti di stare all’Inferno, il dolore di un padre e la passione politica che non ascolta altro. Le negazioni ripetute dei vv. 74-75 fissano Farinata nella sua fermezza, che può sembrare grandezza e può sembrare chiusura."
+  },
+  {
+   "a": 85,
+   "b": 93,
+   "p": "E io a lui: «Il massacro che fece diventare rosso il fiume Arbia ci porta a prendere decisioni di questo tipo nel nostro consiglio». Lui sospirò, scosse la testa e disse: «In quell’occasione non ero da solo, e non mi sarei mosso con gli altri senza una ragione. Ma ero da solo quando tutti accettavano di cancellare Firenze, e io la difesi a viso aperto».",
+   "s": "Dante spiega perché Firenze continua a punire gli Uberti, la famiglia di Farinata. La causa è la battaglia di Montaperti del 1260, in cui i ghibellini sconfissero i guelfi fiorentini sulle rive dell’Arbia. Farinata risponde distinguendo due momenti, la battaglia, di cui condivide la responsabilità con altri, e il consiglio successivo, in cui da solo salvò la città. L’antitesi fra «non fu’ io sol» e «fu’ io solo» riassume la sua difesa. Dante, che sta per essere esiliato dalla stessa città, ascolta con rispetto un avversario."
+  }
+ ],
+ "parole": [
+  [
+   "«da la cintola in sù» (v. 33)",
+   "la parte di Farinata che si vede fuori dalla tomba",
+   "«dalla cintola in su», nelle descrizioni di una persona vista a metà"
+  ],
+  [
+   "«non mutò aspetto, / né mosse collo» (vv. 74-75)",
+   "l’immobilità di Farinata davanti al dolore di Cavalcante",
+   "si cita per chi resta impassibile o indifferente"
+  ],
+  [
+   "«a viso aperto» (v. 93)",
+   "il modo in cui Farinata difese Firenze",
+   "agire o parlare senza nascondersi, prendendosi la responsabilità"
+  ]
+ ],
+ "aned": [
+  [
+   "La rivoluzione ticinese dell’11 settembre 1890: assalto al palazzo governativo, morte del consigliere di Stato Luigi Rossi, invio del commissario federale Arnold Künzli, introduzione del sistema proporzionale per governo e parlamento (revisione del 1892)",
+   "Marco Marcacci, «Rivoluzione del 1890», Dizionario storico della Svizzera"
+  ],
+  [
+   "Le note di Gramsci sul canto decimo (Quaderno 4, scritte in carcere fra il 1930 e il 1932), con l’attenzione al dramma di Cavalcante e al verbo «ebbe»",
+   "Milena Russo, Roma TrE-Press"
+  ],
+  [
+   "La condanna postuma per eresia di Farinata e della moglie Adeleta nel 1283, con confisca dei beni ed esumazione delle ossa",
+   "Vieri Mazzoni, Dizionario Biografico degli Italiani, vol. 97, 2020; Donato Pirovano, «Arca»"
+  ],
+  [
+   "L’accento che fa riconoscere il paese, la domanda «da chi ti see?», il giornale tenuto lontano, il messaggio con il verbo al passato",
+   "esperienza comune, senza dati da verificare; la grafia dialettale varia da zona a zona"
+  ]
+ ],
+ "crit": "Dalle note e dalle schede SEI vengono il «secreto calle», Epicuro e l’accusa ai ghibellini, il valore di «onesto», l’esclusione degli Uberti, Proserpina e le cinquanta lune, la Lastra, il luogo dei consigli cittadini, la visiera alzata, la presbiopia, il «Cardinale» secondo Benvenuto. Dal Dante Lab vengono l’eco di Matteo 26, 73 notata da Guido da Pisa, la falsa modestia di «forse» (Cassell), il Cristo che esce dal sepolcro (Durling e Cassell), i tre fiorentini a cui Dante dà del voi, Eneide VI, 734 e III, 312, la doppia valenza di «magnanimo» (Scott), il rimando al Convivio (II, viii) e il ritorno di «smarrito». Da Milena Russo vengono le posizioni di De Sanctis, Gramsci e Contini; dal Dizionario Biografico la data del matrimonio di Bice e Guido (1267), le torri nella zona di piazza della Signoria, l’assenza di documenti sul convegno di Empoli. La morte di Guido nell’agosto del 1300 è in Pirovano; che fosse tornato già malato lo racconta Giovanni Villani, e la notizia va riscontrata sul testo della Cronica. I saggi e le note del Dante Lab sono stati letti in sintesi.",
+ "aperte": "Il «cui» del v. 63 (Virgilio, Beatrice o Dio); se l’ignoranza del presente riguardi tutti i dannati o soltanto gli eretici; il valore di «magnanimo»; se il convegno di Empoli si sia svolto come lo racconta Villani.",
+ "coll": "Ciacco in Inf. VI, 79; il silenzio imposto da Virgilio in Inf. III, 76-81; Brunetto Latini in Inf. XV; Pier delle Vigne e Federico II in Inf. XIII, 75; Bocca degli Abati e Montaperti in Inf. XXXII; la profezia completa dell’esilio in Par. XVII.",
+ "bib": [
+  "Vieri Mazzoni, «Uberti, Manente, detto Farinata», in Dizionario Biografico degli Italiani, vol. 97, 2020 (treccani.it).",
+  "Milena Russo, saggio sul canto decimo dell’Inferno nella moderna esegesi della Commedia, Roma TrE-Press (romatrepress.uniroma3.it), da cui dipendono le citazioni di De Sanctis, Gramsci e Contini.",
+  "Donato Pirovano, «Arca (Inferno 10)», nella serie «Cento parole per cento canti», Università di Milano (air.unimi.it).",
+  "Note a Inferno X, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Ora il mio maestro avanza per un sentiero nascosto (*secreto calle*), fra il muro della città (*terra*) e le tombe dei tormenti (*martìri*), e io gli vado dietro (*dopo le spalle*).",
+  "«O altissima virtù, che mi fai girare (*volvi*) come vuoi tu per questi cerchi crudeli (*empi giri*)», cominciai, «parlami, e accontenta i miei desideri.",
+  "Si potrebbe vedere la gente stesa (*giace*) in questi sepolcri? I coperchi sono già tutti alzati (*levati*), e nessuno fa la guardia».",
+  "E lui a me: «Verranno tutti chiusi (*serrati*) quando le anime torneranno qui dalla valle di Giosafat con i corpi che hanno lasciato lassù.",
+  "Da questa parte hanno il loro cimitero Epicuro e tutti i suoi seguaci, per i quali l’anima muore insieme al corpo (*l’anima col corpo morta fanno*).",
+  "Perciò alla domanda che mi fai avrai presto (*tosto*) una risposta qui dentro (*quinc’entro*), e anche al desiderio che non mi dici (*mi taci*)».",
+  "E io: «Buona guida, non ti nascondo (*non tegno riposto*) il mio cuore se non per parlare poco (*per dicer poco*), e sei tu che, non soltanto adesso (*non pur mo*), mi hai abituato a farlo».",
+  "«O Toscano (*Tosco*) che vai vivo per la città del fuoco, e parli in modo così nobile (*onesto*), ti faccia piacere fermarti (*restare*) in questo punto.",
+  "Il tuo modo di parlare (*loquela*) mostra chiaramente (*ti fa manifesto*) che sei nato (*natio*) in quella nobile patria a cui forse ho fatto troppo male (*fui troppo molesto*)».",
+  "Queste parole (*questo suono*) uscirono all’improvviso da una delle tombe (*arche*); e così, impaurito, mi strinsi un po’ di più alla mia guida.",
+  "E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi (*s’è dritto*): lo vedrai tutto, dalla cintura in su».",
+  "Io avevo già piantato (*fitto*) i miei occhi nei suoi; e lui si innalzava (*s’ergea*) con il petto e con la fronte, come se avesse per l’Inferno un grande disprezzo (*dispitto*).",
+  "E le mani della guida, incoraggianti (*animose*) e svelte, mi spinsero fra le sepolture fino a lui, mentre diceva: «Scegli parole adatte (*sien conte*)».",
+  "Quando fui ai piedi della sua tomba, mi guardò un poco, e poi, quasi con sdegno, mi chiese: «Chi furono i tuoi antenati (*maggior*)?».",
+  "Io, che volevo ubbidire, non glieli nascosi (*non gliel celai*), anzi gli dissi tutto apertamente (*gliel’apersi*); e allora lui sollevò un poco le sopracciglia;",
+  "poi disse: «Furono nemici feroci (*Fieramente furo avversi*) miei, dei miei vecchi (*primi*) e del mio partito (*parte*), tanto che due volte (*due fïate*) li mandai via dispersi».",
+  "«Se furono cacciati, tornarono da tutte le parti», gli risposi, «sia la prima sia la seconda volta; i vostri invece quell’arte non l’hanno imparata bene».",
+  "Allora, dall’apertura (*vista*) scoperchiata, spuntò accanto a lui (*lungo questa*) un’altra ombra, fino al mento: credo che si fosse tirata su in ginocchio.",
+  "Guardò intorno a me, come se avesse voglia (*talento*) di vedere se c’era qualcuno con me; e quando la sua supposizione (*sospecciar*) fu svanita del tutto,",
+  "disse piangendo: «Se vai per questo carcere buio (*cieco*) grazie all’altezza del tuo ingegno, dov’è mio figlio? E perché non è con te?».",
+  "E io a lui: «Non vengo di mia iniziativa (*Da me stesso*): colui che aspetta là mi porta per questa via, forse da colei che il vostro Guido disprezzò (*ebbe a disdegno*)».",
+  "Le sue parole e il genere di pena mi avevano già fatto leggere il suo nome; per questo la mia risposta fu così precisa (*piena*).",
+  "Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce (*lume*) non colpisce (*non fiere*) più i suoi occhi?».",
+  "Quando si accorse di un certo indugio (*dimora*) che facevo prima di rispondergli, ricadde all’indietro (*supin*) e non si mostrò più fuori (*più non parve fora*).",
+  "Ma quell’altro, dall’animo grande (*magnanimo*), per desiderio del quale (*a cui posta*) mi ero fermato, non cambiò espressione, non girò il collo, non piegò il fianco (*costa*);",
+  "e, riprendendo il discorso di prima (*primo detto*), disse: «Se hanno imparato male quell’arte, questo mi tormenta più del letto in cui sto.",
+  "Ma la faccia della donna che regna qui, la luna, non si sarà riaccesa (*fia raccesa*) cinquanta volte, che saprai anche tu quanto è dura (*pesa*) quell’arte.",
+  "E, ti auguro di tornare (*regge*) nel dolce mondo, dimmi: perché quel popolo è così spietato (*empio*) verso i miei in ogni sua legge?».",
+  "E io a lui: «Il massacro (*strazio*) e la grande strage (*scempio*) che tinsero di rosso l’Arbia fanno prendere decisioni simili (*tal orazion*) nel nostro consiglio (*tempio*)».",
+  "Dopo aver scosso (*mosso*) la testa sospirando, disse: «A quello non partecipai da solo, e di sicuro un motivo (*cagion*) per muovermi con gli altri l’avevo (*certo*).",
+  "Ma fui io solo, là dove tutti accettavano (*sofferto fu*) di cancellare (*tòrre via*) Firenze, a difenderla a viso aperto».",
+  "«Ah, possano trovare pace un giorno i vostri discendenti (*semenza*)», lo pregai, «scioglietemi quel nodo che qui ha aggrovigliato (*’nviluppata*) il mio giudizio (*sentenza*).",
+  "Sembra (*El par*), se sento bene, che vediate in anticipo (*dinanzi*) ciò che il tempo porta (*adduce*) con sé, e che con il presente per voi sia diverso (*altro modo*)».",
+  "«Noi vediamo, come chi ha la vista cattiva (*mala luce*), le cose», disse, «che ci sono lontane; soltanto fin lì (*cotanto*) la guida suprema (*sommo duce*), Dio, ci fa ancora luce.",
+  "Quando si avvicinano (*s’appressano*) o ci sono già, la nostra mente non serve a nulla (*è vano*); e se nessuno viene a informarci (*non ci apporta*), non sappiamo niente della vostra condizione di uomini.",
+  "Puoi capire, quindi, che la nostra conoscenza sarà del tutto morta dal momento (*punto*) in cui si chiuderà la porta del futuro».",
+  "Allora, come pentito (*compunto*) della mia colpa, dissi: «Dite dunque a quello che è ricaduto che suo figlio (*nato*) sta ancora insieme ai vivi;",
+  "e se prima (*dianzi*) rimasi muto alla sua risposta, fategli sapere che fu perché avevo già la testa nel dubbio (*error*) che mi avete risolto (*soluto*)».",
+  "E ormai il mio maestro mi richiamava; perciò pregai lo spirito di dirmi più in fretta (*avaccio*) chi stava lì con lui.",
+  "Mi disse: «Sono steso qui con più di mille: qua dentro ci sono Federico II e il Cardinale; degli altri non parlo (*mi taccio*)».",
+  "Poi (*Indi*) si nascose; e io rivolsi i passi verso l’antico poeta, ripensando a quelle parole che mi sembravano ostili (*nemico*).",
+  "Lui si mosse; e poi, mentre camminavamo, mi disse: «Perché sei così turbato (*smarrito*)?». E io risposi per intero alla sua domanda (*li sodisfeci*).",
+  "«La tua memoria (*mente*) conservi quello che hai sentito contro di te», mi ordinò quel saggio; «e adesso ascolta bene (*attendi qui*)», e alzò (*drizzò*) il dito:",
+  "«quando sarai davanti alla dolce luce (*raggio*) di Beatrice, i cui begli occhi vedono tutto, da lei saprai il cammino della tua vita».",
+  "Dopo (*Appresso*) girò i passi a sinistra: lasciammo il muro e andammo (*gimmo*) verso il centro, per un sentiero che finisce (*fiede*) in una valle,",
+  "la quale fin lassù faceva sentire il fastidio della sua puzza (*lezzo*)."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=UwdhcBTIgN8",
+  "b": [
+   [
+    "Tutto Dante, spiegazione e lettura (64 min)",
+    "https://archive.org/details/tutto-dante-roberto-benigni/10%29+Canto+X.mp4"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "10-109",
+   32,
+   36,
+   "Farinata si alza dalla tomba"
+  ]
+ ],
+ "fig": [
+  [
+   "Apostrofe",
+   4,
+   4,
+   [
+    "_«O virtù somma,_ che per li empi giri"
+   ],
+   "Dante si rivolge a Virgilio come alla saggezza in persona; Farinata riconosce un compatriota dall’accento."
+  ],
+  [
+   "Perifrasi",
+   14,
+   15,
+   [
+    "con Epicuro tutti _suoi seguaci,_",
+    "_che l’anima col corpo morta fanno._"
+   ],
+   "Gli epicurei, Proserpina (che è anche la luna), Dio, Cavalcante e Beatrice sono indicati con una caratteristica o con un gesto."
+  ],
+  [
+   "Apostrofe",
+   22,
+   22,
+   [
+    "_«O Tosco_ che per la città del foco"
+   ],
+   "Dante si rivolge a Virgilio come alla saggezza in persona; Farinata riconosce un compatriota dall’accento."
+  ],
+  [
+   "Eufemismo",
+   27,
+   27,
+   [
+    "a la qual _forse fui troppo molesto»._"
+   ],
+   "Farinata ammette di avere fatto del male a Firenze, e lo fa con un «forse» e con un aggettivo quasi gentile."
+  ],
+  [
+   "Similitudine",
+   36,
+   36,
+   [
+    "_com’avesse l’inferno a gran dispitto._"
+   ],
+   "Farinata sembra disprezzare perfino l’Inferno, Cavalcante si guarda intorno come chi cerca qualcuno, i dannati vedono il tempo come un presbite vede le cose."
+  ],
+  [
+   "Polisindeto",
+   47,
+   47,
+   [
+    "_a me e ai miei primi e a mia parte,_"
+   ],
+   "L’odio si allarga a ogni «e», dalla persona alla famiglia e dalla famiglia al partito."
+  ],
+  [
+   "Ironia",
+   51,
+   51,
+   [
+    "ma i vostri _non appreser ben quell’arte»._"
+   ],
+   "Tornare dall’esilio diventa un mestiere, e Dante fa notare a Farinata che i suoi non lo hanno imparato."
+  ],
+  [
+   "Similitudine",
+   55,
+   56,
+   [
+    "Dintorno mi guardò, _come talento_",
+    "_avesse_ di veder s’altri era meco;"
+   ],
+   "Farinata sembra disprezzare perfino l’Inferno, Cavalcante si guarda intorno come chi cerca qualcuno, i dannati vedono il tempo come un presbite vede le cose."
+  ],
+  [
+   "Metafora",
+   58,
+   59,
+   [
+    "piangendo disse: «Se per questo _cieco_",
+    "_carcere_ vai per altezza d’ingegno,"
+   ],
+   "L’Inferno è una prigione buia, la tomba rovente un letto, il dubbio un nodo, il consiglio di Firenze una chiesa in cui si prega contro qualcuno, il futuro una porta che si chiuderà."
+  ],
+  [
+   "Enjambement",
+   58,
+   59,
+   [
+    "piangendo disse: «Se per questo _cieco_",
+    "_carcere_ vai per altezza d’ingegno,"
+   ],
+   "La voce di Cavalcante si spezza su «cieco»; il verbo resta sospeso mentre tutti accettano la distruzione di Firenze."
+  ],
+  [
+   "Climax",
+   67,
+   69,
+   [
+    "Di sùbito drizzato gridò: _«Come?_",
+    "dicesti ‘elli ebbe’? _non viv’elli ancora?_",
+    "_non fiere li occhi suoi lo dolce lume?»._"
+   ],
+   "Le domande di Cavalcante si accorciano e poi si aprono, dallo stupore alla certezza che il figlio sia morto."
+  ],
+  [
+   "Anafora",
+   74,
+   75,
+   [
+    "restato m’era, _non mutò_ aspetto,",
+    "_né mosse_ collo, _né piegò_ sua costa;"
+   ],
+   "La negazione ripetuta fa di Farinata una statua."
+  ],
+  [
+   "Metafora",
+   78,
+   78,
+   [
+    "ciò mi tormenta più che _questo letto._"
+   ],
+   "L’Inferno è una prigione buia, la tomba rovente un letto, il dubbio un nodo, il consiglio di Firenze una chiesa in cui si prega contro qualcuno, il futuro una porta che si chiuderà."
+  ],
+  [
+   "Perifrasi",
+   80,
+   80,
+   [
+    "la faccia de _la donna che qui regge,_"
+   ],
+   "Gli epicurei, Proserpina (che è anche la luna), Dio, Cavalcante e Beatrice sono indicati con una caratteristica o con un gesto."
+  ],
+  [
+   "Iperbole",
+   86,
+   86,
+   [
+    "che fece _l’Arbia colorata in rosso,_"
+   ],
+   "Il sangue della battaglia di Montaperti ha cambiato colore a un fiume."
+  ],
+  [
+   "Metafora",
+   87,
+   87,
+   [
+    "_tal orazion_ fa far nel nostro _tempio»._"
+   ],
+   "L’Inferno è una prigione buia, la tomba rovente un letto, il dubbio un nodo, il consiglio di Firenze una chiesa in cui si prega contro qualcuno, il futuro una porta che si chiuderà."
+  ],
+  [
+   "Antitesi",
+   89,
+   91,
+   [
+    "«A ciò _non fu’ io sol»,_ disse, «né certo",
+    "sanza cagion con li altri sarei mosso.",
+    "Ma _fu’ io solo,_ là dove sofferto"
+   ],
+   "Farinata rovescia la stessa frase, e divide la colpa con gli altri mentre il merito lo tiene per sé; i dannati vedono il futuro e sono ciechi davanti al presente."
+  ],
+  [
+   "Enjambement",
+   91,
+   92,
+   [
+    "Ma _fu’_ io solo, là dove _sofferto_",
+    "fu per ciascun di tòrre via Fiorenza,"
+   ],
+   "La voce di Cavalcante si spezza su «cieco»; il verbo resta sospeso mentre tutti accettano la distruzione di Firenze."
+  ],
+  [
+   "Metafora",
+   95,
+   95,
+   [
+    "prega’ io lui, «solvetemi quel _nodo_"
+   ],
+   "L’Inferno è una prigione buia, la tomba rovente un letto, il dubbio un nodo, il consiglio di Firenze una chiesa in cui si prega contro qualcuno, il futuro una porta che si chiuderà."
+  ],
+  [
+   "Antitesi",
+   98,
+   99,
+   [
+    "dinanzi _quel che ’l tempo seco adduce,_",
+    "e _nel presente_ tenete altro modo»."
+   ],
+   "Farinata rovescia la stessa frase, e divide la colpa con gli altri mentre il merito lo tiene per sé; i dannati vedono il futuro e sono ciechi davanti al presente."
+  ],
+  [
+   "Similitudine",
+   100,
+   100,
+   [
+    "«Noi veggiam, _come quei c’ha mala luce,_"
+   ],
+   "Farinata sembra disprezzare perfino l’Inferno, Cavalcante si guarda intorno come chi cerca qualcuno, i dannati vedono il tempo come un presbite vede le cose."
+  ],
+  [
+   "Perifrasi",
+   102,
+   102,
+   [
+    "cotanto ancor ne splende _il sommo duce._"
+   ],
+   "Gli epicurei, Proserpina (che è anche la luna), Dio, Cavalcante e Beatrice sono indicati con una caratteristica o con un gesto."
+  ],
+  [
+   "Metafora",
+   108,
+   108,
+   [
+    "che _del futuro fia chiusa la porta»._"
+   ],
+   "L’Inferno è una prigione buia, la tomba rovente un letto, il dubbio un nodo, il consiglio di Firenze una chiesa in cui si prega contro qualcuno, il futuro una porta che si chiuderà."
+  ],
+  [
+   "Perifrasi",
+   110,
+   110,
+   [
+    "dissi: «Or direte dunque a _quel caduto_"
+   ],
+   "Gli epicurei, Proserpina (che è anche la luna), Dio, Cavalcante e Beatrice sono indicati con una caratteristica o con un gesto."
+  ],
+  [
+   "Reticenza",
+   120,
+   120,
+   [
+    "e ’l Cardinale; _e de li altri mi taccio»._"
+   ],
+   "Fatti due nomi importanti, Farinata tace, e nella tomba restano più di mille sconosciuti."
+  ],
+  [
+   "Enjambement",
+   121,
+   122,
+   [
+    "Indi s’ascose; e io inver’ _l’antico_",
+    "_poeta_ volsi i passi, ripensando"
+   ],
+   "La voce di Cavalcante si spezza su «cieco»; il verbo resta sospeso mentre tutti accettano la distruzione di Firenze."
+  ],
+  [
+   "Perifrasi",
+   131,
+   131,
+   [
+    "di _quella il cui bell’occhio tutto vede,_"
+   ],
+   "Gli epicurei, Proserpina (che è anche la luna), Dio, Cavalcante e Beatrice sono indicati con una caratteristica o con un gesto."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c10.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è sepolto nella parte del cerchio in cui si trovano Dante e Virgilio (vv. 13-15)?",
+   "o": [
+    "Gli uomini di Chiesa che hanno venduto le cose sacre",
+    "I soldati morti nella battaglia di Montaperti, vincitori e vinti insieme",
+    "Epicuro e quelli che credevano l’anima mortale come il corpo",
+    "I fiorentini che sono stati cacciati dalla loro città"
+   ],
+   "a": 2,
+   "s": "Per loro l’anima muore insieme al corpo (v. 15). Il contrappasso li chiude vivi nella morte, dentro una tomba che sarà sigillata dopo il giudizio universale (vv. 10-12)."
+  },
+  {
+   "id": "c10.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Da che cosa Farinata riconosce Dante come fiorentino (vv. 22-27)?",
+   "o": [
+    "Dal vestito che porta addosso",
+    "Dal modo in cui si è inchinato alla tomba",
+    "Dal nome che Virgilio ha pronunciato",
+    "Dal suo modo di parlare"
+   ],
+   "a": 3,
+   "s": "«La tua loquela ti fa manifesto» (v. 25). L’accento lo tradisce prima ancora che i due si vedano in faccia."
+  },
+  {
+   "id": "c10.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Come appare Farinata (vv. 31-36 e 73-75)?",
+   "o": [
+    "Curvo sotto il peso del coperchio, che sta cercando di sollevare",
+    "Sdraiato, mentre si lamenta per il calore del fuoco",
+    "In ginocchio, con la testa che spunta appena dal bordo della tomba",
+    "Dritto in piedi, fiero, immobile anche davanti al dolore degli altri"
+   ],
+   "a": 3,
+   "s": "Si vede «da la cintola in sù» (v. 33) e sembra disprezzare l’Inferno (v. 36). In ginocchio sta l’altra ombra, quella di Cavalcante (v. 54)."
+  },
+  {
+   "id": "c10.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Farinata e Dante litigano (vv. 42-51)?",
+   "o": [
+    "Perché Dante ha calpestato la sua tomba senza accorgersene",
+    "Perché Dante non crede che lui sia davvero Farinata",
+    "Perché Farinata vuole sapere la data della propria liberazione",
+    "Perché le loro famiglie stavano in due partiti nemici"
+   ],
+   "a": 3,
+   "s": "Gli antenati di Dante erano guelfi, Farinata era il capo dei ghibellini. Lui ricorda di averli cacciati due volte, e Dante ribatte che sono sempre tornati (vv. 46-51)."
+  },
+  {
+   "id": "c10.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa chiede l’ombra che si affaccia accanto a Farinata (vv. 52-60)?",
+   "o": [
+    "Se anche lui potrà uscire dall’Inferno insieme a Virgilio",
+    "Se Dante può portare un messaggio alla moglie rimasta sola",
+    "Dove si trova suo figlio, e perché non è lì con Dante",
+    "Se Firenze è ancora governata dai suoi amici"
+   ],
+   "a": 2,
+   "s": "È Cavalcante, padre del poeta Guido Cavalcanti, l’amico più caro di Dante. Pensa che il viaggio sia un premio per «altezza d’ingegno» (v. 59), e quindi spetti anche a suo figlio."
+  },
+  {
+   "id": "c10.6",
+   "k": "mc",
+   "l": 3,
+   "q": "Perché Cavalcante ricade nella tomba (vv. 67-72)?",
+   "o": [
+    "Perché Farinata lo spinge giù con un gesto d’impazienza",
+    "Perché crede che suo figlio sia morto",
+    "Perché il tempo concesso ai dannati per parlare è terminato",
+    "Perché Dante gli dice che Guido lo ha dimenticato da anni"
+   ],
+   "a": 1,
+   "s": "Dante ha usato il passato «ebbe» (v. 63) e poi ha esitato a rispondere. Cavalcante interpreta il verbo e il silenzio nel modo peggiore."
+  },
+  {
+   "id": "c10.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa predice Farinata a Dante (vv. 79-81)?",
+   "o": [
+    "Che scoprirà quanto è difficile tornare dall’esilio",
+    "Che diventerà il capo dei guelfi e tornerà vincitore",
+    "Che rivedrà Beatrice dopo cinquanta giorni di cammino",
+    "Che entro cinquant’anni Firenze sarà distrutta dai ghibellini"
+   ],
+   "a": 0,
+   "s": "Cinquanta lune sono poco più di quattro anni. È una delle prime profezie sull’esilio, e riprende con amarezza l’«arte» di tornare di cui avevano discusso ai vv. 49-51."
+  },
+  {
+   "id": "c10.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Di che cosa va fiero Farinata (vv. 88-93)?",
+   "o": [
+    "Di essersi opposto da solo alla distruzione di Firenze",
+    "Di avere vinto da solo la battaglia sul fiume Arbia",
+    "Di avere perdonato i guelfi che lo avevano offeso in passato",
+    "Di avere costruito le mura che proteggono ancora la città"
+   ],
+   "a": 0,
+   "s": "Dopo Montaperti gli altri ghibellini volevano radere al suolo Firenze, e lui la difese «a viso aperto» (v. 93). La responsabilità della battaglia, invece, la divide con gli altri (vv. 89-90)."
+  },
+  {
+   "id": "c10.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa riescono a vedere i dannati (vv. 97-108)?",
+   "o": [
+    "Soltanto il passato, come chi sfoglia un vecchio album",
+    "Il futuro lontano, mentre il presente resta loro nascosto",
+    "Niente, perché Dio ha tolto loro ogni forma di conoscenza",
+    "Tutto quello che succede sulla terra nel momento in cui succede"
+   ],
+   "a": 1,
+   "s": "Vedono come i presbiti, bene da lontano e male da vicino (vv. 100-104). Quando il tempo finirà non ci sarà più futuro, e la loro conoscenza sarà «tutta morta» (v. 106)."
+  },
+  {
+   "id": "c10.10",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante non aveva risposto subito a Cavalcante (vv. 109-114)?",
+   "o": [
+    "Perché era confuso dal dubbio che Farinata ha appena chiarito",
+    "Perché Virgilio gli aveva ordinato di scegliere bene le parole",
+    "Perché sapeva che Guido era morto e non osava dirlo al padre",
+    "Perché non voleva parlare davanti a Farinata, nemico di Guido"
+   ],
+   "a": 0,
+   "s": "Pensava che i dannati conoscessero il presente. Adesso chiede a Farinata di far sapere al padre che Guido è vivo (vv. 110-111)."
+  },
+  {
+   "id": "c10.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi altro si trova nella tomba di Farinata (vv. 118-120)?",
+   "o": [
+    "Papa Anastasio e gli altri eretici dei primi secoli",
+    "Papa Bonifacio VIII e i capi dei guelfi neri di Firenze",
+    "Il poeta Guido Cavalcanti e il conte Ugolino della Gherardesca",
+    "L’imperatore Federico II e un cardinale, insieme a molti altri"
+   ],
+   "a": 3,
+   "s": "Con lui ci sono «più di mille» (v. 118). «’l Cardinale» per antonomasia è di solito identificato con Ottaviano degli Ubaldini, vicino ai ghibellini."
+  },
+  {
+   "id": "c10.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa Virgilio quando vede Dante turbato (vv. 124-132)?",
+   "o": [
+    "Gli consiglia di dimenticare subito le parole di un dannato",
+    "Torna indietro a chiedere spiegazioni a Farinata",
+    "Gli spiega parola per parola il significato della profezia",
+    "Gli dice di ricordare, perché capirà tutto davanti a Beatrice"
+   ],
+   "a": 3,
+   "s": "«La mente tua conservi quel ch’udito / hai contra te» (vv. 127-128). Nel Paradiso, in realtà, a chiarire la profezia sarà Cacciaguida, un antenato di Dante."
+  },
+  {
+   "id": "c10.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Farinata riconosce Dante dal modo di parlare.",
+   "a": 1,
+   "s": "«La tua loquela ti fa manifesto» (v. 25)."
+  },
+  {
+   "id": "c10.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Guido Cavalcanti è già morto al momento del viaggio.",
+   "a": 0,
+   "s": "È vivo, e Dante lo fa sapere al padre attraverso Farinata (vv. 109-114). Morirà pochi mesi dopo, nell’agosto del 1300."
+  },
+  {
+   "id": "c10.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Farinata ha difeso Firenze quando gli altri ghibellini volevano distruggerla.",
+   "a": 1,
+   "s": "Fu lui solo «colui che la difesi a viso aperto» (v. 93)."
+  },
+  {
+   "id": "c10.16",
+   "k": "vf",
+   "l": 1,
+   "q": "I dannati conoscono bene ciò che accade nel presente sulla Terra.",
+   "a": 0,
+   "s": "Vedono le cose lontane, e quando si avvicinano «tutto è vano / nostro intelletto» (vv. 103-104)."
+  },
+  {
+   "id": "c10.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali personaggi si trovano nelle tombe di questo cerchio?",
+   "o": [
+    [
+     "Epicuro",
+     1
+    ],
+    [
+     "Guido Cavalcanti",
+     0
+    ],
+    [
+     "Brunetto Latini",
+     0
+    ],
+    [
+     "L’imperatore Federico II",
+     1
+    ],
+    [
+     "Cavalcante de’ Cavalcanti",
+     1
+    ],
+    [
+     "Farinata degli Uberti",
+     1
+    ]
+   ],
+   "s": "Epicuro è nominato al v. 14, Federico II al v. 119. Guido è vivo, Brunetto Latini si incontra nel canto XV."
+  },
+  {
+   "id": "c10.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Quante volte Farinata dice di avere disperso i guelfi?",
+   "a": 2,
+   "s": "«Sì che per due fïate li dispersi» (v. 48), nel 1248 e nel 1260. Dante gli risponde che i suoi tornarono tutte e due le volte."
+  },
+  {
+   "id": "c10.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il capo ghibellino che si alza dalla tomba",
+   "a": [
+    "Farinata degli Uberti",
+    "farinata"
+   ]
+  },
+  {
+   "id": "c10.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il figlio che Cavalcante cerca accanto a Dante",
+   "a": [
+    "Guido Cavalcanti",
+    "guido"
+   ]
+  },
+  {
+   "id": "c10.21",
+   "k": "br",
+   "l": 2,
+   "q": "Il fiume che si colorò di rosso nella battaglia di Montaperti",
+   "a": [
+    "l'Arbia",
+    "arbia"
+   ]
+  },
+  {
+   "id": "c10.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Un sentiero fra il muro e le tombe",
+    "Farinata, dalla cintola in su",
+    "Un padre in ginocchio",
+    "L’arte di tornare",
+    "Che cosa vedono i dannati",
+    "Il cammino riprende"
+   ],
+   "y": [
+    "vv. 1-21",
+    "vv. 22-51",
+    "vv. 52-72",
+    "vv. 73-93",
+    "vv. 94-114",
+    "vv. 115-136"
+   ]
+  },
+  {
+   "id": "c10.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 67-75.",
+   "fmt": "v",
+   "a": 67,
+   "b": 75,
+   "v": [
+    "Di sùbito drizzato gridò: «{{Come}}?",
+    "dicesti ‘elli ebbe’? non viv’elli ancora?",
+    "non fiere li occhi suoi lo dolce lume?».",
+    "Quando s’accorse d’alcuna dimora",
+    "ch’io facëa dinanzi a la {{risposta}},",
+    "supin ricadde e più non parve {{fora}}.",
+    "Ma quell’altro magnanimo, a cui posta",
+    "restato m’era, non mutò {{aspetto}},",
+    "né mosse collo, né piegò sua {{costa}};"
+   ],
+   "alt": [
+    [
+     "nome",
+     "torneranno"
+    ],
+    [
+     "costa",
+     "vïaggio"
+    ],
+    [
+     "ancora",
+     "accostai"
+    ],
+    [
+     "dispitto",
+     "levati"
+    ],
+    [
+     "risposta",
+     "suso"
+    ]
+   ],
+   "ex": [
+    "faci",
+    "umano",
+    "disposto"
+   ]
+  },
+  {
+   "id": "c10.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 85-93.",
+   "fmt": "v",
+   "a": 85,
+   "b": 93,
+   "v": [
+    "Ond’io a lui: «Lo strazio e ’l grande scempio",
+    "che fece l’Arbia colorata in {{rosso}},",
+    "tal orazion fa far nel nostro {{tempio}}».",
+    "Poi ch’ebbe sospirando il capo mosso,",
+    "«A ciò non fu’ io sol», disse, «né {{certo}}",
+    "sanza cagion con li altri sarei {{mosso}}.",
+    "Ma fu’ io solo, là dove sofferto",
+    "fu per ciascun di tòrre via {{Fiorenza}},",
+    "colui che la difesi a viso aperto»."
+   ],
+   "alt": [
+    [
+     "mosso",
+     "certo"
+    ],
+    [
+     "empio",
+     "scoperchiata"
+    ],
+    [
+     "sofferto",
+     "dispitto"
+    ],
+    [
+     "rosso",
+     "mena"
+    ],
+    [
+     "semenza",
+     "ripensando"
+    ]
+   ],
+   "ex": [
+    "faci",
+    "dispitto",
+    "adduce"
+   ]
+  },
+  {
+   "id": "c10.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "Ora sen va per un secreto {{calle}},",
+    "tra ’l muro de la terra e li martìri,",
+    "lo mio maestro, e io dopo le {{spalle}}.",
+    "«O virtù somma, che per li empi {{giri}}",
+    "mi volvi», cominciai, «com’a te {{piace}},",
+    "parlami, e sodisfammi a’ miei {{disiri}}.",
+    "La gente che per li sepolcri giace",
+    "potrebbesi veder? già son levati",
+    "tutt’i coperchi, e nessun guardia face»."
+   ],
+   "alt": [
+    [
+     "spalle",
+     "scempio"
+    ],
+    [
+     "calle",
+     "fora"
+    ],
+    [
+     "disiri",
+     "tempio"
+    ],
+    [
+     "face",
+     "spento"
+    ],
+    [
+     "giri",
+     "compunto"
+    ]
+   ],
+   "ex": [
+    "certo",
+    "Fiorenza",
+    "Come"
+   ]
+  },
+  {
+   "id": "c10.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 10-18.",
+   "fmt": "v",
+   "a": 10,
+   "b": 18,
+   "v": [
+    "E quelli a me: «Tutti saran {{serrati}}",
+    "quando di Iosafàt qui torneranno",
+    "coi corpi che là sù hanno {{lasciati}}.",
+    "Suo cimitero da questa parte {{hanno}}",
+    "con Epicuro tutti suoi {{seguaci}},",
+    "che l’anima col corpo morta fanno.",
+    "Però a la dimanda che mi {{faci}}",
+    "quinc’entro satisfatto sarà tosto,",
+    "e al disio ancor che tu mi taci»."
+   ],
+   "alt": [
+    [
+     "lasciati",
+     "ingegno"
+    ],
+    [
+     "levati",
+     "apporta"
+    ],
+    [
+     "fanno",
+     "udito"
+    ],
+    [
+     "taci",
+     "risposta"
+    ],
+    [
+     "taci",
+     "lezzo"
+    ]
+   ],
+   "ex": [
+    "levata",
+    "antico",
+    "martìri"
+   ]
+  },
+  {
+   "id": "c10.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 64-72 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Le sue parole e il genere di pena mi avevano già fatto leggere il suo nome; per questo la mia risposta fu così precisa ({{piena}}). Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce ({{lume}}) non colpisce ({{non fiere}}) più i suoi occhi?». Quando si accorse di un certo indugio ({{dimora}}) che facevo prima di rispondergli, ricadde all’indietro ({{supin}}) e non si mostrò più fuori."
+   ],
+   "alt": [
+    [
+     "volvi",
+     "empi giri"
+    ],
+    [
+     "fitto",
+     "dinanzi"
+    ],
+    [
+     "fitto",
+     "adduce"
+    ],
+    [
+     "onesto",
+     "s’è dritto"
+    ],
+    [
+     "cieco",
+     "fiede"
+    ]
+   ],
+   "ex": [
+    "sommo duce",
+    "strazio",
+    "maggior"
+   ],
+   "a": 64,
+   "b": 72
+  },
+  {
+   "id": "c10.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 52-60 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Allora, dall’apertura ({{vista}}) scoperchiata, spuntò accanto a lui ({{lungo questa}}) un’altra ombra, fino al mento: credo che si fosse tirata su in ginocchio. Guardò intorno a me, come se avesse voglia ({{talento}}) di vedere se c’era qualcuno con me; e quando la sua supposizione ({{sospecciar}}) fu svanita del tutto, disse piangendo: «Se vai per questo carcere buio ({{cieco}}) grazie all’altezza del tuo ingegno, dov’è mio figlio? E perché non è con te?»."
+   ],
+   "alt": [
+    [
+     "parte",
+     "animose"
+    ],
+    [
+     "raggio",
+     "volvi"
+    ],
+    [
+     "è vano",
+     "avaccio"
+    ],
+    [
+     "gliel’apersi",
+     "’nviluppata"
+    ],
+    [
+     "fitto",
+     "maggior"
+    ]
+   ],
+   "ex": [
+    "mala luce",
+    "gliel’apersi",
+    "secreto calle"
+   ],
+   "a": 52,
+   "b": 60
+  },
+  {
+   "id": "c10.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "«O virtù somma, che per li empi giri / mi volvi», cominciai, «com’a te piace, / parlami, e sodisfammi a’ miei disiri.",
+     "«O altissima virtù, che mi fai girare come vuoi tu per questi cerchi crudeli», cominciai, «parlami, e accontenta i miei desideri."
+    ],
+    [
+     "Di sùbito drizzato gridò: «Come? / dicesti ‘elli ebbe’? non viv’elli ancora? / non fiere li occhi suoi lo dolce lume?».",
+     "Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce non colpisce più i suoi occhi?»."
+    ],
+    [
+     "Ma fu’ io solo, là dove sofferto / fu per ciascun di tòrre via Fiorenza, / colui che la difesi a viso aperto».",
+     "Ma fui io solo, là dove tutti accettavano di cancellare Firenze, a difenderla a viso aperto»."
+    ],
+    [
+     "El par che voi veggiate, se ben odo, / dinanzi quel che ’l tempo seco adduce, / e nel presente tenete altro modo».",
+     "Sembra, se sento bene, che vediate in anticipo ciò che il tempo porta con sé, e che con il presente per voi sia diverso»."
+    ]
+   ],
+   "s": "I versi sono 4-6, 67-69, 91-93, 97-99."
+  },
+  {
+   "id": "c10.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "E l’animose man del duca e pronte / mi pinser tra le sepulture a lui, / dicendo: «Le parole tue sien conte».",
+    "Com’io al piè de la sua tomba fui, / guardommi un poco, e poi, quasi sdegnoso, / mi dimandò: «Chi fuor li maggior tui?».",
+    "Io ch’era d’ubidir disideroso, / non gliel celai, ma tutto gliel’apersi; / ond’ei levò le ciglia un poco in suso;",
+    "poi disse: «Fieramente furo avversi / a me e ai miei primi e a mia parte, / sì che per due fïate li dispersi».",
+    "«S’ei fur cacciati, ei tornar d’ogne parte», / rispuos’io lui, «l’una e l’altra fïata; / ma i vostri non appreser ben quell’arte»."
+   ],
+   "y": [
+    "vv. 37-39",
+    "vv. 40-42",
+    "vv. 43-45",
+    "vv. 46-48",
+    "vv. 49-51"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c10.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "con Epicuro tutti _suoi seguaci,_",
+    "_che l’anima col corpo morta fanno._"
+   ],
+   "a": 14,
+   "s": "Gli epicurei, Proserpina (che è anche la luna), Dio, Cavalcante e Beatrice sono indicati con una caratteristica o con un gesto.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c10.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "ciò mi tormenta più che _questo letto._"
+   ],
+   "a": 78,
+   "s": "L’Inferno è una prigione buia, la tomba rovente un letto, il dubbio un nodo, il consiglio di Firenze una chiesa in cui si prega contro qualcuno, il futuro una porta che si chiuderà.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c10.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’ironia.",
+   "v": [
+    "ma i vostri _non appreser ben quell’arte»._"
+   ],
+   "a": 51,
+   "s": "Tornare dall’esilio diventa un mestiere, e Dante fa notare a Farinata che i suoi non lo hanno imparato.",
+   "f": "Ironia"
+  },
+  {
+   "id": "c10.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "che fece _l’Arbia colorata in rosso,_ (v. 86)",
+     "Iperbole"
+    ],
+    [
+     "«Noi veggiam, _come quei c’ha mala luce,_ (v. 100)",
+     "Similitudine"
+    ],
+    [
+     "con Epicuro tutti _suoi seguaci,_ / _che l’anima col corpo morta fanno._ (v. 14)",
+     "Perifrasi"
+    ],
+    [
+     "dinanzi _quel che ’l tempo seco adduce,_ / e _nel presente_ tenete altro modo». (v. 98)",
+     "Antitesi"
+    ],
+    [
+     "Di sùbito drizzato gridò: _«Come?_ / dicesti ‘elli ebbe’? _non viv’elli ancora?_ / _non fiere li occhi suoi lo dolce lume?»._ (v. 67)",
+     "Climax"
+    ]
+   ]
+  },
+  {
+   "id": "c10.35",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni espressione al significato che ha nel canto.",
+   "c": [
+    [
+     "«da la cintola in sù» (v. 33)",
+     "la parte di Farinata che si vede fuori dalla tomba"
+    ],
+    [
+     "«non mutò aspetto, / né mosse collo» (vv. 74-75)",
+     "l’immobilità di Farinata davanti al dolore di Cavalcante"
+    ],
+    [
+     "«a viso aperto» (v. 93)",
+     "il modo in cui Farinata difese Firenze"
+    ]
+   ]
+  },
+  {
+   "id": "c10.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Virgilio respinge Filippo Argenti",
+    "Ciacco parla di Firenze",
+    "Dante spezza un ramo, e il tronco grida",
+    "Farinata si alza dalla tomba"
+   ],
+   "a": 3,
+   "im": "10-109",
+   "s": "Canto X, vv. 32-36."
+  },
+  {
+   "id": "c10.37",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "10-109",
+   "z": [
+    [
+     "Farinata",
+     24,
+     53,
+     46,
+     77
+    ],
+    [
+     "I due poeti",
+     51,
+     20,
+     84,
+     60
+    ],
+    [
+     "Il fuoco della tomba",
+     47,
+     70,
+     82,
+     84
+    ]
+   ],
+   "s": "Farinata si alza dalla tomba, vv. 32-36."
+  },
+  {
+   "id": "c10.38",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca il dannato che «s’ergea col petto e con la fronte».",
+   "im": "10-109",
+   "z": [
+    [
+     24,
+     53,
+     46,
+     77
+    ]
+   ],
+   "s": "Farinata. Farinata si alza dalla tomba, vv. 32-36."
+  }
+ ]
+}

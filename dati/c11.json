@@ -1,0 +1,1420 @@
+{
+ "n": 11,
+ "r": "XI",
+ "t": "L’ordine dell’Inferno",
+ "br": "Dal burrone sale un odore insopportabile, e i due si fermano accanto alla tomba di papa Anastasio per abituarsi. Virgilio usa la sosta per spiegare come è fatto l’Inferno. Più in basso ci sono i violenti, divisi in tre gironi, poi i fraudolenti e infine i traditori. La frode è peggiore della forza, perché usa l’intelligenza, che appartiene solo all’uomo. Fuori da Dite stanno gli incontinenti, che offendono meno Dio. Dante chiede anche perché l’usura sia peccato, e Virgilio parla del lavoro come di un’attività vicina a quella di Dio.",
+ "pt": [
+  "I peccati si dividono in incontinenza, violenza e frode, dal meno grave al più grave.",
+  "La frode è «de l’uom proprio male», e chi tradisce chi si fida sta sul fondo.",
+  "Virgilio si appoggia ad Aristotele, all’Etica e alla Fisica, e alla Genesi.",
+  "L’usuraio guadagna senza lavorare, e offende quindi la natura e l’arte, cioè il lavoro."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Il bordo interno del cerchio VI, sopra l’orlo dell’abisso"
+  ],
+  [
+   "Custode",
+   "Nessuno"
+  ],
+  [
+   "Peccatori",
+   "Eretici; nella tomba vicina, papa Anastasio II"
+  ],
+  [
+   "Pena",
+   "Sono sepolti in tombe arroventate dal fuoco"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso le quattro del mattino"
+  ]
+ ],
+ "contr": "Nessuna pena nuova compare in questo canto, e il tema diventa la misura di tutte le pene. Virgilio spiega il criterio con cui le colpe sono state messe in ordine, dalla meno grave alla più grave, e quindi anche perché ciascuna si trovi a quella profondità. È la pagina che dà un senso alla parola giustizia nell’Inferno di Dante.",
+ "intro": [
+  "Nel canto XI non succede quasi niente. Dante e Virgilio si siedono dietro una tomba, aspettano che il naso si abitui a una puzza terribile, e nel frattempo la guida spiega all’allievo com’è fatto l’Inferno. Chi ama l’azione può restare deluso, eppure senza questa lezione non capiremmo perché un ladro stia più in basso di un assassino.",
+  "Quando si comincia un lavoro nuovo, prima di toccare le macchine, qualcuno ci porta in una stanza e ci spiega dove siamo. Ci mostra la pianta dell’edificio, i reparti, chi risponde a chi, quali zone sono pericolose. Di solito ci annoiamo un poco, e qualche giorno dopo siamo contenti di averlo ascoltato. Il canto XI è quella riunione.",
+  "Arriva in un punto preciso. Dante ha attraversato i primi cinque cerchi, è entrato nella città di Dite, ha parlato con Farinata e con Cavalcante, e davanti a lui si apre la parte più profonda dell’Inferno. Ha visto molte cose e non ha ancora capito secondo quale regola siano disposte. Gli antichi lettori si accorsero subito dell’importanza di questa pausa. Pietro Alighieri, il figlio del poeta, diceva che il canto funziona come una glossa, una nota esplicativa a tutta la cantica.",
+  "Vi propongo di leggerlo con una domanda in testa, che è anche quella dei nostri codici penali. Che cosa rende una colpa più grave di un’altra? Il danno che provoca, l’intenzione di chi la commette, il tipo di vittima? Virgilio ha una risposta precisa, e voi potete non essere d’accordo con lui."
+ ],
+ "parti": [
+  {
+   "t": "L’odore dell’abisso",
+   "bl": [
+    {
+     "a": 1,
+     "b": 9,
+     "p": "Arrivammo sull’orlo di un alto dirupo, formato da un cerchio di grandi pietre spaccate, sopra un ammasso di anime punite più duramente; e lì, per l’eccesso orribile di puzza che l’abisso profondo manda fuori, ci tirammo indietro dietro il coperchio di una grande tomba, dove vidi una scritta che diceva: «Custodisco papa Anastasio, che Fotino portò fuori dalla strada giusta».",
+     "c": [
+      "Il canto precedente finiva con un cattivo odore, e questo comincia con uno peggiore. Donato Pirovano osserva che di cerchio in cerchio la puzza aumenta, secondo un’idea molto diffusa nel Medioevo, per la quale il peccato puzza. Dante ne fa un uso concreto. Chi ha lavorato in una stalla, in una cucina o in un centro di raccolta dei rifiuti sa che un odore può fermare una persona come un muro, e qui i due viaggiatori indietreggiano davvero, «ci raccostammo, in dietro».",
+      "Si riparano dietro il coperchio di una tomba, e la tomba parla. La lapide si presenta da sola in prima persona, con una prosopopea, «Anastasio papa guardo», custodisco papa Anastasio. È la prima volta che nell’Inferno troviamo un papa con il suo nome. Nel canto VII ce n’erano parecchi fra gli avari, tutti irriconoscibili, e nel canto III qualcuno aveva intravisto un papa fra gli ignavi senza che Dante lo nominasse.",
+      "Anastasio II governò la Chiesa alla fine del V secolo, e fu accusato di essere stato troppo indulgente con Fotino, un diacono greco legato a un gruppo considerato eretico, che riconosceva in Cristo soltanto la natura divina. Gli storici di oggi vedono la vicenda in modo diverso, come un tentativo di pace fra cristiani divisi, e qualcuno ha pensato anche a una confusione con un imperatore che portava lo stesso nome. Dante si fidava delle raccolte di diritto canonico che aveva a disposizione. A noi interessa il gesto. Un papa può stare all’Inferno come chiunque altro, e glielo ricorda una pietra."
+     ]
+    },
+    {
+     "a": 10,
+     "b": 15,
+     "p": "«Dobbiamo scendere con calma, così che il nostro olfatto prima si abitui un poco a questo brutto fiato; poi non ci faremo più caso». Così disse il maestro; e io gli dissi: «Trova un modo di compensare, perché il tempo non vada perduto». E lui: «Vedi che ci sto pensando».",
+     "c": [
+      "Virgilio ha un consiglio da persona esperta, e anche esatto. Il naso si abitua, e dopo qualche minuto smette di avvertire un odore costante. È la ragione per cui chi lavora in un panificio non sente più il profumo del pane, e chi fuma non si accorge di come sa la sua giacca.",
+      "Dante risponde con la mentalità di chi è cresciuto in una città di mercanti, e chiede «compenso», qualcosa in cambio dei minuti persi. Il tempo è una spesa, e deve rendere. Anche il metro aiuta, perché «non passi» sta alla fine di un verso e «perduto» all’inizio del seguente, isolato e un po’ minaccioso."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 15
+  },
+  {
+   "t": "La forza e la frode",
+   "bl": [
+    {
+     "a": 16,
+     "b": 27,
+     "p": "«Figlio mio», cominciò poi a dire, «dentro queste rocce ci sono tre cerchi più piccoli, uno sotto l’altro, come quelli che stai lasciando. Sono tutti pieni di spiriti maledetti; ma perché poi ti basti guardarli, senti come e perché sono ammassati lì. Ogni cattiveria che il cielo odia ha come scopo un’ingiustizia, e chiunque abbia questo scopo fa del male a qualcuno con la forza oppure con l’inganno. Siccome però l’inganno è un male tipico dell’uomo, a Dio dispiace di più; e per questo i fraudolenti stanno più in basso, e un dolore maggiore li assale».",
+     "c": [
+      "La lezione comincia dal generale. I cerchi che restano sono tre, più stretti dei precedenti, perché l’Inferno ha la forma di un imbuto. Tutte le colpe punite da qui in giù hanno una cosa in comune, la «malizia», che in italiano antico non aveva niente di furbesco e voleva dire volontà di fare il male. Il suo scopo è l’«ingiuria», altra parola che inganna, perché qui significa ingiustizia, danno al diritto di qualcuno.",
+      "Poi Virgilio divide. Il male si fa «o con forza o con frode». Era una distinzione classica, e Dante la trovava in Cicerone, che paragonava la violenza al leone e l’inganno alla volpe. Fra le due la frode è peggiore, e il motivo sorprende. Anche un animale può aggredire, mentre per ingannare serve la ragione, cioè la cosa migliore che abbiamo. Chi truffa usa per fare del male lo strumento che gli era stato dato per capire il bene.",
+      "Le nostre reazioni vanno spesso nella direzione opposta. Una rapina con il coltello ci spaventa più di una telefonata in cui qualcuno finge di essere nostro nipote o un poliziotto e svuota il conto a una persona anziana. Chi ha visto da vicino una vittima di quel tipo di truffa, però, sa che oltre ai soldi quella persona ha perso la fiducia in sé e negli altri, e che fatica molto a ritrovarla."
+     ]
+    },
+    {
+     "a": 28,
+     "b": 39,
+     "p": "«Il primo cerchio è tutto dei violenti; ma siccome la violenza si può fare a tre persone, è costruito e diviso in tre gironi. Si può fare violenza a Dio, a sé stessi e al prossimo, voglio dire a loro e alle loro cose, come sentirai con un ragionamento chiaro. Al prossimo si possono dare una morte violenta e ferite dolorose, e ai suoi beni si possono portare rovine, incendi ed estorsioni; per questo il primo girone tormenta, in gruppi diversi, gli assassini e chiunque colpisce a torto, i saccheggiatori e i predoni».",
+     "c": [
+      "Virgilio procede come chi compila uno schema ad albero. La violenza si divide secondo chi la subisce, che può essere il prossimo, sé stessi oppure Dio. Poi ciascuno di questi rami si divide ancora in due, perché si può colpire la persona e si possono colpire le sue cose. Il metodo era quello delle università medievali, dove si partiva da un principio e si scendeva verso i casi particolari senza saltare nessun passaggio.",
+      "Il primo girone è il più facile da capire. Ci stanno gli omicidi e chi ferisce, i «guastatori», che devastano, e i predoni, che portano via con la forza. Li vedremo nel canto XII, immersi in un fiume di sangue. «Tollette» è una parola da esattori, e indica i soldi presi con la minaccia. Chi ha studiato la storia dei signorotti medievali ci riconosce un’abitudine, e chi legge la cronaca la riconosce sotto il nome di pizzo."
+     ]
+    },
+    {
+     "a": 40,
+     "b": 51,
+     "p": "«Un uomo può usare violenza contro di sé e contro i suoi beni; e perciò nel secondo girone è giusto che si penta, inutilmente, chiunque priva sé stesso del vostro mondo, gioca d’azzardo e consuma il suo patrimonio, e piange là dove dovrebbe essere contento. Si può fare violenza a Dio, negandolo nel cuore e bestemmiandolo, e disprezzando la natura e la sua bontà; e perciò il girone più piccolo mette il suo marchio su Sodoma e su Caorsa, e su chi parla disprezzando Dio nel suo cuore».",
+     "c": [
+      "Nel secondo girone stanno le persone che hanno rivolto la violenza contro sé stesse. Virgilio usa una perifrasi piena di riguardo, «qualunque priva sé del vostro mondo», e il canto XIII darà loro la parola. Dante segue la dottrina della Chiesa del suo tempo, per la quale la vita è un bene ricevuto e nessuno può disporne. Noi oggi sappiamo quanto dolore e quanta malattia ci sia spesso dietro quel gesto, e usiamo parole diverse. Lo stesso poeta, nel canto XIII, ne sentirà una tale compassione da non riuscire a parlare.",
+      "Accanto a loro Virgilio mette chi «biscazza e fonde la sua facultade», chi gioca d’azzardo e scioglie il proprio patrimonio come si scioglie un metallo. Dal verbo si riconosce la nostra bisca. La terzina si chiude con un’antitesi, «piange là dov’esser de’ giocondo», perché quei beni erano stati dati per vivere contenti.",
+      "Nel terzo girone ci sono i violenti contro Dio, e due di loro sono indicati con il nome di una città. Sodoma, nel racconto della Genesi, viene distrutta dal fuoco, e la tradizione cristiana ne ha ricavato il nome con cui condannava i rapporti fra persone dello stesso sesso. È una condanna che apparteneva alla cultura di Dante e che la nostra società ha abbandonato. Vale la pena sapere fin d’ora che nei canti XV e XVI i personaggi puniti per questo saranno fra i più rispettati dell’Inferno, a cominciare dal suo maestro Brunetto Latini. Caorsa è Cahors, una città della Francia del sud da cui venivano molti prestatori di denaro, e sta per l’usura. Per capire che cosa c’entri con Dio dovremo aspettare che Dante lo chieda."
+     ]
+    }
+   ],
+   "a": 16,
+   "b": 51
+  },
+  {
+   "t": "Ingannare chi si fida",
+   "bl": [
+    {
+     "a": 52,
+     "b": 66,
+     "p": "«La frode, che rimorde a ogni coscienza, si può usare contro chi si fida e contro chi non ha nessuna fiducia in tasca. Questo secondo modo sembra tagliare soltanto il legame d’amore che crea la natura; perciò nel secondo cerchio fanno il nido ipocrisia, adulazioni e chi fa incantesimi, falsità, furto e vendita di cose sacre, ruffiani, corrotti e altra sporcizia del genere. Con l’altro modo si dimentica l’amore che crea la natura e anche quello che vi si aggiunge dopo, dal quale nasce una fiducia speciale; perciò nel cerchio più piccolo, dove si trova il centro dell’universo su cui siede Dite, chiunque tradisce è tormentato in eterno».",
+     "c": [
+      "Anche la frode si divide in due, e il criterio è la fiducia. Dante la tratta come denaro contante, perché chi diffida «fidanza non imborsa», non si mette in tasca nessuna fiducia. Se un venditore sconosciuto mi imbroglia, ha spezzato il legame generico che unisce gli esseri umani, quello per cui a un estraneo che chiede un’informazione rispondiamo volentieri. Se mi imbroglia mio fratello, il mio socio o la persona che ho ospitato in casa, ha spezzato anche un secondo legame, quello che si era costruito con il tempo. È la «fede spezïal», la fiducia particolare.",
+      "Per la prima categoria Virgilio fa un elenco disordinato, ipocriti, adulatori, maghi, falsari, ladri, simoniaci, ruffiani, barattieri, e alla fine perde la pazienza e butta tutto in un sacco, «e simile lordura». Sono i peccati di Malebolge, il cerchio ottavo, che occuperà tredici canti. I commentatori hanno notato che mancano due categorie, i consiglieri di frode e i seminatori di discordia, che incontreremo lo stesso. Può essere che sul momento Dante non le avesse ancora decise.",
+      "La seconda categoria è una sola, il tradimento, e sta nel punto più basso dell’universo, «in su che Dite siede». Anche noi facciamo questa differenza. Un cliente che non paga ci fa arrabbiare, un amico che non restituisce i soldi ci cambia il modo di guardarlo. Per Dante quella delusione ha un posto preciso, il ghiaccio in fondo a tutto."
+     ]
+    }
+   ],
+   "a": 52,
+   "b": 66
+  },
+  {
+   "t": "Perché gli altri stanno fuori",
+   "bl": [
+    {
+     "a": 67,
+     "b": 75,
+     "p": "E io: «Maestro, la tua spiegazione procede in modo molto chiaro, e distingue molto bene questo abisso e il popolo che contiene. Ma dimmi: quelli della palude fangosa, quelli trascinati dal vento, quelli battuti dalla pioggia e quelli che si scontrano con parole così aspre, perché non sono puniti dentro la città rossa, se Dio è in collera con loro? E se non lo è, perché sono ridotti in quel modo?».",
+     "c": [
+      "L’allievo fa un complimento e subito dopo un’obiezione, che è il modo migliore di dimostrare che si è ascoltato. Ripassa i cerchi già visti attraverso le pene, il fango degli iracondi, il vento dei lussuriosi, la pioggia dei golosi, gli insulti degli avari e dei prodighi, e poi pone un’alternativa rigorosa. Dio è in collera con loro, e allora dovrebbero stare dentro. Oppure non lo è, e allora non dovrebbero essere puniti. In logica si chiama dilemma, e sembra senza uscita."
+     ]
+    },
+    {
+     "a": 76,
+     "b": 90,
+     "p": "E lui a me: «Perché il tuo ingegno esce così tanto di strada rispetto al solito? O la tua mente guarda da un’altra parte? Non ti ricordi le parole con cui la tua Etica tratta a fondo le tre disposizioni che il cielo non vuole, incontinenza, malizia e la folle bestialità? E che l’incontinenza offende meno Dio e si guadagna un biasimo minore? Se consideri bene questa affermazione, e ti richiami alla mente chi sono quelli che scontano la pena più in alto, fuori di qui, vedrai bene perché sono separati da questi malvagi, e perché la vendetta di Dio li martella con meno ira».",
+     "c": [
+      "Virgilio si spazientisce. «Delira», in origine, voleva dire uscire dal solco mentre si ara, e «la tua Etica» è detto come si direbbe a un apprendista «sta scritto nel tuo manuale». Il libro è l’Etica Nicomachea di Aristotele, che Dante conosceva a fondo. Lì si trova la distinzione che scioglie il dilemma. C’è chi fa il male perché non riesce a trattenersi, e c’è chi lo fa perché lo ha deciso. Il primo è incontinente, ha ceduto a un desiderio che in sé non era cattivo. Il secondo ha usato la testa.",
+      "Anche noi distinguiamo, in tribunale e in famiglia. Chi mangia tutta la torta perché non sa resistere e chi la nasconde per far incolpare il fratello non si prendono lo stesso rimprovero. Il danno alla torta è identico, e quello che cambia è la volontà.",
+      "Resta una parola difficile, la «matta / bestialitade». La maggior parte degli interpreti, ricorda Pirovano, la identifica con la violenza del settimo cerchio, mentre altri studiosi, seguendo Francesco Mazzoni, pensano al tradimento, il gradino più basso. La questione è aperta, e Zygmunt Barański sostiene perfino che i due passi del canto si contraddicano. L’espressione ha avuto fortuna, e Boccaccio la riprese nell’ultima novella del Decameron per definire la crudeltà di un marito."
+     ]
+    }
+   ],
+   "a": 67,
+   "b": 90
+  },
+  {
+   "t": "Il lavoro e l’usura",
+   "bl": [
+    {
+     "a": 91,
+     "b": 96,
+     "p": "«O sole che guarisci ogni vista annebbiata, mi rendi così contento quando sciogli un dubbio che dubitare mi piace non meno che sapere. Torna ancora un poco indietro», dissi, «al punto in cui dici che l’usura offende la bontà di Dio, e scioglimi il nodo».",
+     "c": [
+      "Il rimprovero non ha scoraggiato Dante, che risponde con un’apostrofe e con una delle dichiarazioni più simpatiche del poema. Dubitare gli piace quanto sapere, perché ogni dubbio gli procura una spiegazione. Molti si vergognano di fare domande, per paura di sembrare lenti, e Dante in un canto solo ne fa due e se ne vanta. La seconda riguarda una cosa detta di sfuggita, il prestito a interesse, che a lui sembra fuori posto in mezzo ai bestemmiatori."
+     ]
+    },
+    {
+     "a": 97,
+     "b": 111,
+     "p": "«La filosofia», mi disse, «a chi la capisce, fa notare in più di un punto che la natura prende il suo corso dalla mente di Dio e dal suo modo di agire; e se leggi bene la tua Fisica, troverai, dopo non molte pagine, che il vostro lavoro, per quanto può, segue la natura come l’allievo segue il maestro; così il vostro lavoro è quasi un nipote di Dio. Da questi due, se ti ricordi l’inizio della Genesi, gli uomini devono ricavare di che vivere e di che migliorare; e siccome l’usuraio segue un’altra via, disprezza la natura in sé e in quello che la segue, perché mette la sua speranza in altro».",
+     "c": [
+      "In questi versi «arte» vuol dire lavoro, mestiere, capacità di fare bene una cosa. Voi avete un attestato che certifica proprio questo, e Virgilio vi sta attribuendo una parentela illustre. La natura, dice, è figlia di Dio. Il lavoro umano impara dalla natura «come ’l maestro fa ’l discente», come un apprendista dal suo formatore, e perciò è figlio della natura. Se il conto torna, il lavoro è nipote di Dio. Chi costruisce un tetto, cura un malato o ripara un motore prosegue, nel suo piccolo, l’opera della creazione.",
+      "Adesso il caso dell’usuraio si chiarisce. La Genesi dice che l’uomo vivrà del frutto della terra e del sudore della fronte, quindi di natura e di lavoro. Chi presta a interesse lascia che sia il denaro a fare altro denaro, mentre lui aspetta seduto. Lo vedremo seduto davvero, nel canto XVII, con una borsa appesa al collo.",
+      "Per la Chiesa del tempo era usura qualunque somma restituita in più rispetto a quella prestata, anche piccola. Nei fatti il credito serviva a tutti, e i principi e le città concedevano permessi speciali a chi lo praticava. Anche nelle città svizzere, dal Duecento in avanti, lavoravano prestatori ebrei, lombardi e «caorsini», cioè originari proprio di Cahors, e gli interessi potevano superare il trenta per cento. Firenze, la città di Dante, viveva di banche. Quando scriveva queste terzine stava criticando i suoi vicini di casa.",
+      "Noi abbiamo cambiato idea, e consideriamo normale che un prestito costi qualcosa. Abbiamo conservato però l’idea che ci sia un limite. La legge svizzera fissa un tasso massimo per i crediti al consumo, che dal 1° gennaio 2026 è del 10 per cento per i prestiti in contanti e del 12 per cento per le carte di credito, e un contratto che lo supera è nullo. Chi ha comprato qualcosa a rate, magari il primo telefono o la prima automobile, sa che il totale da restituire è più alto del prezzo scritto in vetrina."
+     ]
+    },
+    {
+     "a": 112,
+     "b": 115,
+     "p": "«Ma adesso seguimi, perché ho voglia di andare; i Pesci guizzano sull’orizzonte, il Carro sta tutto disteso sopra il Coro, e il punto da cui si scende è ancora lontano».",
+     "c": [
+      "La lezione finisce come finiscono le lezioni, con qualcuno che guarda l’ora. Virgilio la legge nelle stelle, che sotto terra non può vedere. La costellazione dei Pesci sta sorgendo, il Carro dell’Orsa Maggiore è sdraiato in direzione del Coro, il vento di nord-ovest, e sono quindi circa le quattro del mattino. I Pesci «guizzan», e per un attimo, in mezzo a tanta filosofia e a tanta puzza, si intravede qualcosa di vivo che si muove nell’acqua scura del cielo.",
+      "Poi i due si alzano. Il naso si è abituato, la mappa è chiara, e da qui in avanti Dante saprà sempre in quale reparto si trova."
+     ]
+    }
+   ],
+   "a": 91,
+   "b": 115
+  }
+ ],
+ "dom": [
+  {
+   "q": "Perché Dante ferma il racconto proprio qui, e quale giustificazione trova per farlo?",
+   "r": "La giustificazione è la puzza (vv. 4-5 e 10-12), un motivo fisico e credibile. La ragione vera è che il lettore ha bisogno di una mappa prima di scendere. Nota che un buon narratore nasconde le spiegazioni dentro una situazione, invece di interrompere la storia con una lezione.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Secondo il v. 25 la frode è «de l’uom proprio male». Siete d’accordo con Virgilio quando dice che ingannare è più grave che usare la forza?",
+   "r": "Prima si chiarisce il ragionamento, cioè che l’inganno richiede la ragione. Poi si raccolgono le obiezioni, perché la violenza lascia ferite fisiche e può uccidere. Si può distinguere fra la gravità del danno e la gravità dell’intenzione, e chiedere quale delle due dovrebbe pesare di più in un tribunale.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Completate lo schema dei vv. 28-51. Quali sono le tre vittime possibili della violenza, e che cosa significa fare violenza «in lor cose»?",
+   "r": "Il prossimo (vv. 34-39), sé stessi (vv. 40-45), Dio (vv. 46-51). Per ciascuno si colpisce la persona o ciò che le appartiene, quindi i beni altrui, i propri beni, la natura e il lavoro, che appartengono a Dio.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Qual è la differenza fra i due tipi di frode dei vv. 52-66? Cercate un esempio di oggi per ciascuno.",
+   "r": "La differenza sta nel rapporto fra chi inganna e chi è ingannato (vv. 53-54 e 61-63). Un esempio per il primo tipo è un annuncio falso in rete, per il secondo un contabile che ruba all’azienda di famiglia in cui lavora da vent’anni.",
+   "o": [
+    "Chiediti quale dei due lascia più conseguenze."
+   ],
+   "i": 2
+  },
+  {
+   "q": "Riformulate con parole vostre il dubbio di Dante (vv. 70-75) e la risposta di Virgilio (vv. 82-90). Vi convince l’idea che una colpa commessa per debolezza sia meno grave?",
+   "r": "Il dubbio è perché alcuni dannati stiano fuori dalle mura; la risposta è che l’incontinenza offende meno della volontà di nuocere. Si possono portare casi in cui la debolezza provoca danni enormi, come chi si mette al volante dopo aver bevuto, e chiedere dove lo metterebbe Virgilio. Il testo non offre una soluzione pronta, e la discussione può restare aperta.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Nei vv. 97-111 Virgilio dice che il lavoro imita la natura ed è «quasi» nipote di Dio. Nel mestiere che conoscete, dove vedete questa somiglianza?",
+   "r": "Puoi pensare a un muratore che sfrutta il peso delle pietre, a una cuoca che usa la fermentazione, a un’infermiera che aiuta un corpo a guarire da solo. Il «quasi» del v. 105 ricorda che il paragone ha un limite.",
+   "o": [
+    "Chiediti se esistono lavori in cui si guadagna senza produrre niente, e come li giudichiamo."
+   ],
+   "i": 4
+  },
+  {
+   "q": "Se doveste costruire voi una scala delle colpe, quale criterio usereste, il danno provocato, l’intenzione o il tradimento della fiducia?",
+   "r": "Virgilio mette al primo posto l’uso della ragione per nuocere (v. 25) e la fiducia tradita (vv. 61-66). I nostri codici guardano sia al risultato sia alla volontà.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante considera sospetto il denaro che nasce dal denaro. Nel mondo di oggi, in cui anche le nostre pensioni sono investite, che cosa resta di valido in quel sospetto?",
+   "r": "Si può ricordare che una parte di ogni stipendio viene messa da parte e investita, quindi siamo tutti, in piccolo, dei prestatori. Resta la domanda sul limite (il tasso massimo fissato dalla legge) e sulla differenza fra un prestito che aiuta e uno che schiaccia. Il tema dei debiti va trattato in generale.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Il canto è una spiegazione lunga trenta terzine. Vi è servita, oppure avreste preferito scoprire le regole dell’Inferno strada facendo?",
+   "r": "Chi preferisce la mappa può dire che adesso i canti successivi saranno più chiari; chi preferisce la scoperta può dire che così si perde la sorpresa. La domanda riguarda anche il modo di imparare un mestiere, con la teoria prima o con la pratica prima.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "In su l’estremità d’un’alta ripa",
+  "che facevan gran pietre rotte in cerchio,",
+  "venimmo sopra più crudele stipa;",
+  "e quivi, per l’orribile soperchio",
+  "del puzzo che ’l profondo abisso gitta,",
+  "ci raccostammo, in dietro, ad un coperchio",
+  "d’un grand’avello, ov’io vidi una scritta",
+  "che dicea: ‘Anastasio papa guardo,",
+  "lo qual trasse Fotin de la via dritta’.",
+  "«Lo nostro scender conviene esser tardo,",
+  "sì che s’ausi un poco in prima il senso",
+  "al tristo fiato; e poi no i fia riguardo».",
+  "Così ’l maestro; e io «Alcun compenso»,",
+  "dissi lui, «trova che ’l tempo non passi",
+  "perduto». Ed elli: «Vedi ch’a ciò penso».",
+  "«Figliuol mio, dentro da cotesti sassi»,",
+  "cominciò poi a dir, «son tre cerchietti",
+  "di grado in grado, come que’ che lassi.",
+  "Tutti son pien di spirti maladetti;",
+  "ma perché poi ti basti pur la vista,",
+  "intendi come e perché son costretti.",
+  "D’ogne malizia, ch’odio in cielo acquista,",
+  "ingiuria è ’l fine, ed ogne fin cotale",
+  "o con forza o con frode altrui contrista.",
+  "Ma perché frode è de l’uom proprio male,",
+  "più spiace a Dio; e però stan di sotto",
+  "li frodolenti, e più dolor li assale.",
+  "Di vïolenti il primo cerchio è tutto;",
+  "ma perché si fa forza a tre persone,",
+  "in tre gironi è distinto e costrutto.",
+  "A Dio, a sé, al prossimo si pòne",
+  "far forza, dico in loro e in lor cose,",
+  "come udirai con aperta ragione.",
+  "Morte per forza e ferute dogliose",
+  "nel prossimo si danno, e nel suo avere",
+  "ruine, incendi e tollette dannose;",
+  "onde omicide e ciascun che mal fiere,",
+  "guastatori e predon, tutti tormenta",
+  "lo giron primo per diverse schiere.",
+  "Puote omo avere in sé man vïolenta",
+  "e ne’ suoi beni; e però nel secondo",
+  "giron convien che sanza pro si penta",
+  "qualunque priva sé del vostro mondo,",
+  "biscazza e fonde la sua facultade,",
+  "e piange là dov’esser de’ giocondo.",
+  "Puossi far forza ne la deïtade,",
+  "col cor negando e bestemmiando quella,",
+  "e spregiando natura e sua bontade;",
+  "e però lo minor giron suggella",
+  "del segno suo e Soddoma e Caorsa",
+  "e chi, spregiando Dio col cor, favella.",
+  "La frode, ond’ogne coscïenza è morsa,",
+  "può l’omo usare in colui che ’n lui fida",
+  "e in quel che fidanza non imborsa.",
+  "Questo modo di retro par ch’incida",
+  "pur lo vinco d’amor che fa natura;",
+  "onde nel cerchio secondo s’annida",
+  "ipocresia, lusinghe e chi affattura,",
+  "falsità, ladroneccio e simonia,",
+  "ruffian, baratti e simile lordura.",
+  "Per l’altro modo quell’amor s’oblia",
+  "che fa natura, e quel ch’è poi aggiunto,",
+  "di che la fede spezïal si cria;",
+  "onde nel cerchio minore, ov’è ’l punto",
+  "de l’universo in su che Dite siede,",
+  "qualunque trade in etterno è consunto».",
+  "E io: «Maestro, assai chiara procede",
+  "la tua ragione, e assai ben distingue",
+  "questo baràtro e ’l popol ch’e’ possiede.",
+  "Ma dimmi: quei de la palude pingue,",
+  "che mena il vento, e che batte la pioggia,",
+  "e che s’incontran con sì aspre lingue,",
+  "perché non dentro da la città roggia",
+  "sono ei puniti, se Dio li ha in ira?",
+  "e se non li ha, perché sono a tal foggia?».",
+  "Ed elli a me «Perché tanto delira»,",
+  "disse, «lo ’ngegno tuo da quel che sòle?",
+  "o ver la mente dove altrove mira?",
+  "Non ti rimembra di quelle parole",
+  "con le quai la tua Etica pertratta",
+  "le tre disposizion che ’l ciel non vole,",
+  "incontenenza, malizia e la matta",
+  "bestialitade? e come incontenenza",
+  "men Dio offende e men biasimo accatta?",
+  "Se tu riguardi ben questa sentenza,",
+  "e rechiti a la mente chi son quelli",
+  "che sù di fuor sostegnon penitenza,",
+  "tu vedrai ben perché da questi felli",
+  "sien dipartiti, e perché men crucciata",
+  "la divina vendetta li martelli».",
+  "«O sol che sani ogne vista turbata,",
+  "tu mi contenti sì quando tu solvi,",
+  "che, non men che saver, dubbiar m’aggrata.",
+  "Ancora in dietro un poco ti rivolvi»,",
+  "diss’io, «là dove di’ ch’usura offende",
+  "la divina bontade, e ’l groppo solvi».",
+  "«Filosofia», mi disse, «a chi la ’ntende,",
+  "nota, non pure in una sola parte,",
+  "come natura lo suo corso prende",
+  "dal divino ’ntelletto e da sua arte;",
+  "e se tu ben la tua Fisica note,",
+  "tu troverai, non dopo molte carte,",
+  "che l’arte vostra quella, quanto pote,",
+  "segue, come ’l maestro fa ’l discente;",
+  "sì che vostr’arte a Dio quasi è nepote.",
+  "Da queste due, se tu ti rechi a mente",
+  "lo Genesì dal principio, convene",
+  "prender sua vita e avanzar la gente;",
+  "e perché l’usuriere altra via tene,",
+  "per sé natura e per la sua seguace",
+  "dispregia, poi ch’in altro pon la spene.",
+  "Ma seguimi oramai che ’l gir mi piace;",
+  "ché i Pesci guizzan su per l’orizzonta,",
+  "e ’l Carro tutto sovra ’l Coro giace,",
+  "e ’l balzo via là oltra si dismonta»."
+ ],
+ "gd": {
+  "q": "Perché per Dante la frode è più grave della violenza?",
+  "b": "Anche gli animali possono essere violenti, mentre ingannare richiede l’intelligenza, che è la qualità più alta dell’uomo. Chi froda usa per il male il dono migliore che ha ricevuto. Se poi inganna qualcuno che si fida, tradisce anche un legame, e per questo i traditori stanno sul fondo.",
+  "m": "Virgilio parte dal fine comune, ogni male mira all’«ingiuria», e questa si ottiene «o con forza o con frode» (v. 24). Poi mette le due strade in ordine. «Frode è de l’uom proprio male» (v. 25), perché soltanto l’uomo ha la ragione, e chi la usa per ingannare la rovescia contro il suo scopo. Dentro la frode c’è una seconda distinzione. Si può ingannare «in colui che ’n lui fida / e in quel che fidanza non imborsa» (vv. 53-54). Nel secondo caso si rompe il legame naturale fra gli uomini, nel primo anche quello speciale della fiducia. Ladri, ipocriti e barattieri stanno quindi nell’ottavo cerchio, i traditori nel nono, nel punto più lontano da Dio.",
+  "a": "La classificazione del canto XI è un piccolo trattato in versi. Dante la costruisce con fonti diverse. Dall’Etica Nicomachea di Aristotele prende le «tre disposizion che ’l ciel non vole, / incontenenza, malizia e la matta / bestialitade» (vv. 81-83), da Cicerone, nel De officiis, l’idea che l’ingiustizia si commetta con la forza o con la frode e che la seconda sia più odiosa. La trama del discorso è quindi classica e laica, e Virgilio è l’uomo adatto a esporla.\n\nIl criterio è la quantità di ragione coinvolta. L’incontinente sa che cosa sarebbe giusto e si lascia trascinare; il violento sceglie il male e lo compie con mezzi che ha in comune con le bestie; il fraudolento progetta, e mette al servizio del danno la facoltà che lo avvicina a Dio. La gravità cresce insieme alla lucidità. Da qui discende la geografia, con le mura di Dite che separano la debolezza dalla volontà malvagia, e il ghiaccio in fondo.\n\nLa parte finale sull’usura sembra una digressione e completa il ragionamento. L’«arte», cioè il lavoro, segue la natura come l’allievo segue il maestro, e la natura segue Dio, sicché «vostr’arte a Dio quasi è nepote» (v. 105). L’usuraio salta questo passaggio e fa produrre denaro al denaro. In un poema scritto da un cittadino di una città di banchieri la condanna è anche economica. La gerarchia di Dante si può confrontare con i codici penali di oggi, che di solito puniscono l’omicidio più della truffa. Noi misuriamo soprattutto il danno, Dante misurava la qualità dell’intenzione."
+ },
+ "noti": [
+  {
+   "a": 22,
+   "b": 30,
+   "p": "Ogni cattiveria che il cielo odia ha come scopo un’ingiustizia, e chi la commette fa del male a qualcuno con la forza oppure con l’inganno. Siccome però ingannare è un male tipico dell’uomo, a Dio dispiace di più; e per questo i fraudolenti stanno più in basso e soffrono di più. Il primo cerchio appartiene tutto ai violenti; ma la violenza si può fare contro tre persone, e così il cerchio è diviso in tre gironi.",
+   "s": "Virgilio stabilisce il principio che regola il basso Inferno. Le colpe gravi sono quelle volute, e si commettono con la forza o con la frode. La frode pesa di più perché trasforma in strumento di male la ragione, la facoltà che distingue l’uomo dagli animali. Il ragionamento procede dal generale al particolare, come nelle lezioni universitarie del Medioevo, e le parole «cerchio» e «gironi» traducono la distinzione morale in una geografia."
+  },
+  {
+   "a": 97,
+   "b": 105,
+   "p": "Mi disse: «La filosofia, a chi la capisce, spiega in più di un punto che la natura nasce dalla mente di Dio e dal suo modo di agire; e se guardi bene la tua Fisica, troverai, quasi all’inizio, che il vostro lavoro, per quanto gli è possibile, imita la natura, come l’apprendista imita il maestro; perciò il vostro lavoro è quasi un nipote di Dio».",
+   "s": "Per spiegare perché l’usura è una colpa, Virgilio costruisce una parentela. La natura è figlia di Dio, il lavoro umano è figlio della natura, e quindi di Dio è nipote. La similitudine del maestro e del discente viene dal mondo delle botteghe. Chi lavora partecipa in qualche modo alla creazione. Chi vive di interessi salta questo passaggio, e secondo la mentalità del tempo offende sia la natura sia il lavoro."
+  }
+ ],
+ "parole": [
+  [
+   "«matta / bestialitade» (vv. 82-83)",
+   "una delle tre disposizioni che il cielo rifiuta, la più disumana",
+   "«matta bestialità» si dice, in tono colto, di una violenza crudele e senza senso"
+  ],
+  [
+   "«baràtro» (v. 69)",
+   "l’abisso dell’Inferno",
+   "con l’accento spostato sulla prima sillaba, «bàratro», si usa per una situazione disperata, per esempio «sull’orlo del baratro»"
+  ]
+ ],
+ "aned": [
+  [
+   "Il divieto dell’usura, i prestatori ebrei, lombardi e caorsini nelle città svizzere, i tassi dal 33 al 43 per cento",
+   "Dizionario storico della Svizzera, voci «Usura», «Credito», «Lombardi», «Banche»"
+  ],
+  [
+   "Il tasso d’interesse massimo per i crediti al consumo dal 1° gennaio 2026 (10 e 12 per cento)",
+   "Dipartimento federale di giustizia e polizia, comunicato del 31 ottobre 2025"
+  ],
+  [
+   "La riunione del primo giorno di lavoro, la stalla e il centro rifiuti, la telefonata del falso nipote, la torta, il manuale dell’apprendista, l’acquisto a rate",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dall’edizione SEI vengono il carattere di pausa dottrinale del canto, la logica che procede dal generale al particolare, il significato giuridico di «ingiuria», l’inizio della denuncia dei papi. Da Donato Pirovano vengono l’aumento della puzza, la fonte canonistica su Anastasio, il giudizio di Pietro Alighieri, l’interpretazione prevalente della «matta bestialitade». Dalle note del Dante Lab vengono la possibile confusione con l’imperatore Anastasio, la fonte in Cicerone (De officiis), le due categorie mancanti nell’elenco di Malebolge, il dibattito sulla «matta bestialitade» (Mazzoni, Vasoli, Triolo, Barański), il significato di Sodoma e Caorsa, l’ora. I saggi e le note sono stati letti in sintesi, e i critici sono citati attraverso di essi.",
+ "coll": "I violenti sono nei canti XII-XVII, i suicidi nel XIII, gli usurai nel XVII. La tabella della terza parte può essere lasciata alla lavagna e ripresa a ogni lezione.",
+ "bib": [
+  "Note a Inferno XI, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Donato Pirovano, «Abisso (Inferno 11)», in Cento parole per cento canti, Università degli Studi di Milano (air.unimi.it).",
+  "Dizionario storico della Svizzera, voci «Usura», «Credito», «Lombardi» e «Banche» (hls-dhs-dss.ch)."
+ ],
+ "tab": [
+  [
+   [
+    "Cerchio",
+    "Colpa secondo Virgilio",
+    "Canti"
+   ],
+   [
+    "II-V, fuori dalle mura di Dite",
+    "incontinenza, cioè mancanza di misura (amore, cibo, denaro, ira)",
+    "V-VIII"
+   ],
+   [
+    "VI",
+    "eresia, che resta fuori dallo schema",
+    "IX-XI"
+   ],
+   [
+    "VII",
+    "violenza contro il prossimo, contro sé stessi, contro Dio, la natura e il lavoro",
+    "XII-XVII"
+   ],
+   [
+    "VIII",
+    "frode contro chi non si fida (Malebolge)",
+    "XVIII-XXX"
+   ],
+   [
+    "IX",
+    "frode contro chi si fida, cioè tradimento",
+    "XXXI-XXXIV"
+   ]
+  ]
+ ],
+ "ter": [
+  "Sull’orlo (*estremità*) di un alto burrone, formato da un cerchio di grandi massi spaccati, arrivammo sopra un ammasso di dannati (*stipa*) punito in modo più crudele;",
+  "e lì, per l’eccesso (*soperchio*) insopportabile della puzza che l’abisso profondo manda fuori (*gitta*), ci tirammo indietro, al riparo del coperchio",
+  "di una grande tomba (*avello*), su cui vidi una scritta che diceva: ‘Custodisco (*guardo*) papa Anastasio, che Fotino allontanò (*trasse*) dalla via giusta (*dritta*)’.",
+  "«Dobbiamo scendere con lentezza (*esser tardo*), perché prima il nostro olfatto (*senso*) si abitui (*s’ausi*) un poco a questa brutta esalazione (*tristo fiato*); poi non ci si farà più caso (*no i fia riguardo*)».",
+  "Così disse il maestro; e io: «Trova qualcosa in cambio (*compenso*), perché il tempo non vada sprecato (*perduto*)». E lui: «Vedi, è proprio a questo che penso».",
+  "«Figlio mio, dentro queste rocce (*sassi*)», prese poi a spiegare, «ci sono tre cerchi più piccoli (*cerchietti*), che scendono a gradini (*di grado in grado*) come quelli che ti lasci alle spalle.",
+  "Sono tutti pieni di spiriti maledetti; ma, perché dopo ti basti soltanto (*pur*) vederli, ascolta in che modo e per quale motivo sono ammassati lì (*costretti*).",
+  "Ogni cattiveria (*malizia*) che in cielo suscita odio ha come scopo un’ingiustizia (*ingiuria*), e ogni scopo di questo genere fa soffrire (*contrista*) qualcuno, o con la violenza o con la frode.",
+  "Ma poiché la frode è un male che appartiene solo all’uomo (*proprio male*), a Dio dispiace di più; per questo i fraudolenti stanno più in basso, e un dolore maggiore li colpisce (*assale*).",
+  "Il primo cerchio è tutto dei violenti; ma, dato che la violenza si può fare a tre persone diverse, è diviso (*distinto*) e costruito in tre gironi.",
+  "Si può (*si pòne*) fare violenza a Dio, a sé stessi e al prossimo, e intendo sia a loro sia alle loro cose, come capirai da un ragionamento chiaro (*aperta ragione*).",
+  "Al prossimo si possono dare una morte violenta e ferite (*ferute*) dolorose, e ai suoi beni (*nel suo avere*) si possono portare distruzioni (*ruine*), incendi ed estorsioni (*tollette*);",
+  "perciò il primo girone tormenta, divisi in gruppi diversi (*per diverse schiere*), gli assassini e chiunque ferisce ingiustamente (*mal fiere*), i devastatori (*guastatori*) e i predoni.",
+  "Un uomo può alzare la mano contro di sé (*in sé man vïolenta*) e contro i propri averi; e così nel secondo girone è giusto che si penta senza ricavarne nulla (*sanza pro*)",
+  "chi si toglie da solo dal vostro mondo, e chi gioca d’azzardo (*biscazza*) e dissipa (*fonde*) il suo patrimonio (*facultade*), e piange là dove dovrebbe essere contento (*giocondo*).",
+  "Si può fare violenza contro Dio (*deïtade*), quando nel cuore lo si nega e lo si bestemmia, e quando si disprezzano la natura e la sua bontà;",
+  "e quindi il girone più stretto (*minor*) segna (*suggella*) con il suo marchio sodomiti e usurai (*Soddoma e Caorsa*), e chi parla (*favella*) disprezzando Dio nel suo cuore.",
+  "La frode, che morde ogni coscienza, si può usare contro chi si fida e contro chi non ha messo in tasca (*non imborsa*) alcuna fiducia.",
+  "Questo secondo modo (*di retro*) sembra spezzare (*incida*) soltanto il legame (*vinco*) d’amore creato dalla natura; perciò nel secondo cerchio hanno il loro nido",
+  "l’ipocrisia, le adulazioni (*lusinghe*), chi fa incantesimi (*affattura*), le falsificazioni, i furti (*ladroneccio*) e la vendita di cose sacre (*simonia*), ruffiani, corrotti (*baratti*) e sporcizia del genere.",
+  "Con l’altro modo si dimentica (*s’oblia*) l’amore che nasce dalla natura, e anche quello che poi vi si aggiunge, dal quale si forma (*si cria*) una fiducia particolare (*fede spezïal*);",
+  "e così nel cerchio più piccolo, dove sta il centro dell’universo sul quale siede Dite, chiunque tradisce è tormentato (*consunto*) per l’eternità».",
+  "E io: «Maestro, il tuo discorso (*ragione*) procede in modo molto chiaro, e divide molto bene questo abisso e la gente che contiene (*possiede*).",
+  "Ma dimmi: quelli della palude grassa di fango (*pingue*), quelli che il vento trascina (*mena*), quelli che la pioggia batte, e quelli che si scontrano con parole (*lingue*) tanto dure,",
+  "perché non sono puniti dentro la città rossa (*roggia*), se Dio è in collera con loro? E se non lo è, perché si trovano in quello stato (*a tal foggia*)?».",
+  "E lui a me: «Perché il tuo ingegno esce così tanto di strada (*delira*) rispetto al solito (*da quel che sòle*)? Oppure la tua mente guarda da un’altra parte (*altrove mira*)?",
+  "Non ti ricordi (*rimembra*) le parole con cui l’Etica, il libro che conosci così bene (*la tua Etica*), tratta a fondo (*pertratta*) le tre inclinazioni (*disposizion*) che il cielo rifiuta,",
+  "l’incontinenza, la malizia e la folle (*matta*) bestialità? E che l’incontinenza è un’offesa minore per Dio e si attira (*accatta*) una condanna (*biasimo*) minore?",
+  "Se rifletti bene su questa affermazione (*sentenza*) e ti fai tornare in mente (*rechiti a la mente*) chi sono quelli che scontano la pena più in alto, fuori da queste mura,",
+  "vedrai chiaramente perché sono tenuti separati (*dipartiti*) da questi malvagi (*felli*), e perché la giustizia (*vendetta*) di Dio li colpisce con meno ira (*men crucciata*)».",
+  "«O sole che guarisci (*sani*) ogni vista annebbiata (*turbata*), mi rendi così contento quando sciogli un dubbio (*solvi*) che dubitare mi piace (*m’aggrata*) quanto sapere.",
+  "Torna ancora un poco indietro (*ti rivolvi*)», dissi, «al punto in cui dici che l’usura offende la bontà di Dio, e sciogli quel nodo (*groppo*)».",
+  "Mi disse: «La filosofia insegna (*nota*) a chi la capisce, e non in un solo passo (*parte*), che la natura prende il suo corso",
+  "dalla mente di Dio e dal suo modo di operare (*sua arte*); e se leggi con attenzione (*ben... note*) la tua Fisica, troverai, dopo non molte pagine (*carte*),",
+  "che il vostro lavoro (*arte*) segue la natura per quanto può, come l’allievo (*discente*) segue il maestro; sicché il vostro lavoro è per Dio quasi un nipote.",
+  "Dalla natura e dal lavoro, se ti torna in mente l’inizio della Genesi, gli uomini devono trarre di che vivere (*prender sua vita*) e di che progredire (*avanzar*);",
+  "e siccome l’usuraio percorre (*tene*) un’altra strada, disprezza la natura in sé stessa e nel lavoro che la segue (*seguace*), perché mette altrove la sua speranza (*spene*).",
+  "Ma adesso vienimi dietro, perché ho voglia di andare (*’l gir mi piace*); i Pesci già guizzano sull’orizzonte, il Carro si stende tutto verso Coro, il vento di nord-ovest,",
+  "e il punto in cui si scende il dirupo (*balzo*) è ancora lontano (*via là oltra*)»."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=gMCdLEhGwMU",
+  "b": [
+   [
+    "Lettura in piazza Santa Croce, 2012 (7 min)",
+    "https://www.youtube.com/watch?v=EHtvnzB4v_Q"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "11-115",
+   4,
+   9,
+   "La tomba di papa Anastasio, sull’orlo del burrone"
+  ]
+ ],
+ "fig": [
+  [
+   "Enjambement",
+   4,
+   5,
+   [
+    "e quivi, per l’orribile _soperchio_",
+    "_del puzzo_ che ’l profondo abisso gitta,"
+   ],
+   "La puzza arriva al verso seguente come una folata; il tempo perduto e la bestialità restano isolati e prendono rilievo."
+  ],
+  [
+   "Personificazione",
+   8,
+   9,
+   [
+    "che dicea: _‘Anastasio papa guardo,_",
+    "lo qual trasse Fotin de la via dritta’."
+   ],
+   "La lapide si presenta da sola, in prima persona, come facevano molte iscrizioni antiche."
+  ],
+  [
+   "Enjambement",
+   14,
+   15,
+   [
+    "dissi lui, «trova che ’l tempo _non passi_",
+    "_perduto»._ Ed elli: «Vedi ch’a ciò penso»."
+   ],
+   "La puzza arriva al verso seguente come una folata; il tempo perduto e la bestialità restano isolati e prendono rilievo."
+  ],
+  [
+   "Enumerazione",
+   36,
+   36,
+   [
+    "_ruine, incendi e tollette dannose;_"
+   ],
+   "Virgilio riempie le caselle della sua mappa, prima con i danni ai beni altrui, poi con i peccati dell’ottavo cerchio, ammucchiati alla rinfusa."
+  ],
+  [
+   "Perifrasi",
+   43,
+   43,
+   [
+    "_qualunque priva sé del vostro mondo,_"
+   ],
+   "Chi si toglie la vita, il centro della Terra e i dannati dei cerchi già visitati sono riconoscibili da un particolare."
+  ],
+  [
+   "Antitesi",
+   45,
+   45,
+   [
+    "e _piange_ là dov’esser de’ _giocondo._"
+   ],
+   "Chi ha sprecato tutto piange dove avrebbe potuto essere contento; l’allievo scopre che dubitare gli piace quanto sapere."
+  ],
+  [
+   "Metonimia",
+   50,
+   50,
+   [
+    "del segno suo e _Soddoma e Caorsa_"
+   ],
+   "Due città stanno per due colpe."
+  ],
+  [
+   "Metafora",
+   52,
+   52,
+   [
+    "La frode, ond’ogne coscïenza _è morsa,_"
+   ],
+   "La colpa morde, la fiducia si mette in tasca come una moneta, l’amore è un legaccio che la frode taglia, i peccati fanno il nido, il dubbio è un nodo, il maestro è un sole, il lavoro è un nipote di Dio."
+  ],
+  [
+   "Metafora",
+   54,
+   54,
+   [
+    "e in quel che _fidanza non imborsa._"
+   ],
+   "La colpa morde, la fiducia si mette in tasca come una moneta, l’amore è un legaccio che la frode taglia, i peccati fanno il nido, il dubbio è un nodo, il maestro è un sole, il lavoro è un nipote di Dio."
+  ],
+  [
+   "Metafora",
+   55,
+   57,
+   [
+    "Questo modo di retro par _ch’incida_",
+    "pur _lo vinco d’amor_ che fa natura;",
+    "onde nel cerchio secondo _s’annida_"
+   ],
+   "La colpa morde, la fiducia si mette in tasca come una moneta, l’amore è un legaccio che la frode taglia, i peccati fanno il nido, il dubbio è un nodo, il maestro è un sole, il lavoro è un nipote di Dio."
+  ],
+  [
+   "Enumerazione",
+   58,
+   60,
+   [
+    "_ipocresia, lusinghe_ e chi affattura,",
+    "_falsità, ladroneccio e simonia,_",
+    "_ruffian, baratti_ e simile lordura."
+   ],
+   "Virgilio riempie le caselle della sua mappa, prima con i danni ai beni altrui, poi con i peccati dell’ottavo cerchio, ammucchiati alla rinfusa."
+  ],
+  [
+   "Perifrasi",
+   64,
+   65,
+   [
+    "onde nel cerchio minore, ov’è _’l punto_",
+    "_de l’universo in su che Dite siede,_"
+   ],
+   "Chi si toglie la vita, il centro della Terra e i dannati dei cerchi già visitati sono riconoscibili da un particolare."
+  ],
+  [
+   "Perifrasi",
+   70,
+   72,
+   [
+    "Ma dimmi: _quei de la palude pingue,_",
+    "_che mena il vento,_ e _che batte la pioggia,_",
+    "e _che s’incontran con sì aspre lingue,_"
+   ],
+   "Chi si toglie la vita, il centro della Terra e i dannati dei cerchi già visitati sono riconoscibili da un particolare."
+  ],
+  [
+   "Anafora",
+   71,
+   72,
+   [
+    "_che mena_ il vento, e _che batte_ la pioggia,",
+    "e _che s’incontran_ con sì aspre lingue,"
+   ],
+   "Il «che» ripetuto passa in rassegna i cerchi dell’incontinenza uno dopo l’altro."
+  ],
+  [
+   "Enjambement",
+   82,
+   83,
+   [
+    "incontenenza, malizia e la _matta_",
+    "_bestialitade?_ e come incontenenza"
+   ],
+   "La puzza arriva al verso seguente come una folata; il tempo perduto e la bestialità restano isolati e prendono rilievo."
+  ],
+  [
+   "Metafora",
+   91,
+   91,
+   [
+    "_«O sol che sani ogne vista turbata,_"
+   ],
+   "La colpa morde, la fiducia si mette in tasca come una moneta, l’amore è un legaccio che la frode taglia, i peccati fanno il nido, il dubbio è un nodo, il maestro è un sole, il lavoro è un nipote di Dio."
+  ],
+  [
+   "Apostrofe",
+   91,
+   91,
+   [
+    "_«O sol_ che sani ogne vista turbata,"
+   ],
+   "Dante chiama Virgilio sole, perché toglie la nebbia dalla mente."
+  ],
+  [
+   "Antitesi",
+   93,
+   93,
+   [
+    "che, non men che _saver, dubbiar_ m’aggrata."
+   ],
+   "Chi ha sprecato tutto piange dove avrebbe potuto essere contento; l’allievo scopre che dubitare gli piace quanto sapere."
+  ],
+  [
+   "Metafora",
+   96,
+   96,
+   [
+    "la divina bontade, e _’l groppo solvi»._"
+   ],
+   "La colpa morde, la fiducia si mette in tasca come una moneta, l’amore è un legaccio che la frode taglia, i peccati fanno il nido, il dubbio è un nodo, il maestro è un sole, il lavoro è un nipote di Dio."
+  ],
+  [
+   "Personificazione",
+   97,
+   98,
+   [
+    "_«Filosofia»,_ mi disse, «a chi la ’ntende,",
+    "_nota,_ non pure in una sola parte,"
+   ],
+   "La Filosofia insegna come una professoressa, e le stelle dell’alba guizzano e si sdraiano."
+  ],
+  [
+   "Similitudine",
+   103,
+   104,
+   [
+    "che _l’arte vostra quella,_ quanto pote,",
+    "segue, _come ’l maestro fa ’l discente;_"
+   ],
+   "Il lavoro umano imita la natura come l’apprendista imita il maestro."
+  ],
+  [
+   "Metafora",
+   105,
+   105,
+   [
+    "sì che vostr’arte a Dio _quasi è nepote._"
+   ],
+   "La colpa morde, la fiducia si mette in tasca come una moneta, l’amore è un legaccio che la frode taglia, i peccati fanno il nido, il dubbio è un nodo, il maestro è un sole, il lavoro è un nipote di Dio."
+  ],
+  [
+   "Personificazione",
+   113,
+   114,
+   [
+    "ché _i Pesci guizzan_ su per l’orizzonta,",
+    "e ’l Carro tutto sovra ’l Coro _giace,_"
+   ],
+   "La Filosofia insegna come una professoressa, e le stelle dell’alba guizzano e si sdraiano."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c11.1",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante e Virgilio si fermano (vv. 1-12)?",
+   "o": [
+    "Perché Dante vuole leggere con calma tutte le iscrizioni",
+    "Perché devono abituarsi alla puzza che sale dall’abisso",
+    "Perché un diavolo chiede loro di aspettare il suo permesso",
+    "Perché la strada è interrotta da una grande frana di pietre"
+   ],
+   "a": 1,
+   "s": "Il «puzzo» è insopportabile (vv. 4-5), e l’olfatto ha bisogno di tempo per abituarsi al «tristo fiato» (vv. 11-12)."
+  },
+  {
+   "id": "c11.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è sepolto nella tomba con la scritta (vv. 6-9)?",
+   "o": [
+    "Un papa, accusato di avere seguito un’eresia",
+    "Un imperatore, colpevole di avere perseguitato i cristiani",
+    "Un filosofo, che non credeva nell’immortalità dell’anima",
+    "Un cardinale, amico di Farinata e dei ghibellini"
+   ],
+   "a": 0,
+   "s": "È Anastasio II. Oggi gli storici giudicano la sua posizione in modo diverso, e Dante segue la tradizione del suo tempo, che lo riteneva eretico."
+  },
+  {
+   "id": "c11.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Come viene usato il tempo della sosta (vv. 13-18)?",
+   "o": [
+    "Virgilio spiega come sono organizzati i cerchi più bassi",
+    "Virgilio riposa, e Dante fa la guardia vicino alla tomba",
+    "Dante racconta a Virgilio la storia della sua famiglia",
+    "Virgilio interroga Dante su tutto quello che ha visto finora nei cerchi"
+   ],
+   "a": 0,
+   "s": "Dante non vuole che il tempo passi «perduto» (v. 15). Virgilio descrive i «tre cerchietti» che restano, così che poi basti guardare (vv. 17-21)."
+  },
+  {
+   "id": "c11.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché la frode è punita più in basso della violenza (vv. 25-27)?",
+   "o": [
+    "Perché i fraudolenti sono più numerosi dei violenti",
+    "Perché usa per il male la ragione, che solo l’uomo possiede",
+    "Perché i danni della frode costano più denaro di quelli della violenza",
+    "Perché i violenti si pentono quasi sempre prima di morire"
+   ],
+   "a": 1,
+   "s": "La frode è «de l’uom proprio male» (v. 25). Anche gli animali aggrediscono, mentre ingannare richiede intelligenza."
+  },
+  {
+   "id": "c11.5",
+   "k": "mc",
+   "l": 1,
+   "q": "In che modo è diviso il cerchio dei violenti (vv. 28-33)?",
+   "o": [
+    "In due metà, una per gli assassini e una per i ladri",
+    "In quattro zone, secondo la gravità del tradimento",
+    "In dieci fosse disposte ad anello, secondo il tipo di inganno commesso",
+    "In tre gironi, secondo la persona che subisce la violenza"
+   ],
+   "a": 3,
+   "s": "Si può fare violenza al prossimo, a sé stessi e a Dio, e in ogni caso «in loro e in lor cose», alle persone e ai loro beni (vv. 31-32)."
+  },
+  {
+   "id": "c11.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi si trova nel secondo girone (vv. 40-45)?",
+   "o": [
+    "Chi ha rubato nelle chiese e chi ha venduto oggetti sacri",
+    "Chi si è tolto la vita e chi ha dilapidato i propri beni",
+    "Chi ha ucciso qualcuno e chi ha incendiato le case altrui",
+    "Chi ha bestemmiato il nome di Dio e chi ha prestato denaro a interesse"
+   ],
+   "a": 1,
+   "s": "È il girone della violenza contro sé stessi. Al prodigo del canto VII mancava la misura, mentre questi distruggono di proposito la loro «facultade» (v. 44)."
+  },
+  {
+   "id": "c11.7",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa indicano i nomi di Sodoma e Caorsa (vv. 49-51)?",
+   "o": [
+    "Due città distrutte dai diavoli di Malebolge",
+    "Due città usate per indicare due tipi di peccatori",
+    "Due battaglie in cui morirono molti nobili fiorentini",
+    "Due fiumi che attraversano il settimo cerchio"
+   ],
+   "a": 1,
+   "s": "Sodoma, nella Bibbia, sta per la sodomia; Cahors, in Francia, era famosa per i suoi prestatori, e indica gli usurai. È una metonimia."
+  },
+  {
+   "id": "c11.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Quali sono i due tipi di frode (vv. 52-66)?",
+   "o": [
+    "Quella contro chi si fida e quella contro chi non si fida",
+    "Quella fatta per denaro e quella fatta per amore",
+    "Quella scoperta subito dalla vittima e quella rimasta segreta",
+    "Quella dei potenti e quella della gente comune"
+   ],
+   "a": 0,
+   "s": "La prima rompe anche la fiducia particolare che lega due persone (vv. 61-63), ed è il tradimento. Per questo è punita nel cerchio più basso (vv. 64-66)."
+  },
+  {
+   "id": "c11.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa non capisce Dante (vv. 70-75)?",
+   "o": [
+    "Perché gli eretici non abbiano un custode",
+    "Perché la città sia tutta rossa, se il fuoco non si vede da nessuna parte",
+    "Perché i dannati incontrati prima non siano dentro Dite",
+    "Perché Virgilio conosca così bene l’abisso"
+   ],
+   "a": 2,
+   "s": "Se Dio è in collera con loro, dovrebbero stare dentro le mura; se non lo è, non dovrebbero essere puniti (vv. 73-75). Il ragionamento è corretto, e Virgilio deve aggiungere una distinzione."
+  },
+  {
+   "id": "c11.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Con quale libro Virgilio risponde (vv. 79-84)?",
+   "o": [
+    "Con il Vangelo, che insegna a perdonare i nemici",
+    "Con l’Eneide, che descrive la discesa di Enea agli Inferi",
+    "Con la Genesi, che racconta il primo peccato commesso dall’uomo",
+    "Con l’Etica di Aristotele, che distingue vari tipi di colpa"
+   ],
+   "a": 3,
+   "s": "L’incontinenza, cioè l’incapacità di trattenersi, offende Dio meno della malizia e della «matta / bestialitade» (vv. 82-84)."
+  },
+  {
+   "id": "c11.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cos’è l’«arte» di cui parla Virgilio ai vv. 100-105?",
+   "o": [
+    "Il lavoro umano, che imita la natura come un allievo il maestro",
+    "La pittura, che proprio in quegli anni a Firenze stava diventando più realistica",
+    "La magia, con cui alcuni cercano di imitare la natura",
+    "La poesia, che per Dante viene direttamente da Dio"
+   ],
+   "a": 0,
+   "s": "La natura segue Dio e il lavoro segue la natura, perciò il lavoro «a Dio quasi è nepote» (v. 105)."
+  },
+  {
+   "id": "c11.12",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché l’usuraio offende Dio (vv. 106-111)?",
+   "o": [
+    "Perché nel Medioevo prestare denaro era riservato ai re",
+    "Perché tiene il denaro nascosto invece di darlo alla Chiesa",
+    "Perché guadagna senza la natura e senza il lavoro",
+    "Perché presta soltanto a chi non potrà mai restituire"
+   ],
+   "a": 2,
+   "s": "Secondo la Genesi l’uomo deve vivere della terra e del proprio lavoro (vv. 106-108). L’usuraio «altra via tene» (v. 109) e fa nascere denaro dal denaro."
+  },
+  {
+   "id": "c11.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Secondo Virgilio la violenza è più grave della frode.",
+   "a": 0,
+   "s": "«Perché frode è de l’uom proprio male, / più spiace a Dio» (vv. 25-26)."
+  },
+  {
+   "id": "c11.14",
+   "k": "vf",
+   "l": 1,
+   "q": "I violenti sono divisi in tre gironi.",
+   "a": 1,
+   "s": "Contro il prossimo, contro sé stessi, contro Dio, la natura e il lavoro (vv. 28-51)."
+  },
+  {
+   "id": "c11.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Gli incontinenti sono puniti fuori dalle mura di Dite.",
+   "a": 1,
+   "s": "La loro colpa «men Dio offende e men biasimo accatta» (v. 84)."
+  },
+  {
+   "id": "c11.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Per Dante il lavoro umano non ha rapporto con Dio.",
+   "a": 0,
+   "s": "«Vostr’arte a Dio quasi è nepote» (v. 105), perché il lavoro è figlio della natura, che è figlia di Dio."
+  },
+  {
+   "id": "c11.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali categorie di peccatori stanno nel basso Inferno, dentro le mura di Dite?",
+   "o": [
+    [
+     "Gli omicidi",
+     1
+    ],
+    [
+     "Gli iracondi",
+     0
+    ],
+    [
+     "I golosi",
+     0
+    ],
+    [
+     "Gli usurai",
+     1
+    ],
+    [
+     "I ladri",
+     1
+    ],
+    [
+     "I traditori",
+     1
+    ]
+   ],
+   "s": "Golosi e iracondi sono incontinenti e stanno fuori da Dite, nei cerchi terzo e quinto."
+  },
+  {
+   "id": "c11.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quanti gironi è diviso il cerchio dei violenti?",
+   "a": 3,
+   "s": "Uno per ogni persona offesa, cioè il prossimo, sé stessi, Dio con ciò che gli appartiene (vv. 28-33)."
+  },
+  {
+   "id": "c11.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il filosofo greco di cui Virgilio cita l’Etica",
+   "a": [
+    "Aristotele",
+    "aristotele"
+   ]
+  },
+  {
+   "id": "c11.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il peccato di chi presta denaro a interesse",
+   "a": [
+    "l'usura",
+    "usura"
+   ]
+  },
+  {
+   "id": "c11.21",
+   "k": "br",
+   "l": 2,
+   "q": "La categoria di peccati puniti fuori da Dite, dove manca la misura",
+   "a": [
+    "l'incontinenza",
+    "incontinenza"
+   ]
+  },
+  {
+   "id": "c11.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "L’odore dell’abisso",
+    "La forza e la frode",
+    "Ingannare chi si fida",
+    "Perché gli altri stanno fuori",
+    "Il lavoro e l’usura"
+   ],
+   "y": [
+    "vv. 1-15",
+    "vv. 16-51",
+    "vv. 52-66",
+    "vv. 67-90",
+    "vv. 91-115"
+   ]
+  },
+  {
+   "id": "c11.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 22-30.",
+   "fmt": "v",
+   "a": 22,
+   "b": 30,
+   "v": [
+    "D’ogne malizia, ch’odio in cielo acquista,",
+    "ingiuria è ’l fine, ed ogne fin {{cotale}}",
+    "o con forza o con frode altrui {{contrista}}.",
+    "Ma perché frode è de l’uom proprio male,",
+    "più spiace a Dio; e però stan di sotto",
+    "li frodolenti, e più dolor li {{assale}}.",
+    "Di vïolenti il primo cerchio è tutto;",
+    "ma perché si fa forza a tre {{persone}},",
+    "in tre gironi è distinto e {{costrutto}}."
+   ],
+   "alt": [
+    [
+     "assale",
+     "schiere"
+    ],
+    [
+     "vista",
+     "pertratta"
+    ],
+    [
+     "cotale",
+     "passi"
+    ],
+    [
+     "ragione",
+     "penitenza"
+    ],
+    [
+     "sotto",
+     "stipa"
+    ]
+   ],
+   "ex": [
+    "affattura",
+    "cerchio",
+    "pòne"
+   ]
+  },
+  {
+   "id": "c11.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 97-105.",
+   "fmt": "v",
+   "a": 97,
+   "b": 105,
+   "v": [
+    "«Filosofia», mi disse, «a chi la ’{{ntende}},",
+    "nota, non pure in una sola parte,",
+    "come natura lo suo corso prende",
+    "dal divino ’ntelletto e da sua {{arte}};",
+    "e se tu ben la tua Fisica {{note}},",
+    "tu troverai, non dopo molte carte,",
+    "che l’arte vostra quella, quanto pote,",
+    "segue, come ’l maestro fa ’l {{discente}};",
+    "sì che vostr’arte a Dio quasi è {{nepote}}."
+   ],
+   "alt": [
+    [
+     "offende",
+     "sotto"
+    ],
+    [
+     "carte",
+     "imborsa"
+    ],
+    [
+     "nepote",
+     "martelli"
+    ],
+    [
+     "mente",
+     "sentenza"
+    ],
+    [
+     "note",
+     "riguardo"
+    ]
+   ],
+   "ex": [
+    "guardo",
+    "dismonta",
+    "orizzonta"
+   ]
+  },
+  {
+   "id": "c11.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "In su l’estremità d’un’alta {{ripa}}",
+    "che facevan gran pietre rotte in {{cerchio}},",
+    "venimmo sopra più crudele stipa;",
+    "e quivi, per l’orribile {{soperchio}}",
+    "del puzzo che ’l profondo abisso {{gitta}},",
+    "ci raccostammo, in dietro, ad un coperchio",
+    "d’un grand’avello, ov’io vidi una scritta",
+    "che dicea: ‘Anastasio papa {{guardo}},",
+    "lo qual trasse Fotin de la via dritta’."
+   ],
+   "alt": [
+    [
+     "stipa",
+     "giocondo"
+    ],
+    [
+     "soperchio",
+     "cotale"
+    ],
+    [
+     "cerchio",
+     "pioggia"
+    ],
+    [
+     "pertratta",
+     "crucciata"
+    ],
+    [
+     "riguardo",
+     "soperchio"
+    ]
+   ],
+   "ex": [
+    "maladetti",
+    "siede",
+    "fiere"
+   ]
+  },
+  {
+   "id": "c11.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 10-15.",
+   "fmt": "v",
+   "a": 10,
+   "b": 15,
+   "v": [
+    "«Lo nostro scender conviene esser {{tardo}},",
+    "sì che s’ausi un poco in prima il {{senso}}",
+    "al tristo fiato; e poi no i fia {{riguardo}}».",
+    "Così ’l maestro; e io «Alcun compenso»,",
+    "dissi lui, «trova che ’l tempo non {{passi}}",
+    "perduto». Ed elli: «Vedi ch’a ciò {{penso}}»."
+   ],
+   "alt": [
+    [
+     "riguardo",
+     "gitta"
+    ],
+    [
+     "penso",
+     "punto"
+    ],
+    [
+     "guardo",
+     "ntende"
+    ],
+    [
+     "sassi",
+     "parole"
+    ],
+    [
+     "senso",
+     "mente"
+    ]
+   ],
+   "ex": [
+    "cerchietti",
+    "orizzonta",
+    "gitta"
+   ]
+  },
+  {
+   "id": "c11.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 73-81 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "perché non sono puniti dentro la città rossa ({{roggia}}), se Dio è in collera con loro? E se non lo è, perché si trovano in quello stato?». E lui a me: «Perché il tuo ingegno esce così tanto di strada ({{delira}}) rispetto al solito? Oppure la tua mente guarda da un’altra parte ({{altrove mira}})? Non ti ricordi ({{rimembra}}) le parole con cui l’Etica, il libro che conosci così bene, tratta a fondo ({{pertratta}}) le tre inclinazioni ({{disposizion}}) che il cielo rifiuta,"
+   ],
+   "alt": [
+    [
+     "non imborsa",
+     "avello"
+    ],
+    [
+     "costretti",
+     "ti rivolvi"
+    ],
+    [
+     "si cria",
+     "sani"
+    ],
+    [
+     "trasse",
+     "turbata"
+    ],
+    [
+     "consunto",
+     "carte"
+    ],
+    [
+     "deïtade",
+     "compenso"
+    ]
+   ],
+   "ex": [
+    "affattura",
+    "vendetta",
+    "fede spezïal"
+   ],
+   "a": 73,
+   "b": 81
+  },
+  {
+   "id": "c11.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 49-57 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "e quindi il girone più stretto ({{minor}}) segna ({{suggella}}) con il suo marchio sodomiti e usurai, e chi parla ({{favella}}) disprezzando Dio nel suo cuore. La frode, che morde ogni coscienza, si può usare contro chi si fida e contro chi non ha messo in tasca ({{non imborsa}}) alcuna fiducia. Questo secondo modo ({{di retro}}) sembra spezzare ({{incida}}) soltanto il legame d’amore creato dalla natura; perciò nel secondo cerchio hanno il loro nido"
+   ],
+   "alt": [
+    [
+     "seguace",
+     "guardo"
+    ],
+    [
+     "parte",
+     "lingue"
+    ],
+    [
+     "vendetta",
+     "malizia"
+    ],
+    [
+     "arte",
+     "dipartiti"
+    ],
+    [
+     "discente",
+     "mena"
+    ],
+    [
+     "sentenza",
+     "sua arte"
+    ]
+   ],
+   "ex": [
+    "discente",
+    "sanza pro",
+    "costretti"
+   ],
+   "a": 49,
+   "b": 57
+  },
+  {
+   "id": "c11.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Tutti son pien di spirti maladetti; / ma perché poi ti basti pur la vista, / intendi come e perché son costretti.",
+     "Sono tutti pieni di spiriti maledetti; ma, perché dopo ti basti soltanto vederli, ascolta in che modo e per quale motivo sono ammassati lì."
+    ],
+    [
+     "Morte per forza e ferute dogliose / nel prossimo si danno, e nel suo avere / ruine, incendi e tollette dannose;",
+     "Al prossimo si possono dare una morte violenta e ferite dolorose, e ai suoi beni si possono portare distruzioni, incendi ed estorsioni;"
+    ],
+    [
+     "Ma dimmi: quei de la palude pingue, / che mena il vento, e che batte la pioggia, / e che s’incontran con sì aspre lingue,",
+     "Ma dimmi: quelli della palude grassa di fango, quelli che il vento trascina, quelli che la pioggia batte, e quelli che si scontrano con parole tanto dure"
+    ],
+    [
+     "Non ti rimembra di quelle parole / con le quai la tua Etica pertratta / le tre disposizion che ’l ciel non vole,",
+     "Non ti ricordi le parole con cui l’Etica, il libro che conosci così bene, tratta a fondo le tre inclinazioni che il cielo rifiuta"
+    ]
+   ],
+   "s": "I versi sono 19-21, 34-36, 70-72, 79-81."
+  },
+  {
+   "id": "c11.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "D’ogne malizia, ch’odio in cielo acquista, / ingiuria è ’l fine, ed ogne fin cotale / o con forza o con frode altrui contrista.",
+    "Ma perché frode è de l’uom proprio male, / più spiace a Dio; e però stan di sotto / li frodolenti, e più dolor li assale.",
+    "Di vïolenti il primo cerchio è tutto; / ma perché si fa forza a tre persone, / in tre gironi è distinto e costrutto.",
+    "A Dio, a sé, al prossimo si pòne / far forza, dico in loro e in lor cose, / come udirai con aperta ragione.",
+    "Morte per forza e ferute dogliose / nel prossimo si danno, e nel suo avere / ruine, incendi e tollette dannose;"
+   ],
+   "y": [
+    "vv. 22-24",
+    "vv. 25-27",
+    "vv. 28-30",
+    "vv. 31-33",
+    "vv. 34-36"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c11.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’apostrofe.",
+   "v": [
+    "_«O sol_ che sani ogne vista turbata,"
+   ],
+   "a": 91,
+   "s": "Dante chiama Virgilio sole, perché toglie la nebbia dalla mente.",
+   "f": "Apostrofe"
+  },
+  {
+   "id": "c11.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’enumerazione.",
+   "v": [
+    "_ipocresia, lusinghe_ e chi affattura,",
+    "_falsità, ladroneccio e simonia,_",
+    "_ruffian, baratti_ e simile lordura."
+   ],
+   "a": 58,
+   "s": "Virgilio riempie le caselle della sua mappa, prima con i danni ai beni altrui, poi con i peccati dell’ottavo cerchio, ammucchiati alla rinfusa.",
+   "f": "Enumerazione"
+  },
+  {
+   "id": "c11.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "onde nel cerchio minore, ov’è _’l punto_",
+    "_de l’universo in su che Dite siede,_"
+   ],
+   "a": 64,
+   "s": "Chi si toglie la vita, il centro della Terra e i dannati dei cerchi già visitati sono riconoscibili da un particolare.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c11.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_ipocresia, lusinghe_ e chi affattura, / _falsità, ladroneccio e simonia,_ / _ruffian, baratti_ e simile lordura. (v. 58)",
+     "Enumerazione"
+    ],
+    [
+     "_qualunque priva sé del vostro mondo,_ (v. 43)",
+     "Perifrasi"
+    ],
+    [
+     "_«O sol che sani ogne vista turbata,_ (v. 91)",
+     "Metafora"
+    ],
+    [
+     "e quivi, per l’orribile _soperchio_ / _del puzzo_ che ’l profondo abisso gitta, (v. 4)",
+     "Enjambement"
+    ],
+    [
+     "del segno suo e _Soddoma e Caorsa_ (v. 50)",
+     "Metonimia"
+    ]
+   ]
+  },
+  {
+   "id": "c11.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Minosse giudica le anime",
+    "Il bacio e il libro di Lancillotto",
+    "La tomba di papa Anastasio, sull’orlo del burrone",
+    "Paolo e Francesca volano insieme"
+   ],
+   "a": 2,
+   "im": "11-115",
+   "s": "Canto XI, vv. 4-9."
+  }
+ ]
+}

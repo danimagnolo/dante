@@ -1,0 +1,1563 @@
+{
+ "n": 25,
+ "r": "XXV",
+ "t": "Le metamorfosi dei ladri",
+ "br": "Vanni Fucci fa un gesto osceno verso Dio, e i serpenti lo zittiscono. Arriva il centauro Caco, coperto di bisce e con un drago sulle spalle. Poi compaiono tre fiorentini. Un serpente a sei piedi si avvinghia a uno di loro e i due corpi si fondono in una figura che non è né due né uno. Subito dopo un serpentello morde un altro dannato, e i due si scambiano la natura, l’uomo diventa serpente e il serpente uomo. Dante sfida Lucano e Ovidio, che non avevano mai raccontato niente di simile.",
+ "pt": [
+  "Chi in vita non rispettava il confine fra mio e tuo perde il confine del proprio corpo.",
+  "Le trasformazioni sono tre, l’incenerimento di Vanni Fucci, la fusione di Agnello, lo scambio fra Buoso e il serpentello.",
+  "Dante dichiara di superare Lucano e Ovidio.",
+  "Le similitudini vengono da cose comuni, l’edera, la cera calda, la carta che brucia, il ramarro."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), settima bolgia, buia"
+  ],
+  [
+   "Custode",
+   "I serpenti; il centauro Caco"
+  ],
+  [
+   "Peccatori",
+   "Ladri"
+  ],
+  [
+   "Pena",
+   "Assaliti dai serpenti, vengono trasformati; due corpi si fondono in uno, oppure l’uomo e il serpente si scambiano la forma"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso le undici del mattino"
+  ]
+ ],
+ "contr": "Il ladro porta via quello che appartiene a un altro. Qui gli viene portata via l’unica cosa che nessuno dovrebbe poter rubare, la sua figura. Ogni ladro la può perdere in qualunque momento, e per riaverla deve toglierla a un compagno. Il confine fra il mio e il tuo, che in vita aveva ignorato, all’Inferno è sparito del tutto.",
+ "intro": [
+  "Il canto XXV si apre con un gestaccio e si chiude con una scusa. In mezzo Dante racconta dei ladri che perdono la propria figura, e lo fa con la precisione di un medico e con l’orgoglio di un artigiano che sa di avere fatto un pezzo mai visto.",
+  "Eravamo rimasti a una profezia lanciata come un sasso. Vanni Fucci, ladro di chiesa, aveva annunciato a Dante la rovina dei Bianchi e gli aveva spiegato il motivo, perché gli doveva fare male. Siamo ancora nella settima bolgia, fra i serpenti, e lui non ha finito.",
+  "In questo canto vedrete delle cose che al cinema richiedono dei mesi di lavoro al computer. Dante aveva una penna, e ci avverte lui stesso che farà fatica a crederci chi legge, visto che fa fatica lui che c’era. Vi chiedo di seguire soprattutto i corpi, le mani, le braccia, le facce. Qui si racconta quasi tutto con quelli."
+ ],
+ "parti": [
+  {
+   "t": "Il gesto",
+   "bl": [
+    {
+     "a": 1,
+     "b": 9,
+     "p": "Finita la profezia, il ladro tirò su i pugni con il pollice infilato fra le dita, tutti e due, e urlò: «To’, Dio, questi li ho fatti per te!». Da quel giorno ai serpenti voglio bene, perché uno gli si strinse subito alla gola, quasi a dirgli che poteva bastare, e un altro gli immobilizzò di nuovo le braccia, stringendo il nodo davanti con tanta forza da non lasciargli la possibilità di muoverle.",
+     "c": [
+      "Le fiche erano un gesto osceno che si faceva stringendo il pugno con il pollice fra l’indice e il medio. L’equivalente di oggi lo conoscete, e non occorre che qualcuno lo mostri. Vanni Fucci ne fa due, uno per mano, e li rivolge a Dio. Guardate il verbo, «squadro». È una parola da falegname, quella di chi prende bene le misure. Il gesto è mirato.",
+      "La reazione arriva dai serpenti. Uno gli tappa la gola, l’altro gli lega le mani, cioè proprio le due cose che ha usato per bestemmiare. Dante ci vede un’intenzione, «come dicesse ’Non vo’ che più diche’», e da allora considera le serpi sue amiche. Un commentatore del Trecento, Guido da Pisa, trovava la frase notevole, perché nella Bibbia fra l’uomo e il serpente c’è una guerra dichiarata. Per una volta sono dalla stessa parte."
+     ]
+    },
+    {
+     "a": 10,
+     "b": 15,
+     "p": "Pistoia, Pistoia! Che cosa aspetti a darti fuoco e a farla finita, se in cattiveria hai battuto persino chi ti ha fondata? Ho attraversato l’Inferno cerchio dopo cerchio, al buio, e uno che sfidasse Dio con quella superbia non lo avevo trovato, compreso quello che volò giù dalle mura tebane.",
+     "c": [
+      "Dante se la prende con la città. Augura a Pistoia di diventare cenere, la sorte che un momento fa è toccata al suo cittadino, però senza il finale della fenice. È un poeta fiorentino che parla di una città rivale, e qualcuno, a Pistoia, ci sarà rimasto male. Aspettate qualche verso, perché fra poco arriva il turno dei suoi.",
+      "L’uomo caduto dalle mura di Tebe è Capaneo, il gigante del canto XIV che insultava Dio sotto una pioggia di fuoco. Sembrava il primo in classifica. Vanni Fucci, che è un ladro di provincia, lo ha superato."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 15
+  },
+  {
+   "t": "Caco",
+   "bl": [
+    {
+     "a": 16,
+     "b": 24,
+     "p": "Lui sparì di corsa, muto. Ed ecco arrivare un centauro fuori di sé, che sbraitava: «Dove si è cacciato, dove si è cacciato quell’insolente?». Dal dorso fin dove comincia la parte che somiglia a noi aveva addosso tante di quelle bisce che secondo me in tutta la Maremma non se ne contano altrettante; e dietro il collo, sulle spalle, stava accovacciato un drago ad ali spiegate, pronto a incenerire chi gli si para davanti.",
+     "c": [
+      "Vanni Fucci scappa senza una parola, e per lui è una novità. Gli corre dietro un centauro furioso, coperto di serpenti, con un drago appollaiato dietro la testa. Tutte le bisce della Maremma non bastano a fare il paragone. La Maremma era una pianura paludosa della Toscana, famosa per la malaria e per i serpenti, e chi leggeva sapeva di che cosa si parlava.",
+      "Contate le nature di questa bestia. C’è l’uomo, c’è il cavallo, c’è il drago. Nell’Inferno di Dante i mostri si complicano man mano che si scende. Fra i golosi c’era un cane, fra i violenti un essere fatto di due nature, e nel regno della frode ce ne vogliono tre, come per Gerione. Più il male si serve dell’intelligenza, e più i pezzi sono mescolati."
+     ]
+    },
+    {
+     "a": 25,
+     "b": 33,
+     "p": "«È Caco», mi spiegò la guida, «quello che ai piedi dell’Aventino, nella sua grotta, riempì il pavimento di sangue non so quante volte. I suoi simili stanno da un’altra parte, e lui no, perché con un trucco portò via la bella mandria che pascolava lì accanto. Fu Ercole a mettere fine ai suoi imbrogli, a bastonate; gliene avrà date un centinaio, e alla decima lui era già morto».",
+     "c": [
+      "Gli altri centauri li avevamo incontrati sulla riva del fiume di sangue, a fare la guardia ai violenti. Caco sta qui per un furto, e per il modo in cui lo fece, «frodolente». Aveva rubato i buoi di Ercole, e racconta l’Eneide che li trascinò nella grotta tirandoli per la coda, così le orme sembravano uscire anziché entrare. È un trucco da ladro di biciclette, applicato ai buoi.",
+      "A raccontarlo è Virgilio, che nell’Eneide aveva scritto la stessa storia con un tono ben diverso. Là Caco era un mostro che vomitava fuoco, ed Ercole lo strangolava in una scena solenne. Qui lo prende a bastonate, cento, di cui il poveretto ne sente sì e no nove. Alessandra Romeo osserva che il particolare viene da un altro poeta, Ovidio, e che il personaggio Virgilio finisce per correggere, scherzando, l’autore Virgilio. È come se un regista vi raccontasse il suo film più famoso con un finale cambiato, e con le battute."
+     ]
+    }
+   ],
+   "a": 16,
+   "b": 33
+  },
+  {
+   "t": "Il dito sulle labbra",
+   "bl": [
+    {
+     "a": 34,
+     "b": 48,
+     "p": "Intanto che mi raccontava questo, il centauro era già lontano, e sotto di noi si erano fermate tre anime. Non ce ne saremmo neanche resi conto, se non avessero urlato: «E voi due chi siete?». Virgilio lasciò a metà la storia, e da lì in avanti ascoltammo solo loro. Le facce non mi dicevano niente; però, come a volte capita, a uno scappò un nome, e domandò: «Ma Cianfa dov’è finito?». Al che io feci segno al maestro di non fiatare, con l’indice dritto davanti alla bocca. Tu che leggi, se quello che segue ti sembrerà incredibile, hai tutta la mia comprensione, perché l’ho visto con i miei occhi e stento ad ammetterlo anch’io.",
+     "c": [
+      "Tre ombre si fermano sotto il ponte, e una si lascia scappare un nome, Cianfa. A Dante basta. È un nome di Firenze, e lui si mette il dito davanti alla bocca, «dal mento al naso», per dire a Virgilio di fare silenzio. Il canto era cominciato con un gesto che si capisce ancora oggi, e adesso ne arriva un altro. Dopo settecento anni le parole vanno spiegate, le mani no.",
+      "Fate caso a chi comanda. È l’allievo che zittisce il maestro. Virgilio stava parlando, e si interrompe senza offendersi, perché ha capito che il ragazzo ha riconosciuto qualcosa.",
+      "Cianfa era un Donati, ed era morto da una decina d’anni. I suoi compagni lo cercano e non lo trovano. La risposta alla loro domanda sta per arrivare da terra, ha sei zampe e va di fretta. Prima, però, Dante si volta verso di noi e ci avverte. Se farai fatica a credermi, lettore, non mi stupisco. È un vecchio trucco dei narratori, e funziona, perché da questo momento siamo tutti più attenti."
+     ]
+    }
+   ],
+   "a": 34,
+   "b": 48
+  },
+  {
+   "t": "Né due né uno",
+   "bl": [
+    {
+     "a": 49,
+     "b": 60,
+     "p": "Li stavo osservando, quando un rettile con sei zampe fece un balzo addosso a uno dei tre e gli si avvinghiò tutto. Con il paio centrale gli cinse la vita, con il primo gli fermò le braccia, e affondò i denti prima in una guancia e poi nell’altra; con l’ultimo paio gli coprì le cosce, fece passare la coda in mezzo alle gambe e gliela fece risalire sulla schiena. Nessuna pianta d’edera si è mai aggrappata a un tronco nel modo in cui quel mostro si allacciò al corpo dell’altro.",
+     "c": [
+      "Dante descrive l’assalto come un incontro di lotta, presa per presa. Le zampe di mezzo stringono la pancia, quelle davanti le braccia, i denti vanno alle guance, quelle di dietro alle cosce, la coda passa fra le gambe e risale. Potreste disegnarlo, e infatti molti ci hanno provato.",
+      "Poi arriva l’edera. È una pianta che non ha una forma sua, e prende quella di ciò a cui si attacca. In poesia di solito serviva a parlare di due innamorati abbracciati, e le note di Hollander parlano proprio di una parodia dell’abbraccio. Questi due si stringono come due amanti, e nessuno dei due lo ha chiesto."
+     ]
+    },
+    {
+     "a": 61,
+     "b": 78,
+     "p": "Poi si saldarono, quasi fossero fatti di cera sciolta, e le tinte si confusero: dell’uno e dell’altro, così com’erano, non restava traccia. Fa lo stesso la pagina quando prende fuoco, con quella striscia marroncina che corre davanti alla fiamma, già non più bianca e non del tutto nera. I due compagni assistevano, e strillavano insieme: «Oddio, Agnolo, che cosa ti succede! Non sei più uno, e nemmeno due!». Di teste ne restava una, e in quel viso si intravedevano ancora, confuse, le due persone che ci si erano smarrite. Quattro arti ne fecero due, e gambe, pancia e petto presero delle forme senza precedenti. Non c’era più niente di com’era prima; quella cosa storta assomigliava a tutti e due e a nessuno, e si allontanò piano piano, così conciata.",
+     "c": [
+      "I due corpi si sciolgono come la cera e si mescolano. Per spiegare il colore Dante ci fa guardare un foglio che brucia. Davanti alla fiamma avanza una riga marrone, che non è ancora nera, mentre «’l bianco more». Chi ha acceso un camino con un giornale l’ha vista mille volte. È una similitudine presa dalla cucina, e serve per una cosa che nessuno ha mai visto.",
+      "«Vedi che già non se’ né due né uno». Il conto non torna più. Otto versi dopo diventa «due e nessun», due persone e nessuna persona. Sono due antitesi che dicono la stessa cosa con numeri diversi, e il lettore prova a fare la somma e non ci riesce.",
+      "C’è un altro gioco, nascosto nelle rime. Al verso 74 «casso» è un nome e vuol dire torace. Al verso 76 «casso» è un aggettivo e vuol dire cancellato. Il torace diventa la cancellatura, con le stesse cinque lettere. Anche le parole, in questo canto, hanno perso la loro figura.",
+      "Quello che se ne va a passo lento era Agnolo Brunelleschi, e insieme era Cianfa Donati. Nel canto precedente avevamo visto un ladro bruciare e tornare com’era. Questa è la seconda specie di castigo, la mescolanza. Ne manca una terza, e Dante l’ha tenuta per ultima perché è la più complicata."
+     ]
+    }
+   ],
+   "a": 49,
+   "b": 78
+  },
+  {
+   "t": "Il serpentello e i poeti antichi",
+   "bl": [
+    {
+     "a": 79,
+     "b": 93,
+     "p": "Avete presente il ramarro, in piena estate, quando il sole picchia e lui passa da un cespuglio all’altro tagliando la strada? Si vede un lampo. Così schizzò contro la pancia dei due rimasti un serpentello inferocito, di un nero bluastro da grano di pepe. Ne bucò uno nel punto da cui, prima di nascere, riceviamo il cibo, e ricadde lungo disteso ai suoi piedi. L’uomo morso lo fissava e taceva; stava piantato lì e faceva degli sbadigli, come chi casca dal sonno o ha la febbre che sale. Si guardavano, lui e la bestia. Dal buco dell’ombelico e dalle fauci veniva fuori un fumo denso, e le due colonne andavano a toccarsi.",
+     "c": [
+      "Chi d’estate cammina fra i muretti a secco l’ha incontrato. Il ramarro sta fermo al sole, poi attraversa il sentiero, e prima di avere detto guarda è già dall’altra parte. Dante lo mette sotto la frusta dei giorni più caldi, «la gran fersa / dei dì canicular», e per un attimo l’Inferno sa di luglio e di polvere. Il serpentello arriva con la stessa velocità, nero come un grano di pepe.",
+      "Morde all’ombelico, il punto da cui «prima è preso / nostro alimento». È un giro di parole, e non è messo a caso. Di lì è cominciata la vita di quell’uomo, e di lì comincia a uscire.",
+      "Quello che segue fa più paura del morso. L’uomo non grida e non scappa. Sbadiglia. Guarda il serpente, il serpente guarda lui, e in mezzo c’è il fumo che esce dalla ferita e dalla bocca. È una scena quasi silenziosa, e il silenzio vuol dire che sta per succedere qualcosa."
+     ]
+    },
+    {
+     "a": 94,
+     "b": 102,
+     "p": "Faccia una pausa Lucano, con le sue storie di Sabello e Nasidio, poveretti, e si metta in ascolto di ciò che mi appresto a tirare. E la faccia Ovidio con Cadmo e con Aretusa: a lei ha dato l’acqua di una sorgente e a lui il corpo di una biscia, ma non sono geloso, dal momento che non gli è mai riuscito di mettere due creature faccia a faccia e di far passare la sostanza dell’una nella figura dell’altra.",
+     "c": [
+      "Sul più bello Dante ferma tutto e si rivolge a due colleghi. Lucano aveva raccontato i soldati uccisi dai serpenti nel deserto, uno liquefatto e uno gonfiato come un pallone. Ovidio, nelle Metamorfosi, aveva trasformato mezza mitologia. «Taccia», dice Dante al primo, e «Taccia» al secondo. Nel Limbo lo avevano accolto nella loro compagnia come sesto poeta, e lui adesso chiede il silenzio in sala.",
+      "Il motivo lo spiega con esattezza. Ovidio ha sempre cambiato una cosa alla volta, un uomo in serpente, una ninfa in fontana. Lui ne cambia due insieme, una nell’altra, mentre si guardano. È il vanto di un artigiano che conosce il lavoro degli altri e sa dove ha fatto di più. Romeo ricorda che sfidare i maestri era una tradizione antica, e che i maestri si sfidano soltanto quando si ammirano.",
+      "Robert Hollander aggiunge una ragione. Ovidio inventava delle favole, mentre Dante sostiene di raccontare una cosa vera, la giustizia di Dio vista con i suoi occhi. Non potrebbe essere invidioso di una favola."
+     ]
+    }
+   ],
+   "a": 79,
+   "b": 102
+  },
+  {
+   "t": "Lo scambio",
+   "bl": [
+    {
+     "a": 103,
+     "b": 117,
+     "p": "Ecco l’ordine in cui andarono le cose. La bestia si aprì la coda in due punte, e il ferito accostò i piedi. Cosce e polpacci gli si incollarono talmente che di lì a poco non si distingueva più la linea di unione; nel frattempo la coda biforcuta acquistava le gambe che lui andava perdendo, e mentre una pelle si ammorbidiva l’altra si faceva coriacea. Gli vidi sparire le braccia sotto le ascelle, e di altrettanto crescere le zampette anteriori del rettile. Quelle posteriori si intrecciarono e formarono ciò che gli uomini tengono nascosto, mentre al disgraziato, nello stesso punto, ne spuntavano due.",
+     "c": [
+      "Da qui in avanti vi conviene leggere con un occhio a destra e uno a sinistra. Dante sposta lo sguardo dall’uno all’altro, e quello che sparisce da una parte compare dall’altra. La coda si divide, le gambe si saldano. Una pelle diventa molle, l’altra dura. Le braccia rientrano, le zampe si allungano, e lui precisa che la misura è la stessa. È un travaso, e non va persa neanche una goccia.",
+      "Ascoltate il tono. Siamo davanti a una cosa orribile, e la voce è quella di chi compila un rapporto. «Insieme si rispuosero a tai norme», si corrisposero secondo queste regole. Non si sente un grido, e il poeta non commenta. Più la descrizione è fredda e più ci impressiona."
+     ]
+    },
+    {
+     "a": 118,
+     "b": 135,
+     "p": "Il fumo li avvolge e li ricolora; a uno spunta la peluria e all’altro cade; il primo si tira su, il secondo crolla, e intanto quegli sguardi cattivi non si mollano un istante, mentre sotto cambia la faccia a tutti e due. Chi ormai stava in piedi ritrasse il suo verso le tempie, e dalla carne in eccesso spuntarono, sulle guance lisce, le orecchie; con quella rimasta davanti si fece un naso e delle labbra di giusta grossezza. Chi era a terra allunga il suo, e le orecchie gli scompaiono nel cranio come le antenne di una chiocciola. La lingua, che era una e sapeva parlare, gli si taglia in due; quella dell’altro, che era doppia, si ricuce. E non c’è più fumo.",
+     "c": [
+      "La cosa prosegue dal basso verso l’alto. Il pelo cresce su uno e cade dall’altro, uno si alza in piedi e l’altro va giù. Poi tocca alla faccia. La carne del muso si ritira, quella che avanza fa le orecchie, e con il resto si modella un naso. Sembra uno scultore che lavora la creta, e non butta via niente.",
+      "L’altro, a terra, ritira le orecchie «come face le corna la lumaccia». Di tutte le immagini possibili Dante ha scelto la più casalinga, una lumaca che rientra quando la si tocca. Provate a dimenticarla, se ci riuscite.",
+      "Gli occhi sono la sola cosa che resta ferma. Per trenta versi i due si guardano, «non torcendo però le lucerne empie». L’ultima a cambiare è la lingua. Si divide in uno e si ricuce nell’altro, e il fumo finisce. Dante ha messo per ultima la parola, quella che per lui distingue gli uomini dagli animali.",
+      "Per non perdere il filo potete segnare a margine, verso per verso, che cosa succede all’uno e che cosa succede all’altro."
+     ]
+    },
+    {
+     "a": 136,
+     "b": 141,
+     "p": "Il nuovo serpente si dilegua sibilando lungo la fossa, e il nuovo uomo, alle sue spalle, parla e intanto sputa. Poi si girò, gli mostrò la schiena appena ricevuta e fece al terzo: «Adesso tocca a Buoso andare pancia a terra per questa strada, come toccava a me».",
+     "c": [
+      "Uno se ne va fischiando, e fino a un minuto fa parlava. L’altro gli va dietro, parla e sputa, come chi riprova una bocca nuova. E la prima cosa che fa con quella bocca è augurare il peggio a chi gli ha appena dato il corpo. «I’ vo’ che Buoso corra, / com’ho fatt’io, carpon per questo calle». Ha riavuto due gambe, e la sua gioia è che un altro debba strisciare.",
+      "Guardate come funziona il furto in questa bolgia. Nessuno può tornare uomo se non prende la figura a un altro, e chi l’ha presa sa che gliela riprenderanno. Sono ladri per sempre, e derubati per sempre.",
+      "Anche noi parliamo di furto d’identità. Dal 1° settembre 2023 il Codice penale svizzero ha un articolo apposta, e punisce chi usa l’identità di un altro senza il suo consenso per nuocergli o per guadagnarci qualcosa. Dante non pensava alle carte di credito e ai profili falsi, ma aveva capito che si può rubare a qualcuno perfino il fatto di essere lui."
+     ]
+    }
+   ],
+   "a": 103,
+   "b": 141
+  },
+  {
+   "t": "La penna e i nomi",
+   "bl": [
+    {
+     "a": 142,
+     "b": 151,
+     "p": "Ecco come ho visto il carico inutile della settima fossa trasformarsi e scambiarsi di posto; se qui ho scritto un po’ alla buona, date la colpa alla stranezza della materia. Avevo la vista annebbiata e la testa che girava, eppure quelli non se la svignarono con tanta abilità che io non capissi chi era lo zoppo, Puccio, il solo dei tre del principio rimasto tale e quale. Quanto all’ultimo, Gaville, è l’uomo per cui versi ancora delle lacrime.",
+     "c": [
+      "La «zavorra» è il peso che si mette in fondo alla nave perché non si ribalti. Si usavano sabbia, pietre, roba senza valore. Dante chiama così i ladri, e subito dopo chiede scusa. Se la penna ha fatto un po’ di confusione, la colpa è della novità. Una quarantina di versi fa ordinava il silenzio a Ovidio, e adesso si giustifica. Romeo fa notare che è una modestia molto abile, perché intanto ci ripete che una cosa simile non l’aveva mai scritta nessuno.",
+      "Facciamo l’appello, perché i ladri sono cinque e cambiano in continuazione. Agnolo Brunelleschi era un uomo, Cianfa Donati il serpente a sei zampe, e adesso sono una cosa sola. Buoso era un uomo, ed è diventato serpente. Puccio Galigai, detto lo Sciancato, cioè lo zoppo, è l’unico rimasto com’era. Il quinto è quello del ramarro, e Dante lo indica con un indovinello, l’uomo per cui il paese di Gaville piange ancora.",
+      "Si chiamava Francesco Cavalcanti. Gli abitanti di Gaville, un villaggio del Valdarno, lo avevano ucciso, e i parenti si vendicarono sul paese. Gaville piange per quella vendetta. In mezzo verso c’è una tragedia intera, e l’ultima parola del canto è «piagni».",
+      "Sono cinque, e sono tutti fiorentini. Anzi, Cianfa e con ogni probabilità Buoso appartenevano ai Donati, la famiglia di sua moglie Gemma. Se Pistoia si era offesa all’inizio del canto, adesso può consolarsi. Il conto con Firenze Dante lo presenterà al primo verso del canto prossimo, e comincerà con un complimento."
+     ]
+    }
+   ],
+   "a": 142,
+   "b": 151
+  }
+ ],
+ "dom": [
+  {
+   "q": "I serpenti colpiscono la gola e le braccia di Vanni Fucci (vv. 4-9). Perché proprio quelle?",
+   "r": "La gola ha gridato, le braccia hanno fatto il gesto. La punizione risponde con precisione a quello che è appena successo.",
+   "o": [
+    "Chiediti perché Dante, che di solito teme i custodi infernali, qui si metta dalla loro parte."
+   ],
+   "i": 0
+  },
+  {
+   "q": "Caco ha ucciso molte persone (vv. 26-27), eppure sta fra i ladri. Che cosa ci dice sul modo di giudicare di Dante?",
+   "r": "Conta la colpa più grave secondo il suo ordine, e la frode viene dopo la violenza perché usa l’intelligenza contro chi non sospetta. Puoi discutere se sia giusto, e confrontare il caso con quello di Vanni Fucci, che era noto come uomo violento.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Nei primi quarantacinque versi ci sono due gesti molto chiari, al v. 2 e al v. 45. Che cosa comunicano, e quali altri gesti userebbero oggi due colleghi per capirsi senza parlare?",
+   "r": "Il primo insulta, il secondo chiede silenzio e attenzione. Sul lavoro si comunica spesso a gesti, per il rumore o per discrezione.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Agnolo e Cianfa erano due persone, e alla fine sono «due e nessun» (v. 77). Che cosa hanno perso?",
+   "r": "Hanno perso ciò che permette di distinguerli, il volto e il nome. Per dei ladri, che non distinguevano il proprio dall’altrui, è la pena esatta.",
+   "o": [
+    "Chiediti che cosa ci rende riconoscibili agli altri, oltre alla faccia."
+   ],
+   "i": 3
+  },
+  {
+   "q": "Dante si vanta di avere superato due maestri (vv. 94-102). Vi sembra arrogante o sincero?",
+   "r": "La risposta può partire dalla ragione che dà, la trasformazione doppia, che è verificabile nel testo.",
+   "o": [
+    "Chiediti se al lavoro sia capitato di fare una cosa meglio di chi l’ha insegnata, e come lo si può dire senza mancare di rispetto."
+   ],
+   "i": 4
+  },
+  {
+   "q": "Appena torna uomo, il ladro gode della disgrazia di Buoso (vv. 139-141). Che cosa ci dice dei rapporti fra questi dannati?",
+   "r": "Non c’è solidarietà, anche se si conoscevano e venivano dalla stessa città.",
+   "o": [
+    "Chiediti se chi ha passato un brutto periodo, al lavoro o in apprendistato, diventa più comprensivo con chi viene dopo, oppure pretende che soffra quanto lui."
+   ],
+   "i": 5
+  },
+  {
+   "q": "Dante prima si vanta (vv. 94-102) e poi si scusa (vv. 142-144). Come stanno insieme le due cose?",
+   "r": "Il vanto riguarda la novità, la scusa riguarda la difficoltà di raccontarla, e la seconda conferma la prima.",
+   "o": [],
+   "i": 6
+  },
+  {
+   "q": "Per Dante il ladro merita di perdere sé stesso. Che cosa si ruba, quando si ruba qualcosa a qualcuno?",
+   "r": "Oltre alla cosa, la fiducia, la sicurezza, a volte un pezzo della propria storia.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Il canto è pieno di oggetti e di animali comuni, l’edera, la cera, la carta, il ramarro, il pepe, la lumaca. Perché Dante li usa per descrivere delle cose impossibili?",
+   "r": "Perché il lettore può vedere l’ignoto soltanto partendo da ciò che conosce.",
+   "o": [
+    "Chiediti di spiegare con un paragone una cosa del proprio mestiere a chi non l’ha mai vista."
+   ],
+   "i": -1
+  },
+  {
+   "q": "In due canti avete visto tre castighi, la cenere, la fusione e lo scambio. Quale vi sembra il peggiore, e perché?",
+   "r": "Nel primo si perde tutto per un istante, nel secondo non si è più nessuno, nel terzo si diventa altro e si sa che un altro ha il nostro corpo. Ogni scelta va motivata con un verso.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Al fine de le sue parole il ladro",
+  "le mani alzò con amendue le fiche,",
+  "gridando: «Togli, Dio, ch’a te le squadro!».",
+  "Da indi in qua mi fuor le serpi amiche,",
+  "perch’una li s’avvolse allora al collo,",
+  "come dicesse ‘Non vo’ che più diche’;",
+  "e un’altra a le braccia, e rilegollo,",
+  "ribadendo sé stessa sì dinanzi,",
+  "che non potea con esse dare un crollo.",
+  "Ahi Pistoia, Pistoia, ché non stanzi",
+  "d’incenerarti sì che più non duri,",
+  "poi che ’n mal fare il seme tuo avanzi?",
+  "Per tutt’i cerchi de lo ’nferno scuri",
+  "non vidi spirto in Dio tanto superbo,",
+  "non quel che cadde a Tebe giù da’ muri.",
+  "El si fuggì che non parlò più verbo;",
+  "e io vidi un centauro pien di rabbia",
+  "venir chiamando: «Ov’è, ov’è l’acerbo?».",
+  "Maremma non cred’io che tante n’abbia,",
+  "quante bisce elli avea su per la groppa",
+  "infin ove comincia nostra labbia.",
+  "Sovra le spalle, dietro da la coppa,",
+  "con l’ali aperte li giacea un draco;",
+  "e quello affuoca qualunque s’intoppa.",
+  "Lo mio maestro disse: «Questi è Caco,",
+  "che, sotto ’l sasso di monte Aventino,",
+  "di sangue fece spesse volte laco.",
+  "Non va co’ suoi fratei per un cammino,",
+  "per lo furto che frodolente fece",
+  "del grande armento ch’elli ebbe a vicino;",
+  "onde cessar le sue opere biece",
+  "sotto la mazza d’Ercule, che forse",
+  "gliene diè cento, e non sentì le diece».",
+  "Mentre che sì parlava, ed el trascorse,",
+  "e tre spiriti venner sotto noi,",
+  "de’ quai né io né ’l duca mio s’accorse,",
+  "se non quando gridar: «Chi siete voi?»;",
+  "per che nostra novella si ristette,",
+  "e intendemmo pur ad essi poi.",
+  "Io non li conoscea; ma ei seguette,",
+  "come suol seguitar per alcun caso,",
+  "che l’un nomar un altro convenette,",
+  "dicendo: «Cianfa dove fia rimaso?»;",
+  "per ch’io, acciò che ’l duca stesse attento,",
+  "mi puosi ’l dito su dal mento al naso.",
+  "Se tu se’ or, lettore, a creder lento",
+  "ciò ch’io dirò, non sarà maraviglia,",
+  "ché io che ’l vidi, a pena il mi consento.",
+  "Com’io tenea levate in lor le ciglia,",
+  "e un serpente con sei piè si lancia",
+  "dinanzi a l’uno, e tutto a lui s’appiglia.",
+  "Co’ piè di mezzo li avvinse la pancia",
+  "e con li anterïor le braccia prese;",
+  "poi li addentò e l’una e l’altra guancia;",
+  "li diretani a le cosce distese,",
+  "e miseli la coda tra ’mbedue",
+  "e dietro per le ren sù la ritese.",
+  "Ellera abbarbicata mai non fue",
+  "ad alber sì, come l’orribil fiera",
+  "per l’altrui membra avviticchiò le sue.",
+  "Poi s’appiccar, come di calda cera",
+  "fossero stati, e mischiar lor colore,",
+  "né l’un né l’altro già parea quel ch’era:",
+  "come procede innanzi da l’ardore,",
+  "per lo papiro suso, un color bruno",
+  "che non è nero ancora e ’l bianco more.",
+  "Li altri due ’l riguardavano, e ciascuno",
+  "gridava: «Omè, Agnel, come ti muti!",
+  "Vedi che già non se’ né due né uno».",
+  "Già eran li due capi un divenuti,",
+  "quando n’apparver due figure miste",
+  "in una faccia, ov’eran due perduti.",
+  "Fersi le braccia due di quattro liste;",
+  "le cosce con le gambe e ’l ventre e ’l casso",
+  "divenner membra che non fuor mai viste.",
+  "Ogne primaio aspetto ivi era casso:",
+  "due e nessun l’imagine perversa",
+  "parea; e tal sen gio con lento passo.",
+  "Come ’l ramarro sotto la gran fersa",
+  "dei dì canicular, cangiando sepe,",
+  "folgore par se la via attraversa,",
+  "sì pareva, venendo verso l’epe",
+  "de li altri due, un serpentello acceso,",
+  "livido e nero come gran di pepe;",
+  "e quella parte onde prima è preso",
+  "nostro alimento, a l’un di lor trafisse;",
+  "poi cadde giuso innanzi lui disteso.",
+  "Lo trafitto ’l mirò, ma nulla disse;",
+  "anzi, co’ piè fermati, sbadigliava",
+  "pur come sonno o febbre l’assalisse.",
+  "Elli ’l serpente e quei lui riguardava;",
+  "l’un per la piaga e l’altro per la bocca",
+  "fummavan forte, e ’l fummo si scontrava.",
+  "Taccia Lucano omai là dov’e’ tocca",
+  "del misero Sabello e di Nasidio,",
+  "e attenda a udir quel ch’or si scocca.",
+  "Taccia di Cadmo e d’Aretusa Ovidio,",
+  "ché se quello in serpente e quella in fonte",
+  "converte poetando, io non lo ’nvidio;",
+  "ché due nature mai a fronte a fronte",
+  "non trasmutò sì ch’amendue le forme",
+  "a cambiar lor matera fosser pronte.",
+  "Insieme si rispuosero a tai norme,",
+  "che ’l serpente la coda in forca fesse,",
+  "e ’l feruto ristrinse insieme l’orme.",
+  "Le gambe con le cosce seco stesse",
+  "s’appiccar sì, che ’n poco la giuntura",
+  "non facea segno alcun che si paresse.",
+  "Togliea la coda fessa la figura",
+  "che si perdeva là, e la sua pelle",
+  "si facea molle, e quella di là dura.",
+  "Io vidi intrar le braccia per l’ascelle,",
+  "e i due piè de la fiera, ch’eran corti,",
+  "tanto allungar quanto accorciavan quelle.",
+  "Poscia li piè di rietro, insieme attorti,",
+  "diventaron lo membro che l’uom cela,",
+  "e ’l misero del suo n’avea due porti.",
+  "Mentre che ’l fummo l’uno e l’altro vela",
+  "di color novo, e genera ’l pel suso",
+  "per l’una parte e da l’altra il dipela,",
+  "l’un si levò e l’altro cadde giuso,",
+  "non torcendo però le lucerne empie,",
+  "sotto le quai ciascun cambiava muso.",
+  "Quel ch’era dritto, il trasse ver’ le tempie,",
+  "e di troppa matera ch’in là venne",
+  "uscir li orecchi de le gote scempie;",
+  "ciò che non corse in dietro e si ritenne",
+  "di quel soverchio, fé naso a la faccia",
+  "e le labbra ingrossò quanto convenne.",
+  "Quel che giacëa, il muso innanzi caccia,",
+  "e li orecchi ritira per la testa",
+  "come face le corna la lumaccia;",
+  "e la lingua, ch’avëa unita e presta",
+  "prima a parlar, si fende, e la forcuta",
+  "ne l’altro si richiude; e ’l fummo resta.",
+  "L’anima ch’era fiera divenuta,",
+  "suffolando si fugge per la valle,",
+  "e l’altro dietro a lui parlando sputa.",
+  "Poscia li volse le novelle spalle,",
+  "e disse a l’altro: «I’ vo’ che Buoso corra,",
+  "com’ho fatt’io, carpon per questo calle».",
+  "Così vid’io la settima zavorra",
+  "mutare e trasmutare; e qui mi scusi",
+  "la novità se fior la penna abborra.",
+  "E avvegna che li occhi miei confusi",
+  "fossero alquanto e l’animo smagato,",
+  "non poter quei fuggirsi tanto chiusi,",
+  "ch’i’ non scorgessi ben Puccio Sciancato;",
+  "ed era quel che sol, di tre compagni",
+  "che venner prima, non era mutato;",
+  "l’altr’era quel che tu, Gaville, piagni."
+ ],
+ "gd": {
+  "q": "Perché i ladri sono puniti con le metamorfosi?",
+  "b": "Il ladro prende quello che è di un altro. All’Inferno gli viene tolta la cosa più sua, il corpo. Si trasforma, si mescola con un serpente o si scambia con lui, e non sa mai fino a quando resterà uomo.",
+  "m": "Rubare significa cancellare il confine fra ciò che è mio e ciò che è tuo. La pena porta questa idea fino al corpo. Agnello viene avvolto da un serpente come da un’edera, e i due, «come di calda cera / fossero stati» (vv. 61-62), mescolano i colori finché «né l’un né l’altro già parea quel ch’era» (v. 63). Buoso e il serpentello, cioè Francesco dei Cavalcanti, si scambiano la figura pezzo per pezzo, e chi torna uomo lo fa a spese di un altro. L’identità diventa una refurtiva che passa di mano. Il serpente è l’animale adatto, perché striscia, si nasconde, colpisce di sorpresa, e nella Genesi è il primo ingannatore.",
+  "a": "Dante lavora sulla materia delle Metamorfosi di Ovidio e della Farsaglia di Lucano, dove si trovavano Cadmo mutato in serpente, Aretusa in fonte, i soldati Sabello e Nasidio disfatti dai morsi. La sua novità è dichiarata, «due nature mai a fronte a fronte / non trasmutò» (vv. 100-101). Nei modelli una forma ne sostituisce un’altra, qui due forme si scambiano nello stesso momento, simmetriche, collegate da un filo di fumo.\n\nLa descrizione procede come un’osservazione naturalistica. Coda e piedi, pelle, braccia, viso, orecchie, naso, lingua sono seguiti a coppie, con verbi che si rispondono. Dietro c’è un’idea filosofica. Per la scolastica l’individuo è unione di forma e materia, e la forma dà l’identità. Un ladro che perde la forma perde ciò che lo rende quella persona. «Vedi che già non se’ né due né uno» (v. 69), dicono i compagni ad Agnello, e la frase vale come definizione della pena.\n\nAnche i nomi partecipano. I ladri fiorentini si chiamano fra loro, si cercano, e Dante li riconosce a fatica, perché un nome senza un corpo stabile non basta. Il gesto dell’indice «dal mento al naso» (v. 45) chiede silenzio, e il lettore è messo nella posizione di chi assiste a qualcosa di mai visto.\n\nIl vanto poetico ha un rovescio. Alla fine Dante si scusa se la penna «abborra» (v. 144), se si è confusa. Superare i classici e confessare la difficoltà fanno parte dello stesso discorso. Il canto riguarda in fondo il possesso, dei beni, del corpo, della parola, e chi scrive prende da Ovidio e da Lucano la materia, dichiara il debito e la trasforma in qualcosa di suo. Fra l’imitazione e il furto, la differenza passa dal riconoscere la fonte."
+ },
+ "noti": [
+  {
+   "a": 10,
+   "b": 18,
+   "p": "Ah, Pistoia, perché non decidi di ridurti in cenere e di sparire, dato che nel fare il male sei riuscita a superare i tuoi antenati? In nessuno dei cerchi bui dell’Inferno ho visto un’anima così arrogante contro Dio, neanche quella dell’uomo che precipitò dalle mura di Tebe. Quello scappò e non disse più nulla; e io vidi arrivare un centauro infuriato che urlava: «Dov’è, dov’è quel ribelle?».",
+   "s": "Dante augura a Pistoia la sorte che ha appena visto toccare a Vanni Fucci, diventare cenere, ma senza rinascere. Il confronto con Capaneo, il bestemmiatore del canto XIV, serve a misurare la superbia del ladro. È la prima di una serie di invettive contro le città toscane."
+  },
+  {
+   "a": 94,
+   "b": 102,
+   "p": "Stia zitto ormai Lucano, quando racconta degli infelici Sabello e Nasidio, e ascolti quello che sto per scagliare. Stia zitto Ovidio su Cadmo e Aretusa: se nei suoi versi fa diventare lui un serpente e lei una fontana, non provo invidia, perché non ha mai trasformato due esseri messi uno di fronte all’altro, in modo che ciascuna delle due forme fosse pronta a prendersi la materia dell’altra.",
+   "s": "Dante si confronta con i due poeti latini che avevano raccontato serpenti e trasformazioni. Dice di averli superati, perché la sua metamorfosi è doppia e avviene nello stesso momento nei due sensi. È un vanto, e alla fine del canto lo bilancia chiedendo scusa."
+  }
+ ],
+ "aned": [
+  [
+   "L’articolo 179decies del Codice penale svizzero, «Usurpazione d’identità», in vigore dal 1° settembre 2023; a querela di parte, pena detentiva sino a un anno o pena pecuniaria",
+   "FINSOM, Nuova disposizione penale; rapporto parlamentare 19.433"
+  ],
+  [
+   "I gesti che usiamo ancora, il regista che cambia il finale, il giornale che brucia nel camino, il ramarro fra i muretti a secco, la lumaca, chi gode quando tocca agli altri",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "L’edizione SEI, per questo canto, non ha note ai versi. Dal sommario e da «Leggiamo il canto» vengono il contrappasso come perdita della figura umana, i mostri con una, due e tre nature, il vanto della metamorfosi doppia e la scusa finale, il legame con l’invettiva contro Firenze. Dal Dante Lab vengono la spiegazione del gesto, Guido da Pisa sui serpenti amici, la parodia dell’abbraccio, l’idea che Dante racconti una vendetta reale e non una favola, le notizie sui cinque fiorentini. Da Alessandra Romeo vengono Caco e il tono comico di Virgilio, i Fasti di Ovidio, il confronto con la metamorfosi di Cadmo, la scusa come modestia abile. Da Marino Alberto Balducci vengono le tre specie di castigo. Il trucco dei buoi tirati per la coda è in Eneide VIII, i soldati di Lucano in Farsaglia IX. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Su come si facesse il gesto delle fiche i commentatori non sono tutti d’accordo, e qui si segue la spiegazione più comune. L’identità di Buoso è discussa, e Michele Barbi pensava a Buoso di Forese Donati. Anche Francesco Cavalcanti è ricavato dal v. 151 grazie ai commentatori antichi. Il «papiro» del v. 65 è per alcuni la carta o la pergamena, per altri lo stoppino della candela. Il «seme» del v. 12 viene di solito spiegato con una leggenda sulle origini di Pistoia, legata ai soldati di Catilina; la fonte non è stata controllata, e nel commento non compare.",
+ "coll": "Capaneo in Inf. XIV; i centauri in Inf. XII; Gerione in Inf. XVII; i poeti del Limbo in Inf. IV; Vanni Fucci in Inf. XXIV; l’invettiva contro Firenze in Inf. XXVI, 1-12, che ricorda i cinque ladri.",
+ "bib": [
+  "Alessandra Romeo, «Dante e i poeti latini: metamorfosi e antagonismo letterario nella bolgia dei ladri», in «Lexis», 41 (n.s.), 1, 2023, pp. 181-204 (edizionicafoscari.unive.it).",
+  "Marino Alberto Balducci, «Il sacrilegio di Vanni Fucci pistoiese e bestia nella Divina Commedia», in «Romanica Cracoviensia», 4, 2020, pp. 227-238 (ejournals.eu).",
+  "Note a Inferno XXV, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "tab": [
+  [
+   [
+    "Versi",
+    "L’uomo che diventa serpente",
+    "Il serpente che diventa uomo"
+   ],
+   [
+    "104-110",
+    "le gambe si saldano in una coda",
+    "la coda si divide in due gambe"
+   ],
+   [
+    "110-111",
+    "la pelle si indurisce",
+    "la pelle si ammorbidisce"
+   ],
+   [
+    "112-114",
+    "le braccia rientrano nelle ascelle",
+    "le zampe davanti si allungano"
+   ],
+   [
+    "118-121",
+    "perde il pelo e cade a terra",
+    "acquista il pelo e si alza"
+   ],
+   [
+    "124-132",
+    "il muso si allunga, le orecchie rientrano",
+    "il muso si ritira, spuntano orecchie, naso e labbra"
+   ],
+   [
+    "133-135",
+    "la lingua si divide",
+    "la lingua si richiude"
+   ]
+  ]
+ ],
+ "ter": [
+  "Finito di parlare, il ladro alzò le mani facendo con tutte e due il gesto osceno delle fiche, e gridò: «Prendi (*Togli*), Dio, sono per te (*a te le squadro*)!».",
+  "Da allora in poi le serpi mi furono amiche, perché una in quel momento gli si avvolse al collo, come per dire ‘Non voglio che parli (*diche*) ancora’;",
+  "e un’altra gli si avvolse alle braccia e lo legò di nuovo (*rilegollo*), annodandosi (*ribadendo sé stessa*) così stretta sul davanti che con quelle non poteva fare nemmeno un movimento (*crollo*).",
+  "Ah, Pistoia, Pistoia, perché non decidi (*stanzi*) di bruciarti (*incenerarti*), così da non esistere più, visto che nel fare il male superi (*avanzi*) i tuoi antenati (*seme*)?",
+  "In tutti i cerchi bui dell’Inferno non vidi uno spirito così superbo contro Dio (*in Dio*), nemmeno quello che a Tebe cadde giù dalle mura.",
+  "Lui scappò via senza dire più una parola (*verbo*); e io vidi venire un centauro furioso, che gridava (*chiamando*): «Dov’è, dov’è quel ribelle (*acerbo*)?».",
+  "Non credo che la Maremma abbia tante bisce quante ne aveva lui su per la groppa, fino al punto in cui comincia la nostra figura umana (*labbia*).",
+  "Sopra le spalle, dietro la nuca (*coppa*), gli stava un drago con le ali aperte, che brucia (*affuoca*) chiunque gli capiti davanti (*s’intoppa*).",
+  "Il mio maestro disse: «Questo è Caco, che sotto la roccia (*sasso*) del monte Aventino fece tante volte (*spesse volte*) un lago di sangue.",
+  "Non sta sulla stessa strada dei suoi fratelli per il furto che fece con l’inganno (*frodolente*) della grande mandria (*armento*) che aveva vicino;",
+  "e le sue azioni malvagie (*biece*) finirono sotto la clava (*mazza*) di Ercole, che gli diede forse cento colpi, e lui non ne sentì nemmeno dieci».",
+  "Mentre Virgilio parlava così, ecco che lui passò oltre (*trascorse*), e sotto di noi arrivarono tre spiriti, di cui né io né la mia guida ci accorgemmo",
+  "finché non gridarono: «Chi siete voi?»; così il nostro discorso (*novella*) si interruppe (*si ristette*), e da allora badammo (*intendemmo*) soltanto a loro.",
+  "Io non li conoscevo; ma accadde (*seguette*), come di solito succede (*suol seguitar*) per qualche caso, che uno dovette (*convenette*) fare il nome di un altro,",
+  "dicendo: «Dove sarà rimasto Cianfa?»; e io, perché la guida stesse attenta, mi misi il dito dritto dal mento al naso.",
+  "Se adesso, lettore, sei lento a credere ciò che sto per dire, non sarà strano (*maraviglia*), perché io, che l’ho visto, me lo permetto a fatica (*a pena il mi consento*).",
+  "Mentre tenevo gli occhi alzati (*levate... le ciglia*) su di loro, ecco un serpente a sei zampe (*piè*) che si scaglia contro uno di loro, e gli si attacca addosso (*a lui s’appiglia*) con tutto il corpo.",
+  "Con i piedi di mezzo gli strinse (*avvinse*) la pancia, con quelli davanti (*anterïor*) gli prese le braccia; poi gli morse tutte e due le guance;",
+  "distese quelli di dietro (*diretani*) sulle cosce, e gli mise la coda fra l’una e l’altra, e da dietro la tirò su (*sù la ritese*) lungo la schiena.",
+  "Un’edera (*Ellera*) non fu mai avvinghiata (*abbarbicata*) a un albero come quella bestia orribile attorcigliò (*avviticchiò*) le sue membra a quelle dell’altro.",
+  "Poi si appiccicarono (*s’appiccar*), come se fossero stati di cera calda, e mescolarono il loro colore; ormai né l’uno né l’altro sembrava quello di prima (*quel ch’era*),",
+  "come davanti alla fiamma (*ardore*) avanza sulla carta (*papiro*) un colore bruno, che non è ancora nero mentre il bianco muore.",
+  "Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi (*ti muti*)! Guarda che ormai non sei né due né uno».",
+  "Le due teste erano già diventate una sola, quando ci apparvero due figure mescolate in una faccia sola, dove quelle due si erano perse.",
+  "Da quattro arti (*liste*) si formarono (*Fersi*) due braccia; le cosce, le gambe, il ventre e il torace (*casso*) diventarono membra che nessuno aveva mai visto.",
+  "Ogni aspetto di prima (*primaio*) lì era cancellato (*casso*): quell’immagine stravolta (*perversa*) sembrava due persone e nessuna; e così se ne andò (*sen gio*) a passo lento.",
+  "Come il ramarro, sotto la grande frusta (*fersa*) dei giorni più caldi (*dì canicular*), quando cambia siepe (*sepe*), sembra un fulmine se attraversa la strada,",
+  "così sembrava, mentre si avvicinava alle pance (*epe*) degli altri due, un serpentello infuriato (*acceso*), livido e nero come un grano di pepe;",
+  "e a uno di loro trafisse il punto da cui prendiamo il primo nutrimento (*alimento*), l’ombelico; poi cadde giù davanti a lui, disteso.",
+  "Il trafitto lo guardò, ma non disse niente; anzi, con i piedi fermi, sbadigliava proprio come (*pur come*) se lo prendesse il sonno o la febbre.",
+  "Lui guardava il serpente e il serpente guardava lui; dalla ferita (*piaga*) dell’uno e dalla bocca dell’altro usciva molto fumo, e i due fumi si incontravano (*si scontrava*).",
+  "Faccia silenzio ormai Lucano, dove parla (*tocca*) dello sventurato Sabello e di Nasidio, e stia a sentire (*attenda a udir*) che cosa adesso sta per partire (*si scocca*).",
+  "Faccia silenzio Ovidio su Cadmo e su Aretusa: se nei suoi versi (*poetando*) trasforma (*converte*) lui in serpente e lei in fonte, io non lo invidio,",
+  "perché non mutò mai due nature l’una di fronte all’altra, in modo che tutte e due le forme fossero pronte a scambiarsi la materia.",
+  "Si corrisposero secondo queste regole (*tai norme*): il serpente divise (*fesse*) la coda a forca, e il ferito (*feruto*) strinse insieme i piedi (*l’orme*).",
+  "Le gambe e le cosce si saldarono (*s’appiccar*) da sole fra loro, tanto che in poco tempo la giuntura non lasciava nessun segno che si vedesse (*si paresse*).",
+  "La coda spaccata (*fessa*) prendeva la forma (*figura*) che dall’altra parte si perdeva, e la sua pelle diventava morbida (*molle*), e quella dell’uomo dura.",
+  "Vidi le braccia rientrare nelle ascelle, e i due piedi della bestia, che erano corti, allungarsi di quanto quelle si accorciavano.",
+  "Poi i piedi di dietro (*di rietro*), attorcigliati (*attorti*) insieme, diventarono il membro che l’uomo nasconde (*cela*), e dal suo lo sventurato ne aveva fatti uscire due.",
+  "Mentre il fumo copre (*vela*) l’uno e l’altro di un colore nuovo, e da una parte fa crescere i peli mentre dall’altra li toglie (*dipela*),",
+  "uno si alzò e l’altro cadde giù, senza però distogliere gli occhi malvagi (*lucerne empie*), sotto i quali ciascuno cambiava muso.",
+  "Quello in piedi (*dritto*) lo tirò indietro verso le tempie, e dalla troppa materia arrivata lì uscirono le orecchie sulle guance (*gote*) che ne erano prive (*scempie*);",
+  "la parte di quel di più (*soverchio*) che non andò indietro, e rimase ferma (*si ritenne*), fece il naso alla faccia e ingrossò le labbra quanto serviva (*convenne*).",
+  "Quello che era steso spinge (*caccia*) il muso in avanti, e ritira le orecchie nella testa, come la lumaca (*lumaccia*) fa con le corna;",
+  "e la lingua, che prima aveva intera (*unita*) e pronta (*presta*) a parlare, si spacca (*si fende*), e nell’altro quella biforcuta si richiude; e il fumo si ferma (*resta*).",
+  "L’anima che era diventata una bestia fugge fischiando (*suffolando*) per la valle, e l’altro, dietro di lei, parla e sputa.",
+  "Poi le girò le spalle appena fatte (*novelle*), e disse al terzo: «Voglio che Buoso corra, come ho fatto io, a quattro zampe (*carpon*) per questo sentiero (*calle*)».",
+  "Così vidi cambiare e scambiarsi (*trasmutare*) la gentaglia (*zavorra*) della settima bolgia; e qui la novità mi scusi, se la mia penna è un po’ (*fior*) confusa (*abborra*).",
+  "E benché (*avvegna che*) i miei occhi fossero alquanto disorientati e l’animo smarrito (*smagato*), quelli non riuscirono a fuggire così di nascosto (*tanto chiusi*)",
+  "da impedirmi di riconoscere bene (*scorgessi ben*) Puccio Sciancato; ed era l’unico, dei tre compagni arrivati per primi, a non essere cambiato;",
+  "l’altro era quello per cui tu, Gaville, piangi ancora (*piagni*)."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=q7OFyWddDBg",
+  "b": []
+ },
+ "img": [
+  [
+   "25-239",
+   67,
+   69,
+   "Agnello si fonde con il serpente"
+  ]
+ ],
+ "fig": [
+  [
+   "Apostrofe",
+   3,
+   3,
+   [
+    "gridando: _«Togli, Dio,_ ch’a te le squadro!»."
+   ],
+   "Il ladro si rivolge a Dio, il poeta a una città, al lettore e a un villaggio. Nel canto in cui si perde la faccia tutti vengono chiamati per nome."
+  ],
+  [
+   "Personificazione",
+   4,
+   4,
+   [
+    "Da indi in qua mi fuor _le serpi amiche,_"
+   ],
+   "I serpenti tappano la bocca al bestemmiatore, e Dante li ringrazia come si fa con un amico. Sulla carta che brucia il bianco muore."
+  ],
+  [
+   "Personificazione",
+   6,
+   6,
+   [
+    "_come dicesse_ ‘Non vo’ che più diche’;"
+   ],
+   "I serpenti tappano la bocca al bestemmiatore, e Dante li ringrazia come si fa con un amico. Sulla carta che brucia il bianco muore."
+  ],
+  [
+   "Apostrofe",
+   10,
+   10,
+   [
+    "_Ahi Pistoia, Pistoia,_ ché non stanzi"
+   ],
+   "Il ladro si rivolge a Dio, il poeta a una città, al lettore e a un villaggio. Nel canto in cui si perde la faccia tutti vengono chiamati per nome."
+  ],
+  [
+   "Perifrasi",
+   15,
+   15,
+   [
+    "non _quel che cadde a Tebe giù da’ muri._"
+   ],
+   "Capaneo, l’ombelico e il paese di Gaville passano attraverso un indovinello. Con la terza perifrasi Dante indica per pudore una parte del corpo."
+  ],
+  [
+   "Iperbole",
+   19,
+   20,
+   [
+    "_Maremma non cred’io che tante n’abbia,_",
+    "quante bisce elli avea su per la groppa"
+   ],
+   "Tutte le bisce della Maremma su una sola groppa, e un lago fatto di sangue."
+  ],
+  [
+   "Iperbole",
+   27,
+   27,
+   [
+    "_di sangue_ fece spesse volte _laco._"
+   ],
+   "Tutte le bisce della Maremma su una sola groppa, e un lago fatto di sangue."
+  ],
+  [
+   "Apostrofe",
+   46,
+   46,
+   [
+    "Se tu se’ or, _lettore,_ a creder lento"
+   ],
+   "Il ladro si rivolge a Dio, il poeta a una città, al lettore e a un villaggio. Nel canto in cui si perde la faccia tutti vengono chiamati per nome."
+  ],
+  [
+   "Similitudine",
+   58,
+   58,
+   [
+    "_Ellera abbarbicata_ mai non fue"
+   ],
+   "La cosa mai vista viene spiegata con cose che tutti hanno visto, l’edera, la cera, la carta che brucia, il ramarro, il pepe, la lumaca."
+  ],
+  [
+   "Similitudine",
+   61,
+   61,
+   [
+    "Poi s’appiccar, _come di calda cera_"
+   ],
+   "La cosa mai vista viene spiegata con cose che tutti hanno visto, l’edera, la cera, la carta che brucia, il ramarro, il pepe, la lumaca."
+  ],
+  [
+   "Similitudine",
+   64,
+   65,
+   [
+    "_come procede_ innanzi da l’ardore,",
+    "per lo papiro suso, _un color bruno_"
+   ],
+   "La cosa mai vista viene spiegata con cose che tutti hanno visto, l’edera, la cera, la carta che brucia, il ramarro, il pepe, la lumaca."
+  ],
+  [
+   "Personificazione",
+   66,
+   66,
+   [
+    "che non è nero ancora e _’l bianco more._"
+   ],
+   "I serpenti tappano la bocca al bestemmiatore, e Dante li ringrazia come si fa con un amico. Sulla carta che brucia il bianco muore."
+  ],
+  [
+   "Antitesi",
+   69,
+   69,
+   [
+    "Vedi che già non se’ _né due né uno»._"
+   ],
+   "Due e uno, due e nessuno, molle e dura, uno che si alza e uno che cade. Le coppie di contrari seguono lo scambio passo per passo."
+  ],
+  [
+   "Antitesi",
+   77,
+   77,
+   [
+    "_due e nessun_ l’imagine perversa"
+   ],
+   "Due e uno, due e nessuno, molle e dura, uno che si alza e uno che cade. Le coppie di contrari seguono lo scambio passo per passo."
+  ],
+  [
+   "Similitudine",
+   79,
+   79,
+   [
+    "_Come ’l ramarro_ sotto la gran fersa"
+   ],
+   "La cosa mai vista viene spiegata con cose che tutti hanno visto, l’edera, la cera, la carta che brucia, il ramarro, il pepe, la lumaca."
+  ],
+  [
+   "Metafora",
+   79,
+   79,
+   [
+    "Come ’l ramarro sotto _la gran fersa_"
+   ],
+   "Il caldo è una frusta, il racconto una freccia, gli occhi sono lucerne. I dannati sono la zavorra, il peso inutile in fondo alla nave."
+  ],
+  [
+   "Similitudine",
+   84,
+   84,
+   [
+    "livido e nero _come gran di pepe;_"
+   ],
+   "La cosa mai vista viene spiegata con cose che tutti hanno visto, l’edera, la cera, la carta che brucia, il ramarro, il pepe, la lumaca."
+  ],
+  [
+   "Perifrasi",
+   85,
+   86,
+   [
+    "e _quella parte onde prima è preso_",
+    "_nostro alimento,_ a l’un di lor trafisse;"
+   ],
+   "Capaneo, l’ombelico e il paese di Gaville passano attraverso un indovinello. Con la terza perifrasi Dante indica per pudore una parte del corpo."
+  ],
+  [
+   "Anafora",
+   94,
+   94,
+   [
+    "_Taccia_ Lucano omai là dov’e’ tocca"
+   ],
+   "Due volte lo stesso ordine, a due maestri che in un altro canto lo avevano accolto fra loro."
+  ],
+  [
+   "Metafora",
+   96,
+   96,
+   [
+    "e attenda a udir quel ch’or _si scocca._"
+   ],
+   "Il caldo è una frusta, il racconto una freccia, gli occhi sono lucerne. I dannati sono la zavorra, il peso inutile in fondo alla nave."
+  ],
+  [
+   "Anafora",
+   97,
+   97,
+   [
+    "_Taccia_ di Cadmo e d’Aretusa Ovidio,"
+   ],
+   "Due volte lo stesso ordine, a due maestri che in un altro canto lo avevano accolto fra loro."
+  ],
+  [
+   "Antitesi",
+   111,
+   111,
+   [
+    "si facea _molle,_ e quella di là _dura._"
+   ],
+   "Due e uno, due e nessuno, molle e dura, uno che si alza e uno che cade. Le coppie di contrari seguono lo scambio passo per passo."
+  ],
+  [
+   "Perifrasi",
+   116,
+   116,
+   [
+    "diventaron _lo membro che l’uom cela,_"
+   ],
+   "Capaneo, l’ombelico e il paese di Gaville passano attraverso un indovinello. Con la terza perifrasi Dante indica per pudore una parte del corpo."
+  ],
+  [
+   "Antitesi",
+   121,
+   121,
+   [
+    "_l’un si levò e l’altro cadde giuso,_"
+   ],
+   "Due e uno, due e nessuno, molle e dura, uno che si alza e uno che cade. Le coppie di contrari seguono lo scambio passo per passo."
+  ],
+  [
+   "Metafora",
+   122,
+   122,
+   [
+    "non torcendo però _le lucerne empie,_"
+   ],
+   "Il caldo è una frusta, il racconto una freccia, gli occhi sono lucerne. I dannati sono la zavorra, il peso inutile in fondo alla nave."
+  ],
+  [
+   "Similitudine",
+   132,
+   132,
+   [
+    "_come face le corna la lumaccia;_"
+   ],
+   "La cosa mai vista viene spiegata con cose che tutti hanno visto, l’edera, la cera, la carta che brucia, il ramarro, il pepe, la lumaca."
+  ],
+  [
+   "Metafora",
+   142,
+   142,
+   [
+    "Così vid’io _la settima zavorra_"
+   ],
+   "Il caldo è una frusta, il racconto una freccia, gli occhi sono lucerne. I dannati sono la zavorra, il peso inutile in fondo alla nave."
+  ],
+  [
+   "Figura etimologica",
+   143,
+   143,
+   [
+    "_mutare e trasmutare;_ e qui mi scusi"
+   ],
+   "Le due parole riassumono il canto, il cambiare e lo scambiarsi."
+  ],
+  [
+   "Metonimia",
+   144,
+   144,
+   [
+    "la novità se fior _la penna_ abborra."
+   ],
+   "La penna sta per il poeta, che chiede scusa."
+  ],
+  [
+   "Apostrofe",
+   151,
+   151,
+   [
+    "l’altr’era quel che _tu, Gaville,_ piagni."
+   ],
+   "Il ladro si rivolge a Dio, il poeta a una città, al lettore e a un villaggio. Nel canto in cui si perde la faccia tutti vengono chiamati per nome."
+  ],
+  [
+   "Perifrasi",
+   151,
+   151,
+   [
+    "l’altr’era _quel che tu, Gaville, piagni._"
+   ],
+   "Capaneo, l’ombelico e il paese di Gaville passano attraverso un indovinello. Con la terza perifrasi Dante indica per pudore una parte del corpo."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c25.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa Vanni Fucci all’inizio del canto (vv. 1-3)?",
+   "o": [
+    "Chiede perdono a Dio per il furto nella sagrestia di Pistoia",
+    "Fa un gesto osceno con le mani e lo rivolge a Dio",
+    "Cerca di colpire Dante con un sasso e poi scappa",
+    "Si inginocchia davanti a Virgilio e gli chiede aiuto"
+   ],
+   "a": 1,
+   "s": "«Le mani alzò con amendue le fiche, / gridando: \"Togli, Dio, ch’a te le squadro!\"» (vv. 2-3)."
+  },
+  {
+   "id": "c25.2",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché da quel momento Dante considera amici i serpenti (vv. 4-9)?",
+   "o": [
+    "Perché gli indicano la strada più breve per uscire",
+    "Perché difendono Virgilio dall’assalto del centauro",
+    "Perché si allontanano appena lo vedono passare",
+    "Perché zittiscono e legano il bestemmiatore"
+   ],
+   "a": 3,
+   "s": "Uno gli si avvolge al collo, «come dicesse ’Non vo’ che più diche’» (v. 6), l’altro gli blocca le braccia."
+  },
+  {
+   "id": "c25.3",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Caco non sta con gli altri centauri (vv. 28-30)?",
+   "o": [
+    "Perché ha ucciso Ercole mentre dormiva",
+    "Perché è arrivato all’Inferno dopo di loro",
+    "Perché ha un drago sulle spalle e li spaventa",
+    "Perché ha rubato una mandria con l’inganno"
+   ],
+   "a": 3,
+   "s": "«Per lo furto che frodolente fece / del grande armento» (vv. 29-30). La violenza si punisce nel cerchio VII, la frode nell’VIII."
+  },
+  {
+   "id": "c25.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa significa il gesto di Dante ai vv. 44-45?",
+   "o": [
+    "Che ha riconosciuto il peccatore di Pistoia",
+    "Che ha paura e vorrebbe tornare indietro",
+    "Che Virgilio deve tacere e fare attenzione",
+    "Che il fumo gli impedisce di respirare bene"
+   ],
+   "a": 2,
+   "s": "«Mi puosi ’l dito su dal mento al naso» (v. 45). Lo facciamo ancora oggi."
+  },
+  {
+   "id": "c25.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si attacca ad Agnolo il serpente con sei piedi (vv. 50-60)?",
+   "o": [
+    "Lo avvolge con la coda e lo porta via in volo",
+    "Gli soffia negli occhi un fumo denso e scuro",
+    "Lo stringe con le zampe come l’edera",
+    "Lo morde al collo e lo riduce in cenere"
+   ],
+   "a": 2,
+   "s": "«Ellera abbarbicata mai non fue / ad alber sì» (vv. 58-59). Gli blocca pancia, braccia e cosce, e gli morde le guance."
+  },
+  {
+   "id": "c25.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede ai due corpi (vv. 61-78)?",
+   "o": [
+    "Si fondono in una figura sola, che non è più nessuno dei due",
+    "L’uomo diventa serpente e il serpente diventa uomo",
+    "Si separano, ma ognuno conserva una ferita dell’altro",
+    "Si sciolgono e spariscono dentro la terra della bolgia"
+   ],
+   "a": 0,
+   "s": "«Vedi che già non se’ né due né uno» (v. 69), e poi «due e nessun l’imagine perversa / parea» (vv. 77-78)."
+  },
+  {
+   "id": "c25.7",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa è paragonato il serpentello nero (vv. 79-84)?",
+   "o": [
+    "A un tizzone che cade dal fuoco e si spegne",
+    "A un ramarro che attraversa la strada come un fulmine",
+    "A una freccia che parte dall’arco di un cacciatore",
+    "A una biscia che nuota in uno stagno della Maremma"
+   ],
+   "a": 1,
+   "s": "«Come ’l ramarro sotto la gran fersa / dei dì canicular, cangiando sepe, / folgore par» (vv. 79-81)."
+  },
+  {
+   "id": "c25.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Come reagisce l’uomo morso dal serpentello (vv. 88-90)?",
+   "o": [
+    "Corre verso Dante per chiedergli aiuto",
+    "Afferra il serpente e prova a strangolarlo",
+    "Resta fermo e sbadiglia, senza dire niente",
+    "Grida il nome del compagno che è scomparso"
+   ],
+   "a": 2,
+   "s": "«Co’ piè fermati, sbadigliava / pur come sonno o febbre l’assalisse» (vv. 89-90)."
+  },
+  {
+   "id": "c25.9",
+   "k": "mc",
+   "l": 3,
+   "q": "Perché Dante ordina a Lucano e a Ovidio di tacere (vv. 94-102)?",
+   "o": [
+    "Perché hanno raccontato delle storie false e immorali",
+    "Perché Virgilio è geloso della loro fama di poeti",
+    "Perché erano pagani e non potevano conoscere l’Inferno",
+    "Perché lui descrive due trasformazioni incrociate"
+   ],
+   "a": 3,
+   "s": "Ovidio non ha mai trasformato due nature «a fronte a fronte» (v. 100), in modo che si scambiassero la materia."
+  },
+  {
+   "id": "c25.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede durante lo scambio (vv. 103-135)?",
+   "o": [
+    "I due lottano finché il più forte divora l’altro",
+    "I due diventano trasparenti, e si vede soltanto il fumo",
+    "I due si coprono di scaglie e fuggono insieme nella valle",
+    "L’uomo perde le sue forme, e il serpente le acquista"
+   ],
+   "a": 3,
+   "s": "Le gambe si saldano mentre la coda si divide, le braccia rientrano mentre le zampe si allungano, fino alla lingua."
+  },
+  {
+   "id": "c25.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa il serpente appena è tornato uomo (vv. 136-141)?",
+   "o": [
+    "Scappa verso il ponte per uscire dalla bolgia",
+    "Aiuta il compagno caduto a rimettersi in piedi",
+    "Ringrazia Dio e chiede a Dante di ricordarlo a Firenze",
+    "Gli volta le spalle, contento che ora tocchi a lui strisciare"
+   ],
+   "a": 3,
+   "s": "«I’ vo’ che Buoso corra, / com’ho fatt’io, carpon per questo calle» (vv. 140-141)."
+  },
+  {
+   "id": "c25.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Di che cosa si scusa Dante alla fine (vv. 142-144)?",
+   "o": [
+    "Di avere offeso i fiorentini che leggeranno il suo libro",
+    "Di avere superato i poeti antichi che ammirava tanto",
+    "Di avere raccontato in modo confuso una cosa così nuova",
+    "Di non avere riconosciuto nessuno dei cinque ladri"
+   ],
+   "a": 2,
+   "s": "«E qui mi scusi / la novità se fior la penna abborra» (vv. 143-144)."
+  },
+  {
+   "id": "c25.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Vanni Fucci si pente davanti a Dio.",
+   "a": 0,
+   "s": "Alza le mani in un gesto osceno e grida «Togli, Dio, ch’a te le squadro!» (v. 3)."
+  },
+  {
+   "id": "c25.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Caco è un centauro.",
+   "a": 1,
+   "s": "Virgilio lo presenta ai vv. 25-33 e spiega perché non sta con i suoi fratelli sul Flegetonte."
+  },
+  {
+   "id": "c25.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante dice di non invidiare Ovidio.",
+   "a": 1,
+   "s": "«Io non lo ’nvidio» (v. 99), perché Ovidio non ha mai fatto scambiare due nature una di fronte all’altra."
+  },
+  {
+   "id": "c25.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Nella seconda trasformazione l’uomo e il serpentello si fondono in un solo essere.",
+   "a": 0,
+   "s": "La fusione riguarda Agnello. Nell’ultima i due si scambiano la forma, un pezzo alla volta (vv. 103-141)."
+  },
+  {
+   "id": "c25.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali poeti latini Dante invita a tacere?",
+   "o": [
+    [
+     "Virgilio",
+     0
+    ],
+    [
+     "Ovidio",
+     1
+    ],
+    [
+     "Stazio",
+     0
+    ],
+    [
+     "Lucano",
+     1
+    ],
+    [
+     "Orazio",
+     0
+    ]
+   ],
+   "s": "«Taccia Lucano» (v. 94) e «Taccia di Cadmo e d’Aretusa Ovidio» (v. 97)."
+  },
+  {
+   "id": "c25.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Quanti piedi ha il serpente che si avvinghia ad Agnello?",
+   "a": 6,
+   "s": "«Un serpente con sei piè si lancia» (v. 50)."
+  },
+  {
+   "id": "c25.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il centauro con il drago sulle spalle",
+   "a": [
+    "Caco",
+    "caco"
+   ]
+  },
+  {
+   "id": "c25.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il poeta latino delle Metamorfosi",
+   "a": [
+    "Ovidio",
+    "ovidio"
+   ]
+  },
+  {
+   "id": "c25.21",
+   "k": "br",
+   "l": 2,
+   "q": "La pianta che si abbarbica all’albero, usata in una similitudine",
+   "a": [
+    "l'edera",
+    "edera",
+    "ellera"
+   ]
+  },
+  {
+   "id": "c25.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Il gesto",
+    "Caco",
+    "Il dito sulle labbra",
+    "Né due né uno",
+    "Il serpentello e i poeti antichi",
+    "Lo scambio",
+    "La penna e i nomi"
+   ],
+   "y": [
+    "vv. 1-15",
+    "vv. 16-33",
+    "vv. 34-48",
+    "vv. 49-78",
+    "vv. 79-102",
+    "vv. 103-141",
+    "vv. 142-151"
+   ]
+  },
+  {
+   "id": "c25.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 10-18.",
+   "fmt": "v",
+   "a": 10,
+   "b": 18,
+   "v": [
+    "Ahi Pistoia, Pistoia, ché non stanzi",
+    "d’incenerarti sì che più non {{duri}},",
+    "poi che ’n mal fare il seme tuo {{avanzi}}?",
+    "Per tutt’i cerchi de lo ’nferno scuri",
+    "non vidi spirto in Dio tanto superbo,",
+    "non quel che cadde a Tebe giù da’ {{muri}}.",
+    "El si fuggì che non parlò più verbo;",
+    "e io vidi un centauro pien di {{rabbia}}",
+    "venir chiamando: «Ov’è, ov’è l’{{acerbo}}?»."
+   ],
+   "alt": [
+    [
+     "scuri",
+     "preso"
+    ],
+    [
+     "stanzi",
+     "disteso"
+    ],
+    [
+     "duri",
+     "pelle"
+    ],
+    [
+     "labbia",
+     "prese"
+    ],
+    [
+     "superbo",
+     "abbia"
+    ]
+   ],
+   "ex": [
+    "dipela",
+    "presta",
+    "stanzi"
+   ]
+  },
+  {
+   "id": "c25.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 94-102.",
+   "fmt": "v",
+   "a": 94,
+   "b": 102,
+   "v": [
+    "Taccia Lucano omai là dov’e’ tocca",
+    "del misero Sabello e di {{Nasidio}},",
+    "e attenda a udir quel ch’or si scocca.",
+    "Taccia di Cadmo e d’Aretusa {{Ovidio}},",
+    "ché se quello in serpente e quella in {{fonte}}",
+    "converte poetando, io non lo ’nvidio;",
+    "ché due nature mai a fronte a {{fronte}}",
+    "non trasmutò sì ch’amendue le forme",
+    "a cambiar lor matera fosser {{pronte}}."
+   ],
+   "alt": [
+    [
+     "nvidio",
+     "liste"
+    ],
+    [
+     "nvidio",
+     "tocca"
+    ],
+    [
+     "pronte",
+     "dura"
+    ],
+    [
+     "pronte",
+     "viste"
+    ],
+    [
+     "fonte",
+     "abbia"
+    ]
+   ],
+   "ex": [
+    "ritenne",
+    "abbia",
+    "mutato"
+   ]
+  },
+  {
+   "id": "c25.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "Al fine de le sue parole il {{ladro}}",
+    "le mani alzò con amendue le fiche,",
+    "gridando: «Togli, Dio, ch’a te le squadro!».",
+    "Da indi in qua mi fuor le serpi {{amiche}},",
+    "perch’una li s’avvolse allora al {{collo}},",
+    "come dicesse ‘Non vo’ che più diche’;",
+    "e un’altra a le braccia, e rilegollo,",
+    "ribadendo sé stessa sì {{dinanzi}},",
+    "che non potea con esse dare un {{crollo}}."
+   ],
+   "alt": [
+    [
+     "squadro",
+     "corti"
+    ],
+    [
+     "diche",
+     "pancia"
+    ],
+    [
+     "crollo",
+     "giuntura"
+    ],
+    [
+     "avanzi",
+     "caccia"
+    ],
+    [
+     "collo",
+     "forme"
+    ]
+   ],
+   "ex": [
+    "forse",
+    "pronte",
+    "avanzi"
+   ]
+  },
+  {
+   "id": "c25.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 25-33.",
+   "fmt": "v",
+   "a": 25,
+   "b": 33,
+   "v": [
+    "Lo mio maestro disse: «Questi è {{Caco}},",
+    "che, sotto ’l sasso di monte Aventino,",
+    "di sangue fece spesse volte {{laco}}.",
+    "Non va co’ suoi fratei per un {{cammino}},",
+    "per lo furto che frodolente {{fece}}",
+    "del grande armento ch’elli ebbe a vicino;",
+    "onde cessar le sue opere biece",
+    "sotto la mazza d’Ercule, che forse",
+    "gliene diè cento, e non sentì le {{diece}}»."
+   ],
+   "alt": [
+    [
+     "laco",
+     "verbo"
+    ],
+    [
+     "draco",
+     "forse"
+    ],
+    [
+     "Aventino",
+     "amiche"
+    ],
+    [
+     "biece",
+     "ristette"
+    ],
+    [
+     "fece",
+     "caccia"
+    ]
+   ],
+   "ex": [
+    "naso",
+    "riguardava",
+    "tempie"
+   ]
+  },
+  {
+   "id": "c25.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 118-126 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Mentre il fumo copre ({{vela}}) l’uno e l’altro di un colore nuovo, e da una parte fa crescere i peli mentre dall’altra li toglie ({{dipela}}), uno si alzò e l’altro cadde giù, senza però distogliere gli occhi malvagi ({{lucerne empie}}), sotto i quali ciascuno cambiava muso. Quello in piedi ({{dritto}}) lo tirò indietro verso le tempie, e dalla troppa materia arrivata lì uscirono le orecchie sulle guance ({{gote}}) che ne erano prive ({{scempie}});"
+   ],
+   "alt": [
+    [
+     "s’appiccar",
+     "sepe"
+    ],
+    [
+     "alimento",
+     "dì canicular"
+    ],
+    [
+     "seme",
+     "seguette"
+    ],
+    [
+     "seguette",
+     "liste"
+    ],
+    [
+     "papiro",
+     "fesse"
+    ],
+    [
+     "fior",
+     "liste"
+    ]
+   ],
+   "ex": [
+    "piè",
+    "avanzi",
+    "s’appiccar"
+   ],
+   "a": 118,
+   "b": 126
+  },
+  {
+   "id": "c25.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 103-111 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Si corrisposero secondo queste regole ({{tai norme}}): il serpente divise ({{fesse}}) la coda a forca, e il ferito ({{feruto}}) strinse insieme i piedi ({{l’orme}}). Le gambe e le cosce si saldarono ({{s’appiccar}}) da sole fra loro, tanto che in poco tempo la giuntura non lasciava nessun segno che si vedesse ({{si paresse}}). La coda spaccata prendeva la forma che dall’altra parte si perdeva, e la sua pelle diventava morbida, e quella dell’uomo dura."
+   ],
+   "alt": [
+    [
+     "zavorra",
+     "verbo"
+    ],
+    [
+     "si scontrava",
+     "piè"
+    ],
+    [
+     "scempie",
+     "lumaccia"
+    ],
+    [
+     "unita",
+     "fessa"
+    ],
+    [
+     "epe",
+     "fessa"
+    ],
+    [
+     "lumaccia",
+     "avvegna che"
+    ]
+   ],
+   "ex": [
+    "dipela",
+    "fior",
+    "resta"
+   ],
+   "a": 103,
+   "b": 111
+  },
+  {
+   "id": "c25.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Mentre che sì parlava, ed el trascorse, / e tre spiriti venner sotto noi, / de’ quai né io né ’l duca mio s’accorse,",
+     "Mentre Virgilio parlava così, ecco che lui passò oltre, e sotto di noi arrivarono tre spiriti, di cui né io né la mia guida ci accorgemmo"
+    ],
+    [
+     "Taccia di Cadmo e d’Aretusa Ovidio, / ché se quello in serpente e quella in fonte / converte poetando, io non lo ’nvidio;",
+     "Faccia silenzio Ovidio su Cadmo e su Aretusa: se nei suoi versi trasforma lui in serpente e lei in fonte, io non lo invidio"
+    ],
+    [
+     "ciò che non corse in dietro e si ritenne / di quel soverchio, fé naso a la faccia / e le labbra ingrossò quanto convenne.",
+     "La parte di quel di più che non andò indietro, e rimase ferma, fece il naso alla faccia e ingrossò le labbra quanto serviva."
+    ],
+    [
+     "L’anima ch’era fiera divenuta, / suffolando si fugge per la valle, / e l’altro dietro a lui parlando sputa.",
+     "L’anima che era diventata una bestia fugge fischiando per la valle, e l’altro, dietro di lei, parla e sputa."
+    ]
+   ],
+   "s": "I versi sono 34-36, 97-99, 127-129, 136-138."
+  },
+  {
+   "id": "c25.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Elli ’l serpente e quei lui riguardava; / l’un per la piaga e l’altro per la bocca / fummavan forte, e ’l fummo si scontrava.",
+    "Taccia Lucano omai là dov’e’ tocca / del misero Sabello e di Nasidio, / e attenda a udir quel ch’or si scocca.",
+    "Taccia di Cadmo e d’Aretusa Ovidio, / ché se quello in serpente e quella in fonte / converte poetando, io non lo ’nvidio;",
+    "ché due nature mai a fronte a fronte / non trasmutò sì ch’amendue le forme / a cambiar lor matera fosser pronte.",
+    "Insieme si rispuosero a tai norme, / che ’l serpente la coda in forca fesse, / e ’l feruto ristrinse insieme l’orme."
+   ],
+   "y": [
+    "vv. 91-93",
+    "vv. 94-96",
+    "vv. 97-99",
+    "vv. 100-102",
+    "vv. 103-105"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c25.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’anafora.",
+   "v": [
+    "_Taccia_ Lucano omai là dov’e’ tocca"
+   ],
+   "a": 94,
+   "s": "Due volte lo stesso ordine, a due maestri che in un altro canto lo avevano accolto fra loro.",
+   "f": "Anafora"
+  },
+  {
+   "id": "c25.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "Come ’l ramarro sotto _la gran fersa_"
+   ],
+   "a": 79,
+   "s": "Il caldo è una frusta, il racconto una freccia, gli occhi sono lucerne. I dannati sono la zavorra, il peso inutile in fondo alla nave.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c25.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "livido e nero _come gran di pepe;_"
+   ],
+   "a": 84,
+   "s": "La cosa mai vista viene spiegata con cose che tutti hanno visto, l’edera, la cera, la carta che brucia, il ramarro, il pepe, la lumaca.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c25.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "Se tu se’ or, _lettore,_ a creder lento (v. 46)",
+     "Apostrofe"
+    ],
+    [
+     "l’altr’era _quel che tu, Gaville, piagni._ (v. 151)",
+     "Perifrasi"
+    ],
+    [
+     "Poi s’appiccar, _come di calda cera_ (v. 61)",
+     "Similitudine"
+    ],
+    [
+     "Vedi che già non se’ _né due né uno»._ (v. 69)",
+     "Antitesi"
+    ],
+    [
+     "che non è nero ancora e _’l bianco more._ (v. 66)",
+     "Personificazione"
+    ]
+   ]
+  },
+  {
+   "id": "c25.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Pier da Medicina parla a Dante",
+    "Dante guarda indietro, cercando un parente",
+    "Agnello si fonde con il serpente",
+    "Virgilio ferma i diavoli"
+   ],
+   "a": 2,
+   "im": "25-239",
+   "s": "Canto XXV, vv. 67-69."
+  }
+ ]
+}

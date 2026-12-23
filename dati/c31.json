@@ -1,0 +1,1360 @@
+{
+ "n": 31,
+ "r": "XXXI",
+ "t": "I giganti",
+ "br": "Fra la nebbia Dante sente un corno più forte di quello di Orlando e crede di vedere le torri di una città. Sono i giganti, piantati nel pozzo dall’ombelico in giù. Il primo è Nembrot, che volle la torre di Babele e parla una lingua che nessuno capisce. Il secondo è Fialte, che combatté contro gli dèi, legato con cinque giri di catena. Il terzo, Anteo, è libero e sa parlare. Virgilio lo lusinga, e lui prende i due nella mano e li posa sul fondo del pozzo, nel lago di Cocito.",
+ "pt": [
+  "I giganti sono la superbia unita alla forza e all’intelligenza.",
+  "Nembrot ha provocato la confusione delle lingue, e la sua non la capisce nessuno.",
+  "Un errore di vista, le torri, si corregge avvicinandosi.",
+  "Anteo si china e si rialza come l’albero di una nave."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Il pozzo dei giganti, fra il cerchio VIII (Malebolge) e il cerchio IX (Cocito)"
+  ],
+  [
+   "Custode",
+   "I giganti stessi, Nembrot, Fialte, Anteo"
+  ],
+  [
+   "Peccatori",
+   "I giganti che sfidarono gli dèi o Dio"
+  ],
+  [
+   "Pena",
+   "Stanno nel pozzo, sepolti dall’ombelico in giù; Fialte è incatenato, Nembrot non può capire né essere capito"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, fra le tre e le quattro del pomeriggio"
+  ]
+ ],
+ "contr": "I giganti avevano voluto salire. Nembrot aveva cominciato una torre che doveva arrivare al cielo, gli altri avevano messo una montagna sull’altra per assalire gli dèi. Adesso sono piantati nel fondo della terra e non si possono spostare. Nembrot, che ha costretto gli uomini a non capirsi più, non capisce nessuno. La superbia è una questione di misura, e loro hanno perso la misura nel corpo e nella testa.",
+ "intro": [
+  "Il canto XXXI non ha dannati da ascoltare e non ha peccati nuovi. Racconta un trasloco, dall’ottavo al nono cerchio, e per farlo mette in scena tre giganti e due errori della vista. Si comincia scambiando dei giganti per torri, e si finisce scambiando un gigante per una torre che cade.",
+  "Malebolge è finita. Ci siamo stati dentro per tredici canti, dieci fosse una dopo l’altra, diavoli, serpenti, fiamme, malati, e l’ultima cosa che abbiamo sentito è stata una rissa fra due falsari, con Virgilio che perdeva la pazienza. Adesso c’è un momento di silenzio. I due camminano uno accanto all’altro, e Dante ha ancora le guance rosse.",
+  "Al centro di tutto c’è un pozzo, e in fondo al pozzo c’è il posto peggiore dell’Inferno. Bisogna scendere, e non ci sono scale. Un’altra volta era servito un mostro volante, Gerione. Questa volta occorre qualcuno di molto, molto alto."
+ ],
+ "parti": [
+  {
+   "t": "Una lingua e un corno",
+   "bl": [
+    {
+     "a": 1,
+     "b": 6,
+     "p": "Le parole che mi avevano fatto male, al punto di farmi avvampare il viso, furono poi quelle che mi curarono. Di un’arma così ho sentito raccontare: apparteneva ad Achille, e prima a suo padre, e chi ne veniva colpito poteva aspettarsi due regali, uno cattivo e, dopo, uno buono.",
+     "c": [
+      "La stessa lingua prima morde e poi porta la medicina. È la lingua di Virgilio, che alla fine del canto scorso aveva sgridato Dante e subito dopo lo aveva perdonato. Secondo gli antichi la lancia di Achille aveva questa proprietà, feriva, e un secondo colpo guariva la ferita.",
+      "Le parole possono fare tutte e due le cose, e spesso sono le stesse persone a saperle usare nei due modi. Tenete presente il tema, perché in questo canto si parlerà ancora di lingua, e incontreremo qualcuno che l’ha persa del tutto."
+     ]
+    },
+    {
+     "a": 7,
+     "b": 18,
+     "p": "Lasciammo alle spalle quella fossa disgraziata e percorremmo l’argine intorno, muti tutti e due. C’era una luce che non era di notte né di giorno, e a qualche passo da me non distinguevo più niente; però udii un corno, e un tuono, lì vicino, sarebbe parso un bisbiglio. Con lo sguardo rifeci la strada del suono all’indietro, per capire da dove partisse. Nemmeno Orlando soffiò con quella furia, il giorno in cui Carlo Magno fu sconfitto e ci rimisero la vita i suoi paladini.",
+     "c": [
+      "La luce è quella di una sera d’inverno alle cinque, «men che notte e men che giorno». Si vede poco, e si sente moltissimo. Un corno suona così forte che un tuono, al confronto, sarebbe fioco.",
+      "A Dante viene in mente Orlando. La storia la conoscevano tutti, perché la si cantava sulle piazze. La retroguardia di Carlo Magno viene attaccata a Roncisvalle, Orlando è troppo orgoglioso per chiamare aiuto, e quando finalmente suona il corno è tardi. A tradirlo è stato Gano, uno dei suoi. Il paragone, notano i commentatori, ci sta dicendo dove stiamo per entrare. Sotto quel pozzo ci sono i traditori."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 18
+  },
+  {
+   "t": "Le torri",
+   "bl": [
+    {
+     "a": 19,
+     "b": 33,
+     "p": "Guardavo in quella direzione da un attimo, e mi parve di scorgere una quantità di torri altissime. «Maestro, che città è?», domandai. «Pretendi di vedere troppo lontano in questo buio», rispose, «e così con la fantasia prendi un granchio. Quando ci sarai sotto capirai quanto la distanza imbroglia gli occhi. Su, muoviti». Poi, con dolcezza, mi diede la mano: «È meglio che te lo dica subito, così ti impressioni meno: torri non ce ne sono. Sono giganti, sistemati tutti in giro dentro il pozzo, e il bordo gli arriva all’ombelico».",
+     "c": [
+      "Dante vede delle torri e chiede che città è. La domanda è ragionevole. Ogni città che conosceva, vista da lontano, era un mazzo di torri. Virgilio gli spiega che a quella distanza i sensi ingannano, e prima di dirgli la verità fa un gesto. «Caramente mi prese per mano.» Poco fa lo aveva sgridato, adesso lo prepara.",
+      "È il modo in cui si danno le notizie difficili. Prima ci si avvicina, poi si prende la mano, e solo allora si dice che quelle non sono torri."
+     ]
+    },
+    {
+     "a": 34,
+     "b": 45,
+     "p": "Quando si alza la nebbia, a mano a mano si riconosce quello che c’era dietro. Anch’io, scrutando in quell’aria sporca e facendomi sempre più vicino al bordo, perdevo un’illusione e guadagnavo uno spavento. Il castello di Monteriggioni ha le mura rotonde, e le torri sopra, come una corona: l’orlo del pozzo era fatto uguale, solo che al posto delle torri spuntavano, fino alla cintola, dei giganti da far paura, quelli a cui Giove manda ancora un avvertimento ogni volta che c’è un temporale.",
+     "c": [
+      "Chi guida in autunno sul piano di Magadino conosce questa similitudine senza averla letta. C’è una macchia grigia, poi una forma, poi si capisce che cos’era. Dante la racconta con la pazienza di chi ha fatto quella strada.",
+      "Il verso da tenere è il trentanovesimo. «Fuggiemi errore e crescémi paura.» L’errore scappa e la paura cresce. Siamo abituati a pensare che capire tranquillizzi, e spesso è vero. Qui succede il contrario, perché le torri erano innocue e i giganti no. Chi ha aspettato il risultato di un esame sa che fra il non sapere e il sapere non si sceglie sempre volentieri.",
+      "Monteriggioni esiste ancora, sulla strada fra Firenze e Siena. È un castello rotondo con quattordici torri, costruito dai Senesi per tenere lontani i Fiorentini, e chi ci passa in macchina vede quello che vedeva Dante. Immaginatevi al posto di ogni torre un uomo, dalla cintola in su."
+     ]
+    }
+   ],
+   "a": 19,
+   "b": 45
+  },
+  {
+   "t": "Nembrot",
+   "bl": [
+    {
+     "a": 46,
+     "b": 66,
+     "p": "Del più vicino riconoscevo ormai il viso, il torace con le spalle, un bel pezzo di ventre e le braccia penzoloni. Meno male che la natura ha chiuso la fabbrica di creature così, e ha tolto alla guerra degli operai di quel calibro! Elefanti e balene li produce ancora, e chi ragiona bene le dà ragione: sono bestie. Il guaio nasce quando a una forza enorme e a un’intenzione malvagia si somma il cervello, e allora non c’è difesa che tenga. Quanto a lui, aveva una testa delle dimensioni della pigna che sta a San Pietro, a Roma, e il resto era in scala. Il bordo di roccia gli copriva la metà inferiore come una sottana; di quella superiore restava fuori tanto che nemmeno tre Frisoni, uno in piedi sull’altro, gli avrebbero toccato i capelli: dal collo fino alla roccia calcolai trenta palmi abbondanti.",
+     "c": [
+      "Prima di descriverlo Dante si ferma a ragionare, e il ragionamento vale il canto intero. La natura ha fatto bene a smettere di produrre giganti. Qualcuno potrebbe obiettare che produce ancora elefanti e balene, che sono grandissimi. È vero, e non c’è da preoccuparsi, perché gli elefanti non fanno progetti.",
+      "Il pericolo nasce quando si sommano tre cose, «l’argomento de la mente», il «mal volere» e la «possa», cioè l’intelligenza, la cattiva intenzione e la potenza. Con una sola delle tre ci si può difendere, con due si fatica, con tutte e tre «nessun riparo vi può far la gente». Sono passati settecento anni, e provate a trovare una definizione migliore di quello che ci fa paura quando leggiamo le notizie dal mondo.",
+      "Poi arrivano le misure, e Dante si diverte. La testa è grande come la pigna di bronzo che stava davanti a San Pietro e che oggi si vede ai Musei Vaticani, in un cortile che ha preso il suo nome. Tre Frisoni, che passavano per gli uomini più alti d’Europa, messi uno sopra l’altro come in un numero da circo, non arriverebbero ai capelli. Dal collo alla cintura ci sono trenta palmi. A conti fatti, il signore in questione è alto più o meno come un palazzo di sette o otto piani, e noi ne vediamo metà."
+     ]
+    },
+    {
+     "a": 67,
+     "b": 81,
+     "p": "Quella bocca da belva, che inni più delicati non ne poteva intonare, si mise a strillare: «Raphèl maì amècche zabì almi». E la mia guida: «Testa vuota, lascia perdere la voce e usa il corno, se sei arrabbiato o hai qualcos’altro che ti rode! Tastati il collo, babbeo, c’è appesa una cinghia: non senti che ti taglia di traverso il torace?». Poi, a me: «Ha confessato da sé. È Nembrot, e se gli uomini non parlano tutti allo stesso modo lo dobbiamo alla sua bella pensata. Andiamocene, che a discutere con lui si spreca il fiato: di quello che dicono gli altri non afferra una parola, e nessuno ne afferra una di quello che dice lui».",
+     "c": [
+      "Non cercate la traduzione. «Raphèl maì amècche zabì almi» non vuol dire niente, e Dante lo ha fatto apposta. Qualcuno ci ha riconosciuto dei pezzi di ebraico e di arabo rovinati, e altri hanno notato che le parole sono cinque, come quelle gridate da Pluto nel quarto cerchio. Virgilio stesso chiude la discussione. È una lingua che non sa nessuno.",
+      "Nembrot, secondo la tradizione, aveva voluto la torre di Babele. Nella Bibbia gli uomini parlano tutti la stessa lingua, decidono di costruire una torre alta fino al cielo, e Dio li ferma confondendo le loro parole. Il muratore chiede un mattone e l’altro gli porta la calce. Noi, che di lingue nazionali ne abbiamo quattro e gli annunci in treno li ascoltiamo tre volte, dobbiamo qualcosa anche a lui.",
+      "La sua pena è fra le più raffinate dell’Inferno. È solo. Ogni lingua per lui è come la sua per gli altri. Può urlare quanto vuole, e può anche suonare il corno, che almeno non ha bisogno di grammatica. Virgilio lo tratta come un bambinone, gli ricorda che il corno ce l’ha appeso al collo, e gli parla sapendo che non capirà. C’è un po’ di crudeltà, e anche un po’ di commedia."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 81
+  },
+  {
+   "t": "Fialte",
+   "bl": [
+    {
+     "a": 82,
+     "b": 96,
+     "p": "Riprendemmo il giro dalla parte sinistra, e alla distanza a cui arriva una freccia di balestra ce n’era un altro, più grosso e più truce. Chi sia stato capace di impacchettarlo non ne ho idea. Aveva un braccio bloccato sul petto e il destro dietro la schiena; la catena partiva dal collo e, solo nella parte che si vedeva, gli faceva cinque giri attorno. «Era un presuntuoso», raccontò la mia guida, «e volle misurarsi con Giove in persona: ecco il suo premio. Si tratta di Fialte, che si fece notare quando i giganti misero i brividi agli dèi. Con quelle braccia ha picchiato parecchio, e adesso non le alza».",
+     "c": [
+      "Fialte, che i Greci chiamavano Efialte, aveva partecipato alla guerra dei giganti contro gli dèi. Insieme al fratello aveva accatastato una montagna sull’altra per arrivare fino in cielo. Adesso ha un braccio legato davanti e uno dietro, con una catena che gli gira intorno cinque volte, e questo soltanto nella metà che si vede.",
+      "Dante si chiede chi sia stato il «maestro» capace di legarlo. È la curiosità di un artigiano davanti a un lavoro ben fatto. La frase di Virgilio è breve e senza pietà. «Le braccia ch’el menò, già mai non move.»"
+     ]
+    },
+    {
+     "a": 97,
+     "b": 111,
+     "p": "Dissi: «Se non chiedo troppo, mi piacerebbe dare un’occhiata a Briareo, quello enorme». «Fra poco avrai davanti Anteo», mi rispose. «Lui parla, non ha catene, e ci farà scendere giù dove sta il peggio. L’altro che dici è parecchio lontano, è incatenato anche lui e non è diverso da questo, a parte la faccia, che è più truce». All’improvviso Fialte si scrollò, e nessuna scossa ha mai fatto ballare un campanile con quella violenza. Credetti di essere spacciato: sarei morto anche solo per la paura, se non mi fossero cadute sotto gli occhi le catene.",
+     "c": [
+      "Dante chiede di vedere Briareo, e la richiesta ha una storia. Nell’Eneide, il poema di Virgilio, Briareo ha cento braccia e cinquanta bocche che sputano fuoco. Il lettore di Virgilio vorrebbe verificare. E Virgilio, con una certa eleganza, lo scoraggia. È lontano, è legato, è fatto come questo. Delle cento braccia non si parla più. Robert Hollander si diverte a immaginare l’autore che cambia discorso quando un ammiratore gli chiede di mostrare una cosa che aveva inventata.",
+      "Sentendosi paragonare a un altro più feroce di lui, Fialte si offende e si scuote, e per un momento trema tutto. Dante è sicuro di morire. Lo salvano le catene, o meglio il fatto di averle viste. Anche questo è un modo di raccontare la paura, perché siamo coraggiosi soprattutto quando il cane è legato."
+     ]
+    }
+   ],
+   "a": 82,
+   "b": 111
+  },
+  {
+   "t": "Anteo",
+   "bl": [
+    {
+     "a": 112,
+     "b": 129,
+     "p": "Proseguimmo, e fu la volta di Anteo: sporgeva dalla roccia cinque aune abbondanti, qualcosa come sette metri, testa esclusa. «Tu», gli disse Virgilio, «che di leoni ne catturasti mille, in quella valle benedetta dove Annibale scappò con i suoi e Scipione si coprì di gloria; tu, che se avessi combattuto al fianco dei tuoi fratelli la vittoria, secondo alcuni, sarebbe toccata ai giganti: facci la cortesia di deporci laggiù, dov’è ghiacciato il Cocito. Non vorrai mandarci da Tizio, o da Tifo! Il mio compagno ha proprio la cosa che qui tutti sognano. Dunque abbassati, e via quella smorfia. È vivo, e vivrà ancora parecchio, salvo che il cielo lo voglia in anticipo: può far parlare di te lassù».",
+     "c": [
+      "Con Anteo ci vuole diplomazia. È l’unico slegato, perché alla guerra contro gli dèi non aveva partecipato, e ai due viaggiatori serve un passaggio. Virgilio, che un momento prima dava dello sciocco a Nembrot, diventa un altro. Ascoltate come costruisce la richiesta.",
+      "Comincia con un complimento, i mille leoni catturati nella valle di Zama, proprio quella in cui Scipione sconfisse Annibale. Il posto è scelto bene, perché vicino alla parola gloria anche un cacciatore di leoni fa bella figura. Poi alza la posta. Se tu ci fossi stato, alla guerra, forse avrebbero vinto i giganti. E infila un prudente «par che si creda», qualcuno lo crede. Solo a questo punto chiede il favore. Alla fine offre il pagamento, che costa poco e vale moltissimo, la fama. Questo qui è vivo, e parlerà di te.",
+      "Aggiunge anche un avvertimento gentile, di non storcere il muso, perché Anteo la smorfia la stava facendo. Chiunque abbia dovuto ottenere qualcosa allo sportello di un ufficio riconosce la tecnica. E il pagamento è stato regolare, visto che di Anteo, dopo sette secoli, stiamo ancora parlando."
+     ]
+    },
+    {
+     "a": 130,
+     "b": 145,
+     "p": "Il maestro aveva appena finito, e già quello allungava le mani, le stesse che un giorno avevano stritolato Ercole, e lo sollevava. Sentendosi afferrare, Virgilio mi chiamò: «Vieni, ti tengo io», e mi abbracciò, così che diventammo un pacco unico. Se a Bologna vi mettete sotto la Garisenda, dalla parte in cui pende, e in quel momento passa una nuvola in direzione opposta, vi sembrerà che la torre vi venga addosso. Fu la mia impressione quando vidi Anteo piegarsi, e confesso che un altro percorso l’avrei preferito. Invece ci depose piano sul fondo che inghiotte Giuda e Lucifero; e non restò curvo, ma si raddrizzò subito, come si alza un albero su una nave.",
+     "c": [
+      "Le mani che avevano stretto Ercole prendono Virgilio, e Virgilio prende Dante. «Fatti qua, sì ch’io ti prenda.» Diventano un fagotto solo. Fra tutti gli abbracci del poema questo è forse il meno comodo, e il più necessario.",
+      "Poi arriva la Garisenda. È la più bassa delle due torri di Bologna, quella che pende, e Dante, che da giovane a Bologna c’era stato, descrive un effetto che potete verificare sotto qualunque campanile. Mettetevi in basso e guardate in su mentre passa una nuvola. Dopo un po’ la nuvola sembra ferma, e la torre si muove e vi cade addosso. Anteo che si china gli fa lo stesso effetto.",
+      "La torre, oggi, ha smesso di essere soltanto un paragone. Dall’autunno del 2023 la zona è chiusa, perché aveva cominciato a oscillare più del solito, e per raddrizzarla si usano gli attrezzi che hanno salvato la torre di Pisa. I lavori dureranno almeno fino al 2028. Settecento anni dopo, chi sta là sotto ha di nuovo l’impressione che venga giù.",
+      "Guardate come il canto si chiude ad anello. All’inizio i giganti sembravano torri, e alla fine un gigante sembra una torre che cade. Gli occhi si sono sbagliati due volte, e la paura, la seconda volta, era inutile, perché il gigante li posa «lievemente», con la delicatezza con cui si appoggia un uovo.",
+      "L’ultimo verso è staccato dagli altri, e si alza. «E come albero in nave si levò.» È una linea verticale, dritta, nel buio. Sotto, adesso, ci sono soltanto il ghiaccio e chi ha tradito."
+     ]
+    }
+   ],
+   "a": 112,
+   "b": 145
+  }
+ ],
+ "dom": [
+  {
+   "q": "Nei primi tre versi la stessa lingua fa male e guarisce. Che cosa deve avere una critica per fare bene a chi la riceve?",
+   "r": "Si può tornare alla fine del canto XXX, dove Virgilio è duro, breve, e poi perdona. Possono emergere la verità di ciò che si dice, il momento, la stima verso chi parla, il fatto che dopo la ferita arrivi la medicina.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "«Fuggiemi errore e crescémi paura» (v. 39). In quali situazioni capire meglio una cosa ce la rende più inquietante?",
+   "r": "Avvicinandosi Dante capisce che le torri sono giganti. L’errore se ne va e la paura cresce, perché adesso sa che cosa ha davanti. Accade con una diagnosi, con un guasto che si rivela più grave del previsto, con un contratto letto fino in fondo. Capire toglie l’illusione, e all’inizio può spaventare di più. Dante però va avanti lo stesso, con la mano di Virgilio nella sua, e il sapere diventa una condizione per attraversare la paura.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Virgilio dice di Nembrot che non vale la pena parlargli «a vòto» (v. 79). Che cosa si perde, quando si perde una lingua comune?",
+   "r": "Si perdono il lavoro fatto insieme, gli accordi, l’amicizia, la possibilità di spiegarsi.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "In questo canto Dante ha paura più volte (vv. 39, 109-111, 139-141). Che cosa lo fa andare avanti?",
+   "r": "La mano di Virgilio, le catene di Fialte, la necessità, perché non c’è un’altra strada.",
+   "o": [
+    "Chiediti se il coraggio sia l’assenza di paura o qualcos’altro, partendo da situazioni di lavoro in cui si deve fare una cosa che spaventa, salire su un ponteggio, parlare in pubblico."
+   ],
+   "i": 3
+  },
+  {
+   "q": "Dividete il discorso di Virgilio ad Anteo in quattro mosse (vv. 115-129). Vi sembra una lusinga disonesta?",
+   "r": "Il complimento, la promozione, la richiesta, la ricompensa. Le lodi sono esagerate e la promessa è vera. Si può riprendere il confronto con i consiglieri fraudolenti e con gli adulatori di Inf. XVIII, e chiedere dove passa il confine fra la cortesia, la tecnica e l’inganno.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Intelligenza, cattiva volontà, potenza (vv. 55-57). Dove vedete oggi questa somma, e che cosa potrebbe fare da riparo?",
+   "r": "Puoi pensare ad armi, a grandi organizzazioni criminali, a tecnologie usate male. Il testo dice che non c’è riparo, e si può discutere se leggi, controlli e accordi fra gli Stati siano un riparo sufficiente.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Nel canto Virgilio cambia tono tre volte, con Dante, con Nembrot e con Anteo. Come parla a ciascuno, e perché?",
+   "r": "A Dante con affetto, a Nembrot con disprezzo, ad Anteo con le lusinghe. Si può osservare che ognuno di noi adatta la lingua a chi ha davanti, e chiedere quando questo è intelligenza e quando diventa falsità.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "La superbia dei giganti è voler salire oltre la propria misura. Esiste un’ambizione buona?",
+   "r": "Si può tornare a Ulisse e confrontare il desiderio di conoscere con quello di dominare. Molti allievi hanno scelto la maturità professionale proprio per salire di un gradino, e possono dire che cosa distingue il loro progetto da quello di Nembrot.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Una medesma lingua pria mi morse,",
+  "sì che mi tinse l’una e l’altra guancia,",
+  "e poi la medicina mi riporse;",
+  "così od’io che solea far la lancia",
+  "d’Achille e del suo padre esser cagione",
+  "prima di trista e poi di buona mancia.",
+  "Noi demmo il dosso al misero vallone",
+  "su per la ripa che ’l cinge dintorno,",
+  "attraversando sanza alcun sermone.",
+  "Quiv’era men che notte e men che giorno,",
+  "sì che ’l viso m’andava innanzi poco;",
+  "ma io senti’ sonare un alto corno,",
+  "tanto ch’avrebbe ogne tuon fatto fioco,",
+  "che, contra sé la sua via seguitando,",
+  "dirizzò li occhi miei tutti ad un loco.",
+  "Dopo la dolorosa rotta, quando",
+  "Carlo Magno perdé la santa gesta,",
+  "non sonò sì terribilmente Orlando.",
+  "Poco portäi in là volta la testa,",
+  "che me parve veder molte alte torri;",
+  "ond’io: «Maestro, dì, che terra è questa?».",
+  "Ed elli a me: «Però che tu trascorri",
+  "per le tenebre troppo da la lungi,",
+  "avvien che poi nel maginare abborri.",
+  "Tu vedrai ben, se tu là ti congiungi,",
+  "quanto ’l senso s’inganna di lontano;",
+  "però alquanto più te stesso pungi».",
+  "Poi caramente mi prese per mano",
+  "e disse: «Pria che noi siam più avanti,",
+  "acciò che ’l fatto men ti paia strano,",
+  "sappi che non son torri, ma giganti,",
+  "e son nel pozzo intorno da la ripa",
+  "da l’umbilico in giuso tutti quanti».",
+  "Come quando la nebbia si dissipa,",
+  "lo sguardo a poco a poco raffigura",
+  "ciò che cela ’l vapor che l’aere stipa,",
+  "così forando l’aura grossa e scura,",
+  "più e più appressando ver’ la sponda,",
+  "fuggiemi errore e crescémi paura;",
+  "però che, come su la cerchia tonda",
+  "Montereggion di torri si corona,",
+  "così la proda che ’l pozzo circonda",
+  "torreggiavan di mezza la persona",
+  "li orribili giganti, cui minaccia",
+  "Giove del cielo ancora quando tuona.",
+  "E io scorgeva già d’alcun la faccia,",
+  "le spalle e ’l petto e del ventre gran parte,",
+  "e per le coste giù ambo le braccia.",
+  "Natura certo, quando lasciò l’arte",
+  "di sì fatti animali, assai fé bene",
+  "per tòrre tali essecutori a Marte.",
+  "E s’ella d’elefanti e di balene",
+  "non si pente, chi guarda sottilmente,",
+  "più giusta e più discreta la ne tene;",
+  "ché dove l’argomento de la mente",
+  "s’aggiugne al mal volere e a la possa,",
+  "nessun riparo vi può far la gente.",
+  "La faccia sua mi parea lunga e grossa",
+  "come la pina di San Pietro a Roma,",
+  "e a sua proporzione eran l’altre ossa;",
+  "sì che la ripa, ch’era perizoma",
+  "dal mezzo in giù, ne mostrava ben tanto",
+  "di sovra, che di giugnere a la chioma",
+  "tre Frison s’averien dato mal vanto;",
+  "però ch’i’ ne vedea trenta gran palmi",
+  "dal loco in giù dov’omo affibbia ’l manto.",
+  "«Raphèl maì amècche zabì almi»,",
+  "cominciò a gridar la fiera bocca,",
+  "cui non si convenia più dolci salmi.",
+  "E ’l duca mio ver’ lui: «Anima sciocca,",
+  "tienti col corno, e con quel ti disfoga",
+  "quand’ira o altra passïon ti tocca!",
+  "Cércati al collo, e troverai la soga",
+  "che ’l tien legato, o anima confusa,",
+  "e vedi lui che ’l gran petto ti doga».",
+  "Poi disse a me: «Elli stessi s’accusa;",
+  "questi è Nembrotto per lo cui mal coto",
+  "pur un linguaggio nel mondo non s’usa.",
+  "Lasciànlo stare e non parliamo a vòto;",
+  "ché così è a lui ciascun linguaggio",
+  "come ’l suo ad altrui, ch’a nullo è noto».",
+  "Facemmo adunque più lungo vïaggio,",
+  "vòlti a sinistra; e al trar d’un balestro",
+  "trovammo l’altro assai più fero e maggio.",
+  "A cigner lui qual che fosse ’l maestro,",
+  "non so io dir, ma el tenea soccinto",
+  "dinanzi l’altro e dietro il braccio destro",
+  "d’una catena che ’l tenea avvinto",
+  "dal collo in giù, sì che ’n su lo scoperto",
+  "si ravvolgëa infino al giro quinto.",
+  "«Questo superbo volle esser esperto",
+  "di sua potenza contra ’l sommo Giove»,",
+  "disse ’l mio duca, «ond’elli ha cotal merto.",
+  "Fïalte ha nome, e fece le gran prove",
+  "quando i giganti fer paura a’ dèi;",
+  "le braccia ch’el menò, già mai non move».",
+  "E io a lui: «S’esser puote, io vorrei",
+  "che de lo smisurato Brïareo",
+  "esperïenza avesser li occhi mei».",
+  "Ond’ ei rispuose: «Tu vedrai Anteo",
+  "presso di qui che parla ed è disciolto,",
+  "che ne porrà nel fondo d’ogne reo.",
+  "Quel che tu vuo’ veder, più là è molto",
+  "ed è legato e fatto come questo,",
+  "salvo che più feroce par nel volto».",
+  "Non fu tremoto già tanto rubesto,",
+  "che scotesse una torre così forte,",
+  "come Fïalte a scuotersi fu presto.",
+  "Allor temett’io più che mai la morte,",
+  "e non v’era mestier più che la dotta,",
+  "s’io non avessi viste le ritorte.",
+  "Noi procedemmo più avante allotta,",
+  "e venimmo ad Anteo, che ben cinque alle,",
+  "sanza la testa, uscia fuor de la grotta.",
+  "«O tu che ne la fortunata valle",
+  "che fece Scipïon di gloria reda,",
+  "quand’Anibàl co’ suoi diede le spalle,",
+  "recasti già mille leon per preda,",
+  "e che, se fossi stato a l’alta guerra",
+  "de’ tuoi fratelli, ancor par che si creda",
+  "ch’avrebber vinto i figli de la terra:",
+  "mettine giù, e non ten vegna schifo,",
+  "dove Cocito la freddura serra.",
+  "Non ci fare ire a Tizio né a Tifo:",
+  "questi può dar di quel che qui si brama;",
+  "però ti china e non torcer lo grifo.",
+  "Ancor ti può nel mondo render fama,",
+  "ch’el vive, e lunga vita ancor aspetta",
+  "se ’nnanzi tempo grazia a sé nol chiama».",
+  "Così disse ’l maestro; e quelli in fretta",
+  "le man distese, e prese ’l duca mio,",
+  "ond’ Ercule sentì già grande stretta.",
+  "Virgilio, quando prender si sentio,",
+  "disse a me: «Fatti qua, sì ch’io ti prenda»;",
+  "poi fece sì ch’un fascio era elli e io.",
+  "Qual pare a riguardar la Carisenda",
+  "sotto ’l chinato, quando un nuvol vada",
+  "sovr’essa sì, ched ella incontro penda:",
+  "tal parve Antëo a me che stava a bada",
+  "di vederlo chinare, e fu tal ora",
+  "ch’i’ avrei voluto ir per altra strada.",
+  "Ma lievemente al fondo che divora",
+  "Lucifero con Giuda, ci sposò;",
+  "né, sì chinato, lì fece dimora,",
+  "e come albero in nave si levò."
+ ],
+ "gd": {
+  "q": "Che cosa rappresenta Nembrot, e perché nessuno lo capisce?",
+  "b": "Nembrot, secondo la tradizione, fece costruire la torre di Babele per arrivare al cielo. Dio lo punì confondendo le lingue. All’Inferno parla una lingua che esiste solo per lui. Chi ha rotto la comunicazione fra gli uomini resta solo con le proprie parole.",
+  "m": "Virgilio lo presenta con una frase, «questi è Nembrotto per lo cui mal coto / pur un linguaggio nel mondo non s’usa» (vv. 77-78). Il «mal coto» è il pensiero superbo di una torre alta fino al cielo. Prima gli uomini si capivano tutti, dopo ogni popolo ebbe una lingua diversa. Il verso «Raphèl maì amècche zabì almi» (v. 67) ha fatto discutere i commentatori, che ci hanno cercato parole ebraiche o arabe, ma Virgilio avverte che è inutile, «ché così è a lui ciascun linguaggio / come ’l suo ad altrui, ch’a nullo è noto» (vv. 80-81). Il gigante più grande è il più isolato. Gli resta il corno, che comunica soltanto rabbia.",
+  "a": "La lingua era per Dante un argomento di studio. Nel De vulgari eloquentia (I, VII) racconta Babele immaginando un cantiere in cui, da un momento all’altro, ogni categoria di lavoratori parla un idioma diverso, gli architetti uno, chi trasporta le pietre un altro, e quanto più alto era il compito tanto più rozza diventa la lingua. Nembrot, il capo, dovrebbe avere quindi la peggiore. Il canto XXXI mette in scena quella teoria, e la lingua del gigante è il grado zero, un suono senza interlocutori.\n\nNella Genesi (X, 8-10) Nembrot è un cacciatore potente e un re; l’associazione con la torre e la statura da gigante vengono dai Padri della Chiesa, in particolare da Agostino. Dante lo affianca ai giganti del mito, Fialte e Anteo, che avevano cercato di scalare l’Olimpo ammucchiando le montagne. Storia sacra e mito raccontano la stessa colpa, la pretesa di salire con la forza dove si può soltanto essere accolti.\n\nIl tema della comunicazione attraversa tutto il canto. All’inizio la lingua di Virgilio ferisce e guarisce, come la lancia di Achille. Poi c’è il corno, voce senza parole. Nembrot parla e non significa niente. Fialte è incatenato e tace. Anteo ascolta, capisce la lusinga e agisce, e la retorica torna utile, perché Virgilio gli promette la fama. La parola che funziona è quella rivolta a qualcuno.\n\nI giganti, dice Dante, uniscono «l’argomento de la mente» al «mal volere e a la possa» (vv. 55-56), l’intelligenza alla cattiva volontà e alla forza, e contro questa somma non c’è riparo. La riflessione vale anche fuori dal mito, per ogni potenza tecnica o politica che cresce senza un limite."
+ },
+ "noti": [
+  {
+   "a": 34,
+   "b": 45,
+   "p": "Come quando la nebbia si dirada, e l’occhio un po’ alla volta distingue quello che il vapore nascondeva, così, mentre penetravo con lo sguardo quell’aria densa e scura e mi avvicinavo sempre di più all’orlo, l’errore svaniva e la paura cresceva. Perché, come Monteriggioni ha intorno alle mura una corona di torri, così sul bordo del pozzo si alzavano a mezzo busto, simili a torri, gli orribili giganti, che Giove minaccia ancora dal cielo quando tuona.",
+   "s": "Dante corregge l’errore di prima e scopre una realtà peggiore. «Fuggiemi errore e crescémi paura» dice che capire non sempre tranquillizza. Il castello di Monteriggioni serve a dare al lettore un’immagine conosciuta."
+  },
+  {
+   "a": 70,
+   "b": 81,
+   "p": "La mia guida gli disse: «Anima stupida, accontentati del corno, e sfogati con quello quando ti prende l’ira o un’altra passione! Cercati sul collo, e troverai la cinghia che lo regge, anima confusa; guardalo, ti fa una riga sul petto enorme». Poi disse a me: «Si denuncia da solo. È Nembrot, e per la sua idea malvagia nel mondo non si parla più una lingua sola. Lasciamolo stare, e non parliamo inutilmente, perché per lui ogni lingua è come la sua per gli altri, che nessuno conosce».",
+   "s": "Nembrot aveva voluto la torre di Babele, e Dio confuse le lingue. La sua pena è di non capire nessuno e di non essere capito da nessuno. Virgilio lo tratta come un bambino a cui si dice di giocare con il suo corno."
+  }
+ ],
+ "aned": [
+  [
+   "La Garisenda dall’ottobre 2023, la chiusura dell’area, i tralicci già usati per la torre di Pisa, la durata prevista dei lavori",
+   "Il Post, 5 agosto 2024; Il Post, 16 maggio 2025; Il Post, 6 marzo 2026. Prima della lezione conviene controllare lo stato dei lavori"
+  ],
+  [
+   "La nebbia sul piano di Magadino, gli annunci in treno, il cane legato, la richiesta allo sportello, la nuvola sopra il campanile",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "L’edizione SEI, per questo canto, non ha note ai versi. Dal sommario e da «Leggiamo il canto» vengono il tempo, la funzione di passaggio del canto, l’alternarsi di paura e consolazione, il contrappasso dell’immobilità, il tono adulatorio con Anteo. Dal Dante Lab vengono la lancia di Achille, il legame fra Orlando e i traditori, le quattordici torri di Monteriggioni, il ragionamento sulla natura, le misure, il v. 67 come frase senza senso, l’ironia di Virgilio su Briareo, la fonte di Lucano per Anteo, l’effetto della nuvola sulla Garisenda. Da Antonio Soro vengono le radici ebraiche e arabe deformate e le cinque parole di Pluto e di Nembrot. Briareo con cento braccia è in Eneide X, la torre di Babele in Genesi 11. Il saggio e le note sono stati letti in sintesi.",
+ "aperte": "Il v. 67 è stato interpretato in molti modi, e la soluzione seguita qui è quella suggerita dal testo. Nella Bibbia Nembrot è un cacciatore, e il legame con Babele viene dalla tradizione e da sant’Agostino. Il v. 145 può far pensare all’albero di una piccola barca che viene drizzato oppure a quello di una grande nave.",
+ "coll": "Il rimprovero di Virgilio in Inf. XXX; Gerione in Inf. XVII; Pluto in Inf. VII, 1; gli adulatori in Inf. XVIII; Ulisse in Inf. XXVI; Lucifero in Inf. XXXIV; Nembrot e le lingue in Purg. XII, 34-36 e Par. XXVI, 124-126.",
+ "bib": [
+  "Antonio Soro, «“…fé la vendetta del superbo strupo” (Inf VII 12): Pluto, i Giganti e il ricordo di un peccato antichissimo», in «I cantieri dell’italianistica», a cura di B. Alfonzetti, G. Baldassarri e F. Tomasi, Roma, Adi editore, 2014 (italianisti.it).",
+  "Note a Inferno XXXI, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "La stessa (*Una medesma*) lingua prima mi ferì (*mi morse*), tanto da colorarmi tutte e due le guance, e poi mi diede (*mi riporse*) la medicina;",
+  "lo stesso, a quanto sento dire (*od’io*), faceva di solito la lancia di Achille, e prima ancora di suo padre: un colpo (*mancia*) che feriva (*trista*) e poi uno che guariva (*buona*).",
+  "Voltammo le spalle (*demmo il dosso*) a quella valle infelice, su per l’argine che la circonda, attraversandolo senza dire niente (*sanza alcun sermone*).",
+  "Lì era meno che notte e meno che giorno, così che la mia vista (*viso*) non andava molto avanti; ma sentii suonare un corno così forte (*alto*)",
+  "che al confronto ogni tuono sarebbe stato debole (*fioco*); e i miei occhi, risalendo il suono in senso contrario, si puntarono tutti su un luogo solo.",
+  "Dopo la sconfitta (*rotta*) dolorosa in cui Carlo Magno perse la sua schiera di santi guerrieri (*santa gesta*), Orlando non suonò in modo così terribile.",
+  "Avevo la testa girata da quella parte da poco, quando mi sembrò di vedere molte alte torri; e chiesi: «Maestro, di’, che città (*terra*) è questa?».",
+  "E lui a me: «Siccome corri (*trascorri*) con gli occhi nel buio da troppo lontano (*da la lungi*), succede che poi ti confondi (*abborri*) nell’immaginare.",
+  "Vedrai bene, quando sarai arrivato là (*là ti congiungi*), quanto i sensi si ingannano da lontano; perciò sprona (*pungi*) un po’ di più te stesso».",
+  "Poi mi prese con affetto (*caramente*) per mano e disse: «Prima di andare oltre, perché la cosa (*’l fatto*) ti sembri meno strana,",
+  "sappi che non sono torri, ma giganti, e stanno tutti quanti nel pozzo, intorno alla parete, dall’ombelico in giù».",
+  "Come quando la nebbia si scioglie (*si dissipa*), e lo sguardo riconosce (*raffigura*) pian piano ciò che nasconde il vapore che riempie (*stipa*) l’aria,",
+  "così, bucando (*forando*) con gli occhi quell’aria densa (*grossa*) e scura, e avvicinandomi sempre di più all’orlo, l’errore se ne andava (*fuggiemi*) e mi cresceva la paura;",
+  "perché, come Monteriggioni si incorona di torri sulla sua cinta rotonda (*cerchia tonda*), così sull’orlo (*proda*) che circonda il pozzo",
+  "si alzavano come torri (*torreggiavan*), con metà del corpo (*mezza la persona*), gli orribili giganti, che Giove dal cielo minaccia ancora quando tuona.",
+  "E di uno (*d’alcun*) distinguevo già la faccia, le spalle, il petto, gran parte della pancia e tutte e due le braccia, giù lungo i fianchi (*coste*).",
+  "Di certo la natura, quando smise (*lasciò l’arte*) di fare animali del genere, fece molto bene, perché tolse a Marte simili soldati (*essecutori*).",
+  "E se degli elefanti e delle balene non si pente, chi ci riflette con finezza (*sottilmente*) la giudica (*la ne tene*) per questo più giusta e più saggia (*discreta*);",
+  "perché dove la forza del ragionamento (*argomento de la mente*) si aggiunge alla cattiva volontà e alla potenza (*possa*), la gente non ha modo di difendersi.",
+  "La sua faccia mi sembrava lunga e larga come la pigna (*pina*) di San Pietro a Roma, e le altre ossa erano in proporzione;",
+  "e così l’argine, che gli faceva da gonnellino (*perizoma*) dalla metà in giù, ne lasciava vedere sopra una tale parte, che di arrivare (*giugnere*) ai capelli",
+  "non si sarebbero potuti vantare (*dato mal vanto*) nemmeno tre uomini della Frisia; ne vedevo infatti trenta palmi buoni, dal punto in cui ci si allaccia (*affibbia*) il mantello in giù.",
+  "«Raphèl maì amècche zabì almi», cominciò a gridare la bocca feroce (*fiera*), a cui non si adattavano (*convenia*) salmi più dolci.",
+  "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati (*ti disfoga*) con quello, quando ti prende la rabbia o un’altra passione!",
+  "Cercati al collo, anima confusa, e troverai la cinghia (*soga*) che lo tiene legato; e guardalo, ti attraversa il grande petto come una doga (*ti doga*)».",
+  "Poi disse a me: «Si accusa da solo: questo è Nembrot, e per il suo pensiero malvagio (*mal coto*) nel mondo non si usa più una sola lingua.",
+  "Lasciamolo stare e non parliamo per niente (*a vòto*), perché per lui ogni lingua è come la sua per gli altri: non la conosce nessuno (*a nullo è noto*)».",
+  "Facemmo quindi un cammino più lungo, girando a sinistra; e alla distanza di un tiro di balestra (*trar d’un balestro*) trovammo l’altro, molto più feroce e più grande (*maggio*).",
+  "Chi fosse stato il maestro capace di legarlo (*cigner*) non so dirlo, ma aveva un braccio legato (*soccinto*) davanti e il destro dietro",
+  "con una catena, che lo teneva stretto (*avvinto*) dal collo in giù, e che sulla parte scoperta girava intorno a lui fino al quinto giro.",
+  "«Questo superbo volle mettere alla prova (*esser esperto*) la sua potenza contro il sommo Giove», disse la mia guida, «e ne ha questa ricompensa (*merto*).",
+  "Si chiama Fialte, e fece le sue grandi imprese (*prove*) quando i giganti spaventarono gli dèi; le braccia che agitò (*menò*) non le muove più».",
+  "E io a lui: «Se fosse possibile (*S’esser puote*), vorrei che i miei occhi facessero esperienza dell’immenso (*smisurato*) Briareo».",
+  "E lui rispose: «Qui vicino (*presso di qui*) vedrai Anteo, che parla ed è slegato (*disciolto*), e che ci poserà nel fondo di ogni male (*reo*).",
+  "Quello che vuoi vedere sta molto più in là; è legato, ed è fatto come questo, solo che nel viso sembra più feroce».",
+  "Non ci fu mai un terremoto (*tremoto*) così violento (*rubesto*) da scuotere una torre con la forza con cui Fialte fu rapido (*presto*) a scuotersi.",
+  "Allora più che mai ebbi paura di morire, e per morire lo spavento (*dotta*) sarebbe bastato (*non v’era mestier*), se non avessi visto le catene (*ritorte*).",
+  "A quel punto (*allotta*) andammo più avanti, e arrivammo da Anteo, che, senza contare la testa, usciva dalla roccia (*grotta*) per più di sette metri (*ben cinque alle*).",
+  "«O tu che un tempo, nella valle fortunata che rese Scipione erede (*reda*) di gloria, quando Annibale con i suoi voltò (*diede*) le spalle,",
+  "portasti (*recasti*) mille leoni come preda, e che, se fossi stato con i tuoi fratelli nella grande guerra (*alta guerra*), c’è ancora chi sembra credere",
+  "che i figli della terra avrebbero vinto: mettici giù, e non disdegnare di farlo (*non ten vegna schifo*), dove il freddo chiude (*serra*) il Cocito.",
+  "Non farci andare da Tizio o da Tifo: quest’uomo può dare quello che qui si desidera (*si brama*); perciò chinati, e non storcere il muso (*grifo*).",
+  "Può ancora renderti famoso nel mondo, perché è vivo, e ha davanti ancora una lunga vita, se la grazia non lo chiama a sé prima del tempo».",
+  "Così disse il maestro; e quello stese in fretta le mani, di cui Ercole una volta sentì la grande stretta, e prese la mia guida.",
+  "Virgilio, quando si sentì afferrare, mi disse: «Vieni qua (*Fatti qua*), che ti prendo»; poi fece in modo che lui e io fossimo un mucchio solo (*un fascio*).",
+  "Come sembra la Garisenda (*Carisenda*), a guardarla da sotto, dal lato inclinato (*’l chinato*), quando una nuvola le passa sopra e pare che lei penda in senso contrario (*incontro*),",
+  "così sembrò Anteo a me, che stavo attento (*a bada*) a vederlo piegarsi, e fu un momento tale che avrei voluto andare per un’altra strada.",
+  "Ma ci posò (*ci sposò*) con leggerezza (*lievemente*) sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo (*né... fece dimora*),",
+  "e si rialzò come l’albero di una nave."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=QDLw5bYIra0",
+  "b": []
+ },
+ "img": [
+  [
+   "31-291",
+   70,
+   75,
+   "Nembrot e il suo corno"
+  ],
+  [
+   "31-293",
+   86,
+   90,
+   "Fialte incatenato"
+  ],
+  [
+   "31-297",
+   142,
+   145,
+   "Anteo posa i due viaggiatori sul fondo"
+  ]
+ ],
+ "fig": [
+  [
+   "Metafora",
+   1,
+   1,
+   [
+    "Una medesma _lingua_ pria _mi morse,_"
+   ],
+   "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo."
+  ],
+  [
+   "Metafora",
+   3,
+   3,
+   [
+    "e poi _la medicina_ mi riporse;"
+   ],
+   "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo."
+  ],
+  [
+   "Antitesi",
+   10,
+   10,
+   [
+    "Quiv’era _men che notte e men che giorno,_"
+   ],
+   "La luce sta fra due contrari. Più Dante capisce, più ha paura."
+  ],
+  [
+   "Iperbole",
+   13,
+   13,
+   [
+    "tanto ch’avrebbe _ogne tuon fatto fioco,_"
+   ],
+   "Il corno copre il tuono, e tre uomini altissimi uno sull’altro non arriverebbero ai capelli del gigante."
+  ],
+  [
+   "Similitudine",
+   34,
+   34,
+   [
+    "_Come quando la nebbia_ si dissipa,"
+   ],
+   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+  ],
+  [
+   "Antitesi",
+   39,
+   39,
+   [
+    "_fuggiemi errore e crescémi paura;_"
+   ],
+   "La luce sta fra due contrari. Più Dante capisce, più ha paura."
+  ],
+  [
+   "Similitudine",
+   40,
+   41,
+   [
+    "però che, _come su la cerchia tonda_",
+    "_Montereggion_ di torri si corona,"
+   ],
+   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+  ],
+  [
+   "Metafora",
+   43,
+   43,
+   [
+    "_torreggiavan_ di mezza la persona"
+   ],
+   "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo."
+  ],
+  [
+   "Similitudine",
+   59,
+   59,
+   [
+    "_come la pina di San Pietro_ a Roma,"
+   ],
+   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+  ],
+  [
+   "Metafora",
+   61,
+   61,
+   [
+    "sì che la ripa, ch’era _perizoma_"
+   ],
+   "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo."
+  ],
+  [
+   "Iperbole",
+   64,
+   64,
+   [
+    "_tre Frison_ s’averien dato mal vanto;"
+   ],
+   "Il corno copre il tuono, e tre uomini altissimi uno sull’altro non arriverebbero ai capelli del gigante."
+  ],
+  [
+   "Ironia",
+   69,
+   69,
+   [
+    "cui non si convenia _più dolci salmi._"
+   ],
+   "Le urla di Nembrot vengono chiamate salmi, cioè preghiere cantate."
+  ],
+  [
+   "Perifrasi",
+   115,
+   116,
+   [
+    "«O tu che ne _la fortunata valle_",
+    "_che fece Scipïon di gloria reda,_"
+   ],
+   "Virgilio non dice Zama e non dice giganti. Trova per ogni cosa il nome che può far piacere ad Anteo."
+  ],
+  [
+   "Perifrasi",
+   121,
+   121,
+   [
+    "ch’avrebber vinto _i figli de la terra:_"
+   ],
+   "Virgilio non dice Zama e non dice giganti. Trova per ogni cosa il nome che può far piacere ad Anteo."
+  ],
+  [
+   "Similitudine",
+   136,
+   136,
+   [
+    "_Qual pare a riguardar la Carisenda_"
+   ],
+   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+  ],
+  [
+   "Similitudine",
+   145,
+   145,
+   [
+    "e _come albero in nave_ si levò."
+   ],
+   "Il canto va dalla nebbia a una nuvola, e da un castello a una torre pendente. Sono tutti paragoni che parlano di vista e di errori della vista."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c31.1",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa paragona Dante la lingua di Virgilio (vv. 1-6)?",
+   "o": [
+    "Alla frusta con cui Minosse colpisce i dannati più ribelli",
+    "Alla lancia di Achille, che feriva e poi guariva",
+    "Al corno di Orlando, che chiama aiuto troppo tardi",
+    "Alla spada del diavolo, che divide chi ha diviso"
+   ],
+   "a": 1,
+   "s": "Il rimprovero lo aveva fatto arrossire, e poi «la medicina mi riporse» (v. 3)."
+  },
+  {
+   "id": "c31.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa sente Dante mentre cammina (vv. 10-18)?",
+   "o": [
+    "Il rumore dell’acqua che cade in fondo al pozzo",
+    "Le catene dei giganti che sbattono contro la roccia",
+    "La voce di Lucifero che lo chiama per nome",
+    "Il suono di un corno, più forte di un tuono"
+   ],
+   "a": 3,
+   "s": "«Io senti’ sonare un alto corno, / tanto ch’avrebbe ogne tuon fatto fioco» (vv. 12-13)."
+  },
+  {
+   "id": "c31.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale errore fa guardando lontano (vv. 19-33)?",
+   "o": [
+    "Scambia Virgilio per uno dei dannati",
+    "Scambia le stelle per delle fiamme accese",
+    "Scambia il pozzo per la porta dell’Inferno",
+    "Scambia i giganti per le torri di una città"
+   ],
+   "a": 3,
+   "s": "«Me parve veder molte alte torri» (v. 20). Virgilio gli spiega che «non son torri, ma giganti» (v. 31)."
+  },
+  {
+   "id": "c31.4",
+   "k": "mc",
+   "l": 1,
+   "q": "Come sono collocati i giganti (vv. 31-45)?",
+   "o": [
+    "Appesi alla roccia con delle catene legate ai piedi",
+    "Dentro il pozzo, e sporgono dall’ombelico in su",
+    "In piedi sul bordo del pozzo, con le armi in mano",
+    "Sdraiati uno accanto all’altro sul ghiaccio del lago"
+   ],
+   "a": 1,
+   "s": "Stanno nel pozzo «da l’umbilico in giuso» (v. 33), e «torreggiavan di mezza la persona» (v. 43)."
+  },
+  {
+   "id": "c31.5",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché la natura ha fatto bene a non creare più giganti (vv. 49-57)?",
+   "o": [
+    "Perché gli elefanti e le balene occupavano già tutto lo spazio",
+    "Perché la forza unita all’intelligenza e alla cattiveria non si può fermare",
+    "Perché mangiavano troppo e avrebbero affamato gli uomini",
+    "Perché Giove li aveva colpiti tutti con i suoi fulmini"
+   ],
+   "a": 1,
+   "s": "Quando la mente «s’aggiugne al mal volere e a la possa, / nessun riparo vi può far la gente» (vv. 56-57)."
+  },
+  {
+   "id": "c31.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa grida Nembrot (vv. 67-69)?",
+   "o": [
+    "Un insulto in greco rivolto a Virgilio e a Dante",
+    "Una preghiera in latino, che ripete tutte le sere",
+    "Delle parole senza senso, che nessuno capisce",
+    "Il nome del figlio che ha perso durante la guerra"
+   ],
+   "a": 2,
+   "s": "«Raphèl maì amècche zabì almi» (v. 67). La sua lingua «a nullo è noto» (v. 81)."
+  },
+  {
+   "id": "c31.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Di quale colpa è responsabile (vv. 76-78)?",
+   "o": [
+    "Di avere insegnato agli uomini a costruire le armi",
+    "Di avere fatto perdere agli uomini la lingua comune",
+    "Di avere rubato il corno a un angelo del cielo",
+    "Di avere tradito Orlando nella battaglia contro i nemici"
+   ],
+   "a": 1,
+   "s": "«Per lo cui mal coto / pur un linguaggio nel mondo non s’usa» (vv. 77-78). È la storia della torre di Babele."
+  },
+  {
+   "id": "c31.8",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Fialte è incatenato (vv. 85-96)?",
+   "o": [
+    "Perché ha cercato di scappare dal pozzo",
+    "Perché non ubbidiva agli ordini di Nembrot",
+    "Perché ha divorato molti dannati del lago",
+    "Perché ha combattuto contro gli dèi"
+   ],
+   "a": 3,
+   "s": "«Volle esser esperto / di sua potenza contra ’l sommo Giove» (vv. 91-92). «Le braccia ch’el menò, già mai non move» (v. 96)."
+  },
+  {
+   "id": "c31.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa tranquillizza Dante quando Fialte si scuote (vv. 106-111)?",
+   "o": [
+    "La mano di Virgilio, che lo tiene stretto",
+    "La distanza che lo separa dal pozzo",
+    "Il corno di Nembrot, che smette di suonare",
+    "Le catene che tengono legato il gigante"
+   ],
+   "a": 3,
+   "s": "Sarebbe morto di paura «s’io non avessi viste le ritorte» (v. 111)."
+  },
+  {
+   "id": "c31.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Come fa Virgilio a convincere Anteo (vv. 115-129)?",
+   "o": [
+    "Gli offre del cibo, perché ha fame da molti secoli",
+    "Gli ordina di ubbidire in nome di una donna del cielo",
+    "Lo loda, e gli promette che Dante lo renderà famoso",
+    "Lo minaccia, ricordandogli la stretta mortale di Ercole"
+   ],
+   "a": 2,
+   "s": "Ricorda i mille leoni cacciati, e aggiunge «ancor ti può nel mondo render fama» (v. 127)."
+  },
+  {
+   "id": "c31.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa sembra Anteo quando si china (vv. 136-141)?",
+   "o": [
+    "Una montagna che frana dentro un lago",
+    "Una torre pendente, quando sopra passa una nuvola",
+    "Una nave che affonda lentamente nella nebbia",
+    "Un albero colpito dal vento di una tempesta"
+   ],
+   "a": 1,
+   "s": "È la Garisenda di Bologna. La nuvola si muove, e chi guarda da sotto ha l’impressione che cada la torre."
+  },
+  {
+   "id": "c31.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Come finisce il canto (vv. 142-145)?",
+   "o": [
+    "Anteo li tiene in mano fino all’arrivo di Lucifero",
+    "Anteo li posa con delicatezza, e si rialza",
+    "Anteo li lascia cadere sul ghiaccio e ride",
+    "Anteo li riporta sul ponte da cui erano venuti"
+   ],
+   "a": 1,
+   "s": "«Lievemente al fondo [...] ci sposò» (vv. 142-143), poi «come albero in nave si levò» (v. 145)."
+  },
+  {
+   "id": "c31.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Da lontano Dante scambia i giganti per torri.",
+   "a": 1,
+   "s": "«Me parve veder molte alte torri» (v. 20)."
+  },
+  {
+   "id": "c31.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Nembrot parla latino.",
+   "a": 0,
+   "s": "Le sue parole non hanno senso per nessuno, «Raphèl maì amècche zabì almi» (v. 67)."
+  },
+  {
+   "id": "c31.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Anteo è incatenato come Fialte.",
+   "a": 0,
+   "s": "È «disciolto» (v. 101), e può parlare, perché non partecipò alla guerra contro gli dèi."
+  },
+  {
+   "id": "c31.16",
+   "k": "vf",
+   "l": 1,
+   "q": "I giganti sono immersi nel pozzo fino all’ombelico.",
+   "a": 1,
+   "s": "«E son nel pozzo intorno da la ripa / da l’umbilico in giuso tutti quanti» (vv. 32-33)."
+  },
+  {
+   "id": "c31.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali giganti sono nominati nel canto?",
+   "o": [
+    [
+     "Nembrot",
+     1
+    ],
+    [
+     "Polifemo",
+     0
+    ],
+    [
+     "Caco",
+     0
+    ],
+    [
+     "Anteo",
+     1
+    ],
+    [
+     "Fialte",
+     1
+    ],
+    [
+     "Briareo",
+     1
+    ]
+   ],
+   "s": "Caco è il centauro del canto XXV. Polifemo non compare nell’Inferno."
+  },
+  {
+   "id": "c31.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Quanti giri di catena legano la parte visibile di Fialte?",
+   "a": 5,
+   "s": "«Si ravvolgëa infino al giro quinto» (v. 90)."
+  },
+  {
+   "id": "c31.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il gigante che posa Dante e Virgilio sul fondo",
+   "a": [
+    "Anteo",
+    "anteo"
+   ]
+  },
+  {
+   "id": "c31.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il re della torre di Babele",
+   "a": [
+    "Nembrot",
+    "nembrot",
+    "Nembròt",
+    "Nimrod"
+   ]
+  },
+  {
+   "id": "c31.21",
+   "k": "br",
+   "l": 2,
+   "q": "Lo strumento suonato da Nembrot",
+   "a": [
+    "il corno",
+    "corno"
+   ]
+  },
+  {
+   "id": "c31.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Una lingua e un corno",
+    "Le torri",
+    "Nembrot",
+    "Fialte",
+    "Anteo"
+   ],
+   "y": [
+    "vv. 1-18",
+    "vv. 19-45",
+    "vv. 46-81",
+    "vv. 82-111",
+    "vv. 112-145"
+   ]
+  },
+  {
+   "id": "c31.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 34-42.",
+   "fmt": "v",
+   "a": 34,
+   "b": 42,
+   "v": [
+    "Come quando la nebbia si {{dissipa}},",
+    "lo sguardo a poco a poco raffigura",
+    "ciò che cela ’l vapor che l’aere {{stipa}},",
+    "così forando l’aura grossa e scura,",
+    "più e più appressando ver’ la {{sponda}},",
+    "fuggiemi errore e crescémi {{paura}};",
+    "però che, come su la cerchia {{tonda}}",
+    "Montereggion di torri si corona,",
+    "così la proda che ’l pozzo circonda"
+   ],
+   "alt": [
+    [
+     "stipa",
+     "bada"
+    ],
+    [
+     "dissipa",
+     "fama"
+    ],
+    [
+     "Carisenda",
+     "scoperto"
+    ],
+    [
+     "scura",
+     "Giove"
+    ],
+    [
+     "Carisenda",
+     "presto"
+    ]
+   ],
+   "ex": [
+    "balestro",
+    "tanto",
+    "mente"
+   ]
+  },
+  {
+   "id": "c31.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 70-78.",
+   "fmt": "v",
+   "a": 70,
+   "b": 78,
+   "v": [
+    "E ’l duca mio ver’ lui: «Anima sciocca,",
+    "tienti col corno, e con quel ti {{disfoga}}",
+    "quand’ira o altra passïon ti {{tocca}}!",
+    "Cércati al collo, e troverai la {{soga}}",
+    "che ’l tien legato, o anima confusa,",
+    "e vedi lui che ’l gran petto ti {{doga}}».",
+    "Poi disse a me: «Elli stessi s’accusa;",
+    "questi è Nembrotto per lo cui mal {{coto}}",
+    "pur un linguaggio nel mondo non s’usa."
+   ],
+   "alt": [
+    [
+     "doga",
+     "stretta"
+    ],
+    [
+     "bocca",
+     "molto"
+    ],
+    [
+     "disfoga",
+     "poco"
+    ],
+    [
+     "disfoga",
+     "mano"
+    ],
+    [
+     "noto",
+     "almi"
+    ]
+   ],
+   "ex": [
+    "giorno",
+    "avvinto",
+    "lancia"
+   ]
+  },
+  {
+   "id": "c31.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-6.",
+   "fmt": "v",
+   "a": 1,
+   "b": 6,
+   "v": [
+    "Una medesma lingua pria mi {{morse}},",
+    "sì che mi tinse l’una e l’altra {{guancia}},",
+    "e poi la medicina mi {{riporse}};",
+    "così od’io che solea far la lancia",
+    "d’Achille e del suo padre esser {{cagione}}",
+    "prima di trista e poi di buona {{mancia}}."
+   ],
+   "alt": [
+    [
+     "riporse",
+     "tanto"
+    ],
+    [
+     "braccia",
+     "dimora"
+    ],
+    [
+     "morse",
+     "tene"
+    ],
+    [
+     "sermone",
+     "schifo"
+    ],
+    [
+     "braccia",
+     "paura"
+    ]
+   ],
+   "ex": [
+    "congiungi",
+    "allotta",
+    "balestro"
+   ]
+  },
+  {
+   "id": "c31.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 7-15.",
+   "fmt": "v",
+   "a": 7,
+   "b": 15,
+   "v": [
+    "Noi demmo il dosso al misero vallone",
+    "su per la ripa che ’l cinge {{dintorno}},",
+    "attraversando sanza alcun {{sermone}}.",
+    "Quiv’era men che notte e men che {{giorno}},",
+    "sì che ’l viso m’andava innanzi poco;",
+    "ma io senti’ sonare un alto corno,",
+    "tanto ch’avrebbe ogne tuon fatto fioco,",
+    "che, contra sé la sua via {{seguitando}},",
+    "dirizzò li occhi miei tutti ad un {{loco}}."
+   ],
+   "alt": [
+    [
+     "corno",
+     "volto"
+    ],
+    [
+     "vallone",
+     "bada"
+    ],
+    [
+     "corno",
+     "tonda"
+    ],
+    [
+     "quando",
+     "tonda"
+    ],
+    [
+     "fioco",
+     "scoperto"
+    ]
+   ],
+   "ex": [
+    "quinto",
+    "soccinto",
+    "paura"
+   ]
+  },
+  {
+   "id": "c31.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 91-99 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "«Questo superbo volle mettere alla prova ({{esser esperto}}) la sua potenza contro il sommo Giove», disse la mia guida, «e ne ha questa ricompensa ({{merto}}). Si chiama Fialte, e fece le sue grandi imprese ({{prove}}) quando i giganti spaventarono gli dèi; le braccia che agitò ({{menò}}) non le muove più». E io a lui: «Se fosse possibile ({{S’esser puote}}), vorrei che i miei occhi facessero esperienza dell’immenso ({{smisurato}}) Briareo»."
+   ],
+   "alt": [
+    [
+     "fioco",
+     "lievemente"
+    ],
+    [
+     "mal coto",
+     "rubesto"
+    ],
+    [
+     "rubesto",
+     "ritorte"
+    ],
+    [
+     "proda",
+     "cerchia tonda"
+    ],
+    [
+     "alta guerra",
+     "incontro"
+    ],
+    [
+     "Una medesma",
+     "affibbia"
+    ]
+   ],
+   "ex": [
+    "maggio",
+    "lievemente",
+    "possa"
+   ],
+   "a": 91,
+   "b": 99
+  },
+  {
+   "id": "c31.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 106-114 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Non ci fu mai un terremoto ({{tremoto}}) così violento ({{rubesto}}) da scuotere una torre con la forza con cui Fialte fu rapido ({{presto}}) a scuotersi. Allora più che mai ebbi paura di morire, e per morire lo spavento ({{dotta}}) sarebbe bastato, se non avessi visto le catene ({{ritorte}}). A quel punto ({{allotta}}) andammo più avanti, e arrivammo da Anteo, che, senza contare la testa, usciva dalla roccia per più di sette metri."
+   ],
+   "alt": [
+    [
+     "lievemente",
+     "Una medesma"
+    ],
+    [
+     "Carisenda",
+     "lasciò l’arte"
+    ],
+    [
+     "a vòto",
+     "disciolto"
+    ],
+    [
+     "fiera",
+     "mancia"
+    ],
+    [
+     "d’alcun",
+     "Carisenda"
+    ],
+    [
+     "alto",
+     "trista"
+    ]
+   ],
+   "ex": [
+    "stipa",
+    "possa",
+    "forando"
+   ],
+   "a": 106,
+   "b": 114
+  },
+  {
+   "id": "c31.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "tanto ch’avrebbe ogne tuon fatto fioco, / che, contra sé la sua via seguitando, / dirizzò li occhi miei tutti ad un loco.",
+     "Che al confronto ogni tuono sarebbe stato debole; e i miei occhi, risalendo il suono in senso contrario, si puntarono tutti su un luogo solo."
+    ],
+    [
+     "E s’ella d’elefanti e di balene / non si pente, chi guarda sottilmente, / più giusta e più discreta la ne tene;",
+     "E se degli elefanti e delle balene non si pente, chi ci riflette con finezza la giudica per questo più giusta e più saggia;"
+    ],
+    [
+     "«Questo superbo volle esser esperto / di sua potenza contra ’l sommo Giove», / disse ’l mio duca, «ond’elli ha cotal merto.",
+     "«Questo superbo volle mettere alla prova la sua potenza contro il sommo Giove», disse la mia guida, «e ne ha questa ricompensa."
+    ],
+    [
+     "Noi procedemmo più avante allotta, / e venimmo ad Anteo, che ben cinque alle, / sanza la testa, uscia fuor de la grotta.",
+     "A quel punto andammo più avanti, e arrivammo da Anteo, che, senza contare la testa, usciva dalla roccia per più di sette metri."
+    ]
+   ],
+   "s": "I versi sono 13-15, 52-54, 91-93, 112-114."
+  },
+  {
+   "id": "c31.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "«O tu che ne la fortunata valle / che fece Scipïon di gloria reda, / quand’Anibàl co’ suoi diede le spalle,",
+    "recasti già mille leon per preda, / e che, se fossi stato a l’alta guerra / de’ tuoi fratelli, ancor par che si creda",
+    "ch’avrebber vinto i figli de la terra: / mettine giù, e non ten vegna schifo, / dove Cocito la freddura serra.",
+    "Non ci fare ire a Tizio né a Tifo: / questi può dar di quel che qui si brama; / però ti china e non torcer lo grifo.",
+    "Ancor ti può nel mondo render fama, / ch’el vive, e lunga vita ancor aspetta / se ’nnanzi tempo grazia a sé nol chiama»."
+   ],
+   "y": [
+    "vv. 115-117",
+    "vv. 118-120",
+    "vv. 121-123",
+    "vv. 124-126",
+    "vv. 127-129"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c31.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’iperbole.",
+   "v": [
+    "_tre Frison_ s’averien dato mal vanto;"
+   ],
+   "a": 64,
+   "s": "Il corno copre il tuono, e tre uomini altissimi uno sull’altro non arriverebbero ai capelli del gigante.",
+   "f": "Iperbole"
+  },
+  {
+   "id": "c31.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "Una medesma _lingua_ pria _mi morse,_"
+   ],
+   "a": 1,
+   "s": "Le parole di Virgilio mordono e poi curano. La roccia è una gonna, e i giganti fanno da torri al pozzo.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c31.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’ironia.",
+   "v": [
+    "cui non si convenia _più dolci salmi._"
+   ],
+   "a": 69,
+   "s": "Le urla di Nembrot vengono chiamate salmi, cioè preghiere cantate.",
+   "f": "Ironia"
+  },
+  {
+   "id": "c31.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "e _come albero in nave_ si levò. (v. 145)",
+     "Similitudine"
+    ],
+    [
+     "tanto ch’avrebbe _ogne tuon fatto fioco,_ (v. 13)",
+     "Iperbole"
+    ],
+    [
+     "cui non si convenia _più dolci salmi._ (v. 69)",
+     "Ironia"
+    ],
+    [
+     "Quiv’era _men che notte e men che giorno,_ (v. 10)",
+     "Antitesi"
+    ],
+    [
+     "Una medesma _lingua_ pria _mi morse,_ (v. 1)",
+     "Metafora"
+    ]
+   ]
+  },
+  {
+   "id": "c31.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Nembrot e il suo corno",
+    "Ugolino morde la testa di Ruggieri",
+    "L’ultima bolgia, vista dall’alto",
+    "Agnello si fonde con il serpente"
+   ],
+   "a": 0,
+   "im": "31-291",
+   "s": "Canto XXXI, vv. 70-75."
+  },
+  {
+   "id": "c31.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Lucifero confitto nel ghiaccio",
+    "L’ultima bolgia, vista dall’alto",
+    "Bertran de Born con la testa in mano",
+    "Fialte incatenato"
+   ],
+   "a": 3,
+   "im": "31-293",
+   "s": "Canto XXXI, vv. 86-90."
+  },
+  {
+   "id": "c31.37",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "31-291",
+     "Nembrot e il suo corno"
+    ],
+    [
+     "31-293",
+     "Fialte incatenato"
+    ],
+    [
+     "31-297",
+     "Anteo posa i due viaggiatori sul fondo"
+    ]
+   ]
+  }
+ ]
+}

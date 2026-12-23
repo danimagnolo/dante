@@ -1,0 +1,1512 @@
+{
+ "n": 17,
+ "r": "XVII",
+ "t": "Gerione",
+ "br": "Sull’orlo del burrone si posa Gerione, che ha il volto di un uomo onesto, il corpo di un serpente e la coda di uno scorpione. È l’immagine della frode. Mentre Virgilio tratta con lui, Dante va da solo a vedere gli usurai, seduti sotto il fuoco con una borsa al collo su cui è dipinto lo stemma di famiglia. Poi i due salgono in groppa al mostro. Dante trema, e Virgilio si siede dietro per proteggerlo dalla coda. Gerione scende a larghi giri nel vuoto e li deposita nell’ottavo cerchio.",
+ "pt": [
+  "Gerione unisce una faccia rassicurante e una coda velenosa, come ogni inganno riuscito.",
+  "Gli usurai si riconoscono solo dalla borsa. Il denaro ha preso il posto del viso.",
+  "Il volo è raccontato attraverso le sensazioni del corpo, il vento sul viso e il rumore che cresce.",
+  "Dante ricorda Fetonte e Icaro, due che dal cielo sono caduti."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VII, terzo girone, sull’orlo del burrone; poi la discesa verso l’ottavo cerchio"
+  ],
+  [
+   "Custode",
+   "Gerione, immagine della frode"
+  ],
+  [
+   "Peccatori",
+   "Violenti contro l’arte, cioè contro il lavoro (usurai)"
+  ],
+  [
+   "Pena",
+   "Siedono nella sabbia rovente sotto la pioggia di fuoco, con una borsa al collo, e la guardano senza sosta"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso l’alba"
+  ]
+ ],
+ "contr": "Gli usurai in vita stavano seduti al banco e lasciavano che il denaro lavorasse al posto loro. Adesso sono seduti per sempre, e le mani che non avevano faticato si agitano senza tregua per scacciare il fuoco. La borsa appesa al collo, che era il loro strumento, è diventata una catena, e gli occhi non riescono a staccarsene.",
+ "intro": [
+  "Il canto XVII sta a metà dell’Inferno, e fa da cerniera fra la violenza e l’inganno. Ci sono un mostro con la faccia per bene, alcuni banchieri seduti nella sabbia e un volo notturno a spirale, descritto sei secoli prima che qualcuno potesse prenderne uno davvero.",
+  "Ci eravamo fermati con una sagoma a mezz’aria. Virgilio aveva gettato la corda nel buio, Dante aveva giurato sul suo poema di dire la verità, e una figura stava risalendo il burrone come un marinaio che torna a galla. Adesso la vediamo in faccia, e la faccia è la sorpresa più grande.",
+  "Conviene ricordare dove siamo. Finora i dannati avevano peccato perché non si erano trattenuti, oppure perché avevano usato la forza. Sotto il burrone comincia un altro mondo, quello di chi ha usato l’intelligenza per imbrogliare, e Dante lo considera molto peggio. Anche un animale può essere violento, mentre per ingannare bisogna pensare. Per scendere laggiù ci vuole un mezzo di trasporto adatto, e il mezzo è l’inganno in persona.",
+  "Prima di partire, però, c’è una commissione da fare. Resta da visitare l’ultimo gruppo del girone, gli usurai, e Virgilio ci manda Dante da solo. Ascoltate il canto tenendo d’occhio due cose, dove guardano i personaggi e che cosa fanno con le mani."
+ ],
+ "parti": [
+  {
+   "t": "La faccia d’uom giusto",
+   "bl": [
+    {
+     "a": 1,
+     "b": 9,
+     "p": "«Ecco la belva con la coda appuntita, che oltrepassa le montagne e spezza muri e armi! Ecco quella che appesta l’intero mondo!». Così la mia guida cominciò a parlarmi; e le fece cenno di accostarsi all’orlo, vicino a dove finivano i marmi su cui avevamo camminato. E quella sporca immagine della frode si avvicinò, e portò a terra la testa e il torso, ma non tirò la coda sul bordo.",
+     "c": [
+      "Virgilio la presenta come un banditore alla fiera. «Ecco la fiera», «Ecco colei», e l’anafora serve a farci girare la testa. Poi dice che cosa sa fare. Passa i monti, rompe i muri, rompe le armi, ammorba il mondo intero. È un’iperbole, ma se al posto di una belva immaginate un inganno ben riuscito vi accorgete che la descrizione è quasi letterale. Contro un esercito si costruisce una muraglia, e contro una bugia credibile la muraglia non serve, perché le apriamo noi la porta.",
+      "Al v. 7 il gioco è scoperto, «quella sozza imagine di froda». Dante di solito lascia che il lettore ricavi da solo il significato allegorico, e questa volta lo scrive. Poi aggiunge un particolare che vale l’intero ritratto. Gerione appoggia sulla riva la testa e il petto, e tiene la coda fuori, nel vuoto. Mostra quello che ha di presentabile e tace sul resto, come certi annunci di appartamenti in cui le fotografie si fermano un metro prima della macchia di umidità."
+     ]
+    },
+    {
+     "a": 10,
+     "b": 27,
+     "p": "Il volto era il volto di un uomo onesto, tanto era bonaria la pelle all’esterno, e il resto del corpo era tutto di un serpente; aveva due zampe coperte di pelo fino alle ascelle, e il dorso, il petto e i fianchi dipinti di nodi e di cerchietti. Tartari e Turchi non fecero mai stoffe con tanti colori, con tanti sfondi e tanti rilievi, né Aracne mise sul telaio tele simili. Come qualche volta le barche stanno a riva, per metà in acqua e per metà sulla terra, e come laggiù, fra i Tedeschi mangioni, il castoro si prepara alla sua caccia, così quella bestia perfida stava sul bordo di pietra che racchiude la sabbia. L’intera coda guizzava nel vuoto, e storceva all’insù la forca velenosa che, come nello scorpione, ne armava la punta.",
+     "c": [
+      "Chiudete gli occhi un momento e pensate a come disegnereste la frode. Molti partirebbero dai denti o dagli artigli. Dante parte da un viso simpatico. «La faccia sua era faccia d’uom giusto», e la parola faccia ripetuta due volte ci trattiene lì, a guardare un signore dall’aria affidabile, a cui affideremmo le chiavi di casa. Il corpo che viene dopo è di serpente. L’ordine della descrizione è lo stesso dell’inganno, in cui si vede per prima la faccia e il resto lo si scopre scorrendo più in basso.",
+      "Il Gerione degli antichi era diverso, un re gigantesco con tre corpi, ucciso da Ercole. Dante ne conserva il nome e il numero tre, uomo, belva e serpente, e ricostruisce tutto il resto, prendendo qualche pezzo dalla manticora, un mostro descritto da Plinio, e qualche altro dalle cavallette dell’Apocalisse, che hanno volti umani e code di scorpione. Sulla pelle mette dei disegni intrecciati, nodi e cerchietti, più colorati dei tappeti orientali, e chiama in causa Aracne, la tessitrice del mito. Quei nodi sono belli da vedere, e mentre li guardiamo non pensiamo alla coda.",
+      "Subito dopo il tono si abbassa, perché il mostro fermo sull’orlo somiglia a una barca tirata mezza in secca, e poi a un castoro. Il castoro, dice Dante, sta «tra li Tedeschi lurchi», mangioni, e si apposta per pescare. La frecciata sui Tedeschi è un luogo comune che circolava già fra gli antichi Romani, e va preso per quello che è. Quanto al castoro, Dante ripete una credenza del suo tempo, che gli attribuiva la pesca con la coda, e la credenza è falsa. Il castoro è rigorosamente vegetariano. In Svizzera lo avevano sterminato all’inizio dell’Ottocento, anche perché si era convinti che mangiasse i pesci; fu reintrodotto dal 1956, e nel 2023 se ne contavano quasi cinquemila. Ecco un animale che ha pagato molto cara una calunnia."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 27
+  },
+  {
+   "t": "Dante da solo fra gli usurai",
+   "bl": [
+    {
+     "a": 28,
+     "b": 42,
+     "p": "La mia guida disse: «Bisogna adesso che il nostro cammino faccia una piccola deviazione, fino a quella bestia cattiva che si è sdraiata laggiù». Perciò scendemmo dalla parte destra e facemmo dieci passi sull’estremità, per evitare del tutto la sabbia e le fiamme. E quando siamo arrivati da lei, poco più in là vedo sulla sabbia della gente che sedeva vicino al precipizio. Lì il maestro mi disse: «Perché tu abbia una conoscenza davvero completa di questo girone, va’ a vedere la loro condizione. Là i tuoi discorsi siano brevi; nell’attesa che tu torni parlerò con questa, perché ci conceda le sue forti spalle».",
+     "c": [
+      "Dieci passi esatti, sull’orlo, per non bruciarsi. Dante ha l’abitudine di misurare anche le cose più fantastiche, e ci crediamo anche per questo. Poi Virgilio si divide i compiti con lui come fanno due colleghi quando manca poco alla chiusura. Tu va’ a vedere gli ultimi e non metterti a chiacchierare, io intanto mi metto d’accordo con il tassista.",
+      "È una scena nuova, perché Virgilio quasi mai lascia Dante da solo. Hollander ci legge un segno di fiducia, come se contro quel particolare peccato l’allievo fosse ormai al sicuro. Si può aggiungere che Virgilio, quando aveva trattato con i diavoli di Dite davanti a Dante, aveva fatto una pessima figura, e che stavolta preferisce forse trattare senza testimoni. Di quello che si dicono lui e il mostro non sapremo niente."
+     ]
+    },
+    {
+     "a": 43,
+     "b": 57,
+     "p": "Così, ancora lungo il margine estremo di quel settimo cerchio, me ne andai tutto solo dove stava seduta quella gente triste. Dagli occhi gli esplodeva fuori il dolore; di qua e di là si aiutavano con le mani, adesso contro le fiamme e adesso contro il suolo ardente. Non fanno diversamente i cani in estate, ora con il muso e ora con la zampa, quando li mordono le pulci o le mosche o i tafani. Dopo avere guardato in viso parecchi di loro, su cui cade il fuoco tormentoso, non ne riconobbi nessuno; ma notai che ciascuno aveva appesa al collo una borsa di un determinato colore e con un determinato disegno, e pareva che il loro sguardo si cibasse di quella.",
+     "c": [
+      "Gli usurai prestavano denaro a interesse, e oggi la cosa non ci scandalizza, dato che lo fa qualunque banca. Virgilio lo aveva spiegato nel canto XI. Secondo Dante gli uomini devono vivere di quello che dà la natura e di quello che produce il lavoro, mentre chi presta a interesse guadagna dal passare del tempo, senza fare niente. Nel Medioevo si diceva che l’usuraio vendeva il tempo, e che il tempo è di Dio.",
+      "Guardate come li descrive. Il dolore esplode dagli occhi, e le mani vanno di qua e di là come le zampe di un cane pieno di pulci in un pomeriggio d’agosto. La similitudine è volutamente bassa. Nei canti precedenti Brunetto e i tre cavalieri avevano conservato un portamento, e qui di portamento non ne resta. Il contrappasso passa proprio attraverso le mani, perché in vita non avevano lavorato e adesso non hanno un momento di riposo.",
+      "Dante li fissa uno per uno e non riconosce nessuno. Li hanno cancellati il fuoco e, forse, il mestiere. Quello che resta per distinguerli è la borsa, e la metafora dice che il loro occhio «si pasca», ci mangia sopra. Hanno davanti un uomo vivo, un miracolo che fino a qui ha fatto voltare tutti, e continuano a guardare il portafoglio. Chi ha cenato con qualcuno che non alza mai gli occhi dal telefono conosce la sensazione."
+     ]
+    }
+   ],
+   "a": 28,
+   "b": 57
+  },
+  {
+   "t": "Le borse e gli stemmi",
+   "bl": [
+    {
+     "a": 58,
+     "b": 66,
+     "p": "E quando, guardando, arrivo in mezzo a loro, sopra una borsa gialla scorsi un azzurro che aveva aspetto e atteggiamento di leone. Poi, mentre il carro del mio sguardo andava avanti, ne scorsi un’altra, rossa come sangue, su cui c’era un’oca bianca più del burro. E uno, che sul suo sacchetto bianco portava disegnata una scrofa azzurra e pregna, mi chiese: «Tu che ci fai in questa fossa?».",
+     "c": [
+      "In mezzo a questo deserto grigio e rosso Dante accende i colori. Giallo e azzurro, rosso e bianco, bianco e azzurro. Sono stemmi di famiglia, e un lettore del tempo li decifrava come noi riconosciamo il marchio di una squadra o di un supermercato. Il leone azzurro in campo giallo è dei Gianfigliazzi, l’oca bianca in campo rosso degli Obriachi, tutti e due casati fiorentini. La scrofa azzurra è degli Scrovegni di Padova, e gioca sul nome della famiglia.",
+      "Lo stemma serviva a dire da quale nobile casata si veniva. Qui è cucito su un borsellino, e gli animali araldici, il leone, l’oca, la scrofa, finiscono in una specie di cortile. L’oca è bianca più del burro, un paragone da dispensa, e dopo il «come sangue rossa» del verso prima fa quasi sorridere. Dante non spende un solo aggettivo di condanna, perché i colori fanno tutto il lavoro."
+     ]
+    },
+    {
+     "a": 67,
+     "b": 78,
+     "p": "«Vattene, adesso; e siccome sei ancora vivo, sappi che il mio concittadino Vitaliano verrà a sedersi qui, sul mio lato sinistro. In mezzo a questi Fiorentini io vengo da Padova: un’infinità di volte mi rintronano le orecchie urlando: \"Arrivi il cavaliere supremo, che porterà la borsa con i tre caproni!\"». A questo punto storse la bocca e cacciò fuori la lingua, come un bue che si lecca il naso. E io, per paura che fermarmi ancora irritasse chi mi aveva avvertito di restare poco, tornai indietro, lontano da quelle anime sfinite.",
+     "c": [
+      "L’unico che parla è un padovano, quasi certamente Reginaldo degli Scrovegni, e lo fa per spettegolare. Prima chiede a Dante che cosa voglia, poi gli dice di andarsene, poi, siccome quello è vivo e potrà riferirlo in giro, gli annuncia che presto arriverà un altro di Padova. I Fiorentini accanto a lui aspettano il loro campione, «’l cavalier sovrano», con tre becchi, cioè tre caproni, sulla borsa. Si tratta di Giovanni Buiamonte, che era cavaliere sul serio, e l’ironia sta nell’attenderlo come il vincitore di un torneo.",
+      "Poi Scrovegni storce la bocca e tira fuori la lingua, come un bue che si lecca il naso. Come commento sulla propria condizione è piuttosto eloquente, e Dante non gli risponde. Se ne va in punta di piedi, con il pretesto che Virgilio gli aveva raccomandato di sbrigarsi.",
+      "Gli Scrovegni li conoscete, anche se forse non sapete di conoscerli. Il figlio di Reginaldo, Enrico, acquistò un terreno a Padova e ci fece costruire una cappella in suffragio del padre, e per dipingerla chiamò Giotto, che la finì fra il 1303 e il 1305. Ci vanno visitatori da tutto il mondo, e oggi è patrimonio dell’Unesco. In quegli anni, o poco dopo, Dante scriveva questi versi. Lo stesso uomo ha avuto quindi un monumento dal figlio e una smorfia dal poeta, e sono durati tutti e due.",
+      "Quanto ai prestiti, noi abbiamo smesso di vietarli e abbiamo cominciato a regolarli. In Svizzera, dal primo gennaio 2026, il tasso massimo per un credito al consumo in contanti è del 10 per cento, e del 12 per le carte di credito. Se il contratto ne prevede di più è nullo, e chi ha ricevuto il denaro restituisce soltanto quello, senza interessi e senza spese. Chi sta pensando di comprare l’automobile a rate può segnarsi il numero. La domanda di Dante, da quale punto in poi guadagnare con il denaro diventi approfittare di chi ne ha bisogno, è rimasta sul tavolo."
+     ]
+    }
+   ],
+   "a": 58,
+   "b": 78
+  },
+  {
+   "t": "In groppa alla paura",
+   "bl": [
+    {
+     "a": 79,
+     "b": 99,
+     "p": "Trovai la mia guida che era già montata sul dorso dell’animale selvaggio, e mi disse: «Adesso sii forte e audace. D’ora in poi si scende con scale di questo tipo; sali davanti, perché voglio essere io nel mezzo, così che la coda non ti possa ferire». Come chi sente così vicino il brivido della febbre quartana da avere già le unghie livide, e trema tutto solo a vedere l’ombra, così mi sentii a quelle parole; però mi minacciò la vergogna, quella che rende coraggioso un servo davanti a un padrone valente. Mi accomodai su quelle spalle enormi; volevo dire, ma la voce non uscì come avevo creduto: «Cerca di tenermi abbracciato». Ma lui, che già altre volte mi aveva soccorso in altri momenti incerti, appena salii mi cinse con le braccia e mi tenne su; e disse: «Gerione, ora muoviti: fa’ giri ampi e scendi piano; tieni conto del carico insolito che porti».",
+     "c": [
+      "Immaginate la situazione. Il vostro formatore è già seduto sulla schiena di un serpente con la faccia umana, vi guarda e vi dice di essere forti. Poi precisa i posti, tu davanti e io in mezzo, per via della coda. Il significato simbolico è trasparente, perché la ragione si siede fra l’uomo e il veleno dell’inganno. Il significato pratico è quello di ogni genitore che fa passare il bambino dalla parte interna del marciapiede.",
+      "Dante ha paura, e la descrive con una precisione da cartella clinica. La quartana era la febbre malarica, che tornava ogni quattro giorni contando il primo, e chi la conosceva ne riconosceva i segni, le unghie pallide, i brividi alla sola vista di un posto all’ombra. Nel Duecento in molte zone d’Italia la malaria era di casa, e i lettori capivano subito di che tremore si parlasse.",
+      "Sale, e sale per vergogna. Il v. 90 dice una cosa vera sul coraggio, cioè che spesso ci viene in prestito da chi ci guarda. Poi vorrebbe chiedere a Virgilio di abbracciarlo, e la voce non esce. L’enjambement ci mette proprio lì un vuoto, «la voce non venne / com’io credetti». Ma Virgilio ha capito, e lo abbraccia prima ancora che la frase sia pronunciata. Per tutto l’Inferno questi due hanno parlato di filosofia e di geografia, e nel momento peggiore si intendono senza parlare.",
+      "Al v. 97 finalmente sentiamo il nome, «Gerïon». E Virgilio dà istruzioni da istruttore di volo, giri larghi, discesa graduale, attenzione al carico. Il carico insolito è un corpo che pesa."
+     ]
+    }
+   ],
+   "a": 79,
+   "b": 99
+  },
+  {
+   "t": "Il volo",
+   "bl": [
+    {
+     "a": 100,
+     "b": 114,
+     "p": "Come una barchetta lascia l’ormeggio arretrando poco alla volta, così si scostò da lì; e quando sentì di avere spazio tutto attorno, portò la coda dove prima aveva il petto, e tenendola tesa la agitò come fa un’anguilla, e con le zampe raccolse l’aria verso di sé. Io penso che non sia stata più grande la paura quando Fetonte lasciò cadere le briglie, e il cielo, come ancora si vede, si bruciò; né quando lo sventurato Icaro si accorse che la schiena perdeva le penne perché la cera si era riscaldata, e suo padre gli urlava: «Stai sbagliando strada!», di come fu la mia, quando vidi che da ogni lato c’era l’aria, e vidi scomparsa ogni cosa tranne la belva.",
+     "c": [
+      "La partenza è in retromarcia, perché Gerione era attraccato come una barca, con la prua a terra. Arretra, si gira, distende la coda e comincia a remare con le zampe. Se fate attenzione, in tutta la manovra non c’è una sola parola da uccello. Ci sono la navicella, l’anguilla, poco più avanti il nuotare. Dante non aveva mai visto volare niente di così pesante, e allora si immagina il volo come un nuoto. È la soluzione di un buon ingegnere, che davanti a un problema nuovo riparte da quello che conosce.",
+      "Poi la paura chiama due personaggi del mito. Fetonte volle guidare il carro del Sole, perse il controllo e bruciò una striscia di cielo, che sarebbe la Via Lattea. Icaro volò troppo in alto con le ali di cera e cadde, mentre il padre gli gridava dietro. Sono due figli che non hanno ascoltato, finiti male tutti e due. Dante si paragona a loro e poi ci dice che aveva più paura lui, e la differenza è che lui è salito perché glielo ha chiesto qualcuno di cui si fida.",
+      "Barucci osserva che chi racconta il volo è il poeta, anni dopo, mentre chi lo vive è quasi cieco. «Vidi spenta / ogne veduta fuor che de la fera». Intorno c’è solo buio, e l’unica cosa che Dante distingue è la bestia su cui è seduto. Chi soffre di vertigini sa che il buio non aiuta affatto."
+     ]
+    },
+    {
+     "a": 115,
+     "b": 126,
+     "p": "Quella va avanti nuotando adagio adagio; fa un giro e cala, ma me ne rendo conto soltanto dal vento che mi arriva in faccia e da sotto. Sentivo già, dalla parte destra, il vortice dell’acqua che faceva un rumore terribile al di sotto di noi, e per questo allungo il collo e guardo in giù. A quel punto ebbi ancora più timore di precipitare, perché vidi dei fuochi e udii dei lamenti; perciò, tremando, mi aggrappai stretto con le cosce. E allora vidi, perché fino a lì non lo vedevo, il calare e il ruotare, dai grandi tormenti che si facevano vicini da più lati.",
+     "c": [
+      "Questo passaggio merita una lettura lenta, perché è costruito sui sensi. Prima arriva la pelle, con il vento in faccia e da sotto, e da quel vento Dante deduce che sta scendendo. Poi l’udito, con la cascata che abbiamo imparato a conoscere, a destra e in basso. Poi la vista, con i fuochi lontani, e insieme ai fuochi i pianti. Solo alla fine capisce che stanno girando, perché le luci cambiano posto. È l’esperienza di chi atterra di notte con un aereo che vira, e l’ha scritta un uomo che non era mai salito più in alto di una torre.",
+      "Il poeta russo Osip Mandel’štam ha notato che ai tempi di Dante la macchina volante non c’era, ma il problema della discesa planata era già risolto, e lo aveva risolto un poeta. Guardate anche i verbi. Il racconto è al passato, e di colpo passa al presente, «sen va notando lenta lenta; / rota e discende». Per qualche verso in groppa ci siamo noi.",
+      "Il particolare che mi pare più vero è il v. 123, «tremando tutto mi raccoscio». Dante guarda giù, se ne pente e stringe le gambe. Un eroe da poema classico avrebbe contemplato l’abisso. Lui si tiene con le cosce."
+     ]
+    }
+   ],
+   "a": 100,
+   "b": 126
+  },
+  {
+   "t": "Il falco imbronciato",
+   "bl": [
+    {
+     "a": 127,
+     "b": 136,
+     "p": "Come il falcone che è rimasto a lungo in volo e, senza scorgere richiamo o preda, fa dire al falconiere: «Peccato, stai scendendo!», e cala stanco là da dove era partito svelto, con cento giri, e va a mettersi distante dal suo padrone, sprezzante e di malumore; così Gerione ci depositò giù in fondo, a ridosso della parete tagliata a picco, e, liberatosi del peso delle nostre persone, svanì come freccia dall’arco.",
+     "c": [
+      "Dopo tanta paura il finale è quasi comico. Un falco addestrato torna di solito quando vede il richiamo o quando ha preso qualcosa. Se ha volato a lungo per niente, torna lo stesso, stanco, e si posa lontano dal padrone con l’aria offesa. Gerione fa così. Ha trasportato due passeggeri, non ha potuto ingannarli né pungerli, ed è di pessimo umore. Il mostro che passava i monti e rompeva i muri si è ridotto a un autista che a fine turno non saluta.",
+      "L’antitesi del v. 130 tiene insieme i due momenti, il falco che parte «isnello» e che ritorna «lasso». E l’ultima similitudine, una freccia che lascia la corda, vale mezzo secondo. Dopo le spirali lente di prima, la velocità dell’uscita di scena toglie il fiato.",
+      "I due viaggiatori sono in fondo. Alle spalle hanno una parete che non potranno risalire, e davanti c’è un posto che ha un nome da osteria, Malebolge. La violenza è finita, comincia l’inganno, e per attraversare Malebolge ci vorranno tredici canti."
+     ]
+    }
+   ],
+   "a": 127,
+   "b": 136
+  }
+ ],
+ "dom": [
+  {
+   "q": "Rileggete la descrizione di Gerione (vv. 7-27). Quali particolari spiegano come funziona un inganno?",
+   "r": "Il volto onesto serve a ottenere la fiducia (vv. 10-11), i disegni colorati distraggono (vv. 14-18), la coda velenosa resta nascosta e colpisce alla fine (vv. 25-27). Puoi applicare lo schema a una truffa che conoscono, per esempio un messaggio che sembra della banca, e cercare il volto, i colori e la coda.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Confrontate gli usurai (vv. 43-57) con Brunetto Latini o con i tre fiorentini del canto XVI. Che cosa cambia nel modo in cui Dante li guarda?",
+   "r": "Con gli altri c’erano un nome, un dialogo, rispetto; qui ci sono paragoni con animali, silenzio e nessun riconoscimento. La causa è il rapporto con il denaro, che ha preso il posto del volto.",
+   "o": [
+    "Chiediti se anche oggi succeda di guardare qualcuno soltanto per quello che possiede."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Dante condanna chiunque presti denaro a interesse. Noi lo consideriamo normale entro certi limiti. Dove mettereste il confine fra un prestito giusto e uno ingiusto?",
+   "r": "Si possono considerare il tasso, la chiarezza del contratto, la situazione di chi chiede, che cosa succede se non riesce a pagare. Il dato sul tasso massimo aiuta a concretizzare.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Che cosa convince Dante a salire (vv. 85-96)? È coraggio, secondo voi, se si ha ancora paura?",
+   "r": "Lo spingono la vergogna davanti a Virgilio (vv. 89-90) e la fiducia nel suo aiuto (vv. 94-96). La paura resta fino all’arrivo.",
+   "o": [
+    "Prova a discutere l’idea che il coraggio consista nell’agire malgrado la paura, con esempi dal lavoro, come la prima volta su un ponteggio o davanti a un cliente difficile."
+   ],
+   "i": 3
+  },
+  {
+   "q": "In che ordine Dante percepisce le cose durante il volo (vv. 115-126)? Perché non comincia da quello che vede?",
+   "r": "Prima il vento, poi il rumore, poi i fuochi e i pianti. Al buio la vista non serve, e così il lettore è costretto a indovinare insieme a lui. Puoi descrivere a voce un’esperienza, come un tuffo, una galleria, una discesa in bicicletta, partendo da un senso diverso dalla vista.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Gerione rappresenta la frode, eppure obbedisce a Virgilio e porta i due a destinazione. Come spiegate questa contraddizione?",
+   "r": "Il viaggio è voluto da Dio, e anche i mostri devono collaborare, come era successo con Caronte e con Flegiàs. Si può aggiungere che la frode, quando è riconosciuta e tenuta d’occhio, perde il suo potere. Virgilio sa dov’è la coda.",
+   "o": [],
+   "i": 5
+  },
+  {
+   "q": "Dante considera l’inganno peggiore della violenza. Siete d’accordo?",
+   "r": "Dante pensa che l’inganno usi male la ragione, che è propria dell’uomo. Puoi portare casi in cui un tradimento della fiducia ha fatto più danni di uno scontro aperto, e casi in cui vale il contrario. Interessa l’argomentazione, e non c’è una risposta esatta.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Quale faccia avrebbe oggi Gerione?",
+   "r": "Si può partire dal volto onesto del v. 10 e cercare situazioni in cui l’apparenza affidabile è lo strumento del raggiro, come finti annunci, voci imitate al telefono, investimenti miracolosi.",
+   "o": [
+    "Chiediti quali siano i segnali della coda, cioè le cose che dovrebbero insospettire."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Virgilio abbraccia Dante senza che lui riesca a chiederglielo (vv. 91-96). Nella vostra esperienza, come si capisce che qualcuno ha bisogno di aiuto e non lo dice?",
+   "r": "Il tremore, il silenzio, una frase cominciata e non finita. Nel canto Virgilio conosce Dante da poco più di un giorno e ha già imparato a osservarlo.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "«Ecco la fiera con la coda aguzza,",
+  "che passa i monti e rompe i muri e l’armi!",
+  "Ecco colei che tutto ’l mondo appuzza!».",
+  "Sì cominciò lo mio duca a parlarmi;",
+  "e accennolle che venisse a proda,",
+  "vicino al fin d’i passeggiati marmi.",
+  "E quella sozza imagine di froda",
+  "sen venne, e arrivò la testa e ’l busto,",
+  "ma ’n su la riva non trasse la coda.",
+  "La faccia sua era faccia d’uom giusto,",
+  "tanto benigna avea di fuor la pelle,",
+  "e d’un serpente tutto l’altro fusto;",
+  "due branche avea pilose insin l’ascelle;",
+  "lo dosso e ’l petto e ambedue le coste",
+  "dipinti avea di nodi e di rotelle.",
+  "Con più color, sommesse e sovraposte",
+  "non fer mai drappi Tartari né Turchi,",
+  "né fuor tai tele per Aragne imposte.",
+  "Come talvolta stanno a riva i burchi,",
+  "che parte sono in acqua e parte in terra,",
+  "e come là tra li Tedeschi lurchi",
+  "lo bivero s’assetta a far sua guerra,",
+  "così la fiera pessima si stava",
+  "su l’orlo ch’è di pietra e ’l sabbion serra.",
+  "Nel vano tutta sua coda guizzava,",
+  "torcendo in sù la venenosa forca",
+  "ch’a guisa di scorpion la punta armava.",
+  "Lo duca disse: «Or convien che si torca",
+  "la nostra via un poco insino a quella",
+  "bestia malvagia che colà si corca».",
+  "Però scendemmo a la destra mammella,",
+  "e diece passi femmo in su lo stremo,",
+  "per ben cessar la rena e la fiammella.",
+  "E quando noi a lei venuti semo,",
+  "poco più oltre veggio in su la rena",
+  "gente seder propinqua al loco scemo.",
+  "Quivi ’l maestro «Acciò che tutta piena",
+  "esperïenza d’esto giron porti»,",
+  "mi disse, «va, e vedi la lor mena.",
+  "Li tuoi ragionamenti sian là corti;",
+  "mentre che torni, parlerò con questa,",
+  "che ne conceda i suoi omeri forti».",
+  "Così ancor su per la strema testa",
+  "di quel settimo cerchio tutto solo",
+  "andai, dove sedea la gente mesta.",
+  "Per li occhi fora scoppiava lor duolo;",
+  "di qua, di là soccorrien con le mani",
+  "quando a’ vapori, e quando al caldo suolo:",
+  "non altrimenti fan di state i cani",
+  "or col ceffo or col piè, quando son morsi",
+  "o da pulci o da mosche o da tafani.",
+  "Poi che nel viso a certi li occhi porsi,",
+  "ne’ quali ’l doloroso foco casca,",
+  "non ne conobbi alcun; ma io m’accorsi",
+  "che dal collo a ciascun pendea una tasca",
+  "ch’avea certo colore e certo segno,",
+  "e quindi par che ’l loro occhio si pasca.",
+  "E com’io riguardando tra lor vegno,",
+  "in una borsa gialla vidi azzurro",
+  "che d’un leone avea faccia e contegno.",
+  "Poi, procedendo di mio sguardo il curro,",
+  "vidine un’altra come sangue rossa,",
+  "mostrando un’oca bianca più che burro.",
+  "E un che d’una scrofa azzurra e grossa",
+  "segnato avea lo suo sacchetto bianco,",
+  "mi disse: «Che fai tu in questa fossa?",
+  "Or te ne va; e perché se’ vivo anco,",
+  "sappi che ’l mio vicin Vitalïano",
+  "sederà qui dal mio sinistro fianco.",
+  "Con questi Fiorentin son padoano:",
+  "spesse fïate mi ’ntronan li orecchi",
+  "gridando: ‘Vegna ’l cavalier sovrano,",
+  "che recherà la tasca con tre becchi!’».",
+  "Qui distorse la bocca e di fuor trasse",
+  "la lingua, come bue che ’l naso lecchi.",
+  "E io, temendo no ’l più star crucciasse",
+  "lui che di poco star m’avea ’mmonito,",
+  "torna’mi in dietro da l’anime lasse.",
+  "Trova’ il duca mio ch’era salito",
+  "già su la groppa del fiero animale,",
+  "e disse a me: «Or sie forte e ardito.",
+  "Omai si scende per sì fatte scale;",
+  "monta dinanzi, ch’i’ voglio esser mezzo,",
+  "sì che la coda non possa far male».",
+  "Qual è colui che sì presso ha ’l riprezzo",
+  "de la quartana, c’ha già l’unghie smorte,",
+  "e triema tutto pur guardando ’l rezzo,",
+  "tal divenn’ io a le parole porte;",
+  "ma vergogna mi fé le sue minacce,",
+  "che innanzi a buon segnor fa servo forte.",
+  "I’ m’assettai in su quelle spallacce;",
+  "sì volli dir, ma la voce non venne",
+  "com’io credetti: «Fa che tu m’abbracce».",
+  "Ma esso, ch’altra volta mi sovvenne",
+  "ad altro forse, tosto ch’i’ montai",
+  "con le braccia m’avvinse e mi sostenne;",
+  "e disse: «Gerïon, moviti omai:",
+  "le rote larghe, e lo scender sia poco;",
+  "pensa la nova soma che tu hai».",
+  "Come la navicella esce di loco",
+  "in dietro in dietro, sì quindi si tolse;",
+  "e poi ch’al tutto si sentì a gioco,",
+  "là ’v’era ’l petto, la coda rivolse,",
+  "e quella tesa, come anguilla, mosse,",
+  "e con le branche l’aere a sé raccolse.",
+  "Maggior paura non credo che fosse",
+  "quando Fetonte abbandonò li freni,",
+  "per che ’l ciel, come pare ancor, si cosse;",
+  "né quando Icaro misero le reni",
+  "sentì spennar per la scaldata cera,",
+  "gridando il padre a lui «Mala via tieni!»,",
+  "che fu la mia, quando vidi ch’i’ era",
+  "ne l’aere d’ogne parte, e vidi spenta",
+  "ogne veduta fuor che de la fera.",
+  "Ella sen va notando lenta lenta;",
+  "rota e discende, ma non me n’accorgo",
+  "se non che al viso e di sotto mi venta.",
+  "Io sentia già da la man destra il gorgo",
+  "far sotto noi un orribile scroscio,",
+  "per che con li occhi ’n giù la testa sporgo.",
+  "Allor fu’ io più timido a lo stoscio,",
+  "però ch’i’ vidi fuochi e senti’ pianti;",
+  "ond’io tremando tutto mi raccoscio.",
+  "E vidi poi, ché non vedea davanti,",
+  "lo scendere e ’l girar per li gran mali",
+  "che s’appressavan da diversi canti.",
+  "Come ’l falcon ch’è stato assai su l’ali,",
+  "che sanza veder logoro o uccello",
+  "fa dire al falconiere «Omè, tu cali!»,",
+  "discende lasso onde si move isnello,",
+  "per cento rote, e da lunge si pone",
+  "dal suo maestro, disdegnoso e fello;",
+  "così ne puose al fondo Gerïone",
+  "al piè al piè de la stagliata rocca,",
+  "e, discarcate le nostre persone,",
+  "si dileguò come da corda cocca."
+ ],
+ "gd": {
+  "q": "Perché Gerione è una buona immagine della frode?",
+  "b": "Gerione davanti ha la faccia di un uomo onesto e dietro una coda velenosa che tiene nascosta. Chi inganna si comporta allo stesso modo. Mostra un’aria affidabile e colpisce quando l’altro si è avvicinato.",
+  "m": "Dante lo descrive dall’alto in basso, nell’ordine in cui lo vedrebbe una vittima. Prima il volto, «faccia d’uom giusto, / tanto benigna avea di fuor la pelle» (vv. 10-11), poi il corpo di serpente dipinto con nodi e cerchi colorati, più belli delle stoffe orientali, e solo alla fine la coda, che guizza nel vuoto e «la venenosa forca» (v. 26) che punge. Gerione tiene sulla riva la testa e il busto, «ma ’n su la riva non trasse la coda» (v. 9), e nasconde la parte pericolosa. La frode si presenta bene, si rende attraente e arriva al danno quando è tardi. Virgilio, che la conosce, si siede fra Dante e la coda.",
+  "a": "Il Gerione dei classici era un gigante con tre corpi ucciso da Ercole. Dante conserva il nome e il numero tre, e costruisce un essere nuovo, fatto di uomo, serpente e scorpione, con echi dell’Apocalisse (IX, 7-10), dove le locuste hanno volti umani e code di scorpione. La frode, spiegata in astratto nel canto XI, prende corpo.\n\nLa descrizione è un esercizio di lettura delle apparenze. Il verbo e l’avverbio del v. 11, «avea di fuor la pelle», separano il fuori dal dentro. I disegni sulla schiena sono paragonati ai tappeti dei Tartari e dei Turchi e alle tele di Aracne, e la bellezza lavorata, da artigiano, dice quanto impegno ci sia in un inganno. Virgilio lo annuncia con un verso che riguarda tutti, «ecco colei che tutto ’l mondo appuzza» (v. 3).\n\nIl rapporto con l’episodio degli usurai è stretto. Anche loro ingannano con un’apparenza rispettabile, lo stemma nobile sulla borsa, e il canto alterna i due motivi. Poi la frode viene usata. Virgilio la piega al suo scopo e la trasforma in un mezzo di trasporto, e la ragione, per scendere fra i fraudolenti, deve salire in groppa all’inganno senza fidarsene.\n\nC’è un’ultima implicazione, che riguarda la poesia. Alla fine del canto XVI Dante aveva giurato di dire la verità su un «ver c’ha faccia di menzogna». Gerione è il suo rovescio, una menzogna con la faccia di verità. Il poeta che inventa e il truffatore usano tutti e due la finzione, e la differenza sta nel fine. Oggi viene spontaneo pensare ai messaggi falsi che imitano una banca, ai volti generati da un programma, e la regola del canto resta utile. Conviene guardare che cosa resta fuori dall’inquadratura."
+ },
+ "noti": [
+  {
+   "a": 7,
+   "b": 15,
+   "p": "E quella sporca immagine della frode si avvicinò, e mise a terra la testa e il torace, ma non portò la coda sull’orlo. La sua faccia era la faccia di un uomo onesto, tanto era gentile l’aspetto della pelle, ma per il resto era un serpente. Le due zampe erano coperte di peli fin sotto le ascelle, e il dorso, il petto e i due fianchi erano dipinti di nodi e di cerchi.",
+   "s": "Dante descrive la frode dando un corpo al modo in cui funziona. Chi inganna si presenta con un volto affidabile, perché senza fiducia l’inganno non riesce. Sotto il volto c’è il serpente, animale che nella Bibbia è il primo ingannatore. I nodi e i cerchi colorati attirano l’occhio e lo confondono. La coda, cioè la parte che fa male, resta fuori dalla vista, e il fatto che Gerione la tenga nascosta è il vero segnale di pericolo."
+  },
+  {
+   "a": 115,
+   "b": 126,
+   "p": "La belva procede nuotando piano piano. Gira e scende, ma io me ne accorgo soltanto perché il vento mi soffia sul viso e da sotto. Sentivo ormai, a destra, la cascata che faceva sotto di noi un fragore orribile, e perciò sporgo la testa con gli occhi verso il basso. Allora ebbi ancora più paura di cadere, perché vidi dei fuochi e sentii dei pianti, e tremando mi strinsi tutto con le gambe. E poi vidi, perché prima non lo vedevo, che scendevamo girando, grazie ai grandi tormenti che si avvicinavano da parti diverse.",
+   "s": "Dante racconta un volo che nessuno al suo tempo aveva mai fatto, e lo fa con i sensi del passeggero. Prima c’è il buio, e il movimento si indovina dall’aria sulla pelle. Poi arriva il suono, e infine la vista. I verbi al presente portano il lettore in groppa al mostro. La rotazione si capisce dal fatto che i fuochi sembrano muoversi, come capita a chi guarda fuori da un finestrino. La paura resta sempre in primo piano, e il coraggio sta nel guardare giù lo stesso."
+  }
+ ],
+ "parole": [
+  [
+   "«Ecco la fiera con la coda aguzza» (v. 1)",
+   "l’annuncio di Virgilio all’arrivo di Gerione",
+   "si cita scherzando, quando arriva qualcuno di temuto"
+  ],
+  [
+   "«faccia d’uom giusto» (v. 10)",
+   "l’aspetto onesto dell’immagine della frode",
+   "si cita a proposito di chi nasconde cattive intenzioni dietro un’aria perbene"
+  ]
+ ],
+ "aned": [
+  [
+   "Il castoro, vegetariano, estinto in Svizzera all’inizio dell’Ottocento, reintrodotto dal 1956; quasi 5000 esemplari nel 2023",
+   "RSI, «Il ritorno del castoro»"
+  ],
+  [
+   "La Cappella degli Scrovegni, costruita da Enrico in suffragio del padre e affrescata da Giotto fra il 1303 e il 1305",
+   "Università di Padova; italia.it"
+  ],
+  [
+   "Il tasso massimo per i crediti al consumo dal 1° gennaio 2026, 10 % in contanti e 12 % per le carte; la nullità dei contratti che lo superano",
+   "Consiglio federale, 31.10.2025"
+  ],
+  [
+   "L’annuncio dell’appartamento, il messaggio che sembra della banca, il telefono a tavola, l’automobile a rate, il ponteggio, l’atterraggio notturno, l’autista a fine turno",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dall’edizione SEI vengono il contrasto fra il volto e il corpo del mostro, le osservazioni sugli animali degli stemmi e sui gesti animaleschi degli usurai, il tema della paura, il contrappasso della posizione seduta. Dalle note del Dante Lab vengono le fonti di Gerione (Plinio e l’Apocalisse), la credenza sul castoro, le due volte in cui Virgilio lascia Dante da solo, l’identificazione degli stemmi, la Via Lattea, l’osservazione che il falco rende il mostro meno terribile. Da Guglielmo Barucci viene la distinzione fra chi vive il volo e chi lo racconta. Il giudizio di Mandel’štam è riportato in un articolo di «Avvenire» (9 maggio 2021). I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Anche i due fiorentini con il leone e con l’oca sono riconoscibili soltanto per famiglia; il sommario SEI nomina Catello dei Gianfigliazzi. Ai vv. 28-33 i due poeti scendono verso destra, mentre di solito tengono la sinistra; secondo Hollander non cambiano davvero direzione.",
+ "coll": "L’usura in Inf. XI, 94-111; la porta di Dite in Inf. VIII; la corda in Inf. XVI, 106-114; il volo di Ulisse, «folle», in Inf. XXVI; l’altro trasporto con un gigante, Anteo, in Inf. XXXI. Il canto XVIII descrive Malebolge.",
+ "bib": [
+  "Note a Inferno XVII, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Guglielmo Barucci, «Tra un volo e un castello (If XVII-XVIII). L’imaginativa dantesca nel cuore dell’Inferno», in «Campi immaginabili», 56/57, 2017, pp. 17-36 (air.unimi.it).",
+  "«Se in Gerione si mostra l’arte del Malvagio», in «Avvenire», 9 maggio 2021 (avvenire.it), per il giudizio di Osip Mandel’štam.",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "«Ecco la belva dalla coda a punta (*aguzza*), che attraversa (*passa*) le montagne e sfonda i muri e le armi! Ecco quella che ammorba (*appuzza*) tutto il mondo!».",
+  "Così prese a parlarmi la mia guida; e le fece segno (*accennolle*) di venire a riva (*a proda*), vicino alla fine degli argini di pietra (*marmi*) su cui avevamo camminato.",
+  "E quella schifosa (*sozza*) immagine della frode si avvicinò e appoggiò a terra (*arrivò*) la testa e il torace (*busto*), ma non tirò la coda sulla riva.",
+  "La faccia era quella di un uomo onesto (*giusto*), tanto era buona (*benigna*) la pelle di fuori, e tutto il tronco (*fusto*) era quello di un serpente;",
+  "aveva due zampe (*branche*) pelose fino alle ascelle; la schiena (*dosso*), il petto e tutti e due i fianchi (*coste*) erano dipinti di nodi e di cerchietti (*rotelle*).",
+  "Né Tartari né Turchi fecero mai stoffe (*drappi*) con più colori, con più fondi (*sommesse*) e più rilievi (*sovraposte*), e tele simili (*tai*) non le preparò (*imposte*) mai nemmeno Aracne.",
+  "Come a volte (*talvolta*) le barche (*burchi*) stanno a riva, metà nell’acqua e metà a terra, e come là, fra i Tedeschi ingordi (*lurchi*),",
+  "il castoro (*bivero*) si apposta (*s’assetta*) per andare a caccia di pesci (*far sua guerra*), così la belva perfida (*pessima*) stava sull’orlo di pietra che chiude (*serra*) il sabbione.",
+  "Tutta la coda guizzava nel vuoto (*vano*), e torceva in alto la forcella (*forca*) velenosa che ne armava la punta, come negli scorpioni.",
+  "La mia guida disse: «Ora bisogna che la nostra strada pieghi (*si torca*) un poco, fino a quella bestia malvagia che sta accucciata (*si corca*) là».",
+  "Scendemmo perciò sul lato destro (*destra mammella*), e facemmo dieci passi proprio sull’orlo (*stremo*), per scansare bene (*ben cessar*) la sabbia e la fiammella.",
+  "E quando fummo arrivati da lei, vedo un po’ più in là, sulla sabbia (*rena*), della gente seduta accanto al vuoto (*propinqua al loco scemo*).",
+  "Qui il maestro mi disse: «Perché tu porti via una conoscenza (*esperïenza*) completa (*tutta piena*) di questo girone, va’, e guarda in che stato sono (*lor mena*).",
+  "I tuoi discorsi laggiù siano brevi (*corti*); finché (*mentre che*) non torni, parlerò con questa, perché ci presti (*ne conceda*) le sue spalle robuste (*omeri forti*)».",
+  "Così, sempre lungo l’orlo estremo (*strema testa*) di quel settimo cerchio, andai tutto solo dove era seduta quella gente dolente (*mesta*).",
+  "Il loro dolore scoppiava fuori dagli occhi; di qua, di là, con le mani cercavano riparo (*soccorrien*), ora dalle fiamme (*vapori*), ora dal terreno rovente (*caldo suolo*):",
+  "d’estate (*di state*) i cani non fanno altrimenti, ora con il muso (*ceffo*) ora con la zampa, quando li mordono pulci, mosche o tafani.",
+  "Dopo che ebbi puntato gli occhi (*porsi*) sul viso di alcuni, su cui (*ne’ quali*) cade il fuoco doloroso, non ne riconobbi nessuno; ma mi accorsi",
+  "che a ciascuno pendeva dal collo una borsa (*tasca*) con un certo colore e un certo stemma (*segno*), e sembrava che il loro occhio se ne nutrisse (*quindi... si pasca*).",
+  "E quando arrivo in mezzo a loro osservando, su una borsa gialla vidi dell’azzurro che aveva la figura (*faccia*) e il portamento (*contegno*) di un leone.",
+  "Poi, mentre il carro del mio sguardo correva avanti (*procedendo... il curro*), ne vidi un’altra, rossa come il sangue, che mostrava un’oca più bianca del burro.",
+  "E uno, che aveva il sacchetto bianco con lo stemma (*segnato*) di una scrofa azzurra e gravida (*grossa*), mi disse: «Che cosa fai tu in questa fossa?",
+  "Vattene subito; ma, visto che (*perché*) non sei ancora morto, sappi che Vitaliano, mio concittadino (*’l mio vicin*), siederà qui alla mia sinistra (*dal mio sinistro fianco*).",
+  "Con questi Fiorentini io sono padovano: tante volte (*spesse fïate*) mi assordano (*mi ’ntronan*) gridando: ‘Venga il cavaliere supremo (*sovrano*),",
+  "che porterà la borsa con i tre caproni (*becchi*)!’». Qui storse (*distorse*) la bocca e tirò fuori la lingua, come il bue che si lecca il naso.",
+  "E io, temendo che restare di più (*’l più star*) facesse arrabbiare (*crucciasse*) chi mi aveva raccomandato (*’mmonito*) di fermarmi poco, me ne tornai indietro da quelle anime sfinite (*lasse*).",
+  "Trovai la mia guida già montata sulla groppa di quell’animale feroce (*fiero*), e mi disse: «Adesso sii forte e coraggioso (*ardito*).",
+  "Ormai si scende su scale di questo genere (*sì fatte*); monta davanti, perché io starò nel mezzo e impedirò alla coda di ferirti (*far male*)».",
+  "Come chi è tanto vicino al brivido (*riprezzo*) della febbre quartana che ha già le unghie smorte, e trema tutto al solo (*pur*) guardare l’ombra fresca (*rezzo*),",
+  "così diventai io a quelle parole (*parole porte*); ma mi spronò con le sue minacce la vergogna, che davanti a un buon padrone (*segnor*) rende forte il servo.",
+  "Mi sistemai (*I’ m’assettai*) su quelle spallacce; volevo dire così (*sì volli dir*): «Fa’ in modo di abbracciarmi», ma la voce non venne come avevo creduto.",
+  "Ma lui, che altre volte (*altra volta*) mi aveva aiutato in altri pericoli (*ad altro forse*), appena montai mi strinse (*m’avvinse*) e mi resse (*mi sostenne*) con le braccia;",
+  "e disse: «Gerione, adesso parti: i giri (*le rote*) siano larghi e la discesa dolce (*lo scender sia poco*); pensa al carico insolito (*nova soma*) che porti».",
+  "Come la barchetta esce dal suo posto (*loco*) pian piano all’indietro (*in dietro in dietro*), così si staccò da lì (*quindi si tolse*); e quando si sentì del tutto libero (*a gioco*),",
+  "girò la coda là dov’era il petto, e tenendola distesa la mosse come un’anguilla, e tirò a sé l’aria (*aere*) con le zampe (*branche*).",
+  "Non credo che sia stata più grande la paura di Fetonte, quando lasciò andare (*abbandonò*) le redini (*freni*), per cui il cielo, come si vede (*pare*) ancora, si bruciò (*si cosse*);",
+  "né quella del povero Icaro, quando sentì la schiena (*le reni*) perdere le penne (*spennar*) per la cera sciolta (*scaldata*), e il padre gli gridava: «Sbagli strada (*Mala via tieni*)!»,",
+  "di quanto fu la mia, quando vidi che intorno a me c’era solo aria (*ne l’aere*), e che era sparita (*spenta*) ogni cosa da guardare (*ogne veduta*), tranne la belva.",
+  "Lei avanza nuotando piano piano (*lenta lenta*); gira (*rota*) e scende, ma non me ne accorgo se non per l’aria che mi soffia (*mi venta*) sul viso e da sotto.",
+  "Ormai sentivo a destra la cascata (*gorgo*) fare sotto di noi un fragore (*scroscio*) spaventoso, e allora sporsi la testa guardando in giù.",
+  "Ebbi allora ancora più paura del salto (*stoscio*), perché vidi fuochi e sentii pianti; e tremando mi strinsi tutto con le cosce (*mi raccoscio*).",
+  "E vidi dopo, perché prima (*davanti*) non me n’ero accorto, che scendevamo girando: lo capii dai grandi tormenti (*gran mali*) che si avvicinavano da ogni lato (*da diversi canti*).",
+  "Come il falco che è stato a lungo (*assai*) sulle ali e, senza aver visto né il richiamo (*logoro*) né una preda (*uccello*), fa dire al falconiere: «Ahimè, scendi!»,",
+  "cala stanco (*lasso*) al posto da cui di solito parte agile (*isnello*), facendo cento giri (*cento rote*), e si posa lontano dal suo padrone (*maestro*), sdegnoso e imbronciato (*fello*);",
+  "così Gerione ci posò sul fondo, proprio ai piedi (*al piè al piè*) della roccia a picco (*stagliata*), e, scaricati noi (*discarcate le nostre persone*),",
+  "sparì (*si dileguò*) come la freccia (*cocca*) dalla corda dell’arco."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=bh8_3ATwREw",
+  "b": []
+ },
+ "img": [
+  [
+   "17-167",
+   7,
+   9,
+   "Gerione si posa sull’orlo del burrone"
+  ],
+  [
+   "17-171",
+   115,
+   117,
+   "Il volo in groppa a Gerione"
+  ]
+ ],
+ "fig": [
+  [
+   "Anafora",
+   1,
+   3,
+   [
+    "_«Ecco la fiera_ con la coda aguzza,",
+    "che passa i monti e rompe i muri e l’armi!",
+    "_Ecco colei_ che tutto ’l mondo appuzza!»."
+   ],
+   "Virgilio presenta il mostro come un banditore, e la parola ripetuta ci obbliga a voltarci."
+  ],
+  [
+   "Iperbole",
+   2,
+   3,
+   [
+    "che _passa i monti e rompe i muri e l’armi!_",
+    "Ecco colei che _tutto ’l mondo appuzza!»._"
+   ],
+   "La frode supera ogni ostacolo e arriva dappertutto. L’esagerazione dice che nessuna difesa è sicura."
+  ],
+  [
+   "Metonimia",
+   6,
+   6,
+   [
+    "vicino al fin _d’i passeggiati marmi._"
+   ],
+   "I marmi sono gli argini di pietra su cui i due hanno camminato."
+  ],
+  [
+   "Allegoria",
+   7,
+   7,
+   [
+    "E quella sozza _imagine di froda_"
+   ],
+   "Gerione rappresenta la frode. Il volto onesto serve a farsi credere, il corpo colorato a confondere, la coda velenosa a colpire quando è tardi."
+  ],
+  [
+   "Allegoria",
+   10,
+   12,
+   [
+    "La faccia sua era _faccia d’uom giusto,_",
+    "tanto benigna avea di fuor la pelle,",
+    "e _d’un serpente tutto l’altro fusto;_"
+   ],
+   "Gerione rappresenta la frode. Il volto onesto serve a farsi credere, il corpo colorato a confondere, la coda velenosa a colpire quando è tardi."
+  ],
+  [
+   "Similitudine",
+   19,
+   19,
+   [
+    "_Come talvolta stanno a riva i burchi,_"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Similitudine",
+   21,
+   22,
+   [
+    "e _come là tra li Tedeschi lurchi_",
+    "_lo bivero_ s’assetta a far sua guerra,"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Allegoria",
+   26,
+   26,
+   [
+    "torcendo in sù _la venenosa forca_"
+   ],
+   "Gerione rappresenta la frode. Il volto onesto serve a farsi credere, il corpo colorato a confondere, la coda velenosa a colpire quando è tardi."
+  ],
+  [
+   "Similitudine",
+   49,
+   49,
+   [
+    "_non altrimenti fan di state i cani_"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Metafora",
+   57,
+   57,
+   [
+    "e quindi par che _’l loro occhio si pasca._"
+   ],
+   "Gli usurai mangiano la borsa con gli occhi, lo sguardo di Dante è un carro che avanza, il mostro è una scala."
+  ],
+  [
+   "Metafora",
+   61,
+   61,
+   [
+    "Poi, procedendo _di mio sguardo il curro,_"
+   ],
+   "Gli usurai mangiano la borsa con gli occhi, lo sguardo di Dante è un carro che avanza, il mostro è una scala."
+  ],
+  [
+   "Ironia",
+   72,
+   73,
+   [
+    "gridando: ‘Vegna _’l cavalier sovrano,_",
+    "che recherà _la tasca con tre becchi!’»._"
+   ],
+   "L’usuraio che deve ancora arrivare è atteso come un re, con un titolo da torneo."
+  ],
+  [
+   "Similitudine",
+   75,
+   75,
+   [
+    "la lingua, _come bue che ’l naso lecchi._"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Metafora",
+   82,
+   82,
+   [
+    "Omai si scende _per sì fatte scale;_"
+   ],
+   "Gli usurai mangiano la borsa con gli occhi, lo sguardo di Dante è un carro che avanza, il mostro è una scala."
+  ],
+  [
+   "Similitudine",
+   85,
+   85,
+   [
+    "_Qual è colui_ che sì presso ha ’l riprezzo"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Similitudine",
+   88,
+   88,
+   [
+    "_tal divenn’ io_ a le parole porte;"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Enjambement",
+   92,
+   93,
+   [
+    "sì volli dir, ma _la voce non venne_",
+    "_com’io credetti:_ «Fa che tu m’abbracce»."
+   ],
+   "La voce di Dante si inceppa proprio alla fine del verso; il panorama si spegne prima che sappiamo che cosa si è spento."
+  ],
+  [
+   "Similitudine",
+   100,
+   100,
+   [
+    "_Come la navicella_ esce di loco"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Ripetizione",
+   101,
+   101,
+   [
+    "_in dietro in dietro,_ sì quindi si tolse;"
+   ],
+   "Raddoppiate, le parole fanno durare il movimento. Si sente la barca che arretra, il volo lento, la precisione dell’atterraggio."
+  ],
+  [
+   "Similitudine",
+   104,
+   104,
+   [
+    "e quella tesa, _come anguilla,_ mosse,"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Enjambement",
+   113,
+   114,
+   [
+    "ne l’aere d’ogne parte, e _vidi spenta_",
+    "_ogne veduta_ fuor che de la fera."
+   ],
+   "La voce di Dante si inceppa proprio alla fine del verso; il panorama si spegne prima che sappiamo che cosa si è spento."
+  ],
+  [
+   "Ripetizione",
+   115,
+   115,
+   [
+    "Ella sen va notando _lenta lenta;_"
+   ],
+   "Raddoppiate, le parole fanno durare il movimento. Si sente la barca che arretra, il volo lento, la precisione dell’atterraggio."
+  ],
+  [
+   "Similitudine",
+   127,
+   127,
+   [
+    "_Come ’l falcon_ ch’è stato assai su l’ali,"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ],
+  [
+   "Antitesi",
+   130,
+   130,
+   [
+    "discende _lasso_ onde si move _isnello,_"
+   ],
+   "Il falco parte agile e torna stanco, e la differenza fra i due momenti spiega il suo malumore."
+  ],
+  [
+   "Ripetizione",
+   134,
+   134,
+   [
+    "_al piè al piè_ de la stagliata rocca,"
+   ],
+   "Raddoppiate, le parole fanno durare il movimento. Si sente la barca che arretra, il volo lento, la precisione dell’atterraggio."
+  ],
+  [
+   "Similitudine",
+   136,
+   136,
+   [
+    "si dileguò _come da corda cocca._"
+   ],
+   "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c17.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Che aspetto ha Gerione (vv. 7-18)?",
+   "o": [
+    "Faccia di uomo onesto, corpo di serpente e zampe pelose",
+    "Tre corpi di gigante uniti alla vita, con sei braccia armate",
+    "Corpo di leone, testa di capra e coda di drago",
+    "Ali di pipistrello, artigli di ferro e un viso di donna"
+   ],
+   "a": 0,
+   "s": "«La faccia sua era faccia d’uom giusto» (v. 10), e tutto il resto è di serpente, con il dorso coperto di disegni colorati."
+  },
+  {
+   "id": "c17.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Di che cosa è immagine (v. 7)?",
+   "o": [
+    "Dell’eresia",
+    "Della frode",
+    "Della superbia",
+    "Della violenza"
+   ],
+   "a": 1,
+   "s": "Virgilio lo fa avvicinare, e Dante lo chiama «sozza imagine di froda». È il mostro che porta all’ottavo cerchio, quello dei fraudolenti."
+  },
+  {
+   "id": "c17.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa Gerione con la coda quando arriva sull’orlo (vv. 8-9 e 25-27)?",
+   "o": [
+    "La appoggia sull’argine, perché tutti la possano ammirare",
+    "La lascia fuori dalla riva, dove guizza nel vuoto",
+    "La arrotola attorno al corpo in segno di obbedienza",
+    "La usa per scacciare le fiamme che cadono dall’alto"
+   ],
+   "a": 1,
+   "s": "Nasconde proprio la parte pericolosa, che ha una punta velenosa come quella dello scorpione (vv. 26-27). È il modo di agire di chi inganna."
+  },
+  {
+   "id": "c17.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante va da solo a vedere gli usurai (vv. 37-42)?",
+   "o": [
+    "Perché soltanto i vivi possono parlare con quei dannati",
+    "Perché Virgilio resta a trattare con Gerione per la discesa",
+    "Perché Virgilio ha paura di incontrare un vecchio nemico",
+    "Perché Virgilio si è offeso per una sua domanda di poco prima"
+   ],
+   "a": 1,
+   "s": "Virgilio gli chiede di fare discorsi brevi, e intanto parlerà con il mostro «che ne conceda i suoi omeri forti» (v. 42)."
+  },
+  {
+   "id": "c17.5",
+   "k": "mc",
+   "l": 1,
+   "q": "A chi sono paragonati gli usurai che si difendono dal fuoco (vv. 46-51)?",
+   "o": [
+    "A dei soldati che si proteggono dalle frecce con lo scudo",
+    "A dei contadini che lavorano la terra sotto il sole d’agosto",
+    "A dei bambini che giocano con la sabbia calda della riva",
+    "A dei cani tormentati dagli insetti durante l’estate"
+   ],
+   "a": 3,
+   "s": "Muovono le mani come i cani muovono il muso e le zampe «quando son morsi / o da pulci o da mosche o da tafani» (vv. 50-51)."
+  },
+  {
+   "id": "c17.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Come fa Dante a capire chi sono gli usurai (vv. 52-63)?",
+   "o": [
+    "Li riconosce dal volto, perché li aveva incontrati a Firenze",
+    "Legge i nomi scritti sulla sabbia davanti a ciascuno di loro",
+    "Li sente parlare fra loro in dialetto fiorentino e padovano",
+    "Guarda gli stemmi sulle borse che portano al collo"
+   ],
+   "a": 3,
+   "s": "I volti sono irriconoscibili. Ogni borsa però ha «certo colore e certo segno» (v. 56), come l’azzurro in campo giallo e l’oca bianca in campo rosso."
+  },
+  {
+   "id": "c17.7",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché gli usurai stanno in questo girone (si veda anche il canto XI)?",
+   "o": [
+    "Perché hanno bestemmiato dopo avere perso al gioco",
+    "Perché hanno guadagnato con il denaro senza lavorare",
+    "Perché hanno rubato nelle chiese e nei conventi",
+    "Perché hanno ucciso i loro debitori per avere indietro i soldi"
+   ],
+   "a": 1,
+   "s": "Secondo Dante il guadagno deve venire dalla natura e dal lavoro. Chi presta a interesse offende l’arte, cioè il lavoro umano."
+  },
+  {
+   "id": "c17.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa fa l’usuraio padovano alla fine del suo discorso (vv. 74-75)?",
+   "o": [
+    "Fa una smorfia e tira fuori la lingua come un bue",
+    "Si alza di scatto e cerca di spingere Dante nella sabbia",
+    "Si copre il volto con la borsa e comincia a piangere",
+    "Offre a Dante del denaro perché non racconti niente"
+   ],
+   "a": 0,
+   "s": "«Distorse la bocca e di fuor trasse / la lingua, come bue che ’l naso lecchi». È il gesto volgare di chi ha perso ogni dignità."
+  },
+  {
+   "id": "c17.9",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Virgilio si siede dietro Dante (vv. 82-84)?",
+   "o": [
+    "Per non fargli vedere il fondo del precipizio",
+    "Per poter guidare il mostro tirandolo per la coda",
+    "Per lasciargli il posto da cui si vede meglio",
+    "Per proteggerlo dalla coda di Gerione"
+   ],
+   "a": 3,
+   "s": "Virgilio vuole stare nel mezzo «sì che la coda non possa far male» (v. 84). La ragione si mette fra Dante e il veleno della frode."
+  },
+  {
+   "id": "c17.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede a Dante quando sale in groppa (vv. 85-96)?",
+   "o": [
+    "Trema di paura e vuole chiedere un abbraccio, ma non gli esce la voce",
+    "Canta per farsi coraggio, e Virgilio lo rimprovera",
+    "Si addormenta per la stanchezza e si sveglia quando è già arrivato",
+    "Litiga con Virgilio e chiede di scendere a piedi lungo la roccia"
+   ],
+   "a": 0,
+   "s": "Virgilio capisce da solo, e «con le braccia m’avvinse e mi sostenne» (v. 96)."
+  },
+  {
+   "id": "c17.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si accorge Dante che stanno scendendo (vv. 115-126)?",
+   "o": [
+    "Dalle stelle, che diventano sempre più piccole e lontane",
+    "Dalla voce di Virgilio, che conta ad alta voce i giri",
+    "Dal vento sul viso, poi dai rumori e dai fuochi che si avvicinano",
+    "Dal peso del corpo, che aumenta a ogni giro del mostro"
+   ],
+   "a": 2,
+   "s": "All’inizio non vede niente. Sente l’aria «al viso e di sotto» (v. 117), poi lo scroscio dell’acqua, e infine vede fuochi e sente pianti."
+  },
+  {
+   "id": "c17.12",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa è paragonato Gerione quando atterra (vv. 127-136)?",
+   "o": [
+    "A una nave che entra in porto dopo una tempesta",
+    "A un’aquila che piomba sulla preda dall’alto",
+    "A un falco stanco e imbronciato che non ha preso niente",
+    "A un cavallo che torna volentieri nella sua stalla"
+   ],
+   "a": 2,
+   "s": "Il falco scende lontano dal padrone, «disdegnoso e fello» (v. 132). Appena lasciati i due viaggiatori, Gerione sparisce come una freccia."
+  },
+  {
+   "id": "c17.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Gerione ha il volto di un uomo onesto.",
+   "a": 1,
+   "s": "«La faccia sua era faccia d’uom giusto» (v. 10)."
+  },
+  {
+   "id": "c17.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante riconosce i volti di molti usurai.",
+   "a": 0,
+   "s": "«Non ne conobbi alcun» (v. 54). Vede soltanto le borse con gli stemmi."
+  },
+  {
+   "id": "c17.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Durante il volo Virgilio si siede davanti e Dante dietro.",
+   "a": 0,
+   "s": "Virgilio vuole stare in mezzo, «sì che la coda non possa far male» (v. 84), e fa salire Dante davanti."
+  },
+  {
+   "id": "c17.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Gerione, dopo averli deposti, sparisce velocissimo.",
+   "a": 1,
+   "s": "«Si dileguò come da corda cocca» (v. 136)."
+  },
+  {
+   "id": "c17.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Come è fatto Gerione?",
+   "o": [
+    [
+     "Coda biforcuta come quella di uno scorpione",
+     1
+    ],
+    [
+     "Tre teste di cane",
+     0
+    ],
+    [
+     "Volto di uomo giusto",
+     1
+    ],
+    [
+     "Ali di pipistrello",
+     0
+    ],
+    [
+     "Corpo di serpente",
+     1
+    ],
+    [
+     "Zampe pelose e artigliate",
+     1
+    ]
+   ],
+   "s": "Le tre teste sono di Cerbero, le ali da pipistrello di Lucifero. Gerione vola senza ali, nuotando nell’aria."
+  },
+  {
+   "id": "c17.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale cerchio Gerione deposita Dante e Virgilio?",
+   "a": 8,
+   "s": "Nell’ottavo, Malebolge, dove sono puniti i fraudolenti."
+  },
+  {
+   "id": "c17.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il mostro che rappresenta la frode",
+   "a": [
+    "Gerione",
+    "gerione"
+   ]
+  },
+  {
+   "id": "c17.20",
+   "k": "br",
+   "l": 2,
+   "q": "L’oggetto che gli usurai portano appeso al collo",
+   "a": [
+    "una borsa",
+    "borsa",
+    "tasca",
+    "la borsa"
+   ]
+  },
+  {
+   "id": "c17.21",
+   "k": "br",
+   "l": 2,
+   "q": "Il figlio di Dedalo a cui si sciolsero le ali di cera",
+   "a": [
+    "Icaro",
+    "icaro"
+   ]
+  },
+  {
+   "id": "c17.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "La faccia d’uom giusto",
+    "Dante da solo fra gli usurai",
+    "Le borse e gli stemmi",
+    "In groppa alla paura",
+    "Il volo",
+    "Il falco imbronciato"
+   ],
+   "y": [
+    "vv. 1-27",
+    "vv. 28-57",
+    "vv. 58-78",
+    "vv. 79-99",
+    "vv. 100-126",
+    "vv. 127-136"
+   ]
+  },
+  {
+   "id": "c17.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 7-15.",
+   "fmt": "v",
+   "a": 7,
+   "b": 15,
+   "v": [
+    "E quella sozza imagine di {{froda}}",
+    "sen venne, e arrivò la testa e ’l {{busto}},",
+    "ma ’n su la riva non trasse la coda.",
+    "La faccia sua era faccia d’uom giusto,",
+    "tanto benigna avea di fuor la {{pelle}},",
+    "e d’un serpente tutto l’altro {{fusto}};",
+    "due branche avea pilose insin l’ascelle;",
+    "lo dosso e ’l petto e ambedue le {{coste}}",
+    "dipinti avea di nodi e di rotelle."
+   ],
+   "alt": [
+    [
+     "coda",
+     "lecchi"
+    ],
+    [
+     "fusto",
+     "rossa"
+    ],
+    [
+     "ascelle",
+     "morsi"
+    ],
+    [
+     "busto",
+     "mezzo"
+    ],
+    [
+     "imposte",
+     "riprezzo"
+    ]
+   ],
+   "ex": [
+    "omai",
+    "pasca",
+    "davanti"
+   ]
+  },
+  {
+   "id": "c17.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 115-123.",
+   "fmt": "v",
+   "a": 115,
+   "b": 123,
+   "v": [
+    "Ella sen va notando lenta {{lenta}};",
+    "rota e discende, ma non me n’{{accorgo}}",
+    "se non che al viso e di sotto mi {{venta}}.",
+    "Io sentia già da la man destra il gorgo",
+    "far sotto noi un orribile {{scroscio}},",
+    "per che con li occhi ’n giù la testa {{sporgo}}.",
+    "Allor fu’ io più timido a lo stoscio,",
+    "però ch’i’ vidi fuochi e senti’ pianti;",
+    "ond’io tremando tutto mi raccoscio."
+   ],
+   "alt": [
+    [
+     "venta",
+     "porte"
+    ],
+    [
+     "sporgo",
+     "froda"
+    ],
+    [
+     "spenta",
+     "segno"
+    ],
+    [
+     "raccoscio",
+     "rena"
+    ],
+    [
+     "accorgo",
+     "semo"
+    ]
+   ],
+   "ex": [
+    "segno",
+    "smorte",
+    "stremo"
+   ]
+  },
+  {
+   "id": "c17.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 58-66.",
+   "fmt": "v",
+   "a": 58,
+   "b": 66,
+   "v": [
+    "E com’io riguardando tra lor {{vegno}},",
+    "in una borsa gialla vidi azzurro",
+    "che d’un leone avea faccia e contegno.",
+    "Poi, procedendo di mio sguardo il curro,",
+    "vidine un’altra come sangue {{rossa}},",
+    "mostrando un’oca bianca più che {{burro}}.",
+    "E un che d’una scrofa azzurra e grossa",
+    "segnato avea lo suo sacchetto {{bianco}},",
+    "mi disse: «Che fai tu in questa {{fossa}}?"
+   ],
+   "alt": [
+    [
+     "contegno",
+     "guizzava"
+    ],
+    [
+     "grossa",
+     "corca"
+    ],
+    [
+     "curro",
+     "mammella"
+    ],
+    [
+     "anco",
+     "raccoscio"
+    ],
+    [
+     "rossa",
+     "lurchi"
+    ]
+   ],
+   "ex": [
+    "busto",
+    "riprezzo",
+    "tasca"
+   ]
+  },
+  {
+   "id": "c17.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 67-75.",
+   "fmt": "v",
+   "a": 67,
+   "b": 75,
+   "v": [
+    "Or te ne va; e perché se’ vivo {{anco}},",
+    "sappi che ’l mio vicin {{Vitalïano}}",
+    "sederà qui dal mio sinistro {{fianco}}.",
+    "Con questi Fiorentin son padoano:",
+    "spesse fïate mi ’ntronan li {{orecchi}}",
+    "gridando: ‘Vegna ’l cavalier {{sovrano}},",
+    "che recherà la tasca con tre becchi!’».",
+    "Qui distorse la bocca e di fuor trasse",
+    "la lingua, come bue che ’l naso lecchi."
+   ],
+   "alt": [
+    [
+     "bianco",
+     "guerra"
+    ],
+    [
+     "sovrano",
+     "corti"
+    ],
+    [
+     "bianco",
+     "froda"
+    ],
+    [
+     "lurchi",
+     "questa"
+    ],
+    [
+     "Vitalïano",
+     "coda"
+    ]
+   ],
+   "ex": [
+    "cani",
+    "duolo",
+    "fusto"
+   ]
+  },
+  {
+   "id": "c17.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 13-21 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "aveva due zampe ({{branche}}) pelose fino alle ascelle; la schiena ({{dosso}}), il petto e tutti e due i fianchi ({{coste}}) erano dipinti di nodi e di cerchietti ({{rotelle}}). Né Tartari né Turchi fecero mai stoffe ({{drappi}}) con più colori, con più fondi ({{sommesse}}) e più rilievi, e tele simili non le preparò mai nemmeno Aracne. Come a volte le barche stanno a riva, metà nell’acqua e metà a terra, e come là, fra i Tedeschi ingordi,"
+   ],
+   "alt": [
+    [
+     "lurchi",
+     "talvolta"
+    ],
+    [
+     "riprezzo",
+     "omeri forti"
+    ],
+    [
+     "mi ’ntronan",
+     "ne’ quali"
+    ],
+    [
+     "aere",
+     "mesta"
+    ],
+    [
+     "appuzza",
+     "nova soma"
+    ],
+    [
+     "lor mena",
+     "serra"
+    ]
+   ],
+   "ex": [
+    "riprezzo",
+    "sovrano",
+    "le rote"
+   ],
+   "a": 13,
+   "b": 21
+  },
+  {
+   "id": "c17.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 85-93 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Come chi è tanto vicino al brivido ({{riprezzo}}) della febbre quartana che ha già le unghie smorte, e trema tutto al solo ({{pur}}) guardare l’ombra fresca ({{rezzo}}), così diventai io a quelle parole ({{parole porte}}); ma mi spronò con le sue minacce la vergogna, che davanti a un buon padrone ({{segnor}}) rende forte il servo. Mi sistemai ({{I’ m’assettai}}) su quelle spallacce; volevo dire così: «Fa’ in modo di abbracciarmi», ma la voce non venne come avevo creduto."
+   ],
+   "alt": [
+    [
+     "tai",
+     "ne l’aere"
+    ],
+    [
+     "si cosse",
+     "stagliata"
+    ],
+    [
+     "’mmonito",
+     "logoro"
+    ],
+    [
+     "m’avvinse",
+     "di state"
+    ],
+    [
+     "serra",
+     "sovraposte"
+    ],
+    [
+     "m’avvinse",
+     "burchi"
+    ]
+   ],
+   "ex": [
+    "spennar",
+    "si corca",
+    "arrivò"
+   ],
+   "a": 85,
+   "b": 93
+  },
+  {
+   "id": "c17.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "La faccia sua era faccia d’uom giusto, / tanto benigna avea di fuor la pelle, / e d’un serpente tutto l’altro fusto;",
+     "La faccia era quella di un uomo onesto, tanto era buona la pelle di fuori, e tutto il tronco era quello di un serpente;"
+    ],
+    [
+     "Però scendemmo a la destra mammella, / e diece passi femmo in su lo stremo, / per ben cessar la rena e la fiammella.",
+     "Scendemmo perciò sul lato destro, e facemmo dieci passi proprio sull’orlo, per scansare bene la sabbia e la fiammella."
+    ],
+    [
+     "Li tuoi ragionamenti sian là corti; / mentre che torni, parlerò con questa, / che ne conceda i suoi omeri forti».",
+     "I tuoi discorsi laggiù siano brevi; finché non torni, parlerò con questa, perché ci presti le sue spalle robuste»."
+    ],
+    [
+     "e disse: «Gerïon, moviti omai: / le rote larghe, e lo scender sia poco; / pensa la nova soma che tu hai».",
+     "E disse: «Gerione, adesso parti: i giri siano larghi e la discesa dolce; pensa al carico insolito che porti»."
+    ]
+   ],
+   "s": "I versi sono 10-12, 31-33, 40-42, 97-99."
+  },
+  {
+   "id": "c17.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Trova’ il duca mio ch’era salito / già su la groppa del fiero animale, / e disse a me: «Or sie forte e ardito.",
+    "Omai si scende per sì fatte scale; / monta dinanzi, ch’i’ voglio esser mezzo, / sì che la coda non possa far male».",
+    "Qual è colui che sì presso ha ’l riprezzo / de la quartana, c’ha già l’unghie smorte, / e triema tutto pur guardando ’l rezzo,",
+    "tal divenn’ io a le parole porte; / ma vergogna mi fé le sue minacce, / che innanzi a buon segnor fa servo forte.",
+    "I’ m’assettai in su quelle spallacce; / sì volli dir, ma la voce non venne / com’io credetti: «Fa che tu m’abbracce»."
+   ],
+   "y": [
+    "vv. 79-81",
+    "vv. 82-84",
+    "vv. 85-87",
+    "vv. 88-90",
+    "vv. 91-93"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c17.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "Omai si scende _per sì fatte scale;_"
+   ],
+   "a": 82,
+   "s": "Gli usurai mangiano la borsa con gli occhi, lo sguardo di Dante è un carro che avanza, il mostro è una scala.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c17.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la ripetizione.",
+   "v": [
+    "_al piè al piè_ de la stagliata rocca,"
+   ],
+   "a": 134,
+   "s": "Raddoppiate, le parole fanno durare il movimento. Si sente la barca che arretra, il volo lento, la precisione dell’atterraggio.",
+   "f": "Ripetizione"
+  },
+  {
+   "id": "c17.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_tal divenn’ io_ a le parole porte;"
+   ],
+   "a": 88,
+   "s": "Barche, castori, cani, buoi, anguille, falchi, un malato di febbre. Più la scena è fantastica, più i paragoni vengono dalla vita di tutti i giorni.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c17.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_Come ’l falcon_ ch’è stato assai su l’ali, (v. 127)",
+     "Similitudine"
+    ],
+    [
+     "discende _lasso_ onde si move _isnello,_ (v. 130)",
+     "Antitesi"
+    ],
+    [
+     "e quindi par che _’l loro occhio si pasca._ (v. 57)",
+     "Metafora"
+    ],
+    [
+     "vicino al fin _d’i passeggiati marmi._ (v. 6)",
+     "Metonimia"
+    ],
+    [
+     "_«Ecco la fiera_ con la coda aguzza, / che passa i monti e rompe i muri e l’armi! / _Ecco colei_ che tutto ’l mondo appuzza!». (v. 1)",
+     "Anafora"
+    ]
+   ]
+  },
+  {
+   "id": "c17.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "La zuffa fra i due diavoli",
+    "I diavoli frustano ruffiani e seduttori",
+    "La pioggia di fuoco sul deserto di sabbia",
+    "Gerione si posa sull’orlo del burrone"
+   ],
+   "a": 3,
+   "im": "17-167",
+   "s": "Canto XVII, vv. 7-9."
+  },
+  {
+   "id": "c17.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Il Minotauro disteso sulla frana",
+    "Dante riconosce Brunetto Latini",
+    "Il volo in groppa a Gerione",
+    "Alichino insegue Ciampolo che si tuffa"
+   ],
+   "a": 2,
+   "im": "17-171",
+   "s": "Canto XVII, vv. 115-117."
+  },
+  {
+   "id": "c17.37",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "17-167",
+   "z": [
+    [
+     "Gerione",
+     14,
+     68,
+     58,
+     99
+    ],
+    [
+     "La coda della frode",
+     60,
+     66,
+     99,
+     99
+    ],
+    [
+     "I due poeti",
+     17,
+     52,
+     29,
+     65
+    ]
+   ],
+   "s": "Gerione si posa sull’orlo del burrone, vv. 7-9."
+  },
+  {
+   "id": "c17.38",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca la parte di Gerione che il mostro non porta sulla riva.",
+   "im": "17-167",
+   "z": [
+    [
+     60,
+     66,
+     99,
+     99
+    ]
+   ],
+   "s": "La coda della frode. Gerione si posa sull’orlo del burrone, vv. 7-9."
+  }
+ ]
+}

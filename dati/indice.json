@@ -1,0 +1,1315 @@
+{
+ "canti": [
+  {
+   "n": 1,
+   "r": "I",
+   "t": "La selva, le tre fiere, Virgilio",
+   "es": 38,
+   "q": 19,
+   "f": 23
+  },
+  {
+   "n": 2,
+   "r": "II",
+   "t": "I dubbi di Dante e le tre donne",
+   "es": 40,
+   "q": 13,
+   "f": 31
+  },
+  {
+   "n": 3,
+   "r": "III",
+   "t": "La porta dell’Inferno, gli ignavi, Caronte",
+   "es": 46,
+   "q": 11,
+   "f": 16
+  },
+  {
+   "n": 4,
+   "r": "IV",
+   "t": "Il Limbo e gli spiriti magni",
+   "es": 37,
+   "q": 14,
+   "f": 34
+  },
+  {
+   "n": 5,
+   "r": "V",
+   "t": "Paolo e Francesca",
+   "es": 42,
+   "q": 14,
+   "f": 30
+  },
+  {
+   "n": 6,
+   "r": "VI",
+   "t": "Ciacco e Firenze",
+   "es": 42,
+   "q": 15,
+   "f": 29
+  },
+  {
+   "n": 7,
+   "r": "VII",
+   "t": "Avari, prodighi e Fortuna",
+   "es": 38,
+   "q": 14,
+   "f": 35
+  },
+  {
+   "n": 8,
+   "r": "VIII",
+   "t": "Filippo Argenti e le mura di Dite",
+   "es": 41,
+   "q": 13,
+   "f": 39
+  },
+  {
+   "n": 9,
+   "r": "IX",
+   "t": "Le Furie, Medusa e il Messo del cielo",
+   "es": 40,
+   "q": 11,
+   "f": 33
+  },
+  {
+   "n": 10,
+   "r": "X",
+   "t": "Farinata e Cavalcante",
+   "es": 38,
+   "q": 10,
+   "f": 27
+  },
+  {
+   "n": 11,
+   "r": "XI",
+   "t": "L’ordine dell’Inferno",
+   "es": 35,
+   "q": 10,
+   "f": 23
+  },
+  {
+   "n": 12,
+   "r": "XII",
+   "t": "Il Minotauro, i Centauri e il fiume di sangue",
+   "es": 38,
+   "q": 10,
+   "f": 23
+  },
+  {
+   "n": 13,
+   "r": "XIII",
+   "t": "La selva dei suicidi",
+   "es": 41,
+   "q": 12,
+   "f": 25
+  },
+  {
+   "n": 14,
+   "r": "XIV",
+   "t": "Capaneo e il vecchio di Creta",
+   "es": 35,
+   "q": 10,
+   "f": 26
+  },
+  {
+   "n": 15,
+   "r": "XV",
+   "t": "Brunetto Latini",
+   "es": 37,
+   "q": 11,
+   "f": 24
+  },
+  {
+   "n": 16,
+   "r": "XVI",
+   "t": "I tre Fiorentini e la corda",
+   "es": 35,
+   "q": 10,
+   "f": 23
+  },
+  {
+   "n": 17,
+   "r": "XVII",
+   "t": "Gerione",
+   "es": 38,
+   "q": 10,
+   "f": 26
+  },
+  {
+   "n": 18,
+   "r": "XVIII",
+   "t": "Ruffiani, seduttori e adulatori",
+   "es": 38,
+   "q": 10,
+   "f": 20
+  },
+  {
+   "n": 19,
+   "r": "XIX",
+   "t": "I papi simoniaci",
+   "es": 38,
+   "q": 11,
+   "f": 25
+  },
+  {
+   "n": 20,
+   "r": "XX",
+   "t": "Gli indovini e la nascita di Mantova",
+   "es": 34,
+   "q": 11,
+   "f": 20
+  },
+  {
+   "n": 21,
+   "r": "XXI",
+   "t": "I barattieri e i Malebranche",
+   "es": 37,
+   "q": 14,
+   "f": 24
+  },
+  {
+   "n": 22,
+   "r": "XXII",
+   "t": "Ciampolo e la zuffa dei diavoli",
+   "es": 37,
+   "q": 11,
+   "f": 23
+  },
+  {
+   "n": 23,
+   "r": "XXIII",
+   "t": "Gli ipocriti",
+   "es": 38,
+   "q": 11,
+   "f": 21
+  },
+  {
+   "n": 24,
+   "r": "XXIV",
+   "t": "I ladri e Vanni Fucci",
+   "es": 35,
+   "q": 11,
+   "f": 22
+  },
+  {
+   "n": 25,
+   "r": "XXV",
+   "t": "Le metamorfosi dei ladri",
+   "es": 35,
+   "q": 11,
+   "f": 31
+  },
+  {
+   "n": 26,
+   "r": "XXVI",
+   "t": "Il canto di Ulisse",
+   "es": 37,
+   "q": 15,
+   "f": 34
+  },
+  {
+   "n": 27,
+   "r": "XXVII",
+   "t": "Guido da Montefeltro",
+   "es": 35,
+   "q": 10,
+   "f": 22
+  },
+  {
+   "n": 28,
+   "r": "XXVIII",
+   "t": "I seminatori di discordia",
+   "es": 38,
+   "q": 9,
+   "f": 18
+  },
+  {
+   "n": 29,
+   "r": "XXIX",
+   "t": "Geri del Bello e i falsi alchimisti",
+   "es": 37,
+   "q": 9,
+   "f": 19
+  },
+  {
+   "n": 30,
+   "r": "XXX",
+   "t": "Mastro Adamo e Sinone",
+   "es": 37,
+   "q": 9,
+   "f": 19
+  },
+  {
+   "n": 31,
+   "r": "XXXI",
+   "t": "I giganti",
+   "es": 37,
+   "q": 9,
+   "f": 16
+  },
+  {
+   "n": 32,
+   "r": "XXXII",
+   "t": "Il lago di Cocito",
+   "es": 39,
+   "q": 9,
+   "f": 20
+  },
+  {
+   "n": 33,
+   "r": "XXXIII",
+   "t": "Il conte Ugolino",
+   "es": 39,
+   "q": 13,
+   "f": 21
+  },
+  {
+   "n": 34,
+   "r": "XXXIV",
+   "t": "Lucifero e l’uscita dall’Inferno",
+   "es": 44,
+   "q": 10,
+   "f": 17
+  }
+ ],
+ "gen": [
+  {
+   "id": "struttura",
+   "t": "Com’è fatto l’Inferno",
+   "sub": "Cerchi, custodi, fiumi, contrappasso",
+   "br": "L’Inferno è un imbuto che si apre sotto Gerusalemme e arriva al centro della Terra. Ha nove cerchi, e più si scende più la colpa è grave. Nella parte alta ci sono gli incontinenti, oltre le mura di Dite i violenti e i fraudolenti, sul fondo i traditori. Ogni pena corrisponde alla colpa secondo la legge del contrappasso.",
+   "es": 41,
+   "q": 3
+  },
+  {
+   "id": "commedia",
+   "t": "La Commedia",
+   "sub": "Titolo, numeri, guide, allegoria",
+   "br": "La Commedia racconta un viaggio nei tre regni dell’aldilà, compiuto nella settimana santa del 1300. È divisa in tre cantiche e cento canti, in terzine di endecasillabi. Dante ha tre guide, Virgilio, Beatrice e san Bernardo. Il viaggio vale per un uomo solo e per tutta l’umanità, e ogni episodio ha un significato letterale e uno allegorico.",
+   "es": 32,
+   "q": 12
+  },
+  {
+   "id": "vita",
+   "t": "La vita",
+   "sub": "Firenze, la politica, l’esilio",
+   "br": "Dante nasce a Firenze nel 1265. Da giovane scrive poesie d’amore per Beatrice, poi entra in politica dalla parte dei guelfi bianchi e nel 1300 diventa priore. Nel 1302 i Neri lo condannano all’esilio e poi a morte. Vive quasi vent’anni ospite nelle corti del Nord Italia, scrive la Commedia e muore a Ravenna nel 1321, senza essere mai tornato a casa.",
+   "es": 37,
+   "q": 6
+  },
+  {
+   "id": "opere",
+   "t": "Le opere",
+   "sub": "Dalla Vita nova alla Monarchia",
+   "br": "Prima e accanto alla Commedia Dante scrive altri libri. La Vita nova racconta l’amore per Beatrice. Le Rime raccolgono poesie di stili diversi. Il Convivio porta la filosofia a chi non sa il latino, il De vulgari eloquentia difende la lingua parlata, la Monarchia espone le idee politiche. Le Epistole mostrano l’uomo pubblico.",
+   "es": 14,
+   "q": 1
+  },
+  {
+   "id": "prima",
+   "t": "Prima di Dante",
+   "sub": "Amor cortese, Siciliani, Stilnovo",
+   "br": "La poesia italiana nasce da una storia lunga due secoli. In Provenza i trovatori inventano l’amore cortese, il servizio a una dama irraggiungibile. Alla corte di Federico II, in Sicilia, i poeti lo riprendono in volgare italiano. A Bologna e a Firenze lo Stilnovo lo trasforma, e la donna diventa simile a un angelo. Dante parte da qui.",
+   "es": 27,
+   "q": 17
+  }
+ ],
+ "dim": {
+  "01-002": [
+   716,
+   1001
+  ],
+  "01-005": [
+   973,
+   712
+  ],
+  "01-007": [
+   697,
+   1003
+  ],
+  "01-011": [
+   702,
+   988
+  ],
+  "01-015": [
+   716,
+   1006
+  ],
+  "02-017": [
+   690,
+   990
+  ],
+  "02-021": [
+   700,
+   994
+  ],
+  "03-027": [
+   975,
+   703
+  ],
+  "03-031": [
+   698,
+   986
+  ],
+  "03-035": [
+   981,
+   715
+  ],
+  "04-039": [
+   981,
+   702
+  ],
+  "04-043": [
+   710,
+   989
+  ],
+  "05-047": [
+   985,
+   715
+  ],
+  "05-051": [
+   712,
+   995
+  ],
+  "05-053": [
+   700,
+   993
+  ],
+  "05-057": [
+   975,
+   722
+  ],
+  "05-061": [
+   711,
+   999
+  ],
+  "05-063": [
+   698,
+   989
+  ],
+  "06-067": [
+   987,
+   705
+  ],
+  "06-069": [
+   983,
+   718
+  ],
+  "07-075": [
+   991,
+   711
+  ],
+  "07-079": [
+   985,
+   719
+  ],
+  "07-083": [
+   983,
+   716
+  ],
+  "08-087": [
+   976,
+   717
+  ],
+  "08-089": [
+   709,
+   998
+  ],
+  "08-093": [
+   976,
+   717
+  ],
+  "09-097": [
+   695,
+   989
+  ],
+  "09-101": [
+   976,
+   715
+  ],
+  "09-105": [
+   716,
+   1001
+  ],
+  "10-109": [
+   696,
+   1004
+  ],
+  "11-115": [
+   708,
+   996
+  ],
+  "12-123": [
+   711,
+   1003
+  ],
+  "12-127": [
+   982,
+   721
+  ],
+  "12-129": [
+   983,
+   719
+  ],
+  "13-135": [
+   703,
+   986
+  ],
+  "13-137": [
+   971,
+   718
+  ],
+  "13-143": [
+   985,
+   629
+  ],
+  "14-147": [
+   990,
+   716
+  ],
+  "15-155": [
+   982,
+   722
+  ],
+  "17-167": [
+   710,
+   991
+  ],
+  "17-171": [
+   704,
+   994
+  ],
+  "18-177": [
+   981,
+   718
+  ],
+  "18-181": [
+   697,
+   982
+  ],
+  "18-183": [
+   706,
+   983
+  ],
+  "19-187": [
+   705,
+   989
+  ],
+  "21-201": [
+   913,
+   667
+  ],
+  "21-205": [
+   975,
+   718
+  ],
+  "22-213": [
+   980,
+   711
+  ],
+  "22-215": [
+   708,
+   989
+  ],
+  "23-219": [
+   708,
+   990
+  ],
+  "23-223": [
+   978,
+   721
+  ],
+  "23-225": [
+   702,
+   992
+  ],
+  "24-233": [
+   977,
+   716
+  ],
+  "25-239": [
+   713,
+   992
+  ],
+  "26-245": [
+   704,
+   982
+  ],
+  "28-259": [
+   696,
+   986
+  ],
+  "28-261": [
+   982,
+   722
+  ],
+  "28-265": [
+   702,
+   987
+  ],
+  "29-269": [
+   700,
+   987
+  ],
+  "29-273": [
+   708,
+   987
+  ],
+  "29-275": [
+   982,
+   709
+  ],
+  "30-281": [
+   981,
+   717
+  ],
+  "30-283": [
+   701,
+   982
+  ],
+  "31-291": [
+   700,
+   992
+  ],
+  "31-293": [
+   988,
+   721
+  ],
+  "31-297": [
+   700,
+   994
+  ],
+  "32-301": [
+   977,
+   717
+  ],
+  "32-305": [
+   975,
+   717
+  ],
+  "32-309": [
+   981,
+   716
+  ],
+  "33-313": [
+   975,
+   721
+  ],
+  "33-315": [
+   980,
+   720
+  ],
+  "33-317": [
+   976,
+   719
+  ],
+  "34-323": [
+   976,
+   715
+  ],
+  "34-329": [
+   712,
+   986
+  ],
+  "34-331": [
+   701,
+   992
+  ]
+ },
+ "tav": [
+  [
+   "01-002",
+   1,
+   1,
+   3,
+   "Dante si ritrova nella selva oscura"
+  ],
+  [
+   "01-005",
+   1,
+   31,
+   33,
+   "La lonza sbarra la strada a Dante"
+  ],
+  [
+   "01-007",
+   1,
+   45,
+   48,
+   "Il leone avanza a testa alta"
+  ],
+  [
+   "01-011",
+   1,
+   88,
+   91,
+   "Virgilio soccorre Dante davanti alla lupa"
+  ],
+  [
+   "01-015",
+   1,
+   136,
+   136,
+   "Virgilio si muove, e Dante lo segue"
+  ],
+  [
+   "02-017",
+   2,
+   1,
+   3,
+   "Scende la sera, prima della partenza"
+  ],
+  [
+   "02-021",
+   2,
+   70,
+   72,
+   "Beatrice chiede aiuto a Virgilio"
+  ],
+  [
+   "03-027",
+   3,
+   7,
+   9,
+   "La porta dell’Inferno"
+  ],
+  [
+   "03-031",
+   3,
+   82,
+   84,
+   "Caronte arriva gridando sulla barca"
+  ],
+  [
+   "03-035",
+   3,
+   115,
+   117,
+   "Le anime si gettano verso la barca"
+  ],
+  [
+   "04-039",
+   4,
+   40,
+   42,
+   "Le anime del Limbo, che vivono nel desiderio"
+  ],
+  [
+   "04-043",
+   4,
+   94,
+   96,
+   "La bella scola dei poeti antichi"
+  ],
+  [
+   "05-047",
+   5,
+   4,
+   6,
+   "Minosse giudica le anime"
+  ],
+  [
+   "05-051",
+   5,
+   31,
+   33,
+   "La bufera trascina i lussuriosi"
+  ],
+  [
+   "05-053",
+   5,
+   73,
+   75,
+   "Paolo e Francesca volano insieme"
+  ],
+  [
+   "05-057",
+   5,
+   106,
+   108,
+   "Francesca racconta la sua storia"
+  ],
+  [
+   "05-061",
+   5,
+   136,
+   138,
+   "Il bacio e il libro di Lancillotto"
+  ],
+  [
+   "05-063",
+   5,
+   139,
+   142,
+   "Dante sviene per la pietà"
+  ],
+  [
+   "06-067",
+   6,
+   25,
+   27,
+   "Virgilio getta la terra nelle gole di Cerbero"
+  ],
+  [
+   "06-069",
+   6,
+   49,
+   51,
+   "Ciacco parla di Firenze"
+  ],
+  [
+   "07-075",
+   7,
+   8,
+   9,
+   "Virgilio mette a tacere Pluto"
+  ],
+  [
+   "07-079",
+   7,
+   25,
+   27,
+   "Avari e prodighi spingono i massi"
+  ],
+  [
+   "07-083",
+   7,
+   115,
+   117,
+   "Gli iracondi nella palude dello Stige"
+  ],
+  [
+   "08-087",
+   8,
+   28,
+   30,
+   "La barca di Flegiàs attraversa lo Stige"
+  ],
+  [
+   "08-089",
+   8,
+   40,
+   42,
+   "Virgilio respinge Filippo Argenti"
+  ],
+  [
+   "08-093",
+   8,
+   112,
+   114,
+   "Virgilio va a trattare con i diavoli di Dite"
+  ],
+  [
+   "09-097",
+   9,
+   43,
+   45,
+   "Le tre Furie sopra la torre"
+  ],
+  [
+   "09-101",
+   9,
+   88,
+   90,
+   "Il Messo del cielo apre la porta di Dite"
+  ],
+  [
+   "09-105",
+   9,
+   127,
+   129,
+   "Le tombe infuocate degli eretici"
+  ],
+  [
+   "10-109",
+   10,
+   32,
+   36,
+   "Farinata si alza dalla tomba"
+  ],
+  [
+   "11-115",
+   11,
+   4,
+   9,
+   "La tomba di papa Anastasio, sull’orlo del burrone"
+  ],
+  [
+   "12-123",
+   12,
+   11,
+   15,
+   "Il Minotauro disteso sulla frana"
+  ],
+  [
+   "12-127",
+   12,
+   58,
+   63,
+   "I Centauri minacciano i due viaggiatori"
+  ],
+  [
+   "12-129",
+   12,
+   73,
+   76,
+   "I Centauri corrono lungo il fiume di sangue"
+  ],
+  [
+   "13-135",
+   13,
+   10,
+   15,
+   "Le Arpie nella selva dei suicidi"
+  ],
+  [
+   "13-137",
+   13,
+   31,
+   33,
+   "Dante spezza un ramo, e il tronco grida"
+  ],
+  [
+   "13-143",
+   13,
+   115,
+   118,
+   "La caccia agli scialacquatori"
+  ],
+  [
+   "14-147",
+   14,
+   28,
+   30,
+   "La pioggia di fuoco sul deserto di sabbia"
+  ],
+  [
+   "15-155",
+   15,
+   28,
+   30,
+   "Dante riconosce Brunetto Latini"
+  ],
+  [
+   "17-167",
+   17,
+   7,
+   9,
+   "Gerione si posa sull’orlo del burrone"
+  ],
+  [
+   "17-171",
+   17,
+   115,
+   117,
+   "Il volo in groppa a Gerione"
+  ],
+  [
+   "18-177",
+   18,
+   34,
+   39,
+   "I diavoli frustano ruffiani e seduttori"
+  ],
+  [
+   "18-181",
+   18,
+   112,
+   117,
+   "La fossa degli adulatori"
+  ],
+  [
+   "18-183",
+   18,
+   130,
+   132,
+   "Virgilio indica Taide"
+  ],
+  [
+   "19-187",
+   19,
+   46,
+   51,
+   "Dante davanti al papa piantato a testa in giù"
+  ],
+  [
+   "21-201",
+   21,
+   52,
+   54,
+   "I Malebranche spingono sotto un barattiere"
+  ],
+  [
+   "21-205",
+   21,
+   70,
+   72,
+   "Virgilio ferma i diavoli"
+  ],
+  [
+   "22-213",
+   22,
+   124,
+   126,
+   "Alichino insegue Ciampolo che si tuffa"
+  ],
+  [
+   "22-215",
+   22,
+   136,
+   141,
+   "La zuffa fra i due diavoli"
+  ],
+  [
+   "23-219",
+   23,
+   52,
+   54,
+   "I Malebranche arrivano sull’orlo, troppo tardi"
+  ],
+  [
+   "23-223",
+   23,
+   58,
+   63,
+   "Gli ipocriti sotto le cappe dorate"
+  ],
+  [
+   "23-225",
+   23,
+   109,
+   111,
+   "Caifas crocifisso a terra"
+  ],
+  [
+   "24-233",
+   24,
+   91,
+   96,
+   "I ladri fra i serpenti"
+  ],
+  [
+   "25-239",
+   25,
+   67,
+   69,
+   "Agnello si fonde con il serpente"
+  ],
+  [
+   "26-245",
+   26,
+   46,
+   48,
+   "Virgilio e Dante davanti alla fiamma"
+  ],
+  [
+   "28-259",
+   28,
+   28,
+   31,
+   "Maometto mostra la ferita"
+  ],
+  [
+   "28-261",
+   28,
+   73,
+   75,
+   "Pier da Medicina parla a Dante"
+  ],
+  [
+   "28-265",
+   28,
+   118,
+   123,
+   "Bertran de Born con la testa in mano"
+  ],
+  [
+   "29-269",
+   29,
+   1,
+   6,
+   "Dante guarda indietro, cercando un parente"
+  ],
+  [
+   "29-273",
+   29,
+   40,
+   45,
+   "L’ultima bolgia, vista dall’alto"
+  ],
+  [
+   "29-275",
+   29,
+   82,
+   84,
+   "I falsari si grattano le croste"
+  ],
+  [
+   "30-281",
+   30,
+   28,
+   30,
+   "Gianni Schicchi addenta Capocchio"
+  ],
+  [
+   "30-283",
+   30,
+   37,
+   39,
+   "Mirra"
+  ],
+  [
+   "31-291",
+   31,
+   70,
+   75,
+   "Nembrot e il suo corno"
+  ],
+  [
+   "31-293",
+   31,
+   86,
+   90,
+   "Fialte incatenato"
+  ],
+  [
+   "31-297",
+   31,
+   142,
+   145,
+   "Anteo posa i due viaggiatori sul fondo"
+  ],
+  [
+   "32-301",
+   32,
+   19,
+   24,
+   "Il lago ghiacciato di Cocito"
+  ],
+  [
+   "32-305",
+   32,
+   97,
+   99,
+   "Dante afferra Bocca degli Abati per i capelli"
+  ],
+  [
+   "32-309",
+   32,
+   124,
+   129,
+   "Ugolino morde la testa di Ruggieri"
+  ],
+  [
+   "33-313",
+   33,
+   64,
+   66,
+   "Ugolino nella torre, con i figli"
+  ],
+  [
+   "33-315",
+   33,
+   67,
+   69,
+   "Gaddo cade ai piedi del padre"
+  ],
+  [
+   "33-317",
+   33,
+   73,
+   75,
+   "Ugolino brancola sui figli morti"
+  ],
+  [
+   "34-323",
+   34,
+   28,
+   33,
+   "Lucifero confitto nel ghiaccio"
+  ],
+  [
+   "34-329",
+   34,
+   133,
+   135,
+   "Il cammino nascosto verso la luce"
+  ],
+  [
+   "34-331",
+   34,
+   136,
+   139,
+   "L’uscita, sotto le stelle"
+  ]
+ ],
+ "fig": [
+  [
+   "Similitudine",
+   1,
+   137
+  ],
+  [
+   "Metafora",
+   1,
+   121
+  ],
+  [
+   "Antitesi",
+   1,
+   72
+  ],
+  [
+   "Anafora",
+   1,
+   38
+  ],
+  [
+   "Personificazione",
+   1,
+   31
+  ],
+  [
+   "Iperbole",
+   1,
+   22
+  ],
+  [
+   "Enumerazione",
+   1,
+   22
+  ],
+  [
+   "Allitterazione",
+   1,
+   12
+  ],
+  [
+   "Domanda retorica",
+   1,
+   11
+  ],
+  [
+   "Onomatopea",
+   1,
+   8
+  ],
+  [
+   "Perifrasi",
+   2,
+   97
+  ],
+  [
+   "Apostrofe",
+   2,
+   45
+  ],
+  [
+   "Enjambement",
+   2,
+   41
+  ],
+  [
+   "Ironia",
+   2,
+   22
+  ],
+  [
+   "Ripetizione",
+   2,
+   16
+  ],
+  [
+   "Allegoria",
+   2,
+   12
+  ],
+  [
+   "Polisindeto",
+   2,
+   7
+  ],
+  [
+   "Chiasmo",
+   2,
+   6
+  ],
+  [
+   "Ossimoro",
+   2,
+   3
+  ],
+  [
+   "Climax",
+   2,
+   2
+  ],
+  [
+   "Figura etimologica",
+   3,
+   30
+  ],
+  [
+   "Metonimia",
+   3,
+   27
+  ],
+  [
+   "Poliptoto",
+   3,
+   14
+  ],
+  [
+   "Litote",
+   3,
+   10
+  ],
+  [
+   "Sineddoche",
+   3,
+   7
+  ],
+  [
+   "Paronomasia",
+   3,
+   6
+  ],
+  [
+   "Reticenza",
+   3,
+   5
+  ],
+  [
+   "Eufemismo",
+   3,
+   4
+  ],
+  [
+   "Anastrofe",
+   3,
+   3
+  ],
+  [
+   "Sinestesia",
+   3,
+   2
+  ],
+  [
+   "Anadiplosi",
+   3,
+   2
+  ],
+  [
+   "Endiadi",
+   3,
+   2
+  ],
+  [
+   "Antonomasia",
+   3,
+   2
+  ]
+ ],
+ "tot": 1809
+}

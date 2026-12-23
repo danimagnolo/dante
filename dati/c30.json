@@ -1,0 +1,1484 @@
+{
+ "n": 30,
+ "r": "XXX",
+ "t": "Mastro Adamo e Sinone",
+ "br": "Nella decima bolgia corrono come maiali infuriati due falsari di persona, Gianni Schicchi e Mirra. Mastro Adamo, un falsario di fiorini, è immobile, gonfio per l’idropisia e assetato, e ricorda i ruscelli freschi del Casentino. Accanto a lui il greco Sinone, che ingannò i Troiani, brucia di febbre. I due si insultano e si colpiscono. Dante li ascolta incantato, e Virgilio si arrabbia. Lui si vergogna tanto che il maestro lo perdona subito, e gli dice che voler sentire queste cose è un basso desiderio.",
+ "pt": [
+  "Ogni tipo di falsario ha la sua malattia, la rabbia, l’idropisia, la febbre.",
+  "Mastro Adamo coniò fiorini con tre carati di metallo vile, e fu bruciato.",
+  "La sete è resa più crudele dal ricordo dei ruscelli.",
+  "Dante è rimproverato perché assiste a una lite volgare come a uno spettacolo."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), decima e ultima bolgia"
+  ],
+  [
+   "Custode",
+   "Nessuno"
+  ],
+  [
+   "Peccatori",
+   "Falsari di persona, di moneta e di parola"
+  ],
+  [
+   "Pena",
+   "I primi corrono e mordono, i secondi hanno il ventre gonfio e muoiono di sete, i terzi bruciano di febbre"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, fra l’una e le due del pomeriggio"
+  ]
+ ],
+ "contr": "Nel canto precedente gli alchimisti avevano la pelle guasta. Qui ogni falsario ha una malattia sua. Chi si è finto un’altra persona ha perso il controllo di sé, chi ha alterato le monete ha il corpo alterato dall’acqua, chi ha detto il falso brucia di febbre e manda cattivo odore. Carlota Cattermole propone una spiegazione che tiene insieme tutto. La moneta, la parola e l’identità sono le cose di cui ci dobbiamo fidare per vivere insieme, e chi le falsifica fa ammalare la società. All’Inferno la malattia torna a lui.",
+ "intro": [
+  "Il canto XXX chiude le dieci bolge con una rissa. Due bugiardi ammalati si prendono a pugni e a insulti, Dante resta lì a guardare come si guarda un incidente, e Virgilio gli fa una ramanzina che lui non dimenticherà.",
+  "Siamo nell’ultima bolgia, quella che sembra un ospedale. Griffolino e Capocchio, i due alchimisti, stanno ancora seduti schiena contro schiena. Capocchio ha appena finito di prendere in giro i Senesi e di vantarsi delle sue imitazioni, e si sente piuttosto bene, per quanto ci si possa sentire bene laggiù. Durerà trenta versi.",
+  "Prima di raccontarci che cosa sta per succedergli, Dante fa una cosa che ormai riconoscete. Si allontana, prende la rincorsa e ci porta nel mondo antico, con due storie di pazzia. Sono tristi, e vi chiedo di ascoltarle bene, perché il resto del canto avrà un tono completamente diverso."
+ ],
+ "parti": [
+  {
+   "t": "Impazzire di dolore",
+   "bl": [
+    {
+     "a": 1,
+     "b": 21,
+     "p": "Ai tempi in cui Giunone, gelosa di Semele, se la prendeva con tutta Tebe, e più di una volta lo fece vedere, re Atamante uscì di senno. Incontrò la sua sposa con un bambino su un braccio e un bambino sull’altro, e si mise a urlare: «Presto, le reti, che di qui passano una leonessa e i suoi cuccioli!». Allungò le mani come zampe, agguantò Learco, lo roteò e lo spaccò contro la roccia; la madre si gettò in acqua con il figlio che le restava. E ai tempi in cui la ruota girò contro i Troiani, così sicuri di sé, e caddero insieme re e regno, Ecuba, ormai schiava e disperata, vide uccidere Polissena, poi trovò sulla spiaggia il cadavere di Polidoro: fu troppo, la testa non le resse, e prese ad abbaiare.",
+     "c": [
+      "La prima storia è quella di Atamante, re di Tebe. La dea Giunone lo fa impazzire, e lui guarda la moglie con i due figli in braccio e vede una leonessa con i cuccioli. «Tendiam le reti.» È un cacciatore felice, e ammazza suo figlio. Enrico Fenzi osserva che Dante ha aggiunto di suo un particolare, «i dispietati artigli». La belva che Atamante crede di vedere è lui.",
+      "La seconda è quella di Ecuba, la regina di Troia. Ha perso il marito, la città e quasi tutti i figli. Vede sacrificare Polissena, poi va a prendere dell’acqua sulla spiaggia e trova il corpo di Polidoro. A quel punto non ci sono più parole, e lei abbaia. «Latrò sì come cane.» Il verso si stringe intorno a quel verbo.",
+      "Sono due dolori diversi. Atamante non sa quello che fa, Ecuba lo sa benissimo. In tutti e due la mente cede, e quello che resta assomiglia a un animale. Per ora tenetevi questa idea, la persona che diventa bestia quando perde il controllo della propria testa."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 21
+  },
+  {
+   "t": "Il testamento del morto",
+   "bl": [
+    {
+     "a": 22,
+     "b": 33,
+     "p": "Eppure la ferocia vista a Tebe e quella vista a Troia, contro gli animali o contro la gente, furono poca cosa vicino a quella di due spettri bianchi e senza vestiti che arrivavano di corsa azzannando a destra e a sinistra, come maiali a cui si è aperto il recinto. Uno piantò i denti nel collo di Capocchio e lo trascinò, e la pancia di quello strisciava sulla pietra. Griffolino, rimasto solo e tremante, mi spiegò: «Quel pazzo scatenato si chiama Gianni Schicchi: con la rabbia che ha, ci riduce tutti così».",
+     "c": [
+      "Dalle regine si passa ai maiali. Due ombre nude escono di corsa, mordendo, «che ’l porco quando del porcil si schiude». Chi ha visto aprire la porta di una porcilaia sa che non è un’immagine esagerata. Una delle due prende Capocchio per la nuca e lo trascina via, a pancia in giù. La «buona scimia» della natura, così soddisfatta di sé, esce di scena senza una parola.",
+      "Griffolino, che un momento prima gli faceva da schienale, trema. E dice un nome che fa quasi ridere, dopo tanta violenza. «Quel folletto è Gianni Schicchi.»"
+     ]
+    },
+    {
+     "a": 34,
+     "b": 45,
+     "p": "«Ah», gli risposi, «che il suo compare risparmi almeno te! Ti costa molto dirmi come si chiama, finché è in vista?». «È Mirra», disse, «una donna di tanti secoli fa. Si innamorò di suo padre come non si deve, e per stare con lui si fece passare per un’altra. Quello che sta sparendo laggiù fece qualcosa di simile: voleva la migliore cavalla della scuderia, così recitò la parte di Buoso Donati e dettò le ultime volontà, in piena regola».",
+     "c": [
+      "La storia di Mirra viene da Ovidio e si dice in una riga. Una ragazza, per avere il padre, si fa passare per un’altra donna. Dante la chiama scellerata e non aggiunge altro. Gli interessa il modo, il fingersi qualcun altro, perché la mette accanto a un fiorentino che ha fatto lo stesso per una cavalla.",
+      "Quella di Gianni Schicchi merita di essere raccontata bene, e i commentatori antichi si divertivano. Muore un uomo ricco, Buoso Donati. I parenti temono che abbia lasciato i suoi soldi ad altri, e chiamano Gianni, che è un imitatore straordinario. Nascondono il corpo. Gianni si mette nel letto, al buio, con la cuffia in testa e la voce del morto, e fa venire il notaio. Detta il testamento a favore della famiglia, e fra una cosa e l’altra aggiunge che la cavalla più bella della mandria, «la donna de la torma», va al suo caro amico Gianni Schicchi. I parenti, dietro la porta, ascoltano e non possono protestare.",
+      "La scena è così teatrale che un musicista ne ha fatto un’opera. Il 14 dicembre 1918, a New York, andò in scena Gianni Schicchi di Giacomo Puccini. Dentro c’è un’aria che avete sentito almeno una volta, magari in una pubblicità, «O mio babbino caro», ed è la figlia di Gianni che prega il padre di aiutare la famiglia. Alla fine lo Schicchi di Puccini si volta verso il pubblico e chiede le attenuanti. Dante non gliene ha concesse, e va detto che i Donati erano la famiglia di sua moglie."
+     ]
+    }
+   ],
+   "a": 22,
+   "b": 45
+  },
+  {
+   "t": "Maestro Adamo",
+   "bl": [
+    {
+     "a": 46,
+     "b": 57,
+     "p": "Passati quei due forsennati, che avevo seguito con lo sguardo, mi misi a osservare gli altri disgraziati. Ce n’era uno che, senza le gambe, sarebbe stato un liuto perfetto. L’idropisia pesa e guasta le proporzioni, perché i liquidi vanno dove non devono, e la faccia non sembra più quella della stessa pancia. Lui teneva la bocca spalancata, con un labbro in giù e uno in su, come i tisici quando hanno sete.",
+     "c": [
+      "Un liuto è uno strumento a corde con la cassa grande e tonda e il manico sottile. Togliete le gambe a quest’uomo, dice Dante, e ne avrete uno. La faccia è magrissima, il ventre enorme. L’idropisia era una malattia conosciuta, e la descrizione è quella dei manuali di medicina. I liquidi si accumulano dove non servono, e chi ne è pieno muore di sete.",
+      "Il paragone con uno strumento è crudele e preciso. Il liuto accompagnava le canzoni, e questo suonerà fra poco in tutt’altro modo."
+     ]
+    },
+    {
+     "a": 58,
+     "b": 75,
+     "p": "«Signori, che non so per quale motivo girate quaggiù senza castigo, fermatevi e considerate come sono ridotto io, maestro Adamo! Quand’ero vivo non mi mancava niente, e ora mi accontenterei di un goccio d’acqua. Ho sempre in mente i torrentelli del Casentino, quelli che dalle colline verdi vanno a finire nell’Arno e tengono fresco e morbido il terreno dove passano. È un ricordo che ha uno scopo: mi prosciuga più di questo male che mi ha mangiato la faccia. La giustizia non mi dà tregua, e adopera proprio i posti dove sbagliai per farmi sospirare più in fretta. Da quelle parti c’è Romena; è lì che contraffeci la moneta con san Giovanni sopra, e per quello mi bruciarono».",
+     "c": [
+      "Comincia come un profeta. «Guardate e attendete a la miseria del maestro Adamo.» Sono quasi le parole della Bibbia, quelle di Gerusalemme distrutta che chiede ai passanti se esista un dolore come il suo. Enrico Fenzi avverte di non fidarsi troppo. È un falsario, e anche questo tono solenne potrebbe essere una moneta un po’ alleggerita.",
+      "Poi però arrivano i ruscelli, e la voce cambia. «Li ruscelletti che d’i verdi colli / del Casentin discendon giuso in Arno, / faccendo i lor canali freddi e molli.» Leggeteli piano. Siamo in fondo all’Inferno, in mezzo alle croste e ai morsi, e per tre versi si sente l’acqua. Le consonanti si ammorbidiscono, il verde compare per la prima volta da chissà quanti canti. Il suo castigo è un paesaggio. Quell’immagine lo asciuga più della malattia.",
+      "Il suo reato si capisce da un giro di parole, «la lega suggellata del Batista». Il fiorino d’oro di Firenze portava da un lato il giglio e dall’altro san Giovanni Battista, il patrono. Era una moneta fidata, usata in mezza Europa, e valeva perché nessuno aveva mai avuto motivo di dubitarne. Chi la toccava toccava la città intera. Maestro Adamo fu bruciato a Firenze, secondo i commentatori nel 1281."
+     ]
+    },
+    {
+     "a": 76,
+     "b": 90,
+     "p": "«Quanto ai conti, se mi facessero vedere qui quei farabutti, Guido, o Alessandro, o il terzo fratello, rinuncerei volentieri a tutta l’acqua di Fonte Branda. Uno pare sia già arrivato, a sentire gli idrofobi che corrono in tondo; ma io sono bloccato, e che me ne faccio? Se riuscissi a spostarmi anche di due dita al secolo, sarei in viaggio da un pezzo, a cercarlo in mezzo a questi sgorbi, per quanto il giro sia di undici miglia e la fossa sia larga almeno mezzo. Sto qui per causa loro: sono loro che mi hanno spinto a fare fiorini con tre carati di porcheria».",
+     "c": [
+      "Che cosa vuole un uomo che muore di sete? Per maestro Adamo la risposta è la vendetta. Se gli facessero vedere all’Inferno i conti Guidi, i signori che gli avevano ordinato le monete false, non darebbe in cambio quella vista nemmeno per Fonte Branda, una fontana abbondantissima. Beve odio, e non lo disseta.",
+      "Il calcolo che segue è grandioso. Se potessi muovermi di un’oncia ogni cento anni, mi sarei già messo in cammino. Un’oncia è poco più di due centimetri, e la bolgia ha undici miglia di giro. Se volete fare il conto vengono circa settanta milioni di anni, più o meno il tempo che ci separa dai dinosauri. Lui partirebbe subito.",
+      "Guardate infine come racconta la propria colpa. «Io son per lor tra sì fatta famiglia; / e’ m’indussero.» È per colpa loro, mi ci hanno spinto loro. È vero che gli ordini venivano dai conti, ed è vero anche che il conio lo teneva in mano lui. Guido da Montefeltro aveva detto la stessa cosa del papa. Più si scende, e più tutti sono stati convinti da qualcun altro.",
+      "«Tre carati di mondiglia» vuol dire che su ventiquattro parti d’oro tre erano di metallo qualunque. L’occhio non se ne accorge, la bilancia sì. Il mestiere non si è estinto. Nel 2022, in Svizzera, sono stati sequestrati franchi falsi per più di sette milioni, e il biglietto preferito dai falsari era quello da mille. La differenza è che oggi si rischia la prigione, e a Firenze si rischiava il fuoco, perché falsificare il fiorino voleva dire attaccare la città."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 90
+  },
+  {
+   "t": "La rissa",
+   "bl": [
+    {
+     "a": 91,
+     "b": 99,
+     "p": "Gli chiesi: «E quei due poveracci attaccati a te, alla tua destra, che mandano vapore come le mani bagnate quando fa freddo?». «C’erano già il giorno in cui precipitai in questo fosso», mi disse. «Non si sono più mossi, e scommetto che non si muoveranno. Lei è la bugiarda che mise nei guai Giuseppe; lui è Sinone, il greco bugiardo di Troia. Hanno un febbrone, e da lì viene questo odore di bruciaticcio».",
+     "c": [
+      "Mani bagnate in un mattino d’inverno. Il vapore che sale è quello che vedete quando vi lavate le mani in un cantiere alle sette. Dante lo usa per due corpi che bruciano di febbre e stanno sdraiati uno accanto all’altro da secoli.",
+      "La donna è la moglie di Putifarre. Nella Bibbia si invaghisce di Giuseppe, viene respinta, e lo accusa di averla aggredita; lui finisce in prigione da innocente. L’uomo è Sinone, il soldato greco che si fece catturare apposta e convinse i Troiani a portare in città il cavallo di legno. Due bugie, e nel secondo caso una guerra decisa in una sera. Con quel cavallo l’ottavo cerchio si chiude come si era aperto con Ulisse, che dell’inganno era stato l’inventore."
+     ]
+    },
+    {
+     "a": 100,
+     "b": 114,
+     "p": "A uno dei due, forse seccato per quella presentazione così poco lusinghiera, partì un cazzotto sul pancione teso, che rimbombò come una grancassa. Maestro Adamo gli restituì uno schiaffone altrettanto robusto: «Sarò pure inchiodato dal peso, però per certe faccende il braccio mi funziona ancora». E quello: «Sulla strada del rogo mica ti funzionava tanto bene; quando c’era da battere moneta, invece, altroché». L’ammalato d’acqua: «Questa è giusta; peccato che a Troia, quando ti interrogarono, di cose giuste non ne dicesti».",
+     "c": [
+      "E adesso suona il tamburo. Sinone, offeso di essere stato chiamato falso, pianta un pugno sul ventre teso di maestro Adamo. «Quella sonò come fosse un tamburo.» Il liuto di prima ha cambiato strumento. Maestro Adamo non può camminare, ma le braccia gli funzionano, e risponde con uno schiaffo.",
+      "Poi si passa alle parole, e le parole fanno più male. La regola è semplice. Uno dice una terzina, l’altro gliela restituisce. Guardate i versi 112-114, in cui la parola «ver», vero, torna tre volte, in bocca a due bugiardi di professione."
+     ]
+    },
+    {
+     "a": 115,
+     "b": 129,
+     "p": "«Io avrò mentito, ma tu hai truccato le monete», disse Sinone, «e a me basta un peccato solo, mentre tu ne hai più dei diavoli». «Pensa al cavallo, traditore», ribatté quello con la pancia, «e ti bruci che lo sanno tutti quanti!». «A te bruci la sete, che ti spacca la lingua», disse il greco, «e quell’acqua putrida che ti alza un muro di pancia davanti al naso!». E il falsario: «Tu, quando apri bocca, ti fai male da solo, come sempre. Io sarò assetato e gonfio, ma tu scotti e hai l’emicrania, e se ti mostrassero una pozza in cui specchiarti non ti faresti pregare per leccarla».",
+     "c": [
+      "Questo modo di litigare aveva un nome, tenzone. I poeti del tempo si sfidavano a colpi di sonetti, riprendendo le parole dell’altro per rivoltargliele contro, e Dante lo aveva fatto da giovane, con un amico, e senza risparmiare nessuno. Conosce il gioco dall’interno, ed è bravissimo. Sentite «S’io dissi falso, e tu falsasti il conio». In un solo verso ci sono l’accusa, l’ammissione e il contrattacco.",
+      "Lo schema lo conosciamo ancora. Alla prima battuta si risponde con un’accusa più grossa, alla seconda con i difetti fisici, alla terza non si ricorda più da dove si era partiti. Chi ha assistito a una lite in un parcheggio, o a certi dibattiti in televisione, può mettere i nomi che vuole. Nessuno dei due convince l’altro. Nessuno dei due ha torto.",
+      "L’ultima frecciata è raffinata. Per leccare lo specchio di Narciso, dice maestro Adamo, non ti faresti pregare. Lo specchio di Narciso è l’acqua. Tutti e due hanno sete, e il discorso, gira e rigira, torna sempre lì."
+     ]
+    }
+   ],
+   "a": 91,
+   "b": 129
+  },
+  {
+   "t": "Una vergogna che basta",
+   "bl": [
+    {
+     "a": 130,
+     "b": 141,
+     "p": "Io non mi perdevo una parola. Finché il maestro sbottò: «Bravo, guarda, guarda! Ancora un po’ e la lite la faccio io, con te». Dal tono capii che era furioso. Mi girai, e mi vergognai al punto che a ripensarci mi vergogno di nuovo. Conoscete quell’incubo in cui si spera, dormendo, che sia tutto un sogno, e si desidera cioè qualcosa che è già vero? Ecco com’ero. La voce non usciva; volevo chiedere perdono, e non mi rendevo conto che lo stavo già chiedendo.",
+     "c": [
+      "Dante è «del tutto fisso». Le battute erano veloci, la scena era comica, e lui si è dimenticato dove si trova. Virgilio lo richiama con una frase che noi potremmo dire uguale. Continua pure a guardare, che fra poco litigo con te.",
+      "È una delle poche volte in cui il maestro si arrabbia davvero con lui, e la vergogna è enorme. Scrive Dante che gli gira ancora nella memoria, anni dopo. Chi è stato ripreso a ragione da una persona che stimava sa di che cosa parla, e sa anche che il volume della voce conta poco.",
+      "Per spiegare come si sentiva usa un paragone strano e bellissimo. C’è chi fa un brutto sogno, e nel sogno si dice, speriamo che sia un sogno. Desidera una cosa che c’è già. Così lui cercava le parole per scusarsi, e non sapeva che il suo silenzio e la sua faccia lo avevano già scusato. Guardate «sogna», «sognando», «sognare», e poi «scusarmi» e «scusava». Le parole girano su sé stesse come i pensieri di chi è in imbarazzo."
+     ]
+    },
+    {
+     "a": 142,
+     "b": 148,
+     "p": "«Per sbagli più grossi del tuo basterebbe meno vergogna», fece lui. «Su, togliti quel peso. Però, se dovesse capitarti un’altra volta di trovarti in mezzo a gente che bisticcia così, immagina di avermi di fianco. Aver voglia di starli a sentire è roba da poco».",
+     "c": [
+      "La risposta è quella di un grande insegnante, e dura due terzine. La prima perdona. Una vergogna più piccola avrebbe lavato una colpa più grande, e quindi basta, smetti di tormentarti. La seconda dà un consiglio pratico. Quando ti troverai in un posto del genere, fa’ conto che io sia sempre accanto a te.",
+      "È un pensiero da portarsi via. Molti di noi hanno avuto qualcuno, un nonno, un capo, un allenatore, che continua a darci un’occhiataccia anche quando non è nella stanza.",
+      "Resta l’ultimo verso. «Ché voler ciò udire è bassa voglia.» Voler stare a sentire queste cose è un desiderio basso. Fenzi pensa che Dante stia giudicando anche sé stesso, il poeta che da giovane si divertiva con quelle schermaglie. E c’è un’ultima malizia. Quella lite che non si doveva ascoltare lui l’ha scritta parola per parola, in trenta versi perfetti, e noi li abbiamo appena letti con grande attenzione."
+     ]
+    }
+   ],
+   "a": 130,
+   "b": 148
+  }
+ ],
+ "dom": [
+  {
+   "q": "Atamante ed Ecuba impazziscono (vv. 4 e 20-21). Quali parole mostrano la perdita dell’umanità, e quale delle due storie vi sembra più triste?",
+   "r": "«insano», «dispietati artigli», «forsennata», «latrò», «la mente torta». La preferenza va motivata con il testo. Si può osservare che gli antichi attribuivano la follia agli dèi e che oggi parliamo di malattia, senza chiedere esperienze personali.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Schicchi inganna dei parenti che volevano ingannare un morto (vv. 42-45). Vi fa ridere? E perché Dante lo condanna lo stesso?",
+   "r": "La beffa è divertente perché colpisce degli imbroglioni. Dante guarda al danno, che riguarda la volontà di chi è morto e la fiducia in un documento.",
+   "o": [
+    "Chiediti che cosa succederebbe se testamenti, diplomi e certificati non valessero più niente."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Maestro Adamo dice che la colpa è dei conti Guidi (vv. 88-90). Quanto è responsabile chi esegue un ordine disonesto?",
+   "r": "Il testo permette di distinguere fra chi ordina, chi esegue e chi ci guadagna. Adamo ammette il fatto e scarica la responsabilità. Si può riprendere il confronto con Guido da Montefeltro, e restare su casi generali, un documento ritoccato, una fattura gonfiata, una misura falsata.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Seguite la lite dal v. 100 al v. 129. A che punto smettono di parlare delle colpe e cominciano a insultarsi per le malattie?",
+   "r": "Fino al v. 119 si rinfacciano rogo, monete, Troia e il cavallo; dal v. 121 passano alla sete, al ventre, alla febbre, al mal di testa.",
+   "o": [
+    "Chiediti che cosa cambia, in una discussione, quando si lascia il fatto e si attacca la persona."
+   ],
+   "i": 3
+  },
+  {
+   "q": "Virgilio dice che ascoltare una lite volgare è «bassa voglia» (v. 148). Perché ci attirano così tanto i litigi degli altri?",
+   "r": "La curiosità, il sentirsi migliori, il divertimento, la velocità delle battute. Si può pensare a programmi costruiti sulle liti e chiedere che cosa ci guadagna chi li fa. Il testo mostra che anche Dante ci è cascato, e questo aiuta a parlarne senza moralismi.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Persona, moneta, parola. Quale di queste tre falsificazioni vi sembra oggi la più pericolosa?",
+   "r": "Si può richiamare l’idea che tutte e tre colpiscono la fiducia. Puoi portare casi generali, un profilo con un nome falso, un pagamento truffaldino, una notizia inventata, e motivare la scelta con le conseguenze sugli altri.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Virgilio prima sgrida e poi perdona (vv. 131-144). Che cosa rende efficace il suo rimprovero?",
+   "r": "Arriva subito, è breve, viene da una persona stimata, e si chiude appena l’altro ha capito.",
+   "o": [
+    "Chiediti di ricordare un rimprovero utile e uno inutile, senza fare nomi, e di dire che cosa li distingueva."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Con questo canto finiscono le dieci bolge. Quale vi è rimasta più impressa, e quale colpa, secondo voi, oggi manca nell’elenco di Dante?",
+   "r": "La prima parte serve da ripasso, e conviene far citare un verso o un’immagine. La seconda apre una discussione sui comportamenti che oggi consideriamo gravi e che nel Trecento non esistevano o non si vedevano.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Nel tempo che Iunone era crucciata",
+  "per Semelè contra ’l sangue tebano,",
+  "come mostrò una e altra fïata,",
+  "Atamante divenne tanto insano,",
+  "che veggendo la moglie con due figli",
+  "andar carcata da ciascuna mano,",
+  "gridò: «Tendiam le reti, sì ch’io pigli",
+  "la leonessa e ’ leoncini al varco»;",
+  "e poi distese i dispietati artigli,",
+  "prendendo l’un ch’avea nome Learco,",
+  "e rotollo e percosselo ad un sasso;",
+  "e quella s’annegò con l’altro carco.",
+  "E quando la fortuna volse in basso",
+  "l’altezza de’ Troian che tutto ardiva,",
+  "sì che ’nsieme col regno il re fu casso,",
+  "Ecuba trista, misera e cattiva,",
+  "poscia che vide Polissena morta,",
+  "e del suo Polidoro in su la riva",
+  "del mar si fu la dolorosa accorta,",
+  "forsennata latrò sì come cane;",
+  "tanto il dolor le fé la mente torta.",
+  "Ma né di Tebe furie né troiane",
+  "si vider mäi in alcun tanto crude,",
+  "non punger bestie, nonché membra umane,",
+  "quant’ io vidi in due ombre smorte e nude,",
+  "che mordendo correvan di quel modo",
+  "che ’l porco quando del porcil si schiude.",
+  "L’una giunse a Capocchio, e in sul nodo",
+  "del collo l’assannò, sì che, tirando,",
+  "grattar li fece il ventre al fondo sodo.",
+  "E l’Aretin che rimase, tremando",
+  "mi disse: «Quel folletto è Gianni Schicchi,",
+  "e va rabbioso altrui così conciando».",
+  "«Oh», diss’ io lui, «se l’altro non ti ficchi",
+  "li denti a dosso, non ti sia fatica",
+  "a dir chi è, pria che di qui si spicchi».",
+  "Ed elli a me: «Quell’è l’anima antica",
+  "di Mirra scellerata, che divenne",
+  "al padre, fuor del dritto amore, amica.",
+  "Questa a peccar con esso così venne,",
+  "falsificando sé in altrui forma,",
+  "come l’altro che là sen va, sostenne,",
+  "per guadagnar la donna de la torma,",
+  "falsificare in sé Buoso Donati,",
+  "testando e dando al testamento norma».",
+  "E poi che i due rabbiosi fuor passati",
+  "sovra cu’ io avea l’occhio tenuto,",
+  "rivolsilo a guardar li altri mal nati.",
+  "Io vidi un, fatto a guisa di lëuto,",
+  "pur ch’elli avesse avuta l’anguinaia",
+  "tronca da l’altro che l’uomo ha forcuto.",
+  "La grave idropesì, che sì dispaia",
+  "le membra con l’omor che mal converte,",
+  "che ’l viso non risponde a la ventraia,",
+  "faceva lui tener le labbra aperte",
+  "come l’etico fa, che per la sete",
+  "l’un verso ’l mento e l’altro in sù rinverte.",
+  "«O voi che sanz’alcuna pena siete,",
+  "e non so io perché, nel mondo gramo»,",
+  "diss’elli a noi, «guardate e attendete",
+  "a la miseria del maestro Adamo;",
+  "io ebbi, vivo, assai di quel ch’i’ volli,",
+  "e ora, lasso!, un gocciol d’acqua bramo.",
+  "Li ruscelletti che d’i verdi colli",
+  "del Casentin discendon giuso in Arno,",
+  "faccendo i lor canali freddi e molli,",
+  "sempre mi stanno innanzi, e non indarno,",
+  "ché l’imagine lor vie più m’asciuga",
+  "che ’l male ond’io nel volto mi discarno.",
+  "La rigida giustizia che mi fruga",
+  "tragge cagion del loco ov’io peccai",
+  "a metter più li miei sospiri in fuga.",
+  "Ivi è Romena, là dov’ io falsai",
+  "la lega suggellata del Batista;",
+  "per ch’io il corpo sù arso lasciai.",
+  "Ma s’io vedessi qui l’anima trista",
+  "di Guido o d’Alessandro o di lor frate,",
+  "per Fonte Branda non darei la vista.",
+  "Dentro c’è l’una già, se l’arrabbiate",
+  "ombre che vanno intorno dicon vero;",
+  "ma che mi val, c’ho le membra legate?",
+  "S’io fossi pur di tanto ancor leggero",
+  "ch’i’ potessi in cent’anni andare un’oncia,",
+  "io sarei messo già per lo sentiero,",
+  "cercando lui tra questa gente sconcia,",
+  "con tutto ch’ella volge undici miglia,",
+  "e men d’un mezzo di traverso non ci ha.",
+  "Io son per lor tra sì fatta famiglia;",
+  "e’ m’indussero a batter li fiorini",
+  "ch’avevan tre carati di mondiglia».",
+  "E io a lui: «Chi son li due tapini",
+  "che fumman come man bagnate ’l verno,",
+  "giacendo stretti a’ tuoi destri confini?».",
+  "«Qui li trovai – e poi volta non dierno –»,",
+  "rispuose, «quando piovvi in questo greppo,",
+  "e non credo che dieno in sempiterno.",
+  "L’una è la falsa ch’accusò Gioseppo;",
+  "l’altr’è ’l falso Sinon greco di Troia:",
+  "per febbre aguta gittan tanto leppo».",
+  "E l’un di lor, che si recò a noia",
+  "forse d’esser nomato sì oscuro,",
+  "col pugno li percosse l’epa croia.",
+  "Quella sonò come fosse un tamburo;",
+  "e mastro Adamo li percosse il volto",
+  "col braccio suo, che non parve men duro,",
+  "dicendo a lui: «Ancor che mi sia tolto",
+  "lo muover per le membra che son gravi,",
+  "ho io il braccio a tal mestiere sciolto».",
+  "Ond’ ei rispuose: «Quando tu andavi",
+  "al fuoco, non l’avei tu così presto;",
+  "ma sì e più l’avei quando coniavi».",
+  "E l’idropico: «Tu di’ ver di questo:",
+  "ma tu non fosti sì ver testimonio",
+  "là ’ve del ver fosti a Troia richesto».",
+  "«S’io dissi falso, e tu falsasti il conio»,",
+  "disse Sinon; «e son qui per un fallo,",
+  "e tu per più ch’alcun altro demonio!».",
+  "«Ricorditi, spergiuro, del cavallo»,",
+  "rispuose quel ch’avëa infiata l’epa;",
+  "«e sieti reo che tutto il mondo sallo!».",
+  "«E te sia rea la sete onde ti crepa»,",
+  "disse ’l Greco, «la lingua, e l’acqua marcia",
+  "che ’l ventre innanzi a li occhi sì t’assiepa!».",
+  "Allora il monetier: «Così si squarcia",
+  "la bocca tua per tuo mal come suole;",
+  "ché, s’i’ ho sete e omor mi rinfarcia,",
+  "tu hai l’arsura e ’l capo che ti duole,",
+  "e per leccar lo specchio di Narcisso,",
+  "non vorresti a ’nvitar molte parole».",
+  "Ad ascoltarli er’ io del tutto fisso,",
+  "quando ’l maestro mi disse: «Or pur mira,",
+  "che per poco che teco non mi risso!».",
+  "Quand’ io ’l senti’ a me parlar con ira,",
+  "volsimi verso lui con tal vergogna,",
+  "ch’ancor per la memoria mi si gira.",
+  "Qual è colui che suo dannaggio sogna,",
+  "che sognando desidera sognare,",
+  "sì che quel ch’è, come non fosse, agogna,",
+  "tal mi fec’io, non possendo parlare,",
+  "che disïava scusarmi, e scusava",
+  "me tuttavia, e nol mi credea fare.",
+  "«Maggior difetto men vergogna lava»,",
+  "disse ’l maestro, «che ’l tuo non è stato;",
+  "però d’ogne trestizia ti disgrava.",
+  "E fa ragion ch’io ti sia sempre allato,",
+  "se più avvien che fortuna t’accoglia",
+  "dove sien genti in simigliante piato:",
+  "ché voler ciò udire è bassa voglia»."
+ ],
+ "gd": {
+  "q": "Perché Virgilio rimprovera Dante alla fine del canto?",
+  "b": "Dante ascolta la lite fra mastro Adamo e Sinone come se fosse uno spettacolo. Virgilio si arrabbia, perché provare piacere davanti a una rissa volgare è indegno. Dante si vergogna davvero, e Virgilio lo perdona subito.",
+  "m": "I due dannati si scambiano colpi e insulti botta e risposta, con un ritmo da tenzone comica, e Dante è «del tutto fisso» (v. 130) ad ascoltarli. Virgilio lo scuote. La reazione di Dante è descritta con una similitudine sottile, quella di chi sogna di trovarsi in pericolo e desidera che sia un sogno, mentre lo è già (vv. 136-138). Vorrebbe scusarsi e non trova le parole, e intanto la vergogna lo ha già scusato. «Maggior difetto men vergogna lava» (v. 142), dice il maestro. La lezione sta nell’ultimo verso, «ché voler ciò udire è bassa voglia» (v. 148). Anche guardare è un atto, e chi guarda sceglie dove mettere l’attenzione.",
+  "a": "La lite è un pezzo di bravura. Mastro Adamo e Sinone si rinfacciano le colpe con battute simmetriche, i fiorini falsi contro il cavallo di Troia, la sete contro la febbre, e il lettore si diverte. Dante autore conosceva il genere, perché da giovane aveva scambiato con Forese Donati una serie di sonetti ingiuriosi, pieni di allusioni alla povertà e alla vita privata. Molti critici hanno letto il rimprovero di Virgilio come un giudizio di Dante su quella stagione. Il poeta mostra di saper scrivere in quel registro e insieme se ne distanzia.\n\nIl rimprovero coinvolge chi legge. Per quaranta versi abbiamo assistito alla rissa dalla stessa posizione del pellegrino, e la frase finale ci raggiunge. È un procedimento raffinato, in cui il testo offre un piacere e poi chiede conto di averlo provato.\n\nLa similitudine del sogno merita attenzione. «Qual è colui che suo dannaggio sogna, / che sognando desidera sognare, / sì che quel ch’è, come non fosse, agogna» (vv. 136-138). La ripetizione di sognare, in tre forme, riproduce il groviglio di chi desidera ciò che già possiede. Dante vuole scusarsi e la sua vergogna è già una scusa. La psicologia è moderna, ed è affidata a un’esperienza che tutti riconoscono.\n\nLa correzione di Virgilio ha una misura precisa. È dura, breve, arriva subito e si chiude appena l’allievo ha capito, «e fa ragion ch’io ti sia sempre allato» (v. 145). Il tema trova facilmente equivalenti di oggi, dalle liti in televisione ai video di risse che girano sui telefoni. La domanda che il canto pone riguarda il pubblico, e chiede se sia innocente chi si limita a guardare."
+ },
+ "noti": [
+  {
+   "a": 58,
+   "b": 69,
+   "p": "«Voi che siete qui senza nessuna pena, e non capisco perché», ci disse, «guardate e fate attenzione alla sventura di maestro Adamo. Da vivo ho avuto in abbondanza quello che volevo, e adesso, povero me, desidero una goccia d’acqua. I ruscelli che dai colli verdi del Casentino scendono nell’Arno, e rendono freschi e umidi i loro letti, li ho sempre davanti agli occhi, e non a caso, perché la loro immagine mi secca molto più della malattia che mi scava il viso».",
+   "s": "Maestro Adamo chiede compassione con parole che ricordano la Bibbia. Il suo tormento peggiore è un ricordo. I versi sui ruscelli sono fra i più freschi dell’Inferno, e li pronuncia un uomo che muore di sete."
+  },
+  {
+   "a": 130,
+   "b": 141,
+   "p": "Stavo ad ascoltarli tutto preso, quando il maestro mi disse: «Continua pure a guardare, che fra poco mi metto a litigare con te!». Quando lo sentii parlarmi con rabbia, mi voltai verso di lui con una vergogna che ancora adesso mi torna in mente. Ero come chi sogna una disgrazia e, mentre sogna, spera di stare sognando, e desidera una cosa che c’è già come se non ci fosse. Non riuscivo a parlare, avrei voluto scusarmi, e intanto mi scusavo davvero senza accorgermene.",
+   "s": "Dante si è lasciato incantare da una rissa volgare. Il paragone con il sogno spiega uno stato d’animo difficile da dire. La vergogna che gli impedisce di parlare è già la scusa che vorrebbe trovare."
+  }
+ ],
+ "aned": [
+  [
+   "«Gianni Schicchi» di Giacomo Puccini, libretto di Giovacchino Forzano, prima al Metropolitan di New York il 14 dicembre 1918; l’aria «O mio babbino caro» e il congedo finale al pubblico",
+   "Comitato Puccini; Opera Today"
+  ],
+  [
+   "Franchi falsi sequestrati in Svizzera nel 2022, 8200 banconote per circa 7,4 milioni; la banconota da mille è la più contraffatta. Negli anni successivi le cifre sono cambiate, e prima della lezione conviene cercare l’ultima statistica",
+   "fedpol, Statistica denaro falso 2022; tio.ch"
+  ],
+  [
+   "La porcilaia aperta, le mani bagnate in un mattino d’inverno, la lite nel parcheggio, l’occhiataccia di chi non è nella stanza",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "L’edizione SEI, per questo canto, non ha note ai versi. Dal sommario e da «Leggiamo il canto» vengono le tre categorie di falsari, la terminologia medica, il ritmo da commedia, il commento alle similitudini e al rimprovero di Virgilio. Dal Dante Lab vengono le fonti ovidiane, l’idrofobia degli impostori, la beffa di Buoso e l’opera di Puccini, la morte di maestro Adamo nel 1281, i ventiquattro carati del fiorino, il calcolo sull’oncia (Porena), la tenzone. Da Enrico Fenzi vengono gli «artigli» di Atamante, la malafede di maestro Adamo e l’eco delle Lamentazioni, la condanna della tenzone come gioco di parole. Da Carlota Cattermole viene la lettura politica delle malattie. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Le undici miglia del v. 86 sono la metà delle ventidue di Inf. XXIX, 9, e sulle misure dell’Inferno si discute da secoli. «Fonte Branda» può essere la celebre fontana di Siena oppure una fonte omonima vicino a Romena. La patria di maestro Adamo è incerta, e alcuni lo credono inglese.",
+ "coll": "Gli alchimisti in Inf. XXIX; Ulisse e il cavallo in Inf. XXVI, 58-60; Guido da Montefeltro che scarica la colpa in Inf. XXVII; Virgilio che rimprovera Dante in Inf. II; l’amico della tenzone, Forese Donati, in Purg. XXIII.",
+ "bib": [
+  "Enrico Fenzi, «Il canto XXX dell’Inferno», in «Quaderns d’Italià», 10, 2005, pp. 171-193 (ddd.uab.cat).",
+  "Carlota Cattermole Ordóñez, «Dante e i falsari tra politica e medicina: una proposta di lettura per il contrappasso di Inferno XXIX e XXX», pp. 64-78 di un volume collettivo; titolo e anno del volume non compaiono nel file consultato (docta.ucm.es).",
+  "Note a Inferno XXX, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Al tempo in cui Giunone, per colpa di (*per*) Semele, era infuriata (*crucciata*) contro la stirpe (*sangue*) di Tebe, come mostrò più di una volta (*una e altra fïata*),",
+  "Atamante diventò così pazzo (*insano*) che, vedendo la moglie camminare con un figlio in braccio per parte (*carcata da ciascuna mano*),",
+  "gridò: «Tendiamo le reti, così che io prenda la leonessa e i leoncini al passaggio (*varco*)»; e poi allungò gli artigli senza pietà,",
+  "afferrando quello che si chiamava Learco, e lo fece girare in aria (*rotollo*) e lo sbatté (*percosselo*) contro una pietra; e lei si annegò con l’altro che portava (*carco*).",
+  "E quando la fortuna rovesciò (*volse in basso*) la superbia (*altezza*) dei Troiani, che osava tutto (*tutto ardiva*), e insieme al regno fu distrutto (*casso*) il re,",
+  "Ecuba, triste, misera e prigioniera (*cattiva*), dopo aver visto Polissena morta, ed essersi accorta, piena di dolore, del suo Polidoro",
+  "sulla riva del mare, perse la ragione (*forsennata*) e abbaiò (*latrò*) come un cane, tanto il dolore le aveva stravolto la mente (*fé la mente torta*).",
+  "Ma né a Tebe né a Troia si videro mai furie così crudeli contro qualcuno, pronte a ferire (*punger*) bestie, e tanto più esseri umani,",
+  "quanto quelle che vidi in due ombre pallide (*smorte*) e nude, che correvano mordendo come fa il maiale quando lo si libera dal porcile (*del porcil si schiude*).",
+  "Una raggiunse (*giunse*) Capocchio, e lo azzannò (*l’assannò*) alla nuca (*nodo del collo*), così che, trascinandolo, gli fece grattare la pancia sul fondo duro (*sodo*).",
+  "E l’Aretino, che era rimasto lì a tremare, mi disse: «Quel demonio (*folletto*) è Gianni Schicchi, e va in giro, rabbioso, a conciare gli altri in quel modo».",
+  "«Oh», gli dissi, «possa l’altro non piantarti i denti addosso: non ti pesi (*non ti sia fatica*) dirmi chi è, prima che se ne vada (*si spicchi*) da qui».",
+  "E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante (*amica*) di suo padre, fuori da ogni amore lecito (*dritto*).",
+  "Arrivò (*venne*) a peccare con lui prendendo con l’inganno l’aspetto (*forma*) di un’altra, così come quello che se ne va laggiù ebbe il coraggio (*sostenne*),",
+  "per guadagnarsi la regina della mandria (*donna de la torma*), di fingersi Buoso Donati, facendo testamento (*testando*) e dandogli valore legale (*norma*)».",
+  "E quando i due rabbiosi, su cui avevo tenuto gli occhi, furono passati, li girai a guardare gli altri sventurati (*mal nati*).",
+  "Ne vidi uno fatto come (*a guisa di*) un liuto (*lëuto*): bastava che all’altezza dell’inguine (*anguinaia*) gli avessero tagliato via le gambe (*l’altro che l’uomo ha forcuto*).",
+  "La pesante idropisia (*idropesì*), che sforma (*dispaia*) le membra con il liquido che il corpo smaltisce male (*omor che mal converte*), tanto che il viso non è in proporzione alla pancia (*ventraia*),",
+  "gli faceva tenere le labbra aperte come il malato di tisi (*etico*), che per la sete ne piega una verso il mento e l’altra in su.",
+  "«O voi che siete senza nessuna pena, e non so il perché, nel mondo infelice (*gramo*)», ci disse, «guardate e fate attenzione (*attendete*)",
+  "alla miseria di maestro Adamo: da vivo ebbi molto (*assai*) di quello che volevo, e adesso, povero me (*lasso*)!, desidero (*bramo*) una gocciolina d’acqua.",
+  "I ruscelletti che dai verdi colli del Casentino scendono giù in Arno, rendendo freschi e morbidi (*molli*) i loro letti (*canali*),",
+  "mi stanno sempre davanti agli occhi, e non per niente (*non indarno*), perché la loro immagine mi asciuga molto più (*vie più*) della malattia che mi scava (*mi discarno*) il viso.",
+  "La severa giustizia che mi tormenta (*fruga*) si serve (*tragge cagion*) del luogo in cui ho peccato per farmi sospirare di più.",
+  "Lì c’è Romena, dove falsificai la moneta (*lega*) con l’impronta (*suggellata*) del Battista; e per questo lasciai lassù il corpo, bruciato.",
+  "Ma se qui potessi vedere Guido, Alessandro o l’altro fratello (*frate*), anime malvagie (*trista*), non darei quello spettacolo (*vista*) nemmeno in cambio di Fonte Branda.",
+  "Una qui dentro c’è già, se dicono il vero le ombre rabbiose che vanno intorno; ma a che cosa mi serve (*che mi val*), se ho le membra legate?",
+  "Se fossi ancora leggero quel tanto che basta a spostarmi di un’oncia in cento anni, mi sarei già messo in cammino (*sentiero*),",
+  "a cercarlo fra questa gente deforme (*sconcia*), anche se la bolgia fa undici miglia di giro, e di larghezza (*di traverso*) non è meno di mezzo miglio.",
+  "È colpa loro (*per lor*) se sto in una compagnia (*famiglia*) come questa: mi convinsero (*m’indussero*) a coniare (*batter*) i fiorini che avevano tre carati di metallo senza valore (*mondiglia*)».",
+  "E io a lui: «Chi sono i due poveretti (*tapini*) che fumano come mani bagnate d’inverno, stesi vicini vicini al tuo lato destro (*destri confini*)?».",
+  "«Li trovai qui, e da allora non si sono girati (*volta non dierno*)», rispose, «quando caddi (*piovvi*) in questo burrone (*greppo*), e non credo che lo faranno mai per l’eternità.",
+  "Una è la bugiarda (*falsa*) che accusò Giuseppe; l’altro è il bugiardo Sinone, il greco di Troia: hanno una febbre così alta (*aguta*) che mandano questa puzza di bruciato (*leppo*)».",
+  "E uno di loro, forse offeso (*si recò a noia*) di essere nominato in modo così poco onorevole (*oscuro*), gli diede un pugno sulla pancia dura (*epa croia*).",
+  "Quella risuonò come se fosse un tamburo; e maestro Adamo lo colpì in faccia con il braccio, che non sembrò meno duro,",
+  "dicendogli: «Anche se non posso muovermi (*mi sia tolto lo muover*), per le membra che mi pesano, per un lavoro del genere (*a tal mestiere*) il braccio ce l’ho sciolto».",
+  "E lui rispose: «Quando andavi al rogo (*fuoco*), non ce l’avevi così veloce (*presto*); ma così, e anche di più, ce l’avevi quando coniavi».",
+  "E il malato di idropisia: «Su questo dici il vero; ma non fosti un testimone altrettanto sincero (*ver*) a Troia, quando ti fu chiesta la verità».",
+  "«Se io ho detto il falso, tu hai falsificato le monete (*conio*)», disse Sinone; «e io sono qui per una colpa sola (*un fallo*), tu per più colpe di qualsiasi altro demonio!».",
+  "«Ricordati del cavallo, spergiuro», rispose quello con la pancia gonfia (*infiata*); «e ti faccia soffrire (*sieti reo*) che tutto il mondo lo sappia (*sallo*)!».",
+  "«E te faccia soffrire la sete che ti spacca (*ti crepa*) la lingua», disse il Greco, «e l’acqua marcia che ti fa della pancia una siepe davanti agli occhi (*t’assiepa*)!».",
+  "Allora il falsario (*monetier*): «È la tua bocca che si squarcia, come al solito, per il tuo male; perché se io ho sete, e il liquido mi gonfia (*mi rinfarcia*),",
+  "tu hai la febbre che brucia (*arsura*) e la testa che ti fa male, e per leccare lo specchio di Narciso, l’acqua, non avresti bisogno di molti inviti».",
+  "Io ero tutto intento (*fisso*) ad ascoltarli, quando il maestro mi disse: «Continua pure a guardare (*Or pur mira*), che manca poco e litigo (*mi risso*) con te!».",
+  "Quando sentii che mi parlava con rabbia, mi girai verso di lui con una vergogna tale che ancora adesso mi gira nella memoria.",
+  "Come chi sogna la propria disgrazia (*dannaggio*), e sognando desidera che sia un sogno, così che vuole (*agogna*) ciò che è già come se non lo fosse,",
+  "così diventai io: non riuscivo a parlare e volevo scusarmi, e intanto mi scusavo davvero (*tuttavia*), e non credevo di farlo.",
+  "«Una vergogna più piccola (*men vergogna*) laverebbe una colpa più grande di quella che hai avuto tu», disse il maestro; «perciò liberati (*ti disgrava*) da ogni tristezza.",
+  "E tieni presente (*fa ragion*) che ti sono sempre accanto, se succederà ancora che la sorte ti porti (*t’accoglia*) dove ci sia gente che litiga così (*in simigliante piato*):",
+  "volere ascoltare queste cose è un desiderio volgare (*bassa voglia*)»."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=cWfUzFCZId0",
+  "b": []
+ },
+ "img": [
+  [
+   "30-281",
+   28,
+   30,
+   "Gianni Schicchi addenta Capocchio"
+  ],
+  [
+   "30-283",
+   37,
+   39,
+   "Mirra"
+  ]
+ ],
+ "fig": [
+  [
+   "Metafora",
+   8,
+   8,
+   [
+    "_la leonessa e ’ leoncini_ al varco»;"
+   ],
+   "Il pazzo vede delle prede al posto della famiglia. La cavalla più bella è una signora, la pancia gonfia è una siepe."
+  ],
+  [
+   "Similitudine",
+   20,
+   20,
+   [
+    "forsennata latrò _sì come cane;_"
+   ],
+   "Cane, maiale, liuto, mani che fumano, tamburo. I corpi dei falsari assomigliano a tutto, tranne che a corpi umani. L’ultimo paragone è per Dante, ed è fatto di un sogno."
+  ],
+  [
+   "Similitudine",
+   27,
+   27,
+   [
+    "_che ’l porco_ quando del porcil si schiude."
+   ],
+   "Cane, maiale, liuto, mani che fumano, tamburo. I corpi dei falsari assomigliano a tutto, tranne che a corpi umani. L’ultimo paragone è per Dante, ed è fatto di un sogno."
+  ],
+  [
+   "Metafora",
+   43,
+   43,
+   [
+    "per guadagnar _la donna de la torma,_"
+   ],
+   "Il pazzo vede delle prede al posto della famiglia. La cavalla più bella è una signora, la pancia gonfia è una siepe."
+  ],
+  [
+   "Figura etimologica",
+   45,
+   45,
+   [
+    "_testando_ e dando al _testamento_ norma»."
+   ],
+   "Testamento e falso vengono ripetuti finché la parola stessa diventa sospetta."
+  ],
+  [
+   "Similitudine",
+   49,
+   49,
+   [
+    "Io vidi un, fatto _a guisa di lëuto,_"
+   ],
+   "Cane, maiale, liuto, mani che fumano, tamburo. I corpi dei falsari assomigliano a tutto, tranne che a corpi umani. L’ultimo paragone è per Dante, ed è fatto di un sogno."
+  ],
+  [
+   "Antitesi",
+   62,
+   63,
+   [
+    "io ebbi, vivo, _assai di quel ch’i’ volli,_",
+    "e ora, lasso!, _un gocciol d’acqua_ bramo."
+   ],
+   "Da una parte tutto quello che aveva voluto, dall’altra una goccia."
+  ],
+  [
+   "Perifrasi",
+   74,
+   74,
+   [
+    "_la lega suggellata del Batista;_"
+   ],
+   "Il fiorino è la lega con il sigillo del Battista, l’acqua è lo specchio di Narciso. Il falsario e il suo avversario nominano a fatica ciò che li tormenta."
+  ],
+  [
+   "Iperbole",
+   83,
+   83,
+   [
+    "ch’i’ potessi _in cent’anni andare un’oncia,_"
+   ],
+   "Due centimetri in un secolo. L’odio di maestro Adamo si misura così."
+  ],
+  [
+   "Similitudine",
+   92,
+   92,
+   [
+    "che fumman _come man bagnate ’l verno,_"
+   ],
+   "Cane, maiale, liuto, mani che fumano, tamburo. I corpi dei falsari assomigliano a tutto, tranne che a corpi umani. L’ultimo paragone è per Dante, ed è fatto di un sogno."
+  ],
+  [
+   "Similitudine",
+   103,
+   103,
+   [
+    "Quella sonò _come fosse un tamburo;_"
+   ],
+   "Cane, maiale, liuto, mani che fumano, tamburo. I corpi dei falsari assomigliano a tutto, tranne che a corpi umani. L’ultimo paragone è per Dante, ed è fatto di un sogno."
+  ],
+  [
+   "Ironia",
+   111,
+   111,
+   [
+    "ma _sì e più l’avei quando coniavi»._"
+   ],
+   "Il braccio che davanti al rogo era lento, davanti alla moneta falsa era velocissimo."
+  ],
+  [
+   "Ripetizione",
+   112,
+   114,
+   [
+    "E l’idropico: «Tu di’ _ver_ di questo:",
+    "ma tu non fosti sì _ver_ testimonio",
+    "là ’ve del _ver_ fosti a Troia richesto»."
+   ],
+   "Due bugiardi si rinfacciano la verità, e la nominano tre volte in tre versi."
+  ],
+  [
+   "Figura etimologica",
+   115,
+   115,
+   [
+    "«S’io dissi _falso,_ e tu _falsasti_ il conio»,"
+   ],
+   "Testamento e falso vengono ripetuti finché la parola stessa diventa sospetta."
+  ],
+  [
+   "Metafora",
+   123,
+   123,
+   [
+    "che ’l ventre innanzi a li occhi sì _t’assiepa!»._"
+   ],
+   "Il pazzo vede delle prede al posto della famiglia. La cavalla più bella è una signora, la pancia gonfia è una siepe."
+  ],
+  [
+   "Perifrasi",
+   128,
+   128,
+   [
+    "e per leccar _lo specchio di Narcisso,_"
+   ],
+   "Il fiorino è la lega con il sigillo del Battista, l’acqua è lo specchio di Narciso. Il falsario e il suo avversario nominano a fatica ciò che li tormenta."
+  ],
+  [
+   "Similitudine",
+   136,
+   136,
+   [
+    "_Qual è colui_ che suo dannaggio sogna,"
+   ],
+   "Cane, maiale, liuto, mani che fumano, tamburo. I corpi dei falsari assomigliano a tutto, tranne che a corpi umani. L’ultimo paragone è per Dante, ed è fatto di un sogno."
+  ],
+  [
+   "Poliptoto",
+   136,
+   137,
+   [
+    "Qual è colui che suo dannaggio _sogna,_",
+    "che _sognando_ desidera _sognare,_"
+   ],
+   "Il sogno dentro il sogno, la scusa dentro la scusa. Le parole si avvitano come i pensieri di chi si vergogna."
+  ],
+  [
+   "Poliptoto",
+   140,
+   140,
+   [
+    "che disïava _scusarmi,_ e _scusava_"
+   ],
+   "Il sogno dentro il sogno, la scusa dentro la scusa. Le parole si avvitano come i pensieri di chi si vergogna."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c30.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa hanno in comune Atamante ed Ecuba (vv. 1-21)?",
+   "o": [
+    "Sono i genitori di Gianni Schicchi e di Mirra",
+    "Sono fuggiti insieme da Troia dopo l’incendio",
+    "Sono stati puniti per avere falsificato delle monete",
+    "Sono impazziti, in due storie famose dell’antichità"
+   ],
+   "a": 3,
+   "s": "Atamante «divenne tanto insano» (v. 4), Ecuba «forsennata latrò sì come cane» (v. 20)."
+  },
+  {
+   "id": "c30.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si comportano le due ombre che arrivano di corsa (vv. 22-30)?",
+   "o": [
+    "Cercano di salire sul ponte per raggiungere Dante",
+    "Raccolgono da terra delle monete e le nascondono",
+    "Parlano fra loro in una lingua sconosciuta",
+    "Mordono chiunque, come maiali usciti dal porcile"
+   ],
+   "a": 3,
+   "s": "«Mordendo correvan di quel modo / che ’l porco quando del porcil si schiude» (vv. 26-27). Una azzanna Capocchio alla nuca."
+  },
+  {
+   "id": "c30.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa aveva fatto Gianni Schicchi (vv. 42-45)?",
+   "o": [
+    "Aveva ucciso Buoso Donati per prendere la sua casa",
+    "Si era finto un altro per dettare un testamento",
+    "Aveva rubato una mandria intera ai Donati",
+    "Aveva denunciato ingiustamente il proprio notaio"
+   ],
+   "a": 1,
+   "s": "«Falsificare in sé Buoso Donati, / testando e dando al testamento norma» (vv. 44-45). Si guadagnò la cavalla più bella."
+  },
+  {
+   "id": "c30.4",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa assomiglia maestro Adamo (vv. 49-57)?",
+   "o": [
+    "A un albero secco, con i rami piegati verso terra",
+    "A un liuto, perché ha il ventre enorme e il viso magro",
+    "A una botte vuota, che rotola giù per il pendio",
+    "A un tamburo dipinto, appoggiato contro la parete della bolgia"
+   ],
+   "a": 1,
+   "s": "«Fatto a guisa di lëuto» (v. 49). L’idropisia gli gonfia la pancia e gli fa tenere la bocca aperta per la sete."
+  },
+  {
+   "id": "c30.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale ricordo lo tormenta di più (vv. 64-69)?",
+   "o": [
+    "Quello del fuoco in cui è stato bruciato",
+    "Quello dei ruscelli freschi del Casentino",
+    "Quello del figlio che ha lasciato solo a Firenze",
+    "Quello della neve sulle montagne dell’Appennino"
+   ],
+   "a": 1,
+   "s": "«L’imagine lor vie più m’asciuga / che ’l male» (vv. 68-69). Ha sete, e vede sempre l’acqua."
+  },
+  {
+   "id": "c30.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale reato ha commesso (vv. 73-74 e 88-90)?",
+   "o": [
+    "Ha rubato i fiorini d’oro dalla chiesa di San Giovanni",
+    "Ha venduto dell’acqua facendola passare per una medicina",
+    "Ha prestato del denaro chiedendo interessi troppo alti",
+    "Ha coniato fiorini con una parte di metallo senza valore"
+   ],
+   "a": 3,
+   "s": "«Tre carati di mondiglia» (v. 90). Un fiorino doveva essere d’oro puro, cioè di ventiquattro carati."
+  },
+  {
+   "id": "c30.7",
+   "k": "mc",
+   "l": 3,
+   "q": "Che cosa darebbe pur di vedere all’Inferno i conti Guidi (vv. 76-78)?",
+   "o": [
+    "Il ricordo dei colli del Casentino",
+    "Metà della propria pena eterna",
+    "Tutti i fiorini che ha falsificato",
+    "Perfino l’acqua di Fonte Branda"
+   ],
+   "a": 3,
+   "s": "«Per Fonte Branda non darei la vista» (v. 78). La voglia di vendetta è più forte della sete."
+  },
+  {
+   "id": "c30.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i due che fumano accanto a lui (vv. 91-99)?",
+   "o": [
+    "Due medici che non hanno saputo curare la sua malattia",
+    "Due cuochi dei conti Guidi, condannati per un avvelenamento",
+    "Due soldati di Troia, bruciati insieme alla loro città",
+    "Due bugiardi famosi, una della Bibbia e uno della guerra di Troia"
+   ],
+   "a": 3,
+   "s": "«L’una è la falsa ch’accusò Gioseppo; / l’altr’ è ’l falso Sinon greco di Troia» (vv. 97-98)."
+  },
+  {
+   "id": "c30.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Come comincia la lite (vv. 100-108)?",
+   "o": [
+    "Maestro Adamo rifiuta di dividere con Sinone la sua acqua",
+    "La moglie di Putifarre accusa Sinone di essere un vile",
+    "Sinone dà un pugno a maestro Adamo, che lo ha nominato",
+    "Dante chiede ai due chi abbia commesso la colpa più grave"
+   ],
+   "a": 2,
+   "s": "«Col pugno li percosse l’epa croia. / Quella sonò come fosse un tamburo» (vv. 102-103)."
+  },
+  {
+   "id": "c30.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si rispondono i due litiganti (vv. 109-129)?",
+   "o": [
+    "Raccontano a turno la storia della propria vita",
+    "Ribattono colpo su colpo, rinfacciandosi colpe e malattie",
+    "Si scambiano delle scuse, e poi ricominciano a parlare",
+    "Cantano insieme una canzone per prendere in giro Virgilio"
+   ],
+   "a": 1,
+   "s": "«S’io dissi falso, e tu falsasti il conio» (v. 115). A ogni terzina ne risponde un’altra."
+  },
+  {
+   "id": "c30.11",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Virgilio si arrabbia con Dante (vv. 130-132)?",
+   "o": [
+    "Perché ha preso le parti di maestro Adamo",
+    "Perché si è allontanato senza il suo permesso",
+    "Perché ha riso ad alta voce dei due malati",
+    "Perché sta ad ascoltare incantato la lite"
+   ],
+   "a": 3,
+   "s": "«Ad ascoltarli er’ io del tutto fisso» (v. 130). «Voler ciò udire è bassa voglia» (v. 148)."
+  },
+  {
+   "id": "c30.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede a Dante dopo il rimprovero (vv. 133-144)?",
+   "o": [
+    "Cerca una scusa e dà la colpa a maestro Adamo",
+    "Si offende, e per un po’ non parla più con il maestro",
+    "Promette per iscritto di non ascoltare più nessuno",
+    "Si vergogna, non riesce a parlare, e Virgilio lo perdona"
+   ],
+   "a": 3,
+   "s": "«Maggior difetto men vergogna lava» (v. 142). La vergogna vale come una scusa."
+  },
+  {
+   "id": "c30.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Gianni Schicchi si finse un morto per dettare un falso testamento.",
+   "a": 1,
+   "s": "Falsificò «in sé Buoso Donati, / testando e dando al testamento norma» (vv. 44-45)."
+  },
+  {
+   "id": "c30.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Mastro Adamo può camminare per tutta la bolgia.",
+   "a": 0,
+   "s": "È così gonfio che non riesce a muoversi (vv. 82-84)."
+  },
+  {
+   "id": "c30.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Il fiorino autentico era d’oro puro, a ventiquattro carati.",
+   "a": 1,
+   "s": "Adamo ne coniò di falsi, «ch’avevan tre carati di mondiglia» (v. 90)."
+  },
+  {
+   "id": "c30.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio si diverte ad ascoltare la lite insieme a Dante.",
+   "a": 0,
+   "s": "Lo minaccia, «Or pur mira, / che per poco che teco non mi risso!» (vv. 131-132)."
+  },
+  {
+   "id": "c30.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali falsari compaiono nel canto?",
+   "o": [
+    [
+     "Gianni Schicchi, falsario di persona",
+     1
+    ],
+    [
+     "Mirra, falsaria di persona",
+     1
+    ],
+    [
+     "Capocchio, falsario di moneta",
+     0
+    ],
+    [
+     "Mastro Adamo, falsario di moneta",
+     1
+    ],
+    [
+     "Sinone, falsario di parola",
+     1
+    ]
+   ],
+   "s": "Capocchio è un alchimista, falsario di metalli, e viene morso da Gianni Schicchi (vv. 28-30)."
+  },
+  {
+   "id": "c30.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Quanti carati di metallo vile c’erano nei fiorini di mastro Adamo?",
+   "a": 3,
+   "s": "«Tre carati di mondiglia» (v. 90)."
+  },
+  {
+   "id": "c30.19",
+   "k": "br",
+   "l": 2,
+   "q": "La moneta di Firenze falsificata da mastro Adamo",
+   "a": [
+    "fiorini",
+    "fiorino",
+    "il fiorino"
+   ]
+  },
+  {
+   "id": "c30.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il greco che convinse i Troiani a prendere il cavallo",
+   "a": [
+    "Sinone",
+    "sinone"
+   ]
+  },
+  {
+   "id": "c30.21",
+   "k": "br",
+   "l": 2,
+   "q": "La terra dei ruscelli che mastro Adamo ricorda",
+   "a": [
+    "il Casentino",
+    "casentino"
+   ]
+  },
+  {
+   "id": "c30.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Impazzire di dolore",
+    "Il testamento del morto",
+    "Maestro Adamo",
+    "La rissa",
+    "Una vergogna che basta"
+   ],
+   "y": [
+    "vv. 1-21",
+    "vv. 22-45",
+    "vv. 46-90",
+    "vv. 91-129",
+    "vv. 130-148"
+   ]
+  },
+  {
+   "id": "c30.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 58-66.",
+   "fmt": "v",
+   "a": 58,
+   "b": 66,
+   "v": [
+    "«O voi che sanz’alcuna pena siete,",
+    "e non so io perché, nel mondo {{gramo}}»,",
+    "diss’elli a noi, «guardate e attendete",
+    "a la miseria del maestro {{Adamo}};",
+    "io ebbi, vivo, assai di quel ch’i’ volli,",
+    "e ora, lasso!, un gocciol d’acqua {{bramo}}.",
+    "Li ruscelletti che d’i verdi {{colli}}",
+    "del Casentin discendon giuso in {{Arno}},",
+    "faccendo i lor canali freddi e molli,"
+   ],
+   "alt": [
+    [
+     "Adamo",
+     "schiude"
+    ],
+    [
+     "gramo",
+     "lëuto"
+    ],
+    [
+     "gramo",
+     "richesto"
+    ],
+    [
+     "molli",
+     "risso"
+    ],
+    [
+     "dierno",
+     "tamburo"
+    ]
+   ],
+   "ex": [
+    "fallo",
+    "miglia",
+    "stato"
+   ]
+  },
+  {
+   "id": "c30.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 130-138.",
+   "fmt": "v",
+   "a": 130,
+   "b": 138,
+   "v": [
+    "Ad ascoltarli er’ io del tutto {{fisso}},",
+    "quando ’l maestro mi disse: «Or pur {{mira}},",
+    "che per poco che teco non mi {{risso}}!».",
+    "Quand’ io ’l senti’ a me parlar con ira,",
+    "volsimi verso lui con tal vergogna,",
+    "ch’ancor per la memoria mi si gira.",
+    "Qual è colui che suo dannaggio sogna,",
+    "che sognando desidera {{sognare}},",
+    "sì che quel ch’è, come non fosse, {{agogna}},"
+   ],
+   "alt": [
+    [
+     "Narcisso",
+     "ardiva"
+    ],
+    [
+     "gira",
+     "Narcisso"
+    ],
+    [
+     "Narcisso",
+     "basso"
+    ],
+    [
+     "parlare",
+     "amica"
+    ],
+    [
+     "sogna",
+     "cane"
+    ]
+   ],
+   "ex": [
+    "gramo",
+    "Narcisso",
+    "tolto"
+   ]
+  },
+  {
+   "id": "c30.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 22-30.",
+   "fmt": "v",
+   "a": 22,
+   "b": 30,
+   "v": [
+    "Ma né di Tebe furie né troiane",
+    "si vider mäi in alcun tanto {{crude}},",
+    "non punger bestie, nonché membra {{umane}},",
+    "quant’ io vidi in due ombre smorte e nude,",
+    "che mordendo correvan di quel {{modo}}",
+    "che ’l porco quando del porcil si {{schiude}}.",
+    "L’una giunse a Capocchio, e in sul nodo",
+    "del collo l’assannò, sì che, tirando,",
+    "grattar li fece il ventre al fondo {{sodo}}."
+   ],
+   "alt": [
+    [
+     "schiude",
+     "presto"
+    ],
+    [
+     "cane",
+     "antica"
+    ],
+    [
+     "sodo",
+     "insano"
+    ],
+    [
+     "nude",
+     "Batista"
+    ],
+    [
+     "modo",
+     "famiglia"
+    ]
+   ],
+   "ex": [
+    "disgrava",
+    "legate",
+    "squarcia"
+   ]
+  },
+  {
+   "id": "c30.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 34-42.",
+   "fmt": "v",
+   "a": 34,
+   "b": 42,
+   "v": [
+    "«Oh», diss’ io lui, «se l’altro non ti {{ficchi}}",
+    "li denti a dosso, non ti sia fatica",
+    "a dir chi è, pria che di qui si {{spicchi}}».",
+    "Ed elli a me: «Quell’è l’anima {{antica}}",
+    "di Mirra scellerata, che {{divenne}}",
+    "al padre, fuor del dritto amore, amica.",
+    "Questa a peccar con esso così {{venne}},",
+    "falsificando sé in altrui forma,",
+    "come l’altro che là sen va, sostenne,"
+   ],
+   "alt": [
+    [
+     "spicchi",
+     "demonio"
+    ],
+    [
+     "Schicchi",
+     "presto"
+    ],
+    [
+     "amica",
+     "gira"
+    ],
+    [
+     "venne",
+     "sognare"
+    ],
+    [
+     "sostenne",
+     "lëuto"
+    ]
+   ],
+   "ex": [
+    "volto",
+    "scusava",
+    "arrabbiate"
+   ]
+  },
+  {
+   "id": "c30.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 88-96 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "È colpa loro ({{per lor}}) se sto in una compagnia ({{famiglia}}) come questa: mi convinsero ({{m’indussero}}) a coniare ({{batter}}) i fiorini che avevano tre carati di metallo senza valore ({{mondiglia}})». E io a lui: «Chi sono i due poveretti ({{tapini}}) che fumano come mani bagnate d’inverno, stesi vicini vicini al tuo lato destro?». «Li trovai qui, e da allora non si sono girati», rispose, «quando caddi in questo burrone, e non credo che lo faranno mai per l’eternità."
+   ],
+   "alt": [
+    [
+     "vista",
+     "destri confini"
+    ],
+    [
+     "fisso",
+     "leppo"
+    ],
+    [
+     "t’accoglia",
+     "ti crepa"
+    ],
+    [
+     "testando",
+     "tuttavia"
+    ],
+    [
+     "l’assannò",
+     "fisso"
+    ],
+    [
+     "molli",
+     "vista"
+    ]
+   ],
+   "ex": [
+    "sostenne",
+    "mal nati",
+    "aguta"
+   ],
+   "a": 88,
+   "b": 96
+  },
+  {
+   "id": "c30.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 64-72 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "I ruscelletti che dai verdi colli del Casentino scendono giù in Arno, rendendo freschi e morbidi ({{molli}}) i loro letti ({{canali}}), mi stanno sempre davanti agli occhi, e non per niente ({{non indarno}}), perché la loro immagine mi asciuga molto più ({{vie più}}) della malattia che mi scava ({{mi discarno}}) il viso. La severa giustizia che mi tormenta ({{fruga}}) si serve del luogo in cui ho peccato per farmi sospirare di più."
+   ],
+   "alt": [
+    [
+     "forma",
+     "sostenne"
+    ],
+    [
+     "conio",
+     "m’indussero"
+    ],
+    [
+     "mondiglia",
+     "testando"
+    ],
+    [
+     "bramo",
+     "dannaggio"
+    ],
+    [
+     "arsura",
+     "sieti reo"
+    ],
+    [
+     "percosselo",
+     "sentiero"
+    ]
+   ],
+   "ex": [
+    "greppo",
+    "crucciata",
+    "venne"
+   ],
+   "a": 64,
+   "b": 72
+  },
+  {
+   "id": "c30.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Ed elli a me: «Quell’è l’anima antica / di Mirra scellerata, che divenne / al padre, fuor del dritto amore, amica.",
+     "E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito."
+    ],
+    [
+     "Questa a peccar con esso così venne, / falsificando sé in altrui forma, / come l’altro che là sen va, sostenne,",
+     "Arrivò a peccare con lui prendendo con l’inganno l’aspetto di un’altra, così come quello che se ne va laggiù ebbe il coraggio"
+    ],
+    [
+     "dicendo a lui: «Ancor che mi sia tolto / lo muover per le membra che son gravi, / ho io il braccio a tal mestiere sciolto».",
+     "Dicendogli: «Anche se non posso muovermi, per le membra che mi pesano, per un lavoro del genere il braccio ce l’ho sciolto»."
+    ],
+    [
+     "tu hai l’arsura e ’l capo che ti duole, / e per leccar lo specchio di Narcisso, / non vorresti a ’nvitar molte parole».",
+     "Tu hai la febbre che brucia e la testa che ti fa male, e per leccare lo specchio di Narciso, l’acqua, non avresti bisogno di molti inviti»."
+    ]
+   ],
+   "s": "I versi sono 37-39, 40-42, 106-108, 127-129."
+  },
+  {
+   "id": "c30.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "S’io fossi pur di tanto ancor leggero / ch’i’ potessi in cent’anni andare un’oncia, / io sarei messo già per lo sentiero,",
+    "cercando lui tra questa gente sconcia, / con tutto ch’ella volge undici miglia, / e men d’un mezzo di traverso non ci ha.",
+    "Io son per lor tra sì fatta famiglia; / e’ m’indussero a batter li fiorini / ch’avevan tre carati di mondiglia».",
+    "E io a lui: «Chi son li due tapini / che fumman come man bagnate ’l verno, / giacendo stretti a’ tuoi destri confini?».",
+    "«Qui li trovai – e poi volta non dierno –», / rispuose, «quando piovvi in questo greppo, / e non credo che dieno in sempiterno."
+   ],
+   "y": [
+    "vv. 82-84",
+    "vv. 85-87",
+    "vv. 88-90",
+    "vv. 91-93",
+    "vv. 94-96"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c30.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "_la leonessa e ’ leoncini_ al varco»;"
+   ],
+   "a": 8,
+   "s": "Il pazzo vede delle prede al posto della famiglia. La cavalla più bella è una signora, la pancia gonfia è una siepe.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c30.32",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la figura etimologica.",
+   "v": [
+    "«S’io dissi _falso,_ e tu _falsasti_ il conio»,"
+   ],
+   "a": 115,
+   "s": "Testamento e falso vengono ripetuti finché la parola stessa diventa sospetta.",
+   "f": "Figura etimologica"
+  },
+  {
+   "id": "c30.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "forsennata latrò _sì come cane;_"
+   ],
+   "a": 20,
+   "s": "Cane, maiale, liuto, mani che fumano, tamburo. I corpi dei falsari assomigliano a tutto, tranne che a corpi umani. L’ultimo paragone è per Dante, ed è fatto di un sogno.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c30.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "che disïava _scusarmi,_ e _scusava_ (v. 140)",
+     "Poliptoto"
+    ],
+    [
+     "ma _sì e più l’avei quando coniavi»._ (v. 111)",
+     "Ironia"
+    ],
+    [
+     "e per leccar _lo specchio di Narcisso,_ (v. 128)",
+     "Perifrasi"
+    ],
+    [
+     "ch’i’ potessi _in cent’anni andare un’oncia,_ (v. 83)",
+     "Iperbole"
+    ],
+    [
+     "_la leonessa e ’ leoncini_ al varco»; (v. 8)",
+     "Metafora"
+    ]
+   ]
+  },
+  {
+   "id": "c30.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Dante afferra Bocca degli Abati per i capelli",
+    "Il lago ghiacciato di Cocito",
+    "Ugolino nella torre, con i figli",
+    "Gianni Schicchi addenta Capocchio"
+   ],
+   "a": 3,
+   "im": "30-281",
+   "s": "Canto XXX, vv. 28-30."
+  },
+  {
+   "id": "c30.36",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "L’uscita, sotto le stelle",
+    "Maometto mostra la ferita",
+    "Mirra",
+    "Fialte incatenato"
+   ],
+   "a": 2,
+   "im": "30-283",
+   "s": "Canto XXX, vv. 37-39."
+  },
+  {
+   "id": "c30.37",
+   "k": "cru",
+   "l": 3,
+   "q": "Completa il cruciverba, canti XXVIII-XXXI.",
+   "g": {
+    "w": 13,
+    "h": 13,
+    "p": [
+     [
+      3,
+      "ANTEO",
+      "Il gigante che posa Dante e Virgilio sul fondo",
+      1,
+      1,
+      "o"
+     ],
+     [
+      5,
+      "CONTRAPPASSO",
+      "La parola usata da Bertran per definire il rapporto fra colpa e pena",
+      1,
+      3,
+      "o"
+     ],
+     [
+      6,
+      "SIENA",
+      "La città i cui abitanti sono presi in giro per la vanità",
+      0,
+      5,
+      "o"
+     ],
+     [
+      7,
+      "NEMBROT",
+      "Il re della torre di Babele",
+      4,
+      6,
+      "o"
+     ],
+     [
+      9,
+      "FIORINO",
+      "La moneta di Firenze falsificata da mastro Adamo",
+      4,
+      9,
+      "o"
+     ],
+     [
+      10,
+      "CORNO",
+      "Lo strumento suonato da Nembrot",
+      6,
+      11,
+      "o"
+     ],
+     [
+      1,
+      "BERTRAN",
+      "Il poeta provenzale che porta la testa come una lanterna",
+      4,
+      0,
+      "v"
+     ],
+     [
+      2,
+      "SINONE",
+      "Il greco che convinse i Troiani a prendere il cavallo",
+      12,
+      0,
+      "v"
+     ],
+     [
+      3,
+      "ALCHIMIA",
+      "La scienza che pretendeva di trasformare i metalli in oro",
+      1,
+      1,
+      "v"
+     ],
+     [
+      4,
+      "CASENTINO",
+      "La terra dei ruscelli che mastro Adamo ricorda",
+      10,
+      1,
+      "v"
+     ],
+     [
+      8,
+      "MOSCA",
+      "Il dannato che disse «Capo ha cosa fatta»",
+      6,
+      8,
+      "v"
+     ]
+    ]
+   }
+  }
+ ]
+}

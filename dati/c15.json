@@ -1,0 +1,1514 @@
+{
+ "n": 15,
+ "r": "XV",
+ "t": "Brunetto Latini",
+ "br": "Sull’argine del Flegetonte Dante incontra una schiera di anime. Uno gli tira il lembo della veste, e sotto il viso bruciato Dante riconosce Brunetto Latini, che era stato per lui un maestro. Camminano insieme, Dante sull’argine con la testa bassa, Brunetto sulla sabbia. Il maestro gli annuncia l’ostilità dei Fiorentini, e Dante lo ringrazia di avergli insegnato «come l’uom s’etterna». Poi Brunetto deve andare. Raccomanda il suo libro, il Tesoro, e corre via come chi vince la gara di Verona.",
+ "pt": [
+  "Il canto mette insieme l’affetto per il maestro e la condanna, senza cancellare né l’uno né l’altra.",
+  "Brunetto profetizza l’esilio, e Dante risponde di essere pronto ai colpi della Fortuna.",
+  "«Come l’uom s’etterna» indica la fama che viene dalle opere.",
+  "Dante usa il voi, un segno di rispetto che nell’Inferno riserva a pochissimi."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VII, terzo girone; gli argini di pietra del Flegetonte, in mezzo alla sabbia infuocata"
+  ],
+  [
+   "Custode",
+   "Nessuno"
+  ],
+  [
+   "Peccatori",
+   "Violenti contro la natura (sodomiti), in particolare uomini di Chiesa e letterati"
+  ],
+  [
+   "Pena",
+   "Camminano senza potersi fermare sotto la pioggia di fuoco; chi si arresta resta a terra cent’anni senza difendersi"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso l’alba"
+  ]
+ ],
+ "contr": "La pioggia di fuoco ricorda quella che nella Bibbia distrugge la città di Sodoma, da cui questi dannati prendono il nome, e la corrispondenza è quindi con il racconto della Genesi. Più difficile è spiegare perché debbano correre senza sosta. Benvenuto da Imola ci vedeva la forza di un’abitudine da cui non ci si riesce a staccare, ma il testo non lo dice, e conviene lasciare la domanda aperta.",
+ "intro": [
+  "Nel canto XV un uomo vivo cammina su un argine e un uomo morto, più in basso, gli cammina accanto nella sabbia rovente. Sono un allievo e il suo vecchio maestro, e nei minuti che hanno a disposizione si dicono le cose che di solito, fra un maestro e un allievo, restano sottintese.",
+  "Ci eravamo lasciati sull’orlo di un deserto su cui nevicava fuoco, con un ruscello rosso che lo attraversava dentro un letto di pietra. Virgilio aveva dato l’indicazione giusta, camminare sugli argini, perché lì le fiamme si spengono. Adesso siamo in cammino, la selva dei suicidi è già lontana alle nostre spalle, da una parte scorre l’acqua bollente e dall’altra c’è soltanto sabbia.",
+  "Nel canto precedente avevamo contato tre gruppi, i bestemmiatori distesi, gli usurai seduti e un terzo gruppo, il più numeroso, che camminava senza fermarsi. Oggi incontriamo questo. Sono i sodomiti, cioè uomini che avevano avuto rapporti con altri uomini, e la cultura del Medioevo considerava questi rapporti una violenza contro la natura. Noi la pensiamo diversamente, e ci torneremo con calma. Vi chiedo però di osservare fin da subito una cosa strana. Dante mette in questo luogo una persona a cui ha voluto molto bene, e per tutto il canto non fa un solo commento sulla sua colpa.",
+  "Quella persona si chiama Brunetto Latini. Era un notaio, e ai suoi tempi era fra i fiorentini più istruiti e più ascoltati. Aveva diretto la cancelleria del Comune, era stato mandato in missione presso il re di Castiglia, e nel 1260, mentre era in viaggio, aveva saputo che a Montaperti i ghibellini avevano vinto e che lui era stato bandito dalla sua città. Passò in Francia circa cinque anni d’esilio e li usò per scrivere, in francese, una grande enciclopedia, il Tresor, che vuol dire tesoro. Tornato a Firenze ebbe incarichi di primo piano fino alla morte, e un cronista, Giovanni Villani, ha scritto di lui che insegnò ai Fiorentini a parlare bene e a governarsi. Un uomo di lettere, impegnato in politica, esiliato, che in esilio scrive il suo libro più importante. Tenete a mente questo profilo, perché è anche quello di Dante."
+ ],
+ "parti": [
+  {
+   "t": "Le dighe e gli sguardi",
+   "bl": [
+    {
+     "a": 1,
+     "b": 12,
+     "p": "Adesso uno dei due argini di pietra ci porta via da lì, e il vapore del ruscello fa come un’ombra dall’alto, tanto che protegge dal fuoco sia l’acqua sia le sponde. Come i Fiamminghi, fra Wissant e Bruges, quando temono la marea che si lancia contro di loro, alzano una barriera perché il mare si ritiri; e come fanno i Padovani lungo il Brenta, per difendere i loro borghi e i loro castelli prima che sulle montagne arrivi il caldo, così erano fatti quegli argini, anche se il costruttore, chiunque fosse, non li aveva voluti né tanto alti né tanto larghi.",
+     "c": [
+      "Il canto comincia con un sopralluogo. Dante ha davanti un’opera del genio civile e vuole farcela vedere, perciò prende due cantieri veri del suo tempo. Nelle Fiandre, fra Wissant e Bruges, si alzavano le dighe contro la marea. Nel Veneto si rinforzavano gli argini del Brenta in primavera, prima che la neve delle montagne si sciogliesse e il fiume andasse in piena. Pochi fra i primi lettori di Firenze avevano visto il mare del Nord, molti però conoscevano mercanti che ci andavano per affari, e il paragone suonava come suona a noi il nome di un grande porto asiatico.",
+      "Le due similitudini cominciano allo stesso modo, «Quali Fiamminghi... e quali Padoan», con un’anafora che mette fianco a fianco due popoli lontani impegnati nella stessa fatica. Poi arriva una precisazione da tecnico. Gli argini dell’Inferno sono più bassi e più stretti, e chi li ha costruiti, «qual che si fosse, lo maestro», resta senza nome. Il lettore sa benissimo di chi si tratta, dato che sulla porta c’era scritto che questo luogo lo aveva fatto Dio. Dante però qui lo chiama «maestro», mastro costruttore, e pochi versi dopo la stessa parola tornerà buona per un altro genere di maestri.",
+      "La bassezza dell’argine serve al racconto. Se fosse alto come una diga fiamminga, chi cammina sopra e chi cammina sotto non potrebbero parlarsi. Così invece la testa di chi sta sulla sabbia arriva più o meno all’altezza della veste di chi sta sulla pietra, e un braccio che si allunga può afferrarne l’orlo."
+     ]
+    },
+    {
+     "a": 13,
+     "b": 21,
+     "p": "Eravamo già tanto distanti dalla selva che, se mi fossi girato, non sarei riuscito a distinguere dove fosse, quando ci venne incontro un gruppo di anime che seguiva l’argine, e ognuna ci scrutava come si fa la sera, quando ci si guarda fra passanti sotto la luna nuova; e stringevano gli occhi verso di noi come il vecchio sarto davanti alla cruna dell’ago.",
+     "c": [
+      "Provate a camminare in un sentiero di montagna in una notte senza luna, e capirete il primo paragone. Quando c’è la luna nuova il cielo è buio, e se qualcuno ci viene incontro lo fissiamo più a lungo di quanto permetterebbe la buona educazione, finché non abbiamo deciso chi è. Le anime fanno questo. Il fumo e i bagliori delle fiamme danno una luce incerta, e per riconoscere due sconosciuti bisogna aguzzare la vista.",
+      "Subito dopo la scena si restringe, dalla notte aperta a una stanza, e compare un vecchio sarto che cerca di infilare l’ago. Gli si vedono gli occhi socchiusi, il braccio teso, il filo che manca il bersaglio. Attilio Momigliano ha osservato che questa immagine domestica prepara la luce familiare dell’incontro che sta per arrivare. C’è anche un’altra finezza. Il sarto è un vecchio artigiano, uno che il mestiere lo ha insegnato ad altri e che adesso ci vede poco. Prima ancora di incontrare il maestro, ne abbiamo visto uno."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 21
+  },
+  {
+   "t": "Il riconoscimento",
+   "bl": [
+    {
+     "a": 22,
+     "b": 30,
+     "p": "Mentre quella compagnia mi osservava così, uno mi riconobbe, mi prese per l’orlo della veste e gridò: «Che meraviglia!». E io, quando tese il braccio verso di me, piantai gli occhi su quel volto cotto, e le bruciature non impedirono alla mia mente di capire chi fosse; e con la mano abbassata verso il suo viso risposi: «Voi siete qui, ser Brunetto?».",
+     "c": [
+      "Uno del gruppo si stacca, allunga il braccio, afferra la stoffa e grida. È il maestro che riconosce per primo l’allievo, e il suo grido è di gioia, «Qual maraviglia!», come quando si incontra un vecchio conoscente alla stazione. Per un momento Brunetto si dimentica del luogo in cui si trova.",
+      "Dante invece ci mette di più. Vede una mano, poi un viso «cotto», una parola da cucina che fa impressione proprio perché è così semplice, e deve attraversare le bruciature con lo sguardo. Il verbo «ficcaï» è energico, come se gli occhi dovessero scavare. Quando finalmente capisce, dice cinque parole, «Siete voi qui, ser Brunetto?», e in quelle cinque parole ci sono rispetto, affetto e sgomento. Il «voi» è un onore che nell’Inferno ha concesso soltanto a Farinata e a Cavalcante. «Ser» è il titolo dei notai. E il «qui», messo nel mezzo del verso, pesa più di tutto il resto. Voi, proprio voi, in questo posto.",
+      "C’è poi il gesto del v. 29, su cui i manoscritti non sono d’accordo. Nel nostro testo Dante abbassa «la mano» verso il volto di Brunetto, quasi una carezza che si ferma a mezz’aria. Altri, e fra questi Hollander, preferiscono leggere «la mia», cioè la mia faccia, e allora Dante si china verso di lui in segno di omaggio. Una mano tesa verso un viso bruciato oppure un viso che si abbassa accanto all’altro. In tutti e due i casi il corpo si muove prima delle parole."
+     ]
+    },
+    {
+     "a": 31,
+     "b": 45,
+     "p": "E lui: «Figlio mio, non ti dispiaccia se Brunetto Latino torna un po’ indietro insieme a te e lascia proseguire la fila». Gli dissi: «Ve lo chiedo con tutto il cuore; e se volete che mi metta seduto accanto a voi lo farò, se è d’accordo costui, perché viaggio con lui». «Figlio», disse, «chiunque di questo gregge si ferma anche un momento solo, poi giace per cento anni senza potersi fare schermo quando il fuoco lo colpisce. Perciò cammina: io ti verrò dietro, vicino ai tuoi panni, e poi riprenderò la mia compagnia, che va piangendo la sua pena senza fine». Io non avevo il coraggio di scendere dalla strada per camminargli a fianco, ma tenevo il capo basso, come chi procede con riverenza.",
+     "c": [
+      "Guardate come Brunetto chiede il permesso. Dice «non ti dispiaccia», e si nomina in terza persona, «Brunetto Latino», come se si vergognasse un poco. Il grande uomo di Stato, che parlava ai consigli della città, adesso domanda a un ragazzo se gli dà fastidio fare un pezzo di strada insieme. Dante risponde con una gentilezza che rischia di fare danni, offrendosi di sedersi, e Brunetto deve spiegargli la regola. Chi si ferma un solo istante resta a terra cento anni sotto il fuoco, e non gli è permesso nemmeno ripararsi con le mani.",
+      "La conversazione più affettuosa dell’Inferno si svolge quindi fra due persone che non possono fermarsi, né toccarsi, né camminare alla stessa altezza. Dante sta in alto, e per la prima volta la cosa lo imbarazza. Scendere non può, perché si brucerebbe, e allora piega la testa. L’allievo si trova più in alto del maestro e cerca di rimediare con il collo. Chi ha superato sul lavoro la persona che gli aveva insegnato il mestiere, magari diventandone il capo, conosce quella posizione scomoda.",
+      "Hollander segnala in questo punto un rimando molto raffinato. Anche Brunetto aveva scritto un poemetto, il Tesoretto, in cui raccontava di avere perso la strada in una selva dopo avere saputo della sconfitta di Montaperti, e anche là camminava «a capo chino». Dante prende il gesto dal libro del maestro e lo restituisce al maestro, e chi fra i primi lettori conosceva il Tesoretto se ne accorgeva."
+     ]
+    }
+   ],
+   "a": 22,
+   "b": 45
+  },
+  {
+   "t": "La valle e la stella",
+   "bl": [
+    {
+     "a": 46,
+     "b": 54,
+     "p": "Cominciò: «Quale sorte o quale destino ti conduce quaggiù prima del tuo ultimo giorno? E chi è costui che ti mostra la strada?». «Lassù, nella vita luminosa», gli risposi, «mi persi in una valle, quando la mia età non era ancora al culmine. Solo ieri mattina le voltai le spalle; costui mi apparve mentre ci stavo tornando dentro, e per questo cammino mi riporta a casa».",
+     "c": [
+      "Brunetto fa due domande, perché sei qui e chi è quell’uomo. Dante risponde bene alla prima e lascia cadere la seconda. Dice «questi», costui, e non fa il nome di Virgilio. Non sappiamo se sia una dimenticanza o una delicatezza. Dire a un vecchio maestro che adesso se ne ha un altro, e che l’altro è Virgilio, non è un annuncio facile da fare.",
+      "La risposta alla prima domanda è un riassunto del canto I in sei versi. C’era una valle, mi sono perso, ieri mattina ho cercato di uscirne, stavo ricadendoci, costui mi ha trovato. Poi c’è una parola di due lettere, «ca», casa, una forma abbreviata che si usava anche in Toscana e che nei dialetti del Nord è rimasta viva. In Ticino la si sente ancora. I commentatori antichi spiegano che la casa a cui Dante sta tornando è Dio. Forse è così, ma la scelta di una parola tanto domestica, detta a un concittadino, fa sentire anche l’altra casa, quella di Firenze, che fra poco gli verrà tolta."
+     ]
+    },
+    {
+     "a": 55,
+     "b": 60,
+     "p": "E lui a me: «Se tu vai dietro alla tua stella, non puoi mancare l’arrivo in un porto di gloria, se ho giudicato bene quando ero nella vita bella; e se non fossi morto così presto, vedendo il cielo tanto favorevole verso di te, ti avrei aiutato nella tua opera».",
+     "c": [
+      "Questa terzina è finita su molti diari e su molti biglietti di auguri, e merita di essere letta nel suo contesto. La metafora è quella del marinaio, che di notte si orienta con una stella e così raggiunge il porto. Si può intendere la stella come il talento di Dante, oppure, più alla lettera, come la costellazione dei Gemelli, sotto cui era nato e che secondo gli astrologi favoriva gli studi. Umberto Bosco preferiva la prima lettura, altri la seconda, e forse Brunetto, che di astrologia si intendeva, teneva insieme le due cose.",
+      "Quello che rende umana la frase è ciò che viene dopo. Il maestro dice «ben m’accorsi», me n’ero accorto, avevo visto giusto. E poi aggiunge il rimpianto, perché la morte è arrivata prima che potesse dargli una mano. Brunetto morì verso la fine del 1293, quando Dante aveva ventott’anni e stava per entrare in politica. C’è un momento della vita, più o meno alla vostra età, in cui sarebbe comodo avere accanto qualcuno che ha già fatto la strada. Dante quel qualcuno lo perse proprio allora.",
+      "Notate infine che i dannati, quando parlano della terra, la chiamano sempre con un aggettivo di luce. Qui troviamo «la vita serena» e «la vita bella», a sei versi di distanza. La prima la dice il vivo e la seconda il morto, e sulla bocca del morto l’aggettivo è più semplice."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 60
+  },
+  {
+   "t": "Fiesole e Firenze",
+   "bl": [
+    {
+     "a": 61,
+     "b": 69,
+     "p": "«Ma quel popolo ingrato e malvagio che nei tempi antichi scese da Fiesole, e ha ancora in sé qualcosa del monte e della roccia, ti diventerà ostile a causa del tuo agire onesto; ed è naturale, perché in mezzo ai sorbi che allappano non sta bene che maturi il dolce fico. Una vecchia voce che gira nel mondo li chiama ciechi; è gente avida, invidiosa e superba: cerca di tenerti pulito dalle loro abitudini».",
+     "c": [
+      "Cambia il tono. Il vecchio signore gentile di poco fa comincia a parlare come si parla in piazza, e quello che dice è una profezia travestita da sfogo. Per capirla serve una leggenda. Si raccontava che i Romani avessero distrutto Fiesole, sulla collina, perché aveva dato rifugio a Catilina, e che avessero fondato Firenze nella pianura, facendoci abitare insieme i vincitori e i vinti. Da allora nella stessa città vivrebbero due popoli, i discendenti dei Romani, nobili d’animo, e quelli dei Fiesolani, duri come la pietra da cui venivano. Brunetto aveva messo questa storia nel suo Tresor, e qui ripete quasi una pagina del proprio libro.",
+      "È una spiegazione comoda, perché permette di dividere i concittadini in buoni e cattivi secondo gli antenati, e ha il difetto di tutte le spiegazioni di questo tipo. Ogni valle ha la sua versione, e di solito il paese rozzo è quello dall’altra parte del fiume. Dante la usa come un’arma. Dice «del monte e del macigno», con la m che ritorna pesante, e poi passa alla frutta. Il sorbo è un alberello che fa bacche asprissime, di quelle che legano la bocca, mentre il fico è dolce, e nello stesso terreno non si trovano bene. Il fico, naturalmente, è lui.",
+      "Il verso più amaro è il 64. I Fiorentini gli diventeranno nemici «per tuo ben far», a causa del bene che avrà fatto. Dante sta raccontando la propria vicenda. Era stato priore nel 1300, aveva cercato di difendere l’autonomia della città dal papa Bonifacio VIII, e nel gennaio del 1302 fu condannato come un funzionario corrotto. Quando scrive questi versi l’esilio è già in corso da anni, e farselo annunciare da un uomo stimato da tutti, che era stato esiliato a sua volta, è un modo per farsi assolvere da un giudice autorevole.",
+      "I tre vizi, «avara, invidiosa e superba», li conoscete già. Sono gli stessi che Ciacco, nel canto VI, aveva chiamato le tre scintille che incendiano i cuori. L’epiteto di ciechi, «orbi», era invece un vecchio soprannome, e già gli antichi ne davano spiegazioni diverse. Boccaccio racconta che i Pisani avevano rifilato ai Fiorentini due colonne rotte, coperte di una bella stoffa rossa. Chi ha comprato qualcosa di usato su internet fidandosi delle fotografie può capire."
+     ]
+    },
+    {
+     "a": 70,
+     "b": 78,
+     "p": "«La tua sorte ti riserva tanto onore che entrambe le fazioni avranno fame di te; ma l’erba resterà distante dal caprone. Le bestie di Fiesole si mangino pure fra loro, e non tocchino la pianta, se nel loro letamaio ne nasce ancora qualcuna in cui torni a vivere il seme santo di quei Romani che vi restarono quando fu costruito il nido di tanta cattiveria».",
+     "c": [
+      "La profezia si fa più precisa. Le due parti, i Bianchi e i Neri, avranno «fame» di Dante. Si può intendere che vorranno sbranarlo oppure che vorranno averlo dalla loro, e in entrambi i casi la risposta è la stessa, l’erba starà lontana dal becco. Il becco è il caprone, e qualcuno fra di voi forse usa ancora questa parola. Dante dopo pochi anni di esilio ruppe davvero anche con i suoi compagni di partito, e preferì restare solo.",
+      "Contate gli animali e le piante in questi versi. Ci sono il caprone, l’erba, le bestie, lo strame, la pianta, il letame, il seme, il nido. Firenze, che era una delle città più ricche d’Europa, viene descritta come una stalla. In mezzo a tutto questo letame, però, c’è «la sementa santa», un seme che può ancora germogliare, e il riferimento è a chi si sente erede dei Romani. Catherine Keen ha notato che Dante riprende il mito civico tanto caro a Brunetto e lo rovescia con ironia, perché la gloriosa discendenza romana si è ridotta a una pianticella che cerca di non farsi mangiare.",
+      "Viene da chiedersi se Dante odi Firenze. Chi insulta così una città, di solito, non riesce a smettere di pensarci. Nel Paradiso, quando ormai sa che non tornerà, confesserà di sperare ancora che il poema gli riapra le porte di casa."
+     ]
+    }
+   ],
+   "a": 61,
+   "b": 78
+  },
+  {
+   "t": "Come l’uomo si fa eterno",
+   "bl": [
+    {
+     "a": 79,
+     "b": 87,
+     "p": "«Se ciò che chiedo fosse stato del tutto ascoltato», gli risposi, «voi non sareste ancora messo al bando dalla natura umana; perché ho fissa nella memoria, e adesso mi stringe il cuore, la vostra cara e buona immagine di padre, quando nel mondo, ogni tanto, mi insegnavate in che modo l’uomo si fa eterno; e quanto vi sia riconoscente, finché avrò vita, dovrà vedersi nella mia lingua».",
+     "c": [
+      "È la risposta dell’allievo, e vale la pena ascoltarla per intero ad alta voce. Se fosse dipeso da me, dice Dante, voi sareste ancora vivo. Per dire morto sceglie un eufemismo, «posto in bando», bandito dalla vita, e il bando è la pena che a Brunetto era già toccata e che toccherà a lui. Fra esiliati ci si capisce con una parola.",
+      "Al centro c’è il ricordo, «la cara e buona imagine paterna / di voi», con l’enjambement che isola «di voi» all’inizio del verso, dopo tre aggettivi affettuosi. Luigi Pietrobono li considerava la risposta al «figliuol» con cui Brunetto lo aveva chiamato. E c’è il verbo «m’accora», che vuol dire mi trafigge il cuore. Quella immagine bella e il volto bruciato che ha davanti sono la stessa persona, e Dante le vede insieme.",
+      "Poi viene il verso 85, «m’insegnavate come l’uom s’etterna». Che cosa insegnava, di preciso, Brunetto? Probabilmente non teneva lezioni regolari. Alcuni pensano a conversazioni e consigli, e «ad ora ad ora» fa pensare proprio a qualcosa di saltuario. L’argomento era la fama, cioè il modo in cui una persona, con le opere, con lo studio e con una vita spesa per la propria città, può essere ricordata quando non c’è più. «S’etterna» è un verbo riflessivo, e dice un’azione che si compie con le proprie forze.",
+      "Qui sta la tensione del canto. L’insegnamento era buono, Dante ne è riconoscente e lo dichiara davanti a tutti. Eppure il maestro che insegnava a diventare eterni si trova in un’eternità di altro genere, e quella gloria non gli è servita a evitarla. Per Dante la fama è una cosa preziosa e insufficiente, e il canto tiene insieme le due cose senza scegliere."
+     ]
+    },
+    {
+     "a": 88,
+     "b": 99,
+     "p": "«Quello che mi dite del cammino che mi aspetta lo annoto, e lo conservo con un altro testo, perché me lo commenti una donna che ne sarà capace, se arriverò da lei. Vorrei solo che vi fosse chiara una cosa: purché la coscienza non mi sgridi, sono pronto alla Fortuna, qualunque cosa voglia. Alle mie orecchie un simile acconto non giunge nuovo; perciò la Fortuna faccia girare la ruota come preferisce, e il contadino la zappa». Allora il mio maestro volse indietro il capo sul lato destro e mi guardò; poi disse: «Ascolta bene chi se lo segna».",
+     "c": [
+      "Dante si comporta come uno scolaro diligente. Prende appunti, mette questa profezia accanto a quelle di Ciacco e di Farinata e aspetta di farsele spiegare da Beatrice, la «donna che saprà». In realtà a spiegargliele, nel Paradiso, sarà un suo antenato, Cacciaguida, e conviene saperlo, perché il poema è stato scritto in molti anni e qualche piano è cambiato strada facendo.",
+      "Sul futuro ha poche parole e molto ferme. Una profezia del genere è un’«arra», una caparra, e l’ha già versata due volte. Se la coscienza non lo rimprovera, la Fortuna faccia il suo mestiere. Della ruota della Fortuna avevamo parlato nel canto VII, e qui Dante la mette accanto a un contadino che zappa. Sembrano due proverbi cuciti insieme, e il secondo riporta il primo a terra. Il destino gira, e intanto qualcuno lavora il campo.",
+      "A questo punto si ricorda di esistere anche Virgilio, che per tutto il canto ha camminato davanti in silenzio. Si volta e pronuncia una frase di cinque parole, «Bene ascolta chi la nota». Su che cosa volesse dire si discute da sette secoli. Per la maggior parte dei lettori è una lode, del genere ascolta bene chi tiene a mente quello che sente. Alcuni antichi ci sentivano piuttosto un avvertimento. Gianfranco Contini ha spiegato che notare può valere anche mettere in pratica, sicché ascolta davvero chi poi si comporta di conseguenza. È una frase che un docente può usare spesso, con risultati variabili."
+     ]
+    }
+   ],
+   "a": 79,
+   "b": 99
+  },
+  {
+   "t": "I compagni di Brunetto",
+   "bl": [
+    {
+     "a": 100,
+     "b": 114,
+     "p": "Non per questo smetto di discorrere con ser Brunetto camminando, e gli domando quali siano i suoi compagni più conosciuti e di maggior valore. E lui a me: «Di qualcuno è bene sapere; sugli altri sarà più lodevole tacere, perché per un discorso così lungo mancherebbe il tempo. In breve, sappi che furono tutti chierici e letterati importanti e molto celebri, macchiati in vita dello stesso peccato. In quella folla misera cammina Prisciano, e con lui Francesco d’Accorso; e avresti potuto vederci, se ti fosse venuta voglia di una rogna simile, colui che dal servo dei servi fu spostato dall’Arno al Bacchiglione, dove lasciò i nervi usati male».",
+     "c": [
+      "La frase di Virgilio avrebbe potuto chiudere la conversazione, ma Dante continua, e lo dice con una litote, «Né per tanto di men parlando vommi». Vuole sapere chi siano gli altri. Brunetto risponde come rispondono le persone prudenti quando si parla di colleghi. Di qualcuno si può dire, degli altri è meglio tacere, anche perché ci vorrebbe troppo tempo. Poi fa tre nomi, e uno lo fa senza farlo.",
+      "Il primo è Prisciano, vissuto nel VI secolo, l’autore della grammatica latina su cui studiavano tutti gli studenti del Medioevo. Nessuna fonte parla di una sua colpa di questo genere, e già Boccaccio se ne stupiva, tanto da pensare che il nome stesse per tutta la categoria dei maestri di grammatica. Il secondo è Francesco d’Accorso, professore di diritto a Bologna, chiamato anche in Inghilterra. Il terzo è un vescovo di Firenze, Andrea de’ Mozzi, che il papa Bonifacio VIII trasferì a Vicenza. Dante lo indica con due fiumi, dall’Arno al Bacchiglione, e il papa con il suo titolo più umile, «servo de’ servi», che riferito a Bonifacio suona come una frecciata.",
+      "In questi versi Brunetto parla della colpa con parole dure, «lerci», «tigna», e conviene fermarsi. Dante condivide la condanna del suo tempo e della sua Chiesa, per cui la sodomia era un peccato gravissimo. Su Brunetto non abbiamo né processi né accuse, e gli studiosi si chiedono da dove Dante prendesse la notizia. Qualcuno ha sostenuto che il peccato sia un altro. Per André Pézard sarebbe l’offesa alla lingua materna, dato che Brunetto scrisse il suo libro maggiore in francese, per Richard Kay una colpa politica. La maggioranza resta convinta che si parli proprio di omosessualità. Vale la pena aggiungere che nel Purgatorio, molto più avanti, Dante metterà gli omosessuali e gli eterosessuali nella stessa cornice, l’ultima, a un passo dal Paradiso terrestre, e saranno tutti salvi.",
+      "La storia successiva ci riguarda da vicino. A Ginevra, fra il 1560 e il 1569, ci furono quindici processi per omosessualità e sei condanne a morte. Nelle regioni della Svizzera dove arrivò il Codice di Napoleone, all’inizio dell’Ottocento, i rapporti fra adulti smisero di essere un reato, del tutto o in parte, mentre nella Svizzera tedesca la punibilità rimase. Il Codice penale svizzero, approvato nel 1938 ed entrato in vigore nel 1942, la tolse per tutti gli adulti, e dal primo luglio 2022 due persone dello stesso sesso possono sposarsi. Fra queste due date passano ottant’anni, la durata di una vita."
+     ]
+    }
+   ],
+   "a": 100,
+   "b": 114
+  },
+  {
+   "t": "Il libro e la corsa",
+   "bl": [
+    {
+     "a": 115,
+     "b": 124,
+     "p": "«Parlerei ancora; ma la compagnia e il discorso non possono allungarsi, perché scorgo laggiù levarsi dalla sabbia altro fumo. Sta venendo gente con cui non mi è permesso stare. Ti affido il mio Tesoro, in cui continuo a vivere, e non domando di più». Poi si girò, e parve uno di quelli che nella campagna di Verona gareggiano per il drappo verde; e fra loro parve chi vince, e non chi perde.",
+     "c": [
+      "Il tempo è finito. Si alza una nuvola di fumo, arriva un altro gruppo, e una regola che nessuno ci spiega vieta di mescolarsi. Brunetto ha ancora una frase da dire, e sceglie di raccomandare il suo libro. «Sieti raccomandato il mio Tesoro, / nel qual io vivo ancora, e più non cheggio». Non chiede una preghiera, che sarebbe inutile, né manda saluti alla famiglia. Ricorda che è autore di un’opera, e dice di viverci dentro.",
+      "Il titolo esatto è discusso. I più pensano al Tresor, l’enciclopedia in francese, mentre Hollander propende per il Tesoretto, il poemetto in italiano, che l’autore chiamava a sua volta Tesoro. Quello che conta per noi è la metonimia, l’autore che abita nel proprio libro. Quanti di voi avevano sentito nominare il Tresor prima di oggi? Brunetto vive ancora, aveva ragione, ma vive soprattutto in questi cento versi scritti dal suo allievo. La promessa del v. 87 è stata mantenuta.",
+      "Poi il maestro si volta e corre per raggiungere la sua fila. Dante potrebbe descrivere un vecchio nudo e ustionato che arranca nella sabbia, e gli regala invece una similitudine da stadio. A Verona si correva a piedi una gara che aveva per premio un panno verde. Esiste ancora. Si chiama Palio del Drappo Verde, fu interrotta alla fine del Settecento, è stata ripresa nel 2008 e si tiene in marzo; nel 2025 l’hanno portata a termine 239 persone, e gli organizzatori la presentano come la corsa a piedi più antica del mondo. A chi arrivava ultimo, ai tempi di Dante, toccava un gallo.",
+      "Brunetto sembra «quelli che vince, non colui che perde». Su quel «parve», ripetuto due volte, si sono scritte molte pagine. Sembra il vincitore, e in un certo senso è l’ultimo, perché la gara che conta l’ha persa. Oppure è l’occhio dell’allievo, che nel momento in cui il maestro se ne va lo vede ancora come lo vedeva da giovane, davanti a tutti. Il testo permette le due letture, e Dante si ferma qui senza aggiungere un commento. Di solito, quando una persona importante esce di scena, ci accorgiamo dopo di non averle detto tutto. Lui ha avuto la possibilità di inventarsi l’occasione."
+     ]
+    }
+   ],
+   "a": 115,
+   "b": 124
+  }
+ ],
+ "dom": [
+  {
+   "q": "Dante descrive gli sguardi delle anime con due similitudini (vv. 17-21). Che cosa hanno in comune, e quale delle due vi fa vedere meglio la scena?",
+   "r": "In entrambe qualcuno si sforza di vedere con poca luce o con la vista debole. La prima dà l’atmosfera, la seconda il gesto preciso degli occhi. Nota che un luogo così violento viene raccontato con immagini quotidiane e tranquille.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Rileggete i vv. 28-45. Da quali parole e da quali gesti si capisce il rispetto di Dante per Brunetto, e da quali l’affetto di Brunetto per Dante?",
+   "r": "Per Dante il «voi», il titolo «ser», l’offerta di sedersi, la testa china; per Brunetto «figliuol mio», ripetuto al v. 37, e il tono con cui chiede di accompagnarlo.",
+   "o": [
+    "Chiediti con quali parole, oggi, un allievo e un maestro di tirocinio si mostrano stima, e se il «lei» e il «tu» cambino qualcosa."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Dante non risponde alla domanda su Virgilio (vv. 48-54). Secondo voi perché?",
+   "r": "Il testo non lo spiega. Si può pensare alla fretta, alla delicatezza verso il vecchio maestro, al fatto che Virgilio ascolta. Interessa che i lettori si accorgano del silenzio confrontando la domanda del v. 48 con la risposta, e che distinguano fra ciò che il testo dice e ciò che noi supponiamo.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Brunetto divide i Fiorentini in discendenti dei Romani e discendenti dei Fiesolani (vv. 73-78). A che cosa serve, secondo voi, una spiegazione di questo genere, e quali rischi ha?",
+   "r": "Serve a spiegare le divisioni della città e a dare dignità a Dante, che si sente dalla parte dei giusti. Il rischio è attribuire i difetti all’origine e non alle scelte delle persone. Puoi cercare casi simili, anche scherzosi, come le rivalità fra paesi o fra cantoni, e distinguere lo scherzo dal pregiudizio.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Che cosa significa per voi «come l’uom s’etterna» (v. 85)? C’è un modo in cui una persona comune può lasciare qualcosa di sé?",
+   "r": "Nel canto si tratta della fama ottenuta con le opere e con una vita onesta. Puoi pensare a un mestiere insegnato, a un edificio costruito, a un figlio cresciuto, a un’idea. Conviene tornare al testo e chiedere se per Dante questa eternità basti, dato il luogo in cui Brunetto si trova.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Brunetto dice che di alcuni compagni «fia laudabile tacerci» (v. 104). Dante invece i nomi li scrive, compreso il suo. Che cosa pensate di questa scelta?",
+   "r": "Dante rende pubblica per sempre la colpa, vera o presunta, di una persona amata, e nello stesso tempo le dedica uno dei ritratti più affettuosi del poema.",
+   "o": [
+    "Prova a discutere se un autore abbia questo diritto, e confronta il caso con chi oggi racconta in un libro o in rete la vita privata di qualcuno che non può rispondere."
+   ],
+   "i": 5
+  },
+  {
+   "q": "Leggete gli ultimi quattro versi. Brunetto vi sembra un vincitore o uno sconfitto?",
+   "r": "A favore della vittoria ci sono le parole del v. 124 e il libro in cui continua a vivere; a favore della sconfitta il luogo, il volto bruciato, il verbo «parve». Nota che Dante sceglie di congedarlo con un’immagine di dignità, e chiediti che cosa dica questa scelta dei suoi sentimenti.",
+   "o": [],
+   "i": 6
+  },
+  {
+   "q": "Nella vostra formazione, a scuola o sul lavoro, c’è stata una persona che vi ha insegnato qualcosa di più del mestiere?",
+   "r": "La domanda chiede un’esperienza personale, e nessuno è obbligato a rispondere. Si può partire dal v. 84, che parla di un insegnamento dato «ad ora ad ora», cioè nei momenti liberi, e chiedere se le cose importanti si imparino durante le lezioni o a margine.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Si può voler bene a una persona e giudicarla severamente? Che cosa fa Dante in questo canto?",
+   "r": "Dante colloca Brunetto all’Inferno e gli mostra rispetto, gratitudine e dolore. Non giustifica e non accusa, tace. Puoi confrontare questo atteggiamento con quello verso Francesca e verso Farinata, e discutere se il silenzio di Dante sia un giudizio o una forma di delicatezza.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Brunetto affida il proprio ricordo a un libro. A che cosa affidiamo noi il nostro?",
+   "r": "Fotografie, messaggi, oggetti, lavori, figli, racconti degli altri.",
+   "o": [
+    "Chiediti quali di queste tracce dureranno cento anni e chi le leggerà, e osserva che Brunetto è sopravvissuto grazie a qualcun altro che ha parlato di lui."
+   ],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Ora cen porta l’un de’ duri margini;",
+  "e ’l fummo del ruscel di sopra aduggia,",
+  "sì che dal foco salva l’acqua e li argini.",
+  "Quali Fiamminghi tra Guizzante e Bruggia,",
+  "temendo ’l fiotto che ’nver’ lor s’avventa,",
+  "fanno lo schermo perché ’l mar si fuggia;",
+  "e quali Padoan lungo la Brenta,",
+  "per difender lor ville e lor castelli,",
+  "anzi che Carentana il caldo senta:",
+  "a tale imagine eran fatti quelli,",
+  "tutto che né sì alti né sì grossi,",
+  "qual che si fosse, lo maestro félli.",
+  "Già eravam da la selva rimossi",
+  "tanto, ch’i’ non avrei visto dov’era,",
+  "perch’io in dietro rivolto mi fossi,",
+  "quando incontrammo d’anime una schiera",
+  "che venian lungo l’argine, e ciascuna",
+  "ci riguardava come suol da sera",
+  "guardare uno altro sotto nuova luna;",
+  "e sì ver’ noi aguzzavan le ciglia",
+  "come ’l vecchio sartor fa ne la cruna.",
+  "Così adocchiato da cotal famiglia,",
+  "fui conosciuto da un, che mi prese",
+  "per lo lembo e gridò: «Qual maraviglia!».",
+  "E io, quando ’l suo braccio a me distese,",
+  "ficcaï li occhi per lo cotto aspetto,",
+  "sì che ’l viso abbrusciato non difese",
+  "la conoscenza süa al mio ’ntelletto;",
+  "e chinando la mano a la sua faccia,",
+  "rispuosi: «Siete voi qui, ser Brunetto?».",
+  "E quelli: «O figliuol mio, non ti dispiaccia",
+  "se Brunetto Latino un poco teco",
+  "ritorna ’n dietro e lascia andar la traccia».",
+  "I’ dissi lui: «Quanto posso, ven preco;",
+  "e se volete che con voi m’asseggia,",
+  "faròl, se piace a costui che vo seco».",
+  "«O figliuol», disse, «qual di questa greggia",
+  "s’arresta punto, giace poi cent’anni",
+  "sanz’arrostarsi quando ’l foco il feggia.",
+  "Però va oltre: i’ ti verrò a’ panni;",
+  "e poi rigiugnerò la mia masnada,",
+  "che va piangendo i suoi etterni danni».",
+  "Io non osava scender de la strada",
+  "per andar par di lui; ma ’l capo chino",
+  "tenea com’uom che reverente vada.",
+  "El cominciò: «Qual fortuna o destino",
+  "anzi l’ultimo dì qua giù ti mena?",
+  "e chi è questi che mostra ’l cammino?».",
+  "«Là sù di sopra, in la vita serena»,",
+  "rispuos’ io lui, «mi smarri’ in una valle,",
+  "avanti che l’età mia fosse piena.",
+  "Pur ier mattina le volsi le spalle:",
+  "questi m’apparve, tornand’ïo in quella,",
+  "e reducemi a ca per questo calle».",
+  "Ed elli a me: «Se tu segui tua stella,",
+  "non puoi fallire a glorïoso porto,",
+  "se ben m’accorsi ne la vita bella;",
+  "e s’io non fossi sì per tempo morto,",
+  "veggendo il cielo a te così benigno,",
+  "dato t’avrei a l’opera conforto.",
+  "Ma quello ingrato popolo maligno",
+  "che discese di Fiesole ab antico,",
+  "e tiene ancor del monte e del macigno,",
+  "ti si farà, per tuo ben far, nimico;",
+  "ed è ragion, ché tra li lazzi sorbi",
+  "si disconvien fruttare al dolce fico.",
+  "Vecchia fama nel mondo li chiama orbi;",
+  "gent’è avara, invidiosa e superba:",
+  "dai lor costumi fa che tu ti forbi.",
+  "La tua fortuna tanto onor ti serba,",
+  "che l’una parte e l’altra avranno fame",
+  "di te; ma lungi fia dal becco l’erba.",
+  "Faccian le bestie fiesolane strame",
+  "di lor medesme, e non tocchin la pianta,",
+  "s’alcuna surge ancora in lor letame,",
+  "in cui riviva la sementa santa",
+  "di que’ Roman che vi rimaser quando",
+  "fu fatto il nido di malizia tanta».",
+  "«Se fosse tutto pieno il mio dimando»,",
+  "rispuos’ io lui, «voi non sareste ancora",
+  "de l’umana natura posto in bando;",
+  "ché ’n la mente m’è fitta, e or m’accora,",
+  "la cara e buona imagine paterna",
+  "di voi quando nel mondo ad ora ad ora",
+  "m’insegnavate come l’uom s’etterna:",
+  "e quant’io l’abbia in grado, mentr’io vivo",
+  "convien che ne la mia lingua si scerna.",
+  "Ciò che narrate di mio corso scrivo,",
+  "e serbolo a chiosar con altro testo",
+  "a donna che saprà, s’a lei arrivo.",
+  "Tanto vogl’io che vi sia manifesto,",
+  "pur che mia coscïenza non mi garra,",
+  "ch’a la Fortuna, come vuol, son presto.",
+  "Non è nuova a li orecchi miei tal arra:",
+  "però giri Fortuna la sua rota",
+  "come le piace, e ’l villan la sua marra».",
+  "Lo mio maestro allora in su la gota",
+  "destra si volse in dietro e riguardommi;",
+  "poi disse: «Bene ascolta chi la nota».",
+  "Né per tanto di men parlando vommi",
+  "con ser Brunetto, e dimando chi sono",
+  "li suoi compagni più noti e più sommi.",
+  "Ed elli a me: «Saper d’alcuno è buono;",
+  "de li altri fia laudabile tacerci,",
+  "ché ’l tempo saria corto a tanto suono.",
+  "In somma sappi che tutti fur cherci",
+  "e litterati grandi e di gran fama,",
+  "d’un peccato medesmo al mondo lerci.",
+  "Priscian sen va con quella turba grama,",
+  "e Francesco d’Accorso anche; e vedervi,",
+  "s’avessi avuto di tal tigna brama,",
+  "colui potei che dal servo de’ servi",
+  "fu trasmutato d’Arno in Bacchiglione,",
+  "dove lasciò li mal protesi nervi.",
+  "Di più direi; ma ’l venire e ’l sermone",
+  "più lungo esser non può, però ch’i’ veggio",
+  "là surger nuovo fummo del sabbione.",
+  "Gente vien con la quale esser non deggio.",
+  "Sieti raccomandato il mio Tesoro,",
+  "nel qual io vivo ancora, e più non cheggio».",
+  "Poi si rivolse, e parve di coloro",
+  "che corrono a Verona il drappo verde",
+  "per la campagna; e parve di costoro",
+  "quelli che vince, non colui che perde."
+ ],
+ "gd": {
+  "q": "Come può Dante voler bene a Brunetto e metterlo all’Inferno?",
+  "b": "Dante distingue la persona dalla colpa. A Brunetto deve molto, e glielo dice con parole piene d’affetto. La colpa però, secondo la dottrina del suo tempo, porta alla dannazione, e nemmeno la gratitudine può cambiarla.",
+  "m": "Il rispetto si vede in ogni particolare. Dante usa il voi, cammina con «’l capo chino» (v. 44), ricorda la «cara e buona imagine paterna» (v. 83) e dice che, se dipendesse da lui, Brunetto sarebbe ancora vivo. Gli riconosce il merito più grande, avergli insegnato «come l’uom s’etterna» (v. 85), cioè come si conquista una vita oltre la morte con le opere. E tuttavia lo colloca fra i violenti contro natura, sulla sabbia rovente. Il giudizio morale segue la legge di Dio così come Dante la intende, l’affetto segue la storia vissuta. Tenere insieme le due cose senza attenuarne una è il modo in cui la Commedia rispetta la complessità delle persone.",
+  "a": "Il canto lavora sulla sproporzione fra il luogo e il tono. Nella pioggia di fuoco si svolge una conversazione garbata, piena di formule di cortesia, fra un notaio e il suo antico allievo. Brunetto Latini era stato cancelliere del Comune, ambasciatore, autore del Trésor in francese e del Tesoretto in versi, l’uomo che aveva insegnato ai Fiorentini la retorica e la politica. Dante gli attribuisce una paternità intellettuale, e la profezia sull’esilio è affidata a lui come a uno che ha titolo per parlare.\n\nIl giudizio si insinua nei dettagli. Brunetto insegna a eternarsi con la fama, e il lettore, guardando dove si trova, misura quanto poco basti. L’immagine del verso finale è ambigua, «e parve di costoro / quelli che vince, non colui che perde» (vv. 123-124). Sembra il vincitore, e sta correndo nudo per raggiungere la sua schiera di dannati. L’ultima preghiera riguarda un libro, «nel qual io vivo ancora» (v. 120). Per lui la sopravvivenza è letteraria. Dante sta scrivendo un libro che vuole condurre a un’altra eternità, e il congedo dal maestro è anche una presa di distanza.\n\nLa natura della colpa è stata discussa. La lettura tradizionale parla di sodomia, e dal testo si ricava dalla pioggia di fuoco e dalla legge di Sodoma. Alcuni studiosi hanno proposto altre ipotesi, come una violenza contro la lingua materna, per avere scritto in francese, o contro l’Impero, perché le fonti non confermano la colpa. Oggi consideriamo l’orientamento sessuale di una persona in tutt’altro modo, e conviene ricordare che Dante giudica con le categorie del suo secolo. Quello che resta vivo è la domanda sul debito verso i maestri, e su come si possa essere grati a qualcuno senza approvarne tutto."
+ },
+ "noti": [
+  {
+   "a": 55,
+   "b": 66,
+   "p": "E lui a me: «Se segui la tua stella, arriverai di sicuro a un porto glorioso, se ho visto bene quando ero nella vita bella. E se non fossi morto troppo presto, vedendo che il cielo ti era così favorevole, ti avrei incoraggiato nella tua opera. Ma quel popolo ingrato e cattivo, che tanto tempo fa scese da Fiesole e conserva ancora qualcosa della montagna e della roccia, ti diventerà nemico perché ti comporti bene. Ed è logico, perché in mezzo ai sorbi aspri non può crescere e dare frutti un fico dolce».",
+   "s": "Brunetto parla come un padre. Prima incoraggia Dante con l’immagine della navigazione, in cui la stella indica il talento e il porto la gloria. Poi gli annuncia l’ostilità di Firenze. La causa sta nelle virtù di Dante, e il paragone fra i sorbi, frutti che legano la bocca, e il fico dolce spiega che fra persone troppo diverse non può esserci accordo. Il tono passa dall’affetto allo sdegno nel giro di una terzina. La predizione si aggiunge a quelle di Ciacco e di Farinata."
+  },
+  {
+   "a": 79,
+   "b": 87,
+   "p": "«Se quello che desidero fosse stato esaudito», gli risposi, «voi non sareste ancora stato allontanato dalla vita. Perché nella memoria ho impressa, e adesso mi fa soffrire, la cara e buona immagine di voi, simile a un padre, quando nel mondo, di tanto in tanto, mi insegnavate come l’uomo diventa eterno. E quanto io ve ne sia grato, finché vivo, si dovrà capire dalle mie parole».",
+   "s": "Dante risponde con gratitudine e con dolore. Dice che la morte è un esilio dalla vita, e usa la stessa parola, bando, che fra poco toccherà a lui. Il verbo «m’accora» tiene insieme l’affetto di allora e la pena di adesso, perché quell’immagine paterna ha davanti il volto bruciato. Il verso 85 riassume l’insegnamento di Brunetto, che è la fama ottenuta con le opere e con una vita degna. La gloria terrena però non lo ha salvato, e Dante la considera importante e insieme insufficiente."
+  }
+ ],
+ "parole": [
+  [
+   "«Se tu segui tua stella» (v. 55)",
+   "l’incoraggiamento di Brunetto a Dante, perché assecondi il proprio talento",
+   "si usa, spesso nella forma «segui la tua stella», per invitare qualcuno a credere nelle proprie capacità"
+  ],
+  [
+   "«come l’uom s’etterna» (v. 85)",
+   "l’insegnamento di Brunetto, la fama che nasce dalle opere",
+   "si cita a proposito di un insegnamento che lascia un segno per tutta la vita"
+  ]
+ ],
+ "aned": [
+  [
+   "I processi di Ginevra (1560-1569), il Codice napoleonico, la riforma del diritto penale svizzero; la depenalizzazione del 1942 e il matrimonio dal 1° luglio 2022",
+   "Dizionario storico della Svizzera, «Omosessualità»; swissinfo, votazione del 2021; swissinfo, i diritti LGBTIQ"
+  ],
+  [
+   "Il Palio del Drappo Verde di Verona, interrotto alla fine del Settecento e ripreso nel 2008; 239 arrivati nel 2025",
+   "runinternational.eu; Nicola Martellozzo, «Coloro che corrono a Verona il drappo verde», 2020"
+  ],
+  [
+   "Il grande porto asiatico, il sentiero senza luna, l’incontro alla stazione, l’allievo che diventa capo, «ca» nei dialetti, i paesi dall’altra parte del fiume, l’acquisto di oggetti usati",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "Dalle note e dalle schede dell’edizione SEI vengono le dighe e il Brenta, le citazioni di Benvenuto, Boccaccio, Momigliano, Pietrobono, Bosco e Contini (questi autori sono quindi letti attraverso la SEI), la leggenda di Fiesole, il soprannome di orbi, l’osservazione che la domanda su Virgilio resta senza risposta. Dalle note del Dante Lab vengono la variante del v. 29, il «capo chino» del Tesoretto, le ipotesi di Pézard e di Kay, la discussione sul titolo del Tesoro, il gallo per l’ultimo arrivato, la doppia lettura di «parve». Da Giorgio Inglese vengono i dati biografici e l’assenza di documenti su una colpa di Brunetto. Da Catherine Keen viene il rovesciamento ironico del mito di Firenze romana. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Al v. 29 «la mano» oppure «la mia». Ai vv. 71-72 la fame delle due parti come odio, secondo la spiegazione più seguita, oppure come desiderio di averlo con sé. Al v. 99 la frase di Virgilio come lode o come avvertimento. Al v. 119 il Tresor o il Tesoretto.",
+ "coll": "Ciacco in Inf. VI, 73-75; la Fortuna in Inf. VII, 61-96; Farinata in Inf. X; Cacciaguida in Par. XV-XVII; la speranza di tornare a Firenze in Par. XXV, 1-9; la cornice dei lussuriosi in Purg. XXVI. Il canto XVI continua nello stesso girone, con un altro gruppo di Fiorentini.",
+ "bib": [
+  "Note a Inferno XV, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Giorgio Inglese, «Latini, Brunetto», in Dizionario Biografico degli Italiani, vol. 64, 2005 (treccani.it).",
+  "Catherine Keen, «Parlando vommi con ser Brunetto (Inf. XV 100-101). Dante in dialogo con Brunetto Latini», University College London (discovery.ucl.ac.uk).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "Ora uno dei due argini di pietra (*duri margini*) ci porta via di lì; e il fumo del ruscello fa ombra dall’alto (*di sopra aduggia*), così che mette al riparo (*salva*) dal fuoco l’acqua e le sponde.",
+  "Come i Fiamminghi fra Wissant (*Guizzante*) e Bruges (*Bruggia*), per paura della marea (*fiotto*) che gli si avventa contro, costruiscono la diga (*schermo*) che fa indietreggiare il mare (*si fuggia*);",
+  "e come fanno i Padovani lungo la Brenta, per proteggere le loro città (*ville*) e i loro castelli, prima che la Carinzia (*Carentana*) senta il caldo e le nevi si sciolgano:",
+  "quegli argini erano fatti su questo modello (*A tale imagine*), anche se il costruttore (*maestro*), chiunque sia stato, non li fece (*félli*) così alti né così grossi.",
+  "Ci eravamo già allontanati (*rimossi*) dalla selva tanto che non avrei più visto dov’era, nemmeno se (*perch’io*) mi fossi girato indietro,",
+  "quando incontrammo una schiera di anime che veniva costeggiando l’argine (*lungo l’argine*), e ciascuna ci fissava come di sera si usa (*suol*)",
+  "guardarsi l’un l’altro quando c’è la luna nuova; e stringevano gli occhi (*aguzzavan le ciglia*) verso di noi, come fa il vecchio sarto per infilare l’ago (*ne la cruna*).",
+  "Osservato così (*adocchiato*) da quella compagnia (*famiglia*), fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!».",
+  "E io, quando allungò il braccio verso di me, fissai gli occhi (*ficcaï li occhi*) sul suo aspetto cotto dal fuoco, così che il viso bruciato (*abbrusciato*) non impedì (*non difese*)",
+  "alla mia mente di riconoscerlo (*la conoscenza süa*); e, abbassando la mano (*la mano*) verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?».",
+  "E lui: «Figlio mio, non ti dispiaccia se Brunetto Latino torna un po’ indietro con te e lascia andare avanti la sua fila (*traccia*)».",
+  "Gli dissi: «Ve ne prego (*ven preco*) con tutte le mie forze (*Quanto posso*); e se volete che mi sieda (*m’asseggia*) con voi, lo farò, se piace a costui, visto che sono con lui (*vo seco*)».",
+  "«Figlio», disse, «chi di questo gregge (*greggia*) si ferma anche un istante (*punto*), resta poi steso per cento anni senza potersi riparare (*arrostarsi*) quando il fuoco lo colpisce (*feggia*).",
+  "Perciò va’ avanti: io ti camminerò accanto, più in basso (*a’ panni*), e poi raggiungerò la mia compagnia (*masnada*), che piange le sue pene eterne (*etterni danni*)».",
+  "Io non osavo scendere dalla strada per andare al suo stesso livello (*par di lui*); ma tenevo la testa bassa (*’l capo chino*), come chi cammina con rispetto (*reverente*).",
+  "Cominciò: «Quale caso o quale destino ti porta quaggiù prima dell’ultimo giorno? E chi è quest’uomo che ti indica il cammino?».",
+  "«Lassù di sopra, nella vita luminosa (*serena*)», gli risposi, «mi sono perso (*mi smarri’*) in una valle, prima che la mia età fosse compiuta (*piena*).",
+  "Soltanto ieri mattina (*Pur ier mattina*) le ho voltato le spalle: lui mi apparve mentre ci stavo ricadendo (*tornand’ïo in quella*), e per questa strada mi riconduce a casa (*a ca*)».",
+  "E lui a me: «Se segui la tua stella, non puoi mancare (*fallire*) un porto pieno di gloria, se ho capito bene (*ben m’accorsi*) quando ero nella vita bella;",
+  "e se non fossi morto così presto (*per tempo*), vedendo che il cielo ti era tanto favorevole (*benigno*), ti avrei dato sostegno (*conforto*) nella tua opera.",
+  "Ma quel popolo ingrato e malvagio (*maligno*), che anticamente (*ab antico*) scese da Fiesole e sa ancora di montagna e di pietra (*macigno*),",
+  "ti diventerà nemico proprio perché agisci bene (*per tuo ben far*); ed è logico (*è ragion*), perché fra i sorbi aspri (*lazzi sorbi*) non è giusto che dia frutti il dolce fico.",
+  "Un vecchio detto nel mondo li chiama ciechi (*orbi*); è gente avara, invidiosa e superba: fa’ in modo di ripulirti (*ti forbi*) dalle loro abitudini.",
+  "Tanto è l’onore che la sorte (*fortuna*) ha in serbo per te, che sia gli uni sia gli altri avranno fame di te; ma l’erba starà lontana dal caprone (*becco*).",
+  "Le bestie fiesolane facciano lettiera (*strame*) di sé stesse e non tocchino la pianta, se nel loro letame (*letame*) ne spunta (*surge*) ancora qualcuna",
+  "nella quale riviva il seme santo di quei Romani che rimasero lì quando fu costruito il nido di tanta cattiveria (*malizia*)».",
+  "«Se la mia preghiera (*dimando*) fosse stata esaudita per intero (*tutto pieno*)», gli risposi, «voi non sareste ancora stato cacciato (*posto in bando*) dalla vita umana;",
+  "perché nella memoria ho impressa (*fitta*), e adesso mi stringe il cuore (*m’accora*), la cara e buona immagine paterna di voi, quando nel mondo, di tanto in tanto (*ad ora ad ora*),",
+  "mi insegnavate come l’uomo si rende eterno (*s’etterna*); e quanto ve ne sono grato (*l’abbia in grado*), finché vivo, è giusto che si capisca (*si scerna*) dalle mie parole.",
+  "Ciò che raccontate del mio futuro (*mio corso*) lo scrivo nella memoria, e lo tengo da parte (*serbolo*), insieme ad altre parole, perché lo spieghi (*chiosar*) una donna che saprà farlo, se arrivo fino a lei.",
+  "Voglio però che vi sia chiaro (*manifesto*) questo: purché la coscienza non mi rimproveri (*non mi garra*), sono pronto (*presto*) a ciò che la Fortuna vuole.",
+  "Alle mie orecchie un annuncio (*arra*) di questo tipo non è nuovo; perciò la Fortuna giri la sua ruota come le pare, e il contadino la sua zappa (*marra*)».",
+  "Allora il mio maestro si girò indietro dalla parte destra (*gota destra*) e mi guardò; poi disse: «Ascolta bene chi ne prende nota (*la nota*)».",
+  "Non per questo (*Né per tanto*) smetto di parlare con ser Brunetto mentre cammino (*vommi*), e gli chiedo quali dei suoi compagni sono più conosciuti (*noti*) e più importanti (*sommi*).",
+  "E lui a me: «È bene sapere di qualcuno; degli altri sarà meglio tacere, perché il tempo sarebbe corto per un discorso così lungo (*tanto suono*).",
+  "In breve (*In somma*), sappi che furono tutti uomini di Chiesa (*cherci*) e letterati grandi e di grande fama, sporchi (*lerci*) al mondo di uno stesso peccato.",
+  "Con quella folla infelice (*grama*) se ne va Prisciano, e anche Francesco d’Accorso; e se avessi avuto voglia di una simile rogna (*tigna*),",
+  "potevi vedere quello che dal papa (*servo de’ servi*) fu spostato (*trasmutato*) dall’Arno al Bacchiglione, cioè da Firenze a Vicenza, dove lasciò i nervi tesi al male (*mal protesi nervi*).",
+  "Direi di più; ma la strada insieme (*’l venire*) e il discorso (*sermone*) non possono durare oltre, perché vedo alzarsi là dal sabbione un fumo nuovo.",
+  "Arriva gente con cui non devo (*deggio*) stare. Ti raccomando (*Sieti raccomandato*) il mio Tesoro, nel quale vivo ancora, e non chiedo (*non cheggio*) altro».",
+  "Poi si voltò, e sembrò uno di quelli che a Verona, in campagna, corrono per il drappo verde; e fra questi sembrò",
+  "quello che vince, e non quello che perde."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=9oqxqrhxfMA",
+  "b": [
+   [
+    "Lettura del canto, 27 luglio 2012 (9 min)",
+    "https://www.youtube.com/watch?v=0GTMxKgU5Sg"
+   ]
+  ]
+ },
+ "img": [
+  [
+   "15-155",
+   28,
+   30,
+   "Dante riconosce Brunetto Latini"
+  ]
+ ],
+ "fig": [
+  [
+   "Anafora",
+   4,
+   7,
+   [
+    "_Quali_ Fiamminghi tra Guizzante e Bruggia,",
+    "temendo ’l fiotto che ’nver’ lor s’avventa,",
+    "fanno lo schermo perché ’l mar si fuggia;",
+    "_e quali_ Padoan lungo la Brenta,"
+   ],
+   "«Quali... e quali» mette in fila due popoli che combattono contro l’acqua; «parve... e parve» ci fa guardare due volte Brunetto che corre."
+  ],
+  [
+   "Similitudine",
+   4,
+   10,
+   [
+    "_Quali Fiamminghi_ tra Guizzante e Bruggia,",
+    "temendo ’l fiotto che ’nver’ lor s’avventa,",
+    "fanno lo schermo perché ’l mar si fuggia;",
+    "_e quali Padoan_ lungo la Brenta,",
+    "per difender lor ville e lor castelli,",
+    "anzi che Carentana il caldo senta:",
+    "_a tale imagine_ eran fatti quelli,"
+   ],
+   "Dante spiega l’Inferno con le dighe del Nord, la luna nuova, il sarto che infila l’ago, la corsa di Verona. Il paragone avvicina un luogo impossibile all’esperienza di chi legge."
+  ],
+  [
+   "Similitudine",
+   18,
+   21,
+   [
+    "ci riguardava _come suol da sera_",
+    "guardare uno altro sotto nuova luna;",
+    "e sì ver’ noi aguzzavan le ciglia",
+    "_come ’l vecchio sartor fa ne la cruna._"
+   ],
+   "Dante spiega l’Inferno con le dighe del Nord, la luna nuova, il sarto che infila l’ago, la corsa di Verona. Il paragone avvicina un luogo impossibile all’esperienza di chi legge."
+  ],
+  [
+   "Enjambement",
+   23,
+   24,
+   [
+    "fui conosciuto da un, che _mi prese_",
+    "_per lo lembo_ e gridò: «Qual maraviglia!»."
+   ],
+   "La mano di Brunetto arriva all’inizio del verso, come una sorpresa; nel ricordo, «di voi» riceve tutto il peso dell’affetto."
+  ],
+  [
+   "Apostrofe",
+   31,
+   31,
+   [
+    "E quelli: _«O figliuol mio,_ non ti dispiaccia"
+   ],
+   "Brunetto chiama Dante figlio due volte, e l’affetto passa prima della notizia sulla pena."
+  ],
+  [
+   "Apostrofe",
+   37,
+   37,
+   [
+    "_«O figliuol»,_ disse, «qual di questa greggia"
+   ],
+   "Brunetto chiama Dante figlio due volte, e l’affetto passa prima della notizia sulla pena."
+  ],
+  [
+   "Similitudine",
+   44,
+   45,
+   [
+    "per andar par di lui; ma ’l capo chino",
+    "tenea _com’uom che reverente vada._"
+   ],
+   "Dante spiega l’Inferno con le dighe del Nord, la luna nuova, il sarto che infila l’ago, la corsa di Verona. Il paragone avvicina un luogo impossibile all’esperienza di chi legge."
+  ],
+  [
+   "Metafora",
+   55,
+   56,
+   [
+    "Ed elli a me: «Se tu segui _tua stella,_",
+    "non puoi fallire a _glorïoso porto,_"
+   ],
+   "La vita di Dante è una navigazione guidata da una stella. Firenze è un frutteto cattivo, un letamaio, un nido, e Dante è il fico, l’erba, la pianta che ci è cresciuta per sbaglio."
+  ],
+  [
+   "Allitterazione",
+   63,
+   63,
+   [
+    "e tiene ancor _del monte e del macigno,_"
+   ],
+   "La durezza dei Fiesolani si sente anche nel suono, con la m che ritorna in due parole di pietra."
+  ],
+  [
+   "Antitesi",
+   64,
+   64,
+   [
+    "ti si farà, _per tuo ben far, nimico;_"
+   ],
+   "Il bene fatto da Dante gli procurerà dei nemici; Brunetto sembra vincere proprio mentre scappa."
+  ],
+  [
+   "Metafora",
+   65,
+   66,
+   [
+    "ed è ragion, ché tra li _lazzi sorbi_",
+    "si disconvien fruttare al _dolce fico._"
+   ],
+   "La vita di Dante è una navigazione guidata da una stella. Firenze è un frutteto cattivo, un letamaio, un nido, e Dante è il fico, l’erba, la pianta che ci è cresciuta per sbaglio."
+  ],
+  [
+   "Enumerazione",
+   68,
+   68,
+   [
+    "gent’è _avara, invidiosa e superba:_"
+   ],
+   "Tre aggettivi bastano per il ritratto morale dei Fiorentini. Sono gli stessi tre vizi elencati da Ciacco nel canto VI."
+  ],
+  [
+   "Metafora",
+   71,
+   74,
+   [
+    "che l’una parte e l’altra _avranno fame_",
+    "di te; ma _lungi fia dal becco l’erba._",
+    "Faccian le _bestie fiesolane_ strame",
+    "di lor medesme, e _non tocchin la pianta,_"
+   ],
+   "La vita di Dante è una navigazione guidata da una stella. Firenze è un frutteto cattivo, un letamaio, un nido, e Dante è il fico, l’erba, la pianta che ci è cresciuta per sbaglio."
+  ],
+  [
+   "Metafora",
+   76,
+   78,
+   [
+    "in cui riviva la _sementa santa_",
+    "di que’ Roman che vi rimaser quando",
+    "fu fatto il _nido di malizia tanta»._"
+   ],
+   "La vita di Dante è una navigazione guidata da una stella. Firenze è un frutteto cattivo, un letamaio, un nido, e Dante è il fico, l’erba, la pianta che ci è cresciuta per sbaglio."
+  ],
+  [
+   "Eufemismo",
+   80,
+   81,
+   [
+    "rispuos’ io lui, «voi non sareste ancora",
+    "_de l’umana natura posto in bando;_"
+   ],
+   "Dante evita la parola morte e parla di un uomo mandato in esilio dalla vita."
+  ],
+  [
+   "Enjambement",
+   83,
+   84,
+   [
+    "la cara e buona _imagine paterna_",
+    "_di voi_ quando nel mondo ad ora ad ora"
+   ],
+   "La mano di Brunetto arriva all’inizio del verso, come una sorpresa; nel ricordo, «di voi» riceve tutto il peso dell’affetto."
+  ],
+  [
+   "Perifrasi",
+   90,
+   90,
+   [
+    "a _donna che saprà,_ s’a lei arrivo."
+   ],
+   "Beatrice e il papa Bonifacio VIII sono indicati senza il nome, il secondo con il titolo più umile che ha."
+  ],
+  [
+   "Litote",
+   100,
+   101,
+   [
+    "_Né per tanto di men parlando_ vommi",
+    "con ser Brunetto, e dimando chi sono"
+   ],
+   "La frase di Virgilio non basta a interrompere il colloquio, e Dante lo dice con una negazione."
+  ],
+  [
+   "Perifrasi",
+   112,
+   112,
+   [
+    "colui potei che dal _servo de’ servi_"
+   ],
+   "Beatrice e il papa Bonifacio VIII sono indicati senza il nome, il secondo con il titolo più umile che ha."
+  ],
+  [
+   "Metonimia",
+   113,
+   113,
+   [
+    "fu trasmutato _d’Arno in Bacchiglione,_"
+   ],
+   "I fiumi stanno per le città, Firenze e Vicenza; il libro sta per l’uomo che lo ha scritto."
+  ],
+  [
+   "Metonimia",
+   119,
+   120,
+   [
+    "Sieti raccomandato _il mio Tesoro,_",
+    "_nel qual io vivo ancora,_ e più non cheggio»."
+   ],
+   "I fiumi stanno per le città, Firenze e Vicenza; il libro sta per l’uomo che lo ha scritto."
+  ],
+  [
+   "Anafora",
+   121,
+   123,
+   [
+    "Poi si rivolse, _e parve di coloro_",
+    "che corrono a Verona il drappo verde",
+    "per la campagna; _e parve di costoro_"
+   ],
+   "«Quali... e quali» mette in fila due popoli che combattono contro l’acqua; «parve... e parve» ci fa guardare due volte Brunetto che corre."
+  ],
+  [
+   "Similitudine",
+   121,
+   124,
+   [
+    "Poi si rivolse, e _parve di coloro_",
+    "che corrono a Verona il drappo verde",
+    "per la campagna; _e parve di costoro_",
+    "quelli che vince, non colui che perde."
+   ],
+   "Dante spiega l’Inferno con le dighe del Nord, la luna nuova, il sarto che infila l’ago, la corsa di Verona. Il paragone avvicina un luogo impossibile all’esperienza di chi legge."
+  ],
+  [
+   "Antitesi",
+   124,
+   124,
+   [
+    "_quelli che vince, non colui che perde._"
+   ],
+   "Il bene fatto da Dante gli procurerà dei nemici; Brunetto sembra vincere proprio mentre scappa."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c15.1",
+   "k": "mc",
+   "l": 1,
+   "q": "A che cosa servono gli argini del ruscello (vv. 1-12)?",
+   "o": [
+    "Segnano il confine fra la selva dei suicidi e il fiume di sangue bollente",
+    "Impediscono ai dannati di bere l’acqua del fiume e di calmare la sete",
+    "Permettono a Dante e Virgilio di attraversare il deserto senza bruciarsi",
+    "Tengono lontani i diavoli che sorvegliano le anime di questo girone"
+   ],
+   "a": 2,
+   "s": "Il vapore dell’acqua spegne le fiamme e «dal foco salva l’acqua e li argini» (v. 3). Dante li paragona alle dighe dei Fiamminghi e dei Padovani."
+  },
+  {
+   "id": "c15.2",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché le anime «aguzzavan le ciglia» (vv. 16-21)?",
+   "o": [
+    "Perché cercano di leggere una scritta incisa sulla pietra dell’argine",
+    "Perché sono arrabbiate con i due viaggiatori che le disturbano",
+    "Perché c’è poca luce, e fanno fatica a vedere chi sta passando",
+    "Perché la pioggia di fuoco ha bruciato loro gli occhi e le palpebre"
+   ],
+   "a": 2,
+   "s": "Guardano come ci si guarda di sera con la luna nuova, e come «’l vecchio sartor» davanti alla cruna dell’ago (v. 21)."
+  },
+  {
+   "id": "c15.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Come fa Dante a riconoscere Brunetto (vv. 22-30)?",
+   "o": [
+    "Legge il nome sul mantello che Brunetto porta sulle spalle",
+    "Lo riconosce dalla voce, perché il volto è coperto dal fumo",
+    "Chiede a Virgilio il nome dell’anima che gli tira la veste",
+    "Fissa con attenzione il suo volto, anche se è tutto bruciato"
+   ],
+   "a": 3,
+   "s": "«Ficcaï li occhi per lo cotto aspetto» (v. 26). Le bruciature non impediscono il riconoscimento, e la domanda che segue è piena di stupore."
+  },
+  {
+   "id": "c15.4",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede a chi si ferma, anche solo per un istante (vv. 37-39)?",
+   "o": [
+    "Perde la memoria e non riconosce più i suoi compagni di pena",
+    "Viene portato via dai centauri e gettato nel fiume di sangue",
+    "Si trasforma in un cespuglio come le anime della selva vicina",
+    "Resta steso cent’anni, senza potersi difendere dal fuoco"
+   ],
+   "a": 3,
+   "s": "Per questo Brunetto non può accettare la proposta di sedersi, e i due parlano camminando."
+  },
+  {
+   "id": "c15.5",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante cammina a testa bassa (vv. 43-45)?",
+   "o": [
+    "Perché il fumo del ruscello gli impedisce di tenere gli occhi aperti",
+    "Per rispetto verso Brunetto, accanto al quale non può scendere",
+    "Perché si vergogna di farsi vedere in compagnia di un dannato",
+    "Perché ha paura di inciampare sui bordi stretti dell’argine"
+   ],
+   "a": 1,
+   "s": "«’L capo chino / tenea com’uom che reverente vada» (vv. 44-45). L’argine è più alto della sabbia, e la testa china riduce la distanza."
+  },
+  {
+   "id": "c15.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa dice Brunetto del futuro di Dante (vv. 55-64)?",
+   "o": [
+    "Tornerà a Firenze da vincitore e governerà la città per molti anni",
+    "Diventerà ricco, ma perderà tutti gli amici della sua giovinezza",
+    "Raggiungerà la gloria, ma i Fiorentini diventeranno suoi nemici",
+    "Morirà giovane, prima di riuscire a finire la sua opera maggiore"
+   ],
+   "a": 2,
+   "s": "La stella lo porterà a un «glorïoso porto» (v. 56), e il popolo «ingrato» gli si farà nemico «per tuo ben far» (v. 64)."
+  },
+  {
+   "id": "c15.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Di quali vizi sono accusati i Fiorentini (vv. 67-69)?",
+   "o": [
+    "Lussuria, viltà e menzogna",
+    "Avarizia, invidia e superbia",
+    "Golosità, pigrizia e violenza",
+    "Ira, eresia e tradimento"
+   ],
+   "a": 1,
+   "s": "«Gent’è avara, invidiosa e superba» (v. 68). Sono gli stessi tre vizi nominati da Ciacco nel canto VI."
+  },
+  {
+   "id": "c15.8",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa rappresentano le «bestie fiesolane» e la «pianta» (vv. 73-78)?",
+   "o": [
+    "I dannati del girone e l’unico albero cresciuto nel deserto",
+    "I soldati nemici di Firenze e la bandiera della città assediata",
+    "I contadini di Fiesole e il raccolto che devono proteggere",
+    "I Fiorentini corrotti e chi, come Dante, conserva l’antica virtù romana"
+   ],
+   "a": 3,
+   "s": "Secondo la leggenda Firenze fu popolata dai Romani e dagli abitanti di Fiesole. Nella pianta rivive «la sementa santa / di que’ Roman» (vv. 76-77)."
+  },
+  {
+   "id": "c15.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa ricorda Dante dell’insegnamento di Brunetto (vv. 82-87)?",
+   "o": [
+    "Gli faceva imparare a memoria i versi dei grandi poeti latini",
+    "Gli insegnava come un uomo può rendere eterno il proprio nome",
+    "Gli spiegava come comportarsi con i potenti e con i nemici",
+    "Gli insegnava le leggi e il modo di difendersi in tribunale"
+   ],
+   "a": 1,
+   "s": "«M’insegnavate come l’uom s’etterna» (v. 85). Dante promette che la sua gratitudine si vedrà nelle parole che scriverà."
+  },
+  {
+   "id": "c15.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Come reagisce Dante alla profezia (vv. 88-96)?",
+   "o": [
+    "Promette di vendicarsi dei Fiorentini appena sarà tornato",
+    "Si dice pronto ad accettare quello che la Fortuna deciderà",
+    "Piange e chiede a Brunetto come si possa evitare l’esilio",
+    "Non crede alle parole di Brunetto e cambia subito argomento"
+   ],
+   "a": 1,
+   "s": "«Giri Fortuna la sua rota / come le piace» (vv. 95-96). Gli basta avere la coscienza tranquilla (v. 92), e aspetterà la spiegazione di Beatrice."
+  },
+  {
+   "id": "c15.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i compagni di pena di Brunetto (vv. 106-114)?",
+   "o": [
+    "Mercanti e banchieri arricchiti con i prestiti",
+    "Soldati e capitani morti nelle guerre fra i comuni",
+    "Nobili e principi vissuti nelle corti d’Europa",
+    "Uomini di Chiesa e letterati molto conosciuti"
+   ],
+   "a": 3,
+   "s": "«Tutti fur cherci / e litterati grandi e di gran fama» (vv. 106-107). Brunetto nomina Prisciano, Francesco d’Accorso e un vescovo di Firenze."
+  },
+  {
+   "id": "c15.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa chiede Brunetto a Dante prima di andarsene (vv. 119-120)?",
+   "o": [
+    "Di portare un messaggio ai suoi figli rimasti a Firenze",
+    "Di perdonare i Fiorentini per il male che gli faranno",
+    "Di ricordare il suo Tesoro, il libro in cui vive ancora",
+    "Di pregare per lui quando sarà tornato nel mondo dei vivi"
+   ],
+   "a": 2,
+   "s": "Brunetto affida la propria sopravvivenza al libro, «nel qual io vivo ancora», e non domanda altro."
+  },
+  {
+   "id": "c15.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante riconosce Brunetto nonostante il viso bruciato.",
+   "a": 1,
+   "s": "«Siete voi qui, ser Brunetto?» (v. 30)."
+  },
+  {
+   "id": "c15.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Dante scende sulla sabbia per camminare accanto a Brunetto.",
+   "a": 0,
+   "s": "Resta sull’argine, e tiene il capo chino per rispetto (vv. 43-45)."
+  },
+  {
+   "id": "c15.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Brunetto prevede che i Fiorentini saranno ostili a Dante per il bene che fa.",
+   "a": 1,
+   "s": "«Ti si farà, per tuo ben far, nimico» (v. 64)."
+  },
+  {
+   "id": "c15.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Brunetto chiede a Dante di pregare per la sua anima.",
+   "a": 0,
+   "s": "Gli raccomanda il suo libro, «sieti raccomandato il mio Tesoro» (v. 119)."
+  },
+  {
+   "id": "c15.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali gesti e parole mostrano il rispetto di Dante per Brunetto?",
+   "o": [
+    [
+     "Cammina con la testa china",
+     1
+    ],
+    [
+     "Ricorda la sua «cara e buona imagine paterna»",
+     1
+    ],
+    [
+     "Gli promette di liberarlo dalla pena",
+     0
+    ],
+    [
+     "Lo abbraccia scendendo nella sabbia",
+     0
+    ],
+    [
+     "Gli dà del voi e lo chiama ser",
+     1
+    ]
+   ],
+   "s": "Il fuoco impedisce di scendere, e nessuno può cambiare la sentenza."
+  },
+  {
+   "id": "c15.18",
+   "k": "nu",
+   "l": 1,
+   "q": "Per quanti anni resta fermo sotto il fuoco, senza potersi difendere, chi si ferma anche solo un momento?",
+   "a": 100,
+   "s": "«Qual di questa greggia / s’arresta punto, giace poi cent’anni» (vv. 37-38)."
+  },
+  {
+   "id": "c15.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il maestro che Dante incontra sulla sabbia",
+   "a": [
+    "Brunetto Latini",
+    "brunetto"
+   ]
+  },
+  {
+   "id": "c15.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il libro che il maestro raccomanda a Dante",
+   "a": [
+    "il Tesoro",
+    "tesoro",
+    "Trésor",
+    "Tresor"
+   ]
+  },
+  {
+   "id": "c15.21",
+   "k": "br",
+   "l": 2,
+   "q": "La città in cui si correva per il drappo verde",
+   "a": [
+    "Verona",
+    "verona"
+   ]
+  },
+  {
+   "id": "c15.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Le dighe e gli sguardi",
+    "Il riconoscimento",
+    "La valle e la stella",
+    "Fiesole e Firenze",
+    "Come l’uomo si fa eterno",
+    "I compagni di Brunetto",
+    "Il libro e la corsa"
+   ],
+   "y": [
+    "vv. 1-21",
+    "vv. 22-45",
+    "vv. 46-60",
+    "vv. 61-78",
+    "vv. 79-99",
+    "vv. 100-114",
+    "vv. 115-124"
+   ]
+  },
+  {
+   "id": "c15.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 55-63.",
+   "fmt": "v",
+   "a": 55,
+   "b": 63,
+   "v": [
+    "Ed elli a me: «Se tu segui tua stella,",
+    "non puoi fallire a glorïoso {{porto}},",
+    "se ben m’accorsi ne la vita {{bella}};",
+    "e s’io non fossi sì per tempo morto,",
+    "veggendo il cielo a te così benigno,",
+    "dato t’avrei a l’opera {{conforto}}.",
+    "Ma quello ingrato popolo maligno",
+    "che discese di Fiesole ab {{antico}},",
+    "e tiene ancor del monte e del {{macigno}},"
+   ],
+   "alt": [
+    [
+     "morto",
+     "pianta"
+    ],
+    [
+     "quella",
+     "traccia"
+    ],
+    [
+     "morto",
+     "valle"
+    ],
+    [
+     "fico",
+     "distese"
+    ],
+    [
+     "maligno",
+     "manifesto"
+    ]
+   ],
+   "ex": [
+    "calle",
+    "suono",
+    "vada"
+   ]
+  },
+  {
+   "id": "c15.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 79-87.",
+   "fmt": "v",
+   "a": 79,
+   "b": 87,
+   "v": [
+    "«Se fosse tutto pieno il mio {{dimando}}»,",
+    "rispuos’ io lui, «voi non sareste ancora",
+    "de l’umana natura posto in {{bando}};",
+    "ché ’n la mente m’è fitta, e or m’accora,",
+    "la cara e buona imagine {{paterna}}",
+    "di voi quando nel mondo ad ora ad ora",
+    "m’insegnavate come l’uom s’{{etterna}}:",
+    "e quant’io l’abbia in grado, mentr’io {{vivo}}",
+    "convien che ne la mia lingua si scerna."
+   ],
+   "alt": [
+    [
+     "bando",
+     "manifesto"
+    ],
+    [
+     "quando",
+     "chino"
+    ],
+    [
+     "scerna",
+     "valle"
+    ],
+    [
+     "paterna",
+     "sorbi"
+    ],
+    [
+     "scrivo",
+     "rimossi"
+    ]
+   ],
+   "ex": [
+    "calle",
+    "quando",
+    "strada"
+   ]
+  },
+  {
+   "id": "c15.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 1-9.",
+   "fmt": "v",
+   "a": 1,
+   "b": 9,
+   "v": [
+    "Ora cen porta l’un de’ duri {{margini}};",
+    "e ’l fummo del ruscel di sopra {{aduggia}},",
+    "sì che dal foco salva l’acqua e li argini.",
+    "Quali Fiamminghi tra Guizzante e Bruggia,",
+    "temendo ’l fiotto che ’nver’ lor s’{{avventa}},",
+    "fanno lo schermo perché ’l mar si {{fuggia}};",
+    "e quali Padoan lungo la {{Brenta}},",
+    "per difender lor ville e lor castelli,",
+    "anzi che Carentana il caldo senta:"
+   ],
+   "alt": [
+    [
+     "argini",
+     "senta"
+    ],
+    [
+     "fuggia",
+     "forbi"
+    ],
+    [
+     "senta",
+     "feggia"
+    ],
+    [
+     "greggia",
+     "senta"
+    ],
+    [
+     "senta",
+     "scrivo"
+    ]
+   ],
+   "ex": [
+    "tanta",
+    "etterna",
+    "santa"
+   ]
+  },
+  {
+   "id": "c15.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 13-21.",
+   "fmt": "v",
+   "a": 13,
+   "b": 21,
+   "v": [
+    "Già eravam da la selva {{rimossi}}",
+    "tanto, ch’i’ non avrei visto dov’era,",
+    "perch’io in dietro rivolto mi fossi,",
+    "quando incontrammo d’anime una {{schiera}}",
+    "che venian lungo l’argine, e {{ciascuna}}",
+    "ci riguardava come suol da {{sera}}",
+    "guardare uno altro sotto nuova {{luna}};",
+    "e sì ver’ noi aguzzavan le ciglia",
+    "come ’l vecchio sartor fa ne la cruna."
+   ],
+   "alt": [
+    [
+     "grossi",
+     "aduggia"
+    ],
+    [
+     "sera",
+     "panni"
+    ],
+    [
+     "luna",
+     "riguardommi"
+    ],
+    [
+     "schiera",
+     "maligno"
+    ],
+    [
+     "cruna",
+     "porto"
+    ]
+   ],
+   "ex": [
+    "fama",
+    "cherci",
+    "Bacchiglione"
+   ]
+  },
+  {
+   "id": "c15.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 10-18 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "quegli argini erano fatti su questo modello, anche se il costruttore ({{maestro}}), chiunque sia stato, non li fece ({{félli}}) così alti né così grossi. Ci eravamo già allontanati ({{rimossi}}) dalla selva tanto che non avrei più visto dov’era, nemmeno se ({{perch’io}}) mi fossi girato indietro, quando incontrammo una schiera di anime che veniva costeggiando l’argine ({{lungo l’argine}}), e ciascuna ci fissava come di sera si usa ({{suol}})"
+   ],
+   "alt": [
+    [
+     "ville",
+     "sermone"
+    ],
+    [
+     "noti",
+     "tanto suono"
+    ],
+    [
+     "feggia",
+     "ben m’accorsi"
+    ],
+    [
+     "adocchiato",
+     "serena"
+    ],
+    [
+     "serena",
+     "abbrusciato"
+    ],
+    [
+     "masnada",
+     "trasmutato"
+    ]
+   ],
+   "ex": [
+    "grama",
+    "masnada",
+    "letame"
+   ],
+   "a": 10,
+   "b": 18
+  },
+  {
+   "id": "c15.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 70-78 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Tanto è l’onore che la sorte ({{fortuna}}) ha in serbo per te, che sia gli uni sia gli altri avranno fame di te; ma l’erba starà lontana dal caprone ({{becco}}). Le bestie fiesolane facciano lettiera ({{strame}}) di sé stesse e non tocchino la pianta, se nel loro letame ({{letame}}) ne spunta ({{surge}}) ancora qualcuna nella quale riviva il seme santo di quei Romani che rimasero lì quando fu costruito il nido di tanta cattiveria ({{malizia}})»."
+   ],
+   "alt": [
+    [
+     "schermo",
+     "la nota"
+    ],
+    [
+     "arra",
+     "In somma"
+    ],
+    [
+     "maligno",
+     "mio corso"
+    ],
+    [
+     "deggio",
+     "vommi"
+    ],
+    [
+     "Carentana",
+     "la mano"
+    ],
+    [
+     "chiosar",
+     "lazzi sorbi"
+    ]
+   ],
+   "ex": [
+    "vommi",
+    "noti",
+    "macigno"
+   ],
+   "a": 70,
+   "b": 78
+  },
+  {
+   "id": "c15.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Quali Fiamminghi tra Guizzante e Bruggia, / temendo ’l fiotto che ’nver’ lor s’avventa, / fanno lo schermo perché ’l mar si fuggia;",
+     "Come i Fiamminghi fra Wissant e Bruges, per paura della marea che gli si avventa contro, costruiscono la diga che fa indietreggiare il mare;"
+    ],
+    [
+     "e quali Padoan lungo la Brenta, / per difender lor ville e lor castelli, / anzi che Carentana il caldo senta:",
+     "E come fanno i Padovani lungo la Brenta, per proteggere le loro città e i loro castelli, prima che la Carinzia senta il caldo e le nevi si sciolgano:"
+    ],
+    [
+     "Già eravam da la selva rimossi / tanto, ch’i’ non avrei visto dov’era, / perch’io in dietro rivolto mi fossi,",
+     "Ci eravamo già allontanati dalla selva tanto che non avrei più visto dov’era, nemmeno se mi fossi girato indietro"
+    ],
+    [
+     "Così adocchiato da cotal famiglia, / fui conosciuto da un, che mi prese / per lo lembo e gridò: «Qual maraviglia!».",
+     "Osservato così da quella compagnia, fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!»."
+    ]
+   ],
+   "s": "I versi sono 4-6, 7-9, 13-15, 22-24."
+  },
+  {
+   "id": "c15.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Faccian le bestie fiesolane strame / di lor medesme, e non tocchin la pianta, / s’alcuna surge ancora in lor letame,",
+    "in cui riviva la sementa santa / di que’ Roman che vi rimaser quando / fu fatto il nido di malizia tanta».",
+    "«Se fosse tutto pieno il mio dimando», / rispuos’ io lui, «voi non sareste ancora / de l’umana natura posto in bando;",
+    "ché ’n la mente m’è fitta, e or m’accora, / la cara e buona imagine paterna / di voi quando nel mondo ad ora ad ora",
+    "m’insegnavate come l’uom s’etterna: / e quant’io l’abbia in grado, mentr’io vivo / convien che ne la mia lingua si scerna."
+   ],
+   "y": [
+    "vv. 73-75",
+    "vv. 76-78",
+    "vv. 79-81",
+    "vv. 82-84",
+    "vv. 85-87"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c15.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la perifrasi.",
+   "v": [
+    "colui potei che dal _servo de’ servi_"
+   ],
+   "a": 112,
+   "s": "Beatrice e il papa Bonifacio VIII sono indicati senza il nome, il secondo con il titolo più umile che ha.",
+   "f": "Perifrasi"
+  },
+  {
+   "id": "c15.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’apostrofe.",
+   "v": [
+    "_«O figliuol»,_ disse, «qual di questa greggia"
+   ],
+   "a": 37,
+   "s": "Brunetto chiama Dante figlio due volte, e l’affetto passa prima della notizia sulla pena.",
+   "f": "Apostrofe"
+  },
+  {
+   "id": "c15.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la metafora.",
+   "v": [
+    "Ed elli a me: «Se tu segui _tua stella,_",
+    "non puoi fallire a _glorïoso porto,_"
+   ],
+   "a": 55,
+   "s": "La vita di Dante è una navigazione guidata da una stella. Firenze è un frutteto cattivo, un letamaio, un nido, e Dante è il fico, l’erba, la pianta che ci è cresciuta per sbaglio.",
+   "f": "Metafora"
+  },
+  {
+   "id": "c15.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "per andar par di lui; ma ’l capo chino / tenea _com’uom che reverente vada._ (v. 44)",
+     "Similitudine"
+    ],
+    [
+     "Sieti raccomandato _il mio Tesoro,_ / _nel qual io vivo ancora,_ e più non cheggio». (v. 119)",
+     "Metonimia"
+    ],
+    [
+     "e tiene ancor _del monte e del macigno,_ (v. 63)",
+     "Allitterazione"
+    ],
+    [
+     "Ed elli a me: «Se tu segui _tua stella,_ / non puoi fallire a _glorïoso porto,_ (v. 55)",
+     "Metafora"
+    ],
+    [
+     "_Né per tanto di men parlando_ vommi / con ser Brunetto, e dimando chi sono (v. 100)",
+     "Litote"
+    ]
+   ]
+  },
+  {
+   "id": "c15.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Dante riconosce Brunetto Latini",
+    "Le tombe infuocate degli eretici",
+    "La pioggia di fuoco sul deserto di sabbia",
+    "La fossa degli adulatori"
+   ],
+   "a": 0,
+   "im": "15-155",
+   "s": "Canto XV, vv. 28-30."
+  },
+  {
+   "id": "c15.36",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "15-155",
+   "z": [
+    [
+     "Brunetto Latini",
+     36,
+     37,
+     47,
+     72
+    ],
+    [
+     "Le falde di fuoco",
+     50,
+     3,
+     99,
+     48
+    ],
+    [
+     "I due poeti",
+     12,
+     16,
+     36,
+     66
+    ]
+   ],
+   "s": "Dante riconosce Brunetto Latini, vv. 28-30."
+  },
+  {
+   "id": "c15.37",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca il dannato che prende Dante per il lembo della veste.",
+   "im": "15-155",
+   "z": [
+    [
+     36,
+     37,
+     47,
+     72
+    ]
+   ],
+   "s": "Brunetto Latini. Dante riconosce Brunetto Latini, vv. 28-30."
+  }
+ ]
+}

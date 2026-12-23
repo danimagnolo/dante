@@ -1,0 +1,1441 @@
+{
+ "n": 28,
+ "r": "XXVIII",
+ "t": "I seminatori di discordia",
+ "br": "Dante confessa che nessuna parola basterebbe per descrivere la nona bolgia. Nemmeno i campi delle grandi battaglie del Sud mostrerebbero tante ferite. Un diavolo con la spada taglia chi in vita ha diviso gli altri, e le ferite si richiudono a ogni giro prima del colpo successivo. Maometto è aperto dal mento al ventre, Pier da Medicina ha la gola forata, Curione la lingua tagliata, Mosca le mani mozzate. L’ultimo è Bertran de Born, che porta la propria testa in mano come una lanterna.",
+ "pt": [
+  "Chi ha diviso popoli, città e famiglie è diviso nel corpo.",
+  "Mosca dei Lamberti disse «Capo ha cosa fatta», e da quel consiglio nacquero le lotte di Firenze.",
+  "Bertran de Born pronuncia l’unica occorrenza della parola «contrapasso» nel poema.",
+  "Maometto è giudicato con le categorie del Medioevo cristiano, che lo credeva autore di uno scisma."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), nona bolgia"
+  ],
+  [
+   "Custode",
+   "Un diavolo armato di spada"
+  ],
+  [
+   "Peccatori",
+   "Seminatori di discordie e di scismi"
+  ],
+  [
+   "Pena",
+   "Camminano in cerchio; a ogni giro il diavolo li taglia, e le ferite si richiudono prima che gli tornino davanti"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, primo pomeriggio"
+  ]
+ ],
+ "contr": "Questi uomini hanno separato ciò che stava insieme, un popolo, una città, un padre e un figlio, e adesso è il loro corpo a essere separato. C’è un particolare che merita attenzione. La ferita si chiude, e poi viene riaperta. Succede così anche alle discordie fra le famiglie e fra i popoli, che sembrano guarite e tornano a sanguinare al giro dopo.",
+ "intro": [
+  "Il canto XXVIII è il più sanguinoso dell’Inferno, e finisce con una parola da spiegare, contrappasso. Chi in vita ha diviso le persone viene diviso con la spada. Dante prende questa idea alla lettera e la porta fino in fondo, con sei uomini e sei ferite.",
+  "L’ultimo verso del canto precedente ci aveva avvertito. Nella nona bolgia paga il fio chi ha messo divisione. La parola era «scommettendo», il contrario di mettere insieme, e Guido da Montefeltro se n’era appena andato nella sua fiamma.",
+  "Conoscete tutti la colpa di cui si parla oggi, anche se forse non la chiamereste peccato. È quella di chi in un gruppo di lavoro va da uno e gli riferisce che cosa ha detto di lui un altro, poi va dall’altro, e la sera torna a casa contento. Non ha rubato niente, non ha alzato le mani. Due persone che si parlavano, però, non si parlano più. Dante lo mette quasi in fondo all’Inferno, e più in basso degli assassini.",
+  "Vi avverto anche di una cosa. Le descrizioni sono crude, e una di esse riguarda Maometto, il profeta dell’Islam. Quando ci arriveremo ci fermeremo a spiegare che cosa sapeva Dante e che cosa non sapeva, perché il testo va capito dentro il suo tempo."
+ ],
+ "parti": [
+  {
+   "t": "Le parole non bastano",
+   "bl": [
+    {
+     "a": 1,
+     "b": 21,
+     "p": "Anche rinunciando ai versi e riprovandoci all’infinito, chi riuscirebbe a dire tutto di quelle ferite e di quel sangue? Non ce la farebbe nessuna lingua: parole e cervello sono contenitori troppo piccoli. Mettete insieme i caduti e i mutilati di ogni guerra combattuta nel Sud, terra disgraziata: quelli delle battaglie dei discendenti di Troia, quelli della guerra infinita con Annibale, dove di anelli se ne raccolsero a mucchi (parola di Livio, e c’è da fidarsi), quelli che provarono a fermare il Guiscardo, quelli di Ceprano, dove i Pugliesi tradirono e dove i contadini trovano tuttora degli scheletri, quelli di Tagliacozzo, vinta dall’anziano Alardo con un’idea e senza spada. Che ciascuno faccia vedere dov’è stato bucato e che cosa gli hanno tagliato via: con la nona bolgia non ci sarebbe paragone.",
+     "c": [
+      "Il canto comincia con una domanda. Chi potrebbe mai raccontarlo, anche «con parole sciolte»? Le parole sciolte sono la prosa, quella che non ha l’obbligo della rima e dovrebbe essere più comoda. Nessuno, risponde Dante, perché la lingua e la mente hanno «poco seno», poco posto. Poi racconta tutto, in rima, per centoquaranta versi. È un modo antico di cominciare, e chi dice che una cosa è indescrivibile ha di solito l’intenzione di descriverla benissimo.",
+      "Per darci una misura immagina un raduno impossibile. Sono tutti i morti e i feriti delle guerre combattute nell’Italia del Sud, che lui chiama Puglia, dagli antichi Romani fino a una trentina d’anni prima. Nell’elenco c’è un dettaglio che resta in mente, gli anelli. Dopo la battaglia di Canne i Cartaginesi li sfilarono dalle dita dei cavalieri romani uccisi, e lo storico Livio racconta che li versarono a mucchi, come il grano, davanti ai senatori di Cartagine. Per contare i morti avevano contato i gioielli.",
+      "Attenti all’aggettivo del verso 8. La «fortunata terra / di Puglia» è una terra travagliata, in balìa della fortuna, che girava quasi sempre dalla parte sbagliata. La parola ha cambiato segno, e oggi sarebbe un complimento.",
+      "Alla fine della fila c’è Alardo, un vecchio cavaliere francese, che a Tagliacozzo vinse «sanz’arme». Consigliò al suo re di tenere nascosta una parte dei soldati e di mandarla avanti quando gli avversari si credevano vincitori. Veniamo da una bolgia piena di consiglieri, e Dante ne infila un altro di passaggio, senza giudicarlo."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 21
+  },
+  {
+   "t": "La strada della spada",
+   "bl": [
+    {
+     "a": 22,
+     "b": 42,
+     "p": "Un barile a cui siano saltate le doghe non è aperto quanto l’uomo che mi trovai davanti, tagliato dal mento fino in fondo al tronco, con gli organi scoperti e l’intestino che gli scendeva fra le gambe. Io non gli staccavo gli occhi di dosso; lui mi fissò, si allargò il petto con le mani e disse: «Ecco in che modo mi apro! Ecco com’è ridotto Maometto! Quello che mi precede, e piange, è Alì, con la faccia tagliata dal mento alla fronte. Chiunque incontri in questa fossa, quando era al mondo ha diffuso contrasti e separazioni, ed è il motivo per cui è tagliato. Più indietro un diavolo ci concia così, senza pietà: a ogni giro della pista ci fa passare uno per uno sotto la lama, dato che nel frattempo ci siamo rimarginati».",
+     "c": [
+      "Qui ci fermiamo. L’uomo che parla è Maometto, e per chi è musulmano questi versi sono dolorosi da leggere. Bisogna sapere da dove vengono. Nel Medioevo i cristiani d’Europa conoscevano l’Islam pochissimo e male. Circolava la leggenda che Maometto fosse stato in origine un cristiano, istruito da un monaco, che per ambizione si era staccato dalla Chiesa e aveva trascinato con sé una parte dei fedeli. È una storia falsa, nata dalla polemica e dalle guerre, e Dante la prende per buona, come quasi tutti intorno a lui.",
+      "Questo spiega la bolgia. Dante lo mette fra chi ha provocato uno scisma, cioè una separazione dentro la stessa comunità, perché crede che la comunità fosse una sola. Andrea Moudarres ha mostrato che anche le parole basse, quelle del corpo e degli escrementi, venivano dai libri di polemica che i monaci scrivevano contro l’Islam. Il linguaggio insultante faceva parte di un’abitudine.",
+      "Alì era il cugino e il genero di Maometto, e sulla sua successione, alla metà del VII secolo, i musulmani si divisero in sunniti e sciiti, una divisione che dura ancora. La ferita di Alì comincia dove finisce quella di Maometto, come se ci volessero due corpi per fare un taglio completo. Forse Dante ne sapeva qualcosa, forse no, e gli studiosi ne discutono.",
+      "C’è un altro lato, e conviene dirlo nella stessa lezione. Dante ammirava la cultura islamica quando la conosceva. Nel Limbo, fra gli spiriti grandi, ha messo il Saladino e due filosofi, Avicenna e Averroè, in mezzo ad Aristotele e a Platone. Lo stesso uomo che ripete una leggenda ingiusta rende onore a tre musulmani nel posto più luminoso dell’Inferno.",
+      "Guardate infine come funziona la pena. Si cammina in cerchio, si passa davanti alla spada, si continua, e la ferita si chiude giusto in tempo per essere riaperta. Mark Parker osserva che in questo canto la divisione non finisce mai, perché ricomincia. Nessuna cicatrice ha il tempo di diventare vecchia."
+     ]
+    },
+    {
+     "a": 43,
+     "b": 63,
+     "p": "«E tu che ti sei piantato sul ponte a guardare, chi sei? Vuoi forse prendere tempo prima di andare dove ti hanno assegnato per quello che hai confessato?». Gli rispose la mia guida: «È vivo, e non ha condanne da scontare. Deve conoscere ogni cosa, e tocca a me, che vivo non sono, portarlo in giro quaggiù, piano dopo piano. Ti garantisco che è così, quanto è sicuro che ora mi stai sentendo». Nella fossa saranno stati più di cento a bloccarsi e a guardarmi a bocca aperta, senza più badare al male. «Allora, visto che fra non molto rivedrai la luce, porta un consiglio a fra Dolcino, se non ha fretta di raggiungermi: metta da parte cibo a sufficienza, altrimenti sarà la neve a consegnarlo a quelli di Novara, che da soli farebbero fatica». Parlava con un piede a mezz’aria, pronto ad avviarsi; detto questo lo appoggiò e se ne andò.",
+     "c": [
+      "Quando sentono che Dante è vivo, più di cento dannati si fermano e per un attimo dimenticano le ferite. È l’unica tregua del canto, e la provoca la curiosità.",
+      "Il messaggio è per un uomo ancora vivo. Dolcino era di Novara, predicava una Chiesa povera e la fine delle gerarchie, e dal 1300 guidava un movimento che il papa fece combattere con una crociata. Si rifugiò sulle montagne con i suoi seguaci, uomini e donne. Li presero nel 1307, dopo un inverno di assedio, e li sconfissero la fame e la neve prima delle armi. Fu bruciato insieme alla sua compagna Margherita. Chi ha letto o visto Il nome della rosa ha già incontrato questa storia, di sfondo.",
+      "La profezia, per noi, suona strana. Un dannato manda a dire a un altro di fare provviste. Dante scriveva quando tutto era già accaduto, e far predire il passato era un suo modo di commentarlo. Notate il piede. Maometto parla con una gamba alzata, già in movimento, perché là sotto nessuno si può fermare a lungo."
+     ]
+    }
+   ],
+   "a": 22,
+   "b": 63
+  },
+  {
+   "t": "Il naso, la gola, la lingua",
+   "bl": [
+    {
+     "a": 64,
+     "b": 90,
+     "p": "Fra quelli rimasti lì incantati ce n’era uno con un buco nel collo, senza naso e con un orecchio solo. Fu il più svelto: spalancò la gola tutta rossa di sangue e disse: «Tu che non devi scontare niente, e che, salvo errore, ho già incontrato in Italia, tieni a mente Pier da Medicina, se ti capiterà di rivedere quella bella pianura che scende piano piano da Vercelli verso il mare. E avvisa i due cittadini migliori di Fano, Guido e Angiolello. Sempre che noi morti vediamo giusto, li getteranno in acqua dalla loro barca con una pietra al collo, davanti a Cattolica: li ha venduti un signore senza onore. Un crimine così, in tutto il Mediterraneo, il dio del mare non lo ha ancora visto, neppure dai pirati o dai Greci. È il traditore che ha un occhio solo e comanda nella città che il mio vicino preferirebbe non avere mai incontrato. Li inviterà a discutere, e sistemerà le cose in modo che, quando soffierà il vento di Focara, loro non debbano più raccomandarsi a nessuno».",
+     "c": [
+      "Pier da Medicina era di un paese vicino a Bologna, e i commentatori antichi raccontano che passava da un signore all’altro a mettere zizzania. Gli hanno tagliato il naso e un orecchio, e parla dal buco che ha nel collo. Con quella voce dice uno dei versi più teneri del canto, «lo dolce piano / che da Vercelli a Marcabò dichina». È la pianura padana vista con gli occhi di chi non la rivedrà. L’ha percorsa cento volte per rovinare la gente, e gli manca lo stesso.",
+      "Poi annuncia un delitto. Due uomini di Fano saranno invitati a un incontro da Malatestino, signore di Rimini, e buttati in mare lungo la strada. Malatestino lo avete già conosciuto, era il «mastin nuovo» del canto scorso. Pier non ne fa il nome, e lo chiama quello «che vede pur con l’uno», che vede con un occhio solo. I lettori del tempo lo riconoscevano subito, e la perifrasi era più offensiva del nome.",
+      "La battuta finale è nera. Davanti al promontorio di Focara il vento era pericoloso, e i marinai facevano voti e preghiere. A quei due, dice Pier, non serviranno né voti né preghiere. Saranno già in fondo al mare, e il vento è l’ultimo dei loro problemi."
+     ]
+    },
+    {
+     "a": 91,
+     "b": 102,
+     "p": "Dissi: «Se ci tieni che lassù io parli di te, fammi vedere quel tale che si è pentito di aver visto Rimini». Lui prese per il mento uno che gli stava vicino, gli aprì la bocca a forza e strillò: «È questo qua, ma non può rispondere. Era stato bandito, e tolse a Cesare ogni esitazione, spiegandogli che chi ha tutto pronto, se rimanda, ci perde». Che aria sperduta aveva Curione, lui che un tempo con le parole era stato così temerario! Gli avevano reciso la lingua fino in gola.",
+     "c": [
+      "La scena è quella di un mercante che apre la bocca a un cavallo per far vedere i denti. Dentro manca la lingua. L’uomo è Curione, e bisogna tornare indietro di tredici secoli, sulla riva del Rubicone, un fiumicello vicino a Rimini. Giulio Cesare è lì con l’esercito. Se lo attraversa comincia una guerra civile, e per un momento esita. Curione gli dice che chi è pronto ha soltanto da perdere, se aspetta. Cesare passa.",
+      "Guardate il verbo, «il dubitar sommerse». Curione ha preso il dubbio di Cesare e lo ha annegato. Dante sapeva che da quella guerra era nato l’Impero, e all’Impero teneva molto. In fondo all’Inferno troveremo gli uccisori di Cesare, in bocca a Lucifero. Eppure il consigliere sta qui. Il risultato può anche essere stato grande, e chi ha soffiato sul fuoco ne risponde comunque.",
+      "La frase che Curione aveva detto la racconta il poeta Lucano, ed è di quelle che fanno effetto in riunione. Chi è pronto non aspetti. Vale per un bonifico, per un treno, per una candidatura. Prima di una guerra civile, un minuto di esitazione avrebbe avuto i suoi vantaggi."
+     ]
+    }
+   ],
+   "a": 64,
+   "b": 102
+  },
+  {
+   "t": "Cosa fatta capo ha",
+   "bl": [
+    {
+     "a": 103,
+     "b": 111,
+     "p": "Un altro, che di mani non ne aveva più, tirava su nel buio i due moncherini, tanto che il sangue gli gocciolava in viso, e urlava: «E di Mosca non ti dimentichi, vero? Sono io, maledizione, che dissi “quando una cosa è fatta, è fatta”, e per la Toscana fu la semina della rovina». Completai la frase: «E lo sterminio dei tuoi». Aveva già il suo dolore, gliene diedi dell’altro, e lo vidi andarsene fuori di senno.",
+     "c": [
+      "Adesso tocca a Firenze. Siamo nel 1216. Un giovane nobile, Buondelmonte, promette di sposare una ragazza degli Amidei, poi vede una Donati, gli piace di più, e il giorno delle nozze non si presenta. La famiglia offesa si riunisce per decidere come reagire. C’è chi propone di bastonarlo, chi di sfregiarlo. Mosca dei Lamberti taglia corto. «Capo ha cosa fatta.» Una cosa, quando è fatta, è fatta, e nessuno ci può tornare sopra. Vuol dire uccidetelo, e lo uccidono.",
+      "Per i fiorentini tutto era cominciato lì, la divisione fra guelfi e ghibellini, le case bruciate, gli esili, anche quello di Dante. Un fidanzamento rotto, quattro parole in una riunione di parenti, e quasi un secolo di guerre. Mosca stesso lo riconosce, con un’immagine da contadino, «mal seme per la gente tosca».",
+      "Quei due nomi erano arrivati fin qui. Nel Quattrocento il Luganese era diviso fra guelfi e ghibellini. Nel borgo di Lugano erano più forti i ghibellini, che avevano l’appoggio di famiglie della Capriasca e del Mendrisiotto, a Sonvico, a Morcote e a Capolago i guelfi, e nella seconda metà del secolo si combatterono per anni. Il Dizionario storico della Svizzera aggiunge che il papa e l’imperatore non c’entravano quasi più, perché in realtà si stava con una famiglia di Como o con un’altra. I nomi della discordia erano rimasti, e il motivo si era perso per strada.",
+      "La risposta di Dante è la cosa più dura. A un uomo senza mani, che si è appena accusato da solo, aggiunge «e morte di tua schiatta». La tua famiglia non esiste più. È vero, i Lamberti erano stati cacciati e si erano estinti, e non c’era nessun bisogno di dirglielo. Mosca se ne va come impazzito. Dante è un fiorentino in mezzo ai fiorentini, e per un momento si comporta come loro."
+     ]
+    }
+   ],
+   "a": 103,
+   "b": 111
+  },
+  {
+   "t": "La lanterna",
+   "bl": [
+    {
+     "a": 112,
+     "b": 126,
+     "p": "Io non mi mossi, continuai a osservare la folla, e quello che mi apparve non oserei dirlo da solo, senza testimoni; ma ho la coscienza a posto, e quella è un’amica che dà coraggio, quando sa di essere pulita: funziona come una corazza. Lo giuro, e ce l’ho ancora davanti agli occhi: un corpo decapitato che marciava con tutta quella povera mandria. La testa la reggeva lui, per i capelli, e la faceva dondolare come un lume; e la testa ci fissava, e gemeva. Si faceva luce da solo, con una parte di sé. Era uno ed era due, era due ed era uno; in che modo, può saperlo soltanto chi ha voluto questo.",
+     "c": [
+      "Dante prende fiato, perché sa che non gli crederemo. Non ha prove, dice, e ha una coscienza tranquilla, che è «la buona compagnia» e anche una corazza. Se vi capiterà di dover dire una verità scomoda senza testimoni, questi tre versi possono tornare utili.",
+      "Poi la visione. Un corpo senza testa cammina in mezzo agli altri, e la testa la porta lui, per i capelli, «a guisa di lanterna». Fermatevi sull’oggetto. Una lanterna serve a vedere dove si mettono i piedi. Gli occhi sono lassù, o meglio laggiù, all’altezza della mano, e fanno luce ai passi. È una scena quasi silenziosa, e l’unico suono è «Oh me».",
+      "«Ed eran due in uno e uno in due.» I numeri si incrociano, due, uno, uno, due, e formano un chiasmo. Nella bolgia dei ladri avevamo incontrato una figura che non era «né due né uno», e adesso ne arriva una che è tutte e due le cose. Come sia possibile, dice Dante, lo sa chi lo ha deciso. È il suo modo elegante di ammettere che non lo sa neanche lui."
+     ]
+    },
+    {
+     "a": 127,
+     "b": 142,
+     "p": "Arrivato proprio sotto di noi, sollevò il braccio con la testa in cima, per farci sentire meglio, e la testa disse: «Tu che respiri ancora e vieni in visita dai morti, guarda che condanna mi è toccata, e dimmi se ne trovi una peggiore. Voglio che lassù si sappia di me: mi chiamo Bertran de Born, e fui io a dare al giovane re quei pessimi suggerimenti. Per causa mia un figlio si ribellò a suo padre; Achitofel, quando aizzò Assalonne contro Davide, non fece di più. Erano una cosa sola e li ho staccati: per questo il mio cervello, povero me, viaggia staccato dalla radice, che è rimasta nel busto. La legge del contrappasso, eccola qui, applicata a me».",
+     "c": [
+      "La testa parla, e il corpo la tiene in alto perché la si senta. Appartiene a Bertran de Born, signore di un castello nel Sud della Francia e poeta. Dante lo conosceva bene, e in altri libri lo aveva lodato come il migliore nel cantare la guerra. Bertran scriveva versi pieni di bandiere e di cavalli, e incitò il figlio del re d’Inghilterra, che si chiamava Enrico come il padre, a ribellarsi. Nella Bibbia c’è un caso simile, Achitofel, che mise Assalonne contro il re Davide.",
+      "Perché proprio la testa? Secondo la medicina del tempo il cervello aveva il suo principio nel corpo, nel midollo. E secondo la legge un padre e un figlio erano quasi la stessa persona. Chi taglia il legame fra i due, nota Moudarres, taglia insieme una famiglia e un regno. Bertran lo ha fatto con le parole, e adesso la sua testa, quella che inventava i versi, non sta più attaccata a niente.",
+      "L’ultima parola del discorso è «contrapasso». In tutto il poema compare soltanto qui. Veniva dai filosofi, e indicava il subire in cambio, il ricevere quello che si è dato. Dante l’ha applicata per ventotto canti senza nominarla, e la fa dire a un dannato, come se la legge si capisse davvero soltanto quando la si porta in mano.",
+      "È il momento di tornare indietro con la memoria. Provate a ricostruire il legame fra la colpa e la pena per i dannati che avete già incontrato."
+     ]
+    }
+   ],
+   "a": 112,
+   "b": 142
+  }
+ ],
+ "dom": [
+  {
+   "q": "Nei vv. 1-6 Dante dice che le parole non bastano. A voi è capitato di dover raccontare una cosa e di accorgervi che non c’erano le parole?",
+   "r": "Può trattarsi di un incidente, di un concerto, di un paesaggio, di una nascita.",
+   "o": [
+    "Chiediti quale soluzione hanno trovato, un paragone, un gesto, il silenzio, e confrontarla con quella di Dante, che usa un paragone gigantesco."
+   ],
+   "i": 0
+  },
+  {
+   "q": "Le ferite si richiudono e vengono riaperte a ogni giro (vv. 37-42). Vi viene in mente una discordia che funziona così?",
+   "r": "Si può pensare a liti di famiglia, a rivalità fra paesi vicini, a conflitti fra popoli che si riaccendono a distanza di anni.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Curione ha perso la lingua e Pier parla da un buco nel collo (vv. 64-69 e 94-102). Che cosa avevano fatto con le parole?",
+   "r": "Pier riferiva maldicenze, Curione spinse Cesare a decidere. Nessuno dei due ha usato la violenza con le proprie mani.",
+   "o": [
+    "Chiediti quanta responsabilità abbia chi parla e lascia agire gli altri, e ricorda i consiglieri della bolgia precedente."
+   ],
+   "i": 2
+  },
+  {
+   "q": "«Cosa fatta capo ha» si dice ancora oggi. Quando la usiamo, e quando può diventare pericolosa?",
+   "r": "Oggi serve a chiudere una discussione su qualcosa che non si può cambiare. In bocca a Mosca serviva prima del fatto, per far decidere gli altri senza pensarci.",
+   "o": [
+    "Chiediti quali altre frasi brevi chiudono una discussione al momento sbagliato."
+   ],
+   "i": 3
+  },
+  {
+   "q": "Bertran dice di osservare in sé il contrappasso (v. 142). In quali dei casi della tabella la pena assomiglia alla colpa, e in quali è il suo contrario?",
+   "r": "Somigliano la bufera, il mantello, la lingua di fuoco, la divisione. È per contrasto la testa girata degli indovini. Per i ladri si può discutere. Conta il ragionamento, e si può chiedere se oggi una pena debba somigliare alla colpa oppure servire a qualcosa d’altro.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "Nessuno dei dannati di questo canto ha ucciso con le proprie mani. Perché Dante li mette più in basso degli assassini?",
+   "r": "Chi divide una comunità provoca danni che si moltiplicano e durano per generazioni. Si possono riprendere gli esempi di Mosca e di Curione, e discutere se la parola possa essere più pericolosa di un’arma.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Dante ripete su Maometto una leggenda falsa, che ai suoi tempi quasi nessuno metteva in dubbio. Come si legge un grande autore che su un punto sbaglia?",
+   "r": "Si può spiegare il contesto senza giustificare l’errore, e ricordare gli onori resi nel Limbo al Saladino, ad Avicenna e ad Averroè.",
+   "o": [
+    "Chiediti quali convinzioni di oggi, che ci sembrano ovvie, potrebbero imbarazzare chi ci leggerà fra sette secoli."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Pensate a un gruppo, una squadra, un reparto, una classe. Che cosa fa una persona che unisce, e che cosa fa una che divide?",
+   "r": "La domanda va tenuta su comportamenti generali, senza nomi. Possono emergere il riferire le parole degli altri, il parlare in faccia, il silenzio, la capacità di chiudere una lite. Si torna al testo con la coppia «parti’» e «partito».",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Chi poria mai pur con parole sciolte",
+  "dicer del sangue e de le piaghe a pieno",
+  "ch’i’ ora vidi, per narrar più volte?",
+  "Ogne lingua per certo verria meno",
+  "per lo nostro sermone e per la mente",
+  "c’hanno a tanto comprender poco seno.",
+  "S’el s’aunasse ancor tutta la gente",
+  "che già, in su la fortunata terra",
+  "di Puglia, fu del suo sangue dolente",
+  "per li Troiani e per la lunga guerra",
+  "che de l’anella fé sì alte spoglie,",
+  "come Livïo scrive, che non erra,",
+  "con quella che sentio di colpi doglie",
+  "per contastare a Ruberto Guiscardo;",
+  "e l’altra il cui ossame ancor s’accoglie",
+  "a Ceperan, là dove fu bugiardo",
+  "ciascun Pugliese, e là da Tagliacozzo,",
+  "dove sanz’arme vinse il vecchio Alardo;",
+  "e qual forato suo membro e qual mozzo",
+  "mostrasse, d’aequar sarebbe nulla",
+  "il modo de la nona bolgia sozzo.",
+  "Già veggia, per mezzul perdere o lulla,",
+  "com’io vidi un, così non si pertugia,",
+  "rotto dal mento infin dove si trulla.",
+  "Tra le gambe pendevan le minugia;",
+  "la corata pareva e ’l tristo sacco",
+  "che merda fa di quel che si trangugia.",
+  "Mentre che tutto in lui veder m’attacco,",
+  "guardommi e con le man s’aperse il petto,",
+  "dicendo: «Or vedi com’io mi dilacco!",
+  "vedi come storpiato è Mäometto!",
+  "Dinanzi a me sen va piangendo Alì,",
+  "fesso nel volto dal mento al ciuffetto.",
+  "E tutti li altri che tu vedi qui,",
+  "seminator di scandalo e di scisma",
+  "fuor vivi, e però son fessi così.",
+  "Un diavolo è qua dietro che n’accisma",
+  "sì crudelmente, al taglio de la spada",
+  "rimettendo ciascun di questa risma,",
+  "quand’avem volta la dolente strada;",
+  "però che le ferite son richiuse",
+  "prima ch’altri dinanzi li rivada.",
+  "Ma tu chi se’ che ’n su lo scoglio muse,",
+  "forse per indugiar d’ire a la pena",
+  "ch’è giudicata in su le tue accuse?».",
+  "«Né morte ’l giunse ancor, né colpa ’l mena»,",
+  "rispuose ’l mio maestro, «a tormentarlo;",
+  "ma per dar lui esperïenza piena,",
+  "a me, che morto son, convien menarlo",
+  "per lo ’nferno qua giù di giro in giro;",
+  "e quest’è ver così com’io ti parlo».",
+  "Più fuor di cento che, quando l’udiro,",
+  "s’arrestaron nel fosso a riguardarmi",
+  "per maraviglia, oblïando il martiro.",
+  "«Or dì a fra Dolcin dunque che s’armi,",
+  "tu che forse vedra’ il sole in breve,",
+  "s’ello non vuol qui tosto seguitarmi,",
+  "sì di vivanda, che stretta di neve",
+  "non rechi la vittoria al Noarese,",
+  "ch’altrimenti acquistar non saria leve».",
+  "Poi che l’un piè per girsene sospese,",
+  "Mäometto mi disse esta parola;",
+  "indi a partirsi in terra lo distese.",
+  "Un altro, che forata avea la gola",
+  "e tronco ’l naso infin sotto le ciglia,",
+  "e non avea mai ch’una orecchia sola,",
+  "ristato a riguardar per maraviglia",
+  "con li altri, innanzi a li altri aprì la canna,",
+  "ch’era di fuor d’ogne parte vermiglia,",
+  "e disse: «O tu cui colpa non condanna",
+  "e cu’io vidi in su terra latina,",
+  "se troppa simiglianza non m’inganna,",
+  "rimembriti di Pier da Medicina,",
+  "se mai torni a veder lo dolce piano",
+  "che da Vercelli a Marcabò dichina.",
+  "E fa sapere a’ due miglior da Fano,",
+  "a messer Guido e anco ad Angiolello,",
+  "che, se l’antiveder qui non è vano,",
+  "gittati saran fuor di lor vasello",
+  "e mazzerati presso a la Cattolica",
+  "per tradimento d’un tiranno fello.",
+  "Tra l’isola di Cipri e di Maiolica",
+  "non vide mai sì gran fallo Nettuno,",
+  "non da pirate, non da gente argolica.",
+  "Quel traditor che vede pur con l’uno,",
+  "e tien la terra che tale qui meco",
+  "vorrebbe di vedere esser digiuno,",
+  "farà venirli a parlamento seco;",
+  "poi farà sì, ch’al vento di Focara",
+  "non sarà lor mestier voto né preco».",
+  "E io a lui: «Dimostrami e dichiara,",
+  "se vuo’ ch’i’ porti sù di te novella,",
+  "chi è colui da la veduta amara».",
+  "Allor puose la mano a la mascella",
+  "d’un suo compagno e la bocca li aperse,",
+  "gridando: «Questi è desso, e non favella.",
+  "Questi, scacciato, il dubitar sommerse",
+  "in Cesare, affermando che ’l fornito",
+  "sempre con danno l’attender sofferse».",
+  "Oh quanto mi pareva sbigottito",
+  "con la lingua tagliata ne la strozza",
+  "Curïo, ch’a dir fu così ardito!",
+  "E un ch’avea l’una e l’altra man mozza,",
+  "levando i moncherin per l’aura fosca,",
+  "sì che ’l sangue facea la faccia sozza,",
+  "gridò: «Ricordera’ti anche del Mosca,",
+  "che disse, lasso!, ‘Capo ha cosa fatta’,",
+  "che fu mal seme per la gente tosca».",
+  "E io li aggiunsi: «E morte di tua schiatta»;",
+  "per ch’elli, accumulando duol con duolo,",
+  "sen gio come persona trista e matta.",
+  "Ma io rimasi a riguardar lo stuolo,",
+  "e vidi cosa ch’io avrei paura,",
+  "sanza più prova, di contarla solo;",
+  "se non che coscïenza m’assicura,",
+  "la buona compagnia che l’uom francheggia",
+  "sotto l’asbergo del sentirsi pura.",
+  "Io vidi certo, e ancor par ch’io ’l veggia,",
+  "un busto sanza capo andar sì come",
+  "andavan li altri de la trista greggia;",
+  "e ’l capo tronco tenea per le chiome,",
+  "pesol con mano a guisa di lanterna:",
+  "e quel mirava noi e dicea: «Oh me!».",
+  "Di sé facea a sé stesso lucerna,",
+  "ed eran due in uno e uno in due;",
+  "com’esser può, quei sa che sì governa.",
+  "Quando diritto al piè del ponte fue,",
+  "levò ’l braccio alto con tutta la testa",
+  "per appressarne le parole sue,",
+  "che fuoro: «Or vedi la pena molesta,",
+  "tu che, spirando, vai veggendo i morti:",
+  "vedi s’alcuna è grande come questa.",
+  "E perché tu di me novella porti,",
+  "sappi ch’i’ son Bertram dal Bornio, quelli",
+  "che diedi al re giovane i ma’ conforti.",
+  "Io feci il padre e ’l figlio in sé ribelli;",
+  "Achitofèl non fé più d’Absalone",
+  "e di Davìd coi malvagi punzelli.",
+  "Perch’io parti’ così giunte persone,",
+  "partito porto il mio cerebro, lasso!,",
+  "dal suo principio ch’è in questo troncone.",
+  "Così s’osserva in me lo contrapasso»."
+ ],
+ "gd": {
+  "q": "Che cos’è il contrappasso, e come lo spiega Bertran de Born?",
+  "b": "È la corrispondenza fra la colpa e la pena. Bertran de Born mise un figlio contro il padre, e adesso ha la testa separata dal corpo. Aveva diviso due persone unite dalla natura, ed è diviso anche lui.",
+  "m": "Bertran parla con la testa in mano, alzandola verso il ponte per farsi sentire. Racconta di avere consigliato male il «re giovane», cioè Enrico, spingendolo contro il padre Enrico II d’Inghilterra. Poi enuncia la regola, «Perch’io parti’ così giunte persone, / partito porto il mio cerebro, lasso!, / dal suo principio ch’è in questo troncone. / Così s’osserva in me lo contrapasso» (vv. 139-142). Il verbo partire, dividere, torna due volte, una per la colpa e una per la pena. La parola contrappasso, dal latino contra e patior, soffrire in cambio, viene dalla filosofia di Aristotele nella versione latina. Dante la usa una volta sola, e funziona come chiave per tutte le pene, per analogia o per contrasto.",
+  "a": "L’idea che la pena debba rispecchiare la colpa ha radici antiche. La legge del taglione nella Bibbia prevedeva occhio per occhio, e Aristotele, nell’Etica, discuteva il principio pitagorico secondo cui è giusto patire ciò che si è fatto. San Tommaso lo traduce con contrapassum. Dante prende il termine tecnico, lo mette in bocca a un dannato e alla fine di un canto, e ne fa la legge della sua giustizia.\n\nBertran è una scelta accurata. Era un trovatore, famoso per le poesie di guerra, e nel De vulgari eloquentia (II, II) Dante lo aveva indicato come modello di poesia delle armi. Un poeta che ha usato la parola per eccitare allo scontro diventa il caso esemplare di una parola che separa. L’immagine della lanterna, «di sé facea a sé stesso lucerna» (v. 124), contiene un paradosso ulteriore. La testa, sede della ragione, illumina un corpo da cui è staccata, e i due sono «due in uno e uno in due» (v. 125).\n\nIl canto mostra come il principio si applichi a casi diversi. Curione, che spinse Cesare a passare il Rubicone, ha la lingua tagliata; Pier da Medicina, che portava maldicenze da una corte all’altra, ha la gola bucata; Mosca, che consigliò l’omicidio di Buondelmonte, ha perso le mani. In ognuno la ferita colpisce lo strumento o il risultato della colpa.\n\nPer Maometto e Alì il ragionamento segue una convinzione medievale, secondo cui l’Islam sarebbe nato da uno scisma cristiano. La storia delle religioni ha chiarito che questa ricostruzione è falsa, e il passo offende la sensibilità dei musulmani. Va letto come documento di una mentalità, ricordando che nel Limbo Dante ha collocato con onore il Saladino, Avicenna e Averroè."
+ },
+ "noti": [
+  {
+   "a": 103,
+   "b": 111,
+   "p": "E uno che aveva perso tutte e due le mani, alzando nell’aria buia i moncherini, così che il sangue gli colava sulla faccia e la sporcava, gridò: «Ti ricorderai anche di Mosca, che disse, purtroppo, “Cosa fatta capo ha”, e fu la semente di tutti i mali per i Toscani». E io gli dissi ancora: «E la fine della tua famiglia». Allora lui, aggiungendo dolore al dolore, se ne andò come un uomo disperato che ha perso la ragione.",
+   "s": "Mosca aveva consigliato un omicidio per vendicare un matrimonio mancato, e da lì nacque la divisione di Firenze fra guelfi e ghibellini. La sua frase breve è diventata un «mal seme». Dante non prova compassione, e risponde con un’altra frase breve, che ferisce."
+  },
+  {
+   "a": 133,
+   "b": 142,
+   "p": "«E perché tu possa parlare di me, sappi che sono Bertran de Born, quello che diede al re giovane i consigli cattivi. Misi contro il padre e il figlio, come fece Achitofel con Assalonne e Davide. Poiché ho separato due persone così legate, porto il mio cervello, disgraziato me, separato dal suo principio, che sta in questo tronco. Così si vede in me il contrappasso».",
+   "s": "Bertran spiega da solo la propria pena. Un figlio viene da un padre come la testa è attaccata al corpo, e chi li ha divisi va in giro con la testa in mano. È l’unico punto del poema in cui compare la parola «contrapasso», che dà il nome alla regola di tutto l’Inferno."
+  }
+ ],
+ "parole": [
+  [
+   "«Capo ha cosa fatta» (v. 107)",
+   "Mosca consiglia di uccidere Buondelmonte",
+   "«cosa fatta capo ha», si dice davanti a una decisione che non si può più cambiare"
+  ],
+  [
+   "«contrapasso» (v. 142)",
+   "la corrispondenza fra la colpa e la pena",
+   "«contrappasso», si usa per una punizione che somiglia all’errore commesso, o per un’ironia della sorte"
+  ]
+ ],
+ "aned": [
+  [
+   "Guelfi e ghibellini nel Luganese nel Quattrocento, i borghi dell’una e dell’altra parte, il legame con le famiglie comasche dei Rusconi e dei Vittani",
+   "Dizionario storico della Svizzera, «Guelfi e Ghibellini», voce di Giuseppe Chiesi"
+  ],
+  [
+   "Chi riferisce le parole degli altri in un gruppo di lavoro, il venditore di cavalli, le frasi che chiudono le riunioni, la verità scomoda senza testimoni",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "L’edizione SEI, per questo canto, non ha note ai versi. Dal sommario e da «Leggiamo il canto» vengono il tempo, il legame fra crudezza e angoscia per le divisioni, la spiegazione del contrappasso di Bertran e di Alì, le due profezie. Dal Dante Lab vengono le battaglie dei vv. 7-21, la data del 1216, le notizie su Dolcino, il confronto con Lucano, l’origine del termine «contrapasso», la lode di Bertran in altre opere di Dante. Da Andrea Moudarres vengono la leggenda di Maometto cristiano scismatico, l’origine polemica del linguaggio basso, il corpo della famiglia e del regno. Da Mark Parker vengono il ciclo delle ferite che si riaprono, i discorsi brevi dei dannati, il «vedi» ripetuto. Gli anelli di Canne sono in Livio, XXIII, 12. Il racconto del matrimonio mancato è nelle cronache fiorentine, e Dante vi torna in Par. XVI, 136-147. I saggi e le note sono stati letti in sintesi.",
+ "aperte": "Quanto Dante sapesse di Alì e degli sciiti è discusso. Il «re giovane» è Enrico, figlio di Enrico II; alcuni manoscritti leggono «re Giovanni». Sulla data della profezia di Pier e su Malatestino gli studiosi non concordano del tutto.",
+ "coll": "I Malatesta in Inf. V e XXVII, 46-48; la domanda su Mosca in Inf. VI, 80; i poeti e i filosofi del Limbo in Inf. IV; Bruto e Cassio in Inf. XXXIV; il parente di Dante che appartiene a questa bolgia in Inf. XXIX, 1-36.",
+ "bib": [
+  "Andrea Moudarres, «Beheading the Son: Muhammad and Bertran de Born in Inferno 28», in «California Italian Studies», 5, 1, 2014, pp. 550-565 (escholarship.org).",
+  "Mark Parker, «Lectura Dantis: Inferno XXVIII», in «Lectura Dantis», 3, 1988 (brown.edu).",
+  "Note a Inferno XXVIII, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "tab": [
+  [
+   [
+    "Peccatori",
+    "Canto",
+    "Pena",
+    "Legame con la colpa"
+   ],
+   [
+    "lussuriosi",
+    "V",
+    "trascinati da una bufera",
+    "in vita si sono lasciati trascinare dalla passione"
+   ],
+   [
+    "indovini",
+    "XX",
+    "la testa girata all’indietro",
+    "volevano vedere troppo avanti"
+   ],
+   [
+    "ipocriti",
+    "XXIII",
+    "mantelli dorati fuori e di piombo dentro",
+    "mostravano una cosa e ne nascondevano un’altra"
+   ],
+   [
+    "ladri",
+    "XXIV-XXV",
+    "perdono la propria figura",
+    "non rispettavano ciò che era degli altri"
+   ],
+   [
+    "consiglieri fraudolenti",
+    "XXVI-XXVII",
+    "chiusi in una lingua di fuoco",
+    "con la lingua ingannavano e nascondevano"
+   ],
+   [
+    "seminatori di discordia",
+    "XXVIII",
+    "il corpo diviso dalla spada",
+    "hanno diviso le persone"
+   ]
+  ]
+ ],
+ "ter": [
+  "Chi potrebbe mai, anche usando la prosa (*parole sciolte*), raccontare per intero (*a pieno*) il sangue e le ferite (*piaghe*) che vidi allora, pur provandoci (*per narrar*) tante volte?",
+  "Di sicuro ogni lingua sarebbe insufficiente (*verria meno*), perché il nostro linguaggio (*sermone*) e la nostra mente hanno poco spazio (*poco seno*) per contenere tanto.",
+  "Se anche si radunasse (*s’aunasse*) tutta la gente che in passato, nella travagliata (*fortunata*) terra di Puglia, pianse il proprio sangue",
+  "a causa dei Romani (*Troiani*) e per la lunga guerra in cui si fece un bottino (*spoglie*) così grande di anelli, come scrive Livio, che non sbaglia,",
+  "insieme a quella che sentì il dolore dei colpi per opporsi (*contastare*) a Roberto il Guiscardo; e all’altra, di cui si raccolgono ancora le ossa (*ossame*)",
+  "a Ceprano, dove ogni Pugliese fu un traditore (*bugiardo*), e là, presso Tagliacozzo, dove il vecchio Alardo vinse senza armi;",
+  "e se chi mostrasse un membro trafitto (*forato*) e chi uno tagliato (*mozzo*), non sarebbe niente per eguagliare (*d’aequar*) l’orribile spettacolo (*modo... sozzo*) della nona bolgia.",
+  "Nemmeno una botte (*veggia*) che ha perso la doga di mezzo (*mezzul*) o quella di lato (*lulla*) si apre (*si pertugia*) come uno che vidi, spaccato dal mento fin dove si scorreggia (*si trulla*).",
+  "Le budella (*minugia*) gli pendevano fra le gambe; si vedevano (*pareva*) il cuore con i polmoni (*corata*) e lo schifoso (*tristo*) sacco che cambia in merda quello che si inghiotte (*si trangugia*).",
+  "Mentre mi fisso (*m’attacco*) tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio (*mi dilacco*)!",
+  "Guarda com’è mutilato (*storpiato*) Maometto! Davanti a me se ne va Alì in lacrime, con il viso spaccato (*fesso*) dal mento al ciuffo.",
+  "E tutti gli altri che vedi qui seminarono, da vivi, scandalo e scisma, e per questo (*però*) sono spaccati così.",
+  "Qua dietro c’è un diavolo che ci sistema (*n’accisma*) in questo modo crudele, passando di nuovo per il filo della spada ciascuno di questa compagnia (*risma*),",
+  "quando abbiamo fatto tutto il giro (*volta*) della strada dolorosa; perché le ferite si sono richiuse prima che uno gli torni davanti (*li rivada*).",
+  "Ma chi sei tu, che te ne stai a guardare (*muse*) dal ponte, forse per rinviare (*indugiar*) la pena a cui sei condannato per le colpe che hai confessato (*accuse*)?».",
+  "«Né la morte l’ha ancora raggiunto, né una colpa lo porta qui», rispose il mio maestro, «a essere tormentato; ma, per dargli una conoscenza completa (*esperïenza piena*),",
+  "io, che sono morto, devo (*convien*) accompagnarlo per l’Inferno, da un cerchio all’altro (*di giro in giro*), fin quaggiù; ed è la verità (*ver*), come è la verità che ti sto parlando».",
+  "Furono più di cento quelli che, sentendolo, si fermarono nel fosso a osservarmi per lo stupore, dimenticando (*oblïando*) il tormento (*martiro*).",
+  "«Di’ dunque a fra Dolcino di rifornirsi (*che s’armi*), tu che forse vedrai il sole fra poco, se non vuole venirmi dietro (*seguitarmi*) qui molto presto,",
+  "di tanti viveri (*vivanda*) che l’assedio (*stretta*) della neve non dia la vittoria ai Novaresi (*Noarese*), che in un altro modo non la otterrebbero facilmente (*leve*)».",
+  "Maometto mi disse queste parole dopo aver sollevato (*sospese*) un piede per andarsene (*girsene*); poi, per partire, lo posò (*distese*) a terra.",
+  "Un altro, che aveva la gola bucata, il naso tagliato (*tronco*) fin sotto le sopracciglia, e un’orecchia soltanto (*mai ch’una*),",
+  "rimasto (*ristato*) a guardare con gli altri per lo stupore, prima degli altri aprì la gola (*canna*), che fuori era rossa (*vermiglia*) dappertutto,",
+  "e disse: «O tu che nessuna colpa condanna, e che io vidi su in terra italiana (*latina*), se una grande somiglianza non mi inganna,",
+  "ricordati (*rimembriti*) di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende (*dichina*) fino a Marcabò.",
+  "E fa’ sapere ai due uomini migliori di Fano, a messer Guido e anche ad Angiolello, che, se qui prevedere il futuro (*antiveder*) non è inutile,",
+  "saranno buttati fuori dalla loro nave (*vasello*) e annegati dentro un sacco (*mazzerati*) vicino a Cattolica, per il tradimento di un tiranno malvagio (*fello*).",
+  "Fra l’isola di Cipro e quella di Maiorca (*Maiolica*), Nettuno non vide mai un delitto (*fallo*) così grande, né dei pirati né dei Greci (*gente argolica*).",
+  "Quel traditore che vede con un occhio soltanto (*pur con l’uno*), e governa (*tien*) la città che uno, qui con me, vorrebbe non aver mai visto (*di vedere esser digiuno*),",
+  "li farà venire a un colloquio (*parlamento*) con lui; poi farà in modo che contro il vento di Focara non abbiano bisogno (*mestier*) né di voti né di preghiere».",
+  "E io a lui: «Mostrami e spiegami, se vuoi che porti tue notizie (*novella*) lassù, chi è quello a cui vedere quella città fu amaro (*veduta amara*)».",
+  "Allora afferrò per la mascella uno dei suoi compagni e gli spalancò la bocca, gridando: «Eccolo, è lui (*desso*), e non parla (*non favella*).",
+  "Questo, cacciato da Roma, spense (*sommerse*) in Cesare il dubbio, sostenendo che a chi è pronto (*’l fornito*) aspettare ha sempre fatto danno».",
+  "Oh, quanto mi sembrava smarrito (*sbigottito*), con la lingua tagliata in gola (*strozza*), Curione, che a parlare era stato così audace (*ardito*)!",
+  "E uno, che aveva tutte e due le mani tagliate, alzando i moncherini nell’aria scura (*aura fosca*), così che il sangue gli sporcava (*facea... sozza*) la faccia,",
+  "gridò: «Ti ricorderai anche del Mosca, che disse, me sventurato (*lasso*)!, ‘Cosa fatta capo ha’, parole che per la gente toscana furono un seme di sciagura (*mal seme*)».",
+  "E io aggiunsi: «E la morte della tua famiglia (*schiatta*)»; e lui, con un dolore in più sopra l’altro (*duol con duolo*), si allontanò (*sen gio*) disperato e fuori di sé (*matta*).",
+  "Ma io rimasi a guardare quella folla (*stuolo*), e vidi una cosa che, senza altre prove, avrei paura anche solo a raccontare (*contarla*);",
+  "però mi dà sicurezza (*m’assicura*) la coscienza, la buona compagnia che rende forte (*francheggia*) l’uomo, con la corazza (*asbergo*) del sentirsi pulita.",
+  "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge (*greggia*);",
+  "e teneva per i capelli la testa tagliata, appesa (*pesol*) alla mano come una lanterna; e quella ci guardava e diceva: «Ahimè (*Oh me*)!».",
+  "Di sé stesso faceva luce (*lucerna*) a sé stesso, ed erano due in uno e uno in due: come sia possibile, lo sa colui che dispone così (*sì governa*).",
+  "Quando fu proprio ai piedi del ponte, alzò il braccio con tutta la testa per avvicinarci (*appressarne*) le sue parole,",
+  "che furono: «Guarda adesso la pena dolorosa (*molesta*), tu che, respirando (*spirando*), vai a vedere i morti; guarda se ce n’è un’altra grande come questa.",
+  "E perché tu possa portare notizie di me, sappi che sono Bertran de Born (*Bertram dal Bornio*), quello che al re giovane diede i cattivi consigli (*ma’ conforti*).",
+  "Misi l’uno contro l’altro (*in sé ribelli*) il padre e il figlio; Achitofel non fece di peggio con Assalonne e Davide, con le sue malvagie istigazioni (*punzelli*).",
+  "Siccome separai (*parti’*) persone così unite, porto il mio cervello separato, me infelice (*lasso*)!, dalla sua origine, che sta in questo busto (*troncone*).",
+  "Così si vede rispettata (*s’osserva*) in me la legge del contrappasso»."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=BupUmAkKqGs",
+  "b": []
+ },
+ "img": [
+  [
+   "28-259",
+   28,
+   31,
+   "Maometto mostra la ferita"
+  ],
+  [
+   "28-261",
+   73,
+   75,
+   "Pier da Medicina parla a Dante"
+  ],
+  [
+   "28-265",
+   118,
+   123,
+   "Bertran de Born con la testa in mano"
+  ]
+ ],
+ "fig": [
+  [
+   "Domanda retorica",
+   1,
+   1,
+   [
+    "_Chi poria mai_ pur con parole sciolte"
+   ],
+   "Nessuno potrebbe raccontare quella scena, e Dante lo dice un momento prima di raccontarla."
+  ],
+  [
+   "Similitudine",
+   22,
+   23,
+   [
+    "_Già veggia,_ per mezzul perdere o lulla,",
+    "com’io vidi un, _così non si pertugia,_"
+   ],
+   "Una botte sfondata e una lanterna. Gli oggetti di casa entrano in una scena che nessuna casa ha mai visto."
+  ],
+  [
+   "Ripetizione",
+   30,
+   31,
+   [
+    "dicendo: _«Or vedi_ com’io mi dilacco!",
+    "_vedi_ come storpiato è Mäometto!"
+   ],
+   "I dannati si fanno guardare. Le loro ferite sono la spiegazione della loro colpa."
+  ],
+  [
+   "Perifrasi",
+   74,
+   75,
+   [
+    "se mai torni a veder _lo dolce piano_",
+    "_che da Vercelli a Marcabò dichina._"
+   ],
+   "Il Mediterraneo diventa lo spazio fra due isole, la pianura padana un dolce piano in discesa. Il tiranno di Rimini viene ridotto al suo unico occhio."
+  ],
+  [
+   "Perifrasi",
+   82,
+   82,
+   [
+    "_Tra l’isola di Cipri e di Maiolica_"
+   ],
+   "Il Mediterraneo diventa lo spazio fra due isole, la pianura padana un dolce piano in discesa. Il tiranno di Rimini viene ridotto al suo unico occhio."
+  ],
+  [
+   "Perifrasi",
+   85,
+   85,
+   [
+    "_Quel traditor che vede pur con l’uno,_"
+   ],
+   "Il Mediterraneo diventa lo spazio fra due isole, la pianura padana un dolce piano in discesa. Il tiranno di Rimini viene ridotto al suo unico occhio."
+  ],
+  [
+   "Ironia",
+   89,
+   90,
+   [
+    "poi farà sì, ch’al vento di Focara",
+    "_non sarà lor mestier voto né preco»._"
+   ],
+   "I due di Fano non avranno più bisogno di pregare contro il vento, perché saranno già morti."
+  ],
+  [
+   "Metafora",
+   97,
+   97,
+   [
+    "Questi, scacciato, _il dubitar sommerse_"
+   ],
+   "Il dubbio di Cesare viene annegato, una frase diventa un seme, la coscienza pulita una corazza."
+  ],
+  [
+   "Antitesi",
+   100,
+   102,
+   [
+    "Oh quanto mi pareva _sbigottito_",
+    "con la lingua tagliata ne la strozza",
+    "Curïo, ch’a dir fu così _ardito!_"
+   ],
+   "Chi aveva parlato con tanto coraggio adesso è smarrito e non ha più la lingua."
+  ],
+  [
+   "Metafora",
+   108,
+   108,
+   [
+    "che fu _mal seme_ per la gente tosca»."
+   ],
+   "Il dubbio di Cesare viene annegato, una frase diventa un seme, la coscienza pulita una corazza."
+  ],
+  [
+   "Poliptoto",
+   110,
+   110,
+   [
+    "per ch’elli, accumulando _duol con duolo,_"
+   ],
+   "Il verbo della colpa e quello della pena sono lo stesso. Ho diviso, e sono diviso."
+  ],
+  [
+   "Personificazione",
+   115,
+   116,
+   [
+    "se non che _coscïenza m’assicura,_",
+    "_la buona compagnia_ che l’uom francheggia"
+   ],
+   "La coscienza a posto è un’amica che cammina accanto a noi e ci fa coraggio."
+  ],
+  [
+   "Metafora",
+   117,
+   117,
+   [
+    "sotto _l’asbergo del sentirsi pura._"
+   ],
+   "Il dubbio di Cesare viene annegato, una frase diventa un seme, la coscienza pulita una corazza."
+  ],
+  [
+   "Similitudine",
+   122,
+   122,
+   [
+    "pesol con mano _a guisa di lanterna:_"
+   ],
+   "Una botte sfondata e una lanterna. Gli oggetti di casa entrano in una scena che nessuna casa ha mai visto."
+  ],
+  [
+   "Poliptoto",
+   124,
+   124,
+   [
+    "Di _sé_ facea a _sé stesso_ lucerna,"
+   ],
+   "Il verbo della colpa e quello della pena sono lo stesso. Ho diviso, e sono diviso."
+  ],
+  [
+   "Chiasmo",
+   125,
+   125,
+   [
+    "ed eran _due in uno e uno in due;_"
+   ],
+   "Due, uno, uno, due. I numeri si incrociano, e il corpo non torna intero."
+  ],
+  [
+   "Ripetizione",
+   132,
+   132,
+   [
+    "_vedi_ s’alcuna è grande come questa."
+   ],
+   "I dannati si fanno guardare. Le loro ferite sono la spiegazione della loro colpa."
+  ],
+  [
+   "Poliptoto",
+   139,
+   140,
+   [
+    "Perch’io _parti’_ così giunte persone,",
+    "_partito_ porto il mio cerebro, lasso!,"
+   ],
+   "Il verbo della colpa e quello della pena sono lo stesso. Ho diviso, e sono diviso."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c28.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa dice Dante all’inizio del canto (vv. 1-6)?",
+   "o": [
+    "Che Virgilio gli ha proibito di parlare delle ferite",
+    "Che racconterà tutto in prosa, per essere più preciso",
+    "Che nessuno saprebbe descrivere fino in fondo quello che ha visto",
+    "Che ha già raccontato molte volte questa storia ai suoi amici di Firenze"
+   ],
+   "a": 2,
+   "s": "«Ogne lingua per certo verria meno» (v. 4), perché il linguaggio e la mente hanno «poco seno»."
+  },
+  {
+   "id": "c28.2",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché nomina tante battaglie del Sud Italia (vv. 7-21)?",
+   "o": [
+    "Perché vuole celebrare il coraggio dei soldati della Puglia",
+    "Perché tutti quei feriti insieme non basterebbero per fare un confronto",
+    "Perché Virgilio le aveva già raccontate nell’Eneide",
+    "Perché i dannati di questa bolgia sono morti in quelle guerre"
+   ],
+   "a": 1,
+   "s": "«D’aequar sarebbe nulla / il modo de la nona bolgia sozzo» (vv. 20-21)."
+  },
+  {
+   "id": "c28.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Come funziona la pena (vv. 37-42)?",
+   "o": [
+    "I dannati restano fermi, e le ferite diventano sempre più grandi",
+    "I dannati devono cucire le ferite di chi cammina davanti a loro",
+    "I dannati si feriscono fra loro ogni volta che si incontrano",
+    "I dannati camminano in cerchio, e un diavolo riapre ogni volta le ferite"
+   ],
+   "a": 3,
+   "s": "«Le ferite son richiuse / prima ch’altri dinanzi li rivada» (vv. 41-42)."
+  },
+  {
+   "id": "c28.4",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché più di cento anime si fermano (vv. 52-54)?",
+   "o": [
+    "Perché scoprono che Dante è vivo",
+    "Perché il diavolo ha smesso di colpirle",
+    "Perché vogliono che Dante preghi per loro",
+    "Perché riconoscono Virgilio, il poeta latino"
+   ],
+   "a": 0,
+   "s": "Si fermano «a riguardarmi / per maraviglia, oblïando il martiro» (vv. 53-54)."
+  },
+  {
+   "id": "c28.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa deve fare fra Dolcino (vv. 55-60)?",
+   "o": [
+    "Fare la pace con i Novaresi in cambio di denaro",
+    "Tornare in convento e chiedere perdono al papa",
+    "Attraversare le montagne prima dell’arrivo dell’inverno",
+    "Procurarsi dei viveri, per resistere all’assedio e alla neve"
+   ],
+   "a": 3,
+   "s": "«Che s’armi [...] sì di vivanda» (vv. 55-58). La neve e la fame daranno la vittoria ai suoi nemici."
+  },
+  {
+   "id": "c28.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa annuncia Pier da Medicina (vv. 76-90)?",
+   "o": [
+    "Che lui stesso potrà tornare un giorno nella sua pianura",
+    "Che la flotta dei Greci assalirà la costa vicino a Cattolica",
+    "Che a Rimini verrà costruito un nuovo porto",
+    "Che due uomini di Fano saranno annegati a tradimento"
+   ],
+   "a": 3,
+   "s": "«Gittati saran fuor di lor vasello / e mazzerati presso a la Cattolica» (vv. 79-80), per ordine del tiranno che ha un occhio solo."
+  },
+  {
+   "id": "c28.7",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Curione ha la lingua tagliata (vv. 94-102)?",
+   "o": [
+    "Perché ha bestemmiato davanti al diavolo con la spada",
+    "Perché con le parole ha spinto Cesare alla guerra civile",
+    "Perché ha mentito a Dante sul proprio nome",
+    "Perché ha rivelato ai nemici un segreto militare"
+   ],
+   "a": 1,
+   "s": "«Il dubitar sommerse / in Cesare» (vv. 97-98), dicendogli che chi è pronto ha solo da perdere aspettando."
+  },
+  {
+   "id": "c28.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa aveva detto Mosca dei Lamberti (vv. 106-108)?",
+   "o": [
+    "Che la vendetta va servita fredda, dopo molti anni",
+    "Che i capi devono dare l’esempio a tutti gli altri",
+    "Che bisogna perdonare le offese dei vicini",
+    "Che quando una cosa è fatta è finita"
+   ],
+   "a": 3,
+   "s": "«Capo ha cosa fatta» (v. 107). Con quella frase consigliò un omicidio, e la città si divise."
+  },
+  {
+   "id": "c28.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Come risponde Dante a Mosca (vv. 109-111)?",
+   "o": [
+    "Gli chiede perdono per le colpe dei propri antenati",
+    "Gli ricorda che la sua famiglia è stata distrutta",
+    "Gli promette di ricordarlo quando tornerà a Firenze",
+    "Si volta dall’altra parte senza dire una parola"
+   ],
+   "a": 1,
+   "s": "«E morte di tua schiatta» (v. 109). Mosca se ne va «come persona trista e matta» (v. 111)."
+  },
+  {
+   "id": "c28.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa dà a Dante il coraggio di raccontare l’ultima visione (vv. 112-117)?",
+   "o": [
+    "La coscienza tranquilla di chi dice la verità",
+    "La presenza di molti testimoni fermi sul ponte",
+    "La spada che Virgilio gli ha messo in mano",
+    "La promessa che nessuno leggerà il suo libro"
+   ],
+   "a": 0,
+   "s": "«Coscïenza m’assicura, / la buona compagnia che l’uom francheggia» (vv. 115-116)."
+  },
+  {
+   "id": "c28.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Come cammina Bertran de Born (vv. 118-126)?",
+   "o": [
+    "Con gli occhi chiusi, appoggiato alla spalla di un altro",
+    "Con la propria testa in mano, tenuta per i capelli",
+    "Con un lume acceso, che gli ha dato il diavolo",
+    "Con le braccia legate dietro la schiena da una catena"
+   ],
+   "a": 1,
+   "s": "«’L capo tronco tenea per le chiome, / pesol con mano a guisa di lanterna» (vv. 121-122)."
+  },
+  {
+   "id": "c28.12",
+   "k": "mc",
+   "l": 2,
+   "q": "Che cosa significa «contrapasso» (vv. 139-142)?",
+   "o": [
+    "Che ogni peccato può essere perdonato",
+    "Che i dannati devono camminare all’indietro",
+    "Che la pena corrisponde alla colpa",
+    "Che il peccatore viene punito due volte"
+   ],
+   "a": 2,
+   "s": "«Perch’io parti’ così giunte persone, / partito porto il mio cerebro» (vv. 139-140). Ha diviso, ed è diviso."
+  },
+  {
+   "id": "c28.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Le ferite dei dannati restano aperte per sempre.",
+   "a": 0,
+   "s": "Si richiudono durante il giro, «però che le ferite son richiuse / prima ch’altri dinanzi li rivada» (vv. 41-42)."
+  },
+  {
+   "id": "c28.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Bertran de Born regge la propria testa per i capelli.",
+   "a": 1,
+   "s": "«E ’l capo tronco tenea per le chiome, / pesol con mano a guisa di lanterna» (vv. 121-122)."
+  },
+  {
+   "id": "c28.15",
+   "k": "vf",
+   "l": 1,
+   "q": "La parola «contrapasso» compare molte volte nella Commedia.",
+   "a": 0,
+   "s": "Si legge una volta sola, nell’ultimo verso di questo canto."
+  },
+  {
+   "id": "c28.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Mosca dei Lamberti ha le mani mozzate.",
+   "a": 1,
+   "s": "Dante vede «un ch’avea l’una e l’altra man mozza» (v. 103)."
+  },
+  {
+   "id": "c28.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali dannati si trovano nella nona bolgia?",
+   "o": [
+    [
+     "Mosca dei Lamberti",
+     1
+    ],
+    [
+     "Catalano",
+     0
+    ],
+    [
+     "Curione",
+     1
+    ],
+    [
+     "Bertran de Born",
+     1
+    ],
+    [
+     "Mastro Adamo",
+     0
+    ],
+    [
+     "Maometto",
+     1
+    ]
+   ],
+   "s": "Catalano è fra gli ipocriti (canto XXIII), mastro Adamo fra i falsari (canto XXX)."
+  },
+  {
+   "id": "c28.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale verso si legge la parola «contrapasso»?",
+   "a": 142,
+   "s": "«Così s’osserva in me lo contrapasso» (v. 142), l’ultimo verso del canto."
+  },
+  {
+   "id": "c28.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il poeta provenzale che porta la testa come una lanterna",
+   "a": [
+    "Bertran de Born",
+    "bertran",
+    "Bertram dal Bornio",
+    "Bertram"
+   ]
+  },
+  {
+   "id": "c28.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il dannato che disse «Capo ha cosa fatta»",
+   "a": [
+    "Mosca dei Lamberti",
+    "mosca",
+    "il Mosca"
+   ]
+  },
+  {
+   "id": "c28.21",
+   "k": "br",
+   "l": 2,
+   "q": "La parola usata da Bertran per definire il rapporto fra colpa e pena",
+   "a": [
+    "contrapasso",
+    "contrappasso"
+   ]
+  },
+  {
+   "id": "c28.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Le parole non bastano",
+    "La strada della spada",
+    "Il naso, la gola, la lingua",
+    "Cosa fatta capo ha",
+    "La lanterna"
+   ],
+   "y": [
+    "vv. 1-21",
+    "vv. 22-63",
+    "vv. 64-102",
+    "vv. 103-111",
+    "vv. 112-142"
+   ]
+  },
+  {
+   "id": "c28.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 103-111.",
+   "fmt": "v",
+   "a": 103,
+   "b": 111,
+   "v": [
+    "E un ch’avea l’una e l’altra man {{mozza}},",
+    "levando i moncherin per l’aura {{fosca}},",
+    "sì che ’l sangue facea la faccia {{sozza}},",
+    "gridò: «Ricordera’ti anche del Mosca,",
+    "che disse, lasso!, ‘Capo ha cosa fatta’,",
+    "che fu mal seme per la gente {{tosca}}».",
+    "E io li aggiunsi: «E morte di tua {{schiatta}}»;",
+    "per ch’elli, accumulando duol con duolo,",
+    "sen gio come persona trista e matta."
+   ],
+   "alt": [
+    [
+     "strozza",
+     "Guiscardo"
+    ],
+    [
+     "Mosca",
+     "assicura"
+    ],
+    [
+     "strozza",
+     "pertugia"
+    ],
+    [
+     "fosca",
+     "Alardo"
+    ],
+    [
+     "matta",
+     "Mäometto"
+    ]
+   ],
+   "ex": [
+    "francheggia",
+    "fello",
+    "matta"
+   ]
+  },
+  {
+   "id": "c28.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 133-141.",
+   "fmt": "v",
+   "a": 133,
+   "b": 141,
+   "v": [
+    "E perché tu di me novella porti,",
+    "sappi ch’i’ son Bertram dal Bornio, {{quelli}}",
+    "che diedi al re giovane i ma’ conforti.",
+    "Io feci il padre e ’l figlio in sé ribelli;",
+    "Achitofèl non fé più d’{{Absalone}}",
+    "e di Davìd coi malvagi {{punzelli}}.",
+    "Perch’io parti’ così giunte {{persone}},",
+    "partito porto il mio cerebro, lasso!,",
+    "dal suo principio ch’è in questo {{troncone}}."
+   ],
+   "alt": [
+    [
+     "ribelli",
+     "favella"
+    ],
+    [
+     "troncone",
+     "pertugia"
+    ],
+    [
+     "ribelli",
+     "strada"
+    ],
+    [
+     "Absalone",
+     "condanna"
+    ],
+    [
+     "Absalone",
+     "parola"
+    ]
+   ],
+   "ex": [
+    "Angiolello",
+    "ribelli",
+    "Alardo"
+   ]
+  },
+  {
+   "id": "c28.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 91-99.",
+   "fmt": "v",
+   "a": 91,
+   "b": 99,
+   "v": [
+    "E io a lui: «Dimostrami e {{dichiara}},",
+    "se vuo’ ch’i’ porti sù di te novella,",
+    "chi è colui da la veduta {{amara}}».",
+    "Allor puose la mano a la {{mascella}}",
+    "d’un suo compagno e la bocca li aperse,",
+    "gridando: «Questi è desso, e non favella.",
+    "Questi, scacciato, il dubitar {{sommerse}}",
+    "in Cesare, affermando che ’l {{fornito}}",
+    "sempre con danno l’attender sofferse»."
+   ],
+   "alt": [
+    [
+     "amara",
+     "persone"
+    ],
+    [
+     "dichiara",
+     "vermiglia"
+    ],
+    [
+     "trulla",
+     "gente"
+    ],
+    [
+     "aperse",
+     "inganna"
+    ],
+    [
+     "ardito",
+     "preco"
+    ]
+   ],
+   "ex": [
+    "matta",
+    "porti",
+    "gola"
+   ]
+  },
+  {
+   "id": "c28.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 82-90 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Fra l’isola di Cipro e quella di Maiorca ({{Maiolica}}), Nettuno non vide mai un delitto ({{fallo}}) così grande, né dei pirati né dei Greci ({{gente argolica}}). Quel traditore che vede con un occhio soltanto, e governa ({{tien}}) la città che uno, qui con me, vorrebbe non aver mai visto, li farà venire a un colloquio ({{parlamento}}) con lui; poi farà in modo che contro il vento di Focara non abbiano bisogno ({{mestier}}) né di voti né di preghiere»."
+   ],
+   "alt": [
+    [
+     "stuolo",
+     "strozza"
+    ],
+    [
+     "sì governa",
+     "contarla"
+    ],
+    [
+     "vivanda",
+     "poco seno"
+    ],
+    [
+     "rimembriti",
+     "bugiardo"
+    ],
+    [
+     "antiveder",
+     "m’attacco"
+    ],
+    [
+     "che s’armi",
+     "lulla"
+    ]
+   ],
+   "ex": [
+    "veduta amara",
+    "latina",
+    "mezzul"
+   ],
+   "a": 82,
+   "b": 90
+  },
+  {
+   "id": "c28.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 49-57 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "io, che sono morto, devo ({{convien}}) accompagnarlo per l’Inferno, da un cerchio all’altro, fin quaggiù; ed è la verità ({{ver}}), come è la verità che ti sto parlando». Furono più di cento quelli che, sentendolo, si fermarono nel fosso a osservarmi per lo stupore, dimenticando ({{oblïando}}) il tormento ({{martiro}}). «Di’ dunque a fra Dolcino di rifornirsi ({{che s’armi}}), tu che forse vedrai il sole fra poco, se non vuole venirmi dietro ({{seguitarmi}}) qui molto presto,"
+   ],
+   "alt": [
+    [
+     "antiveder",
+     "si trangugia"
+    ],
+    [
+     "fello",
+     "lucerna"
+    ],
+    [
+     "mazzerati",
+     "tronco"
+    ],
+    [
+     "vivanda",
+     "minugia"
+    ],
+    [
+     "si pertugia",
+     "latina"
+    ],
+    [
+     "si trulla",
+     "si trangugia"
+    ]
+   ],
+   "ex": [
+    "m’attacco",
+    "molesta",
+    "Oh me"
+   ],
+   "a": 49,
+   "b": 57
+  },
+  {
+   "id": "c28.28",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "E tutti li altri che tu vedi qui, / seminator di scandalo e di scisma / fuor vivi, e però son fessi così.",
+     "E tutti gli altri che vedi qui seminarono, da vivi, scandalo e scisma, e per questo sono spaccati così."
+    ],
+    [
+     "«Né morte ’l giunse ancor, né colpa ’l mena», / rispuose ’l mio maestro, «a tormentarlo; / ma per dar lui esperïenza piena,",
+     "«Né la morte l’ha ancora raggiunto, né una colpa lo porta qui», rispose il mio maestro, «a essere tormentato; ma, per dargli una conoscenza completa"
+    ],
+    [
+     "gridò: «Ricordera’ti anche del Mosca, / che disse, lasso!, ‘Capo ha cosa fatta’, / che fu mal seme per la gente tosca».",
+     "Gridò: «Ti ricorderai anche del Mosca, che disse, me sventurato!, ‘Cosa fatta capo ha’, parole che per la gente toscana furono un seme di sciagura»."
+    ],
+    [
+     "Io vidi certo, e ancor par ch’io ’l veggia, / un busto sanza capo andar sì come / andavan li altri de la trista greggia;",
+     "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge;"
+    ]
+   ],
+   "s": "I versi sono 34-36, 46-48, 106-108, 118-120."
+  },
+  {
+   "id": "c28.29",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Più fuor di cento che, quando l’udiro, / s’arrestaron nel fosso a riguardarmi / per maraviglia, oblïando il martiro.",
+    "«Or dì a fra Dolcin dunque che s’armi, / tu che forse vedra’ il sole in breve, / s’ello non vuol qui tosto seguitarmi,",
+    "sì di vivanda, che stretta di neve / non rechi la vittoria al Noarese, / ch’altrimenti acquistar non saria leve».",
+    "Poi che l’un piè per girsene sospese, / Mäometto mi disse esta parola; / indi a partirsi in terra lo distese.",
+    "Un altro, che forata avea la gola / e tronco ’l naso infin sotto le ciglia, / e non avea mai ch’una orecchia sola,"
+   ],
+   "y": [
+    "vv. 52-54",
+    "vv. 55-57",
+    "vv. 58-60",
+    "vv. 61-63",
+    "vv. 64-66"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c28.30",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_Già veggia,_ per mezzul perdere o lulla,",
+    "com’io vidi un, _così non si pertugia,_"
+   ],
+   "a": 22,
+   "s": "Una botte sfondata e una lanterna. Gli oggetti di casa entrano in una scena che nessuna casa ha mai visto.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c28.31",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano il poliptoto.",
+   "v": [
+    "per ch’elli, accumulando _duol con duolo,_"
+   ],
+   "a": 110,
+   "s": "Il verbo della colpa e quello della pena sono lo stesso. Ho diviso, e sono diviso.",
+   "f": "Poliptoto"
+  },
+  {
+   "id": "c28.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "Oh quanto mi pareva _sbigottito_",
+    "con la lingua tagliata ne la strozza",
+    "Curïo, ch’a dir fu così _ardito!_"
+   ],
+   "a": 100,
+   "s": "Chi aveva parlato con tanto coraggio adesso è smarrito e non ha più la lingua.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c28.33",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_Già veggia,_ per mezzul perdere o lulla, / com’io vidi un, _così non si pertugia,_ (v. 22)",
+     "Similitudine"
+    ],
+    [
+     "_vedi_ s’alcuna è grande come questa. (v. 132)",
+     "Ripetizione"
+    ],
+    [
+     "per ch’elli, accumulando _duol con duolo,_ (v. 110)",
+     "Poliptoto"
+    ],
+    [
+     "poi farà sì, ch’al vento di Focara / _non sarà lor mestier voto né preco»._ (v. 89)",
+     "Ironia"
+    ],
+    [
+     "se non che _coscïenza m’assicura,_ / _la buona compagnia_ che l’uom francheggia (v. 115)",
+     "Personificazione"
+    ]
+   ]
+  },
+  {
+   "id": "c28.34",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Dante guarda indietro, cercando un parente",
+    "Maometto mostra la ferita",
+    "Il cammino nascosto verso la luce",
+    "Gianni Schicchi addenta Capocchio"
+   ],
+   "a": 1,
+   "im": "28-259",
+   "s": "Canto XXVIII, vv. 28-31."
+  },
+  {
+   "id": "c28.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Ugolino nella torre, con i figli",
+    "Il cammino nascosto verso la luce",
+    "Pier da Medicina parla a Dante",
+    "Dante guarda indietro, cercando un parente"
+   ],
+   "a": 2,
+   "im": "28-261",
+   "s": "Canto XXVIII, vv. 73-75."
+  },
+  {
+   "id": "c28.36",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "28-265",
+   "z": [
+    [
+     "La testa",
+     51,
+     19,
+     61,
+     31
+    ],
+    [
+     "Il corpo di Bertran",
+     62,
+     23,
+     80,
+     52
+    ],
+    [
+     "I due poeti",
+     1,
+     45,
+     32,
+     87
+    ]
+   ],
+   "s": "Bertran de Born con la testa in mano, vv. 118-123."
+  },
+  {
+   "id": "c28.37",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca la «lucerna» che Bertran de Born tiene in mano.",
+   "im": "28-265",
+   "z": [
+    [
+     51,
+     19,
+     61,
+     31
+    ]
+   ],
+   "s": "La testa. Bertran de Born con la testa in mano, vv. 118-123."
+  },
+  {
+   "id": "c28.38",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "28-259",
+     "Maometto mostra la ferita"
+    ],
+    [
+     "28-261",
+     "Pier da Medicina parla a Dante"
+    ],
+    [
+     "28-265",
+     "Bertran de Born con la testa in mano"
+    ]
+   ]
+  }
+ ]
+}

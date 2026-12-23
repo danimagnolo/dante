@@ -1,0 +1,1438 @@
+{
+ "n": 24,
+ "r": "XXIV",
+ "t": "I ladri e Vanni Fucci",
+ "br": "Virgilio è turbato, e poi si rasserena, come un contadino che al mattino vede sparire la brina. I due risalgono una frana ripidissima, e Dante, senza fiato, si siede. Virgilio lo sprona, perché la fama non si conquista stando sotto le coperte. Nella settima bolgia i ladri corrono nudi fra serpenti, con le mani legate da altri serpenti. Uno viene morso, diventa cenere e subito torna uomo. È Vanni Fucci, un pistoiese che rubò gli arredi sacri. Per vendicarsi di essere stato visto, annuncia a Dante la sconfitta dei Bianchi.",
+ "pt": [
+  "La similitudine della brina è una lunga scena di vita contadina.",
+  "Virgilio lega la fatica alla fama, e Dante si rialza.",
+  "I ladri non possiedono più niente, neanche il corpo.",
+  "Vanni Fucci fa una profezia per ferire, «E detto l’ho perché doler ti debbia!»."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), le macerie fra la sesta e la settima bolgia, poi la settima bolgia, buia"
+  ],
+  [
+   "Custode",
+   "I serpenti"
+  ],
+  [
+   "Peccatori",
+   "Ladri"
+  ],
+  [
+   "Pena",
+   "Corrono nudi fra i serpenti, con le mani legate dietro da altre serpi; chi viene morso brucia, diventa cenere e torna com’era"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso le undici del mattino"
+  ]
+ ],
+ "contr": "Il ladro ha usato le mani per prendere quello che non era suo, e le mani gli vengono legate. In vita non ha rispettato il confine fra il mio e il tuo, e all’Inferno non possiede più niente, nemmeno il proprio corpo, che può essergli tolto da un momento all’altro. Nel prossimo canto vedremo fin dove arriva questa idea. Il serpente, poi, nella Bibbia è il primo ladro, quello che ha sottratto agli uomini il Paradiso terrestre.",
+ "intro": [
+  "Il canto XXIV comincia in campagna, in una mattina di febbraio, e finisce in una fossa piena di serpenti, con un ladro di chiesa che si vendica a parole. Fra le due cose c’è una parete da scalare e un Dante senza fiato, che si siede e viene rimesso in piedi da una delle prediche più citate della Commedia.",
+  "Alla fine del canto precedente Virgilio se n’era andato a grandi passi e con la faccia scura, perché aveva appena saputo che Malacoda gli aveva mentito e che il ponte non c’era. Dante gli andava dietro, zitto. Per uscire dalla bolgia degli ipocriti bisogna arrampicarsi su una frana.",
+  "Immaginatevi adesso di essere Dante che scrive. Il maestro è arrabbiato, l’ambiente è cupo, gli ipocriti piangono poco lontano. Qualunque narratore andrebbe avanti con la frana. Lui si ferma, e per quindici versi ci parla di un contadino, della brina e delle pecore. Non c’è modo di capire dove voglia andare a parare, e vi consiglio di fidarvi."
+ ],
+ "parti": [
+  {
+   "t": "Il contadino e la brina",
+   "bl": [
+    {
+     "a": 1,
+     "b": 15,
+     "p": "L’anno è ancora un ragazzo, il sole sta nell’Acquario e si scalda i capelli, le notti cominciano ad accorciarsi verso le dodici ore. È la stagione in cui la brina ricopia sui campi la figura di sua sorella, quella bianca, ma la penna le si spunta presto. Un povero contadino che ha finito le provviste si alza dal letto, si affaccia, vede tutto bianco e si dà una manata sulla coscia; rientra, gira per la cucina brontolando come un disgraziato che non ha idea di come cavarsela; dopo un po’ ci riprova, e il cuore gli si riempie di nuovo, perché nel frattempo il paesaggio è un altro; allora afferra il bastone e manda le pecore fuori a mangiare.",
+     "c": [
+      "È febbraio. L’anno è «giovanetto», il sole ha i capelli, la brina prende in mano una penna e copia la neve, che è sua sorella. Dante ci fa vedere l’inverno come una piccola scena di famiglia, con una scrivana che lavora in fretta perché la penna le si consuma subito. Sono personificazioni, e gli studiosi notano che questi primi versi hanno uno stile elegante, da poeta latino.",
+      "Poi entra in scena il «villanello», e lo stile cambia insieme a lui. Ha finito il foraggio, apre la porta, vede bianco e pensa alla neve. Se ha nevicato le pecore non mangiano. Si batte una mano sul fianco, torna dentro, gira in tondo, si lamenta. Chi fra voi ha aperto le imposte la mattina in cui doveva partire con il furgone conosce quel gesto. Poi esce di nuovo e il prato è verde. Era soltanto brina.",
+      "Fate attenzione alle rime. Nel secondo verso «tempra» è un verbo, e nel sesto «tempra» è la punta della penna. All’undicesimo «faccia» vuol dire faccia qualcosa, e al tredicesimo è la faccia del mondo. La stessa parola significa due cose diverse, proprio come quel bianco, che sembrava neve ed era brina. Si chiama rima equivoca, e qui sta facendo in piccolo quello che la scena racconta in grande."
+     ]
+    },
+    {
+     "a": 16,
+     "b": 21,
+     "p": "Fu così che il maestro mi mise paura, quando gli vidi quella faccia scura, e fu altrettanto rapida la medicina; infatti, una volta arrivati dov’era il ponte crollato, si voltò verso di me con la stessa dolcezza nello sguardo che gli avevo conosciuto il primo giorno, sotto la collina.",
+     "c": [
+      "Ecco dove voleva arrivare. Il contadino è lui, e la brina era la faccia di Virgilio. L’aveva vista scura e si era spaventato, ha aspettato un poco, e la faccia è tornata quella di sempre, «quel piglio / dolce» che gli aveva visto il primo giorno. Lo spavento è durato quanto la brina.",
+      "Anche voi, al lavoro, avrete passato una mattina a chiedervi che cosa avesse il capo, e scoperto a mezzogiorno che aveva soltanto dormito male. Dante ha impiegato quindici versi per dire una cosa che capita a tutti e che nessuno racconta, quanto dipendiamo dall’umore di chi ci guida."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 21
+  },
+  {
+   "t": "L’arrampicata",
+   "bl": [
+    {
+     "a": 22,
+     "b": 33,
+     "p": "Studiò per bene la frana, prese una decisione dentro di sé, poi allargò le braccia e mi afferrò. C’è gente che mentre lavora fa già i conti con la mossa successiva, e sembra avere tutto previsto: così lui, mentre mi issava su un masso, ne aveva già scelto un altro e mi diceva: «Adesso attaccati a quello; però assicurati che tenga». Con un mantello addosso di lì non si passava di certo; a stento ce la facevamo noi due, lui che non pesa niente e io che venivo spinto, a guadagnare una sporgenza per volta.",
+     "c": [
+      "Virgilio guarda la frana, pensa, e poi agisce. «E come quei ch’adopera ed estima», come chi lavora e intanto calcola. Dante descrive l’operaio esperto, quello che mentre fissa una vite ha già in mano la successiva. È una lode che ogni artigiano capisce, e va a un poeta morto da tredici secoli che sta arrampicando.",
+      "Anche il consiglio è quello giusto. Aggrappati a quella roccia, ma prova prima se tiene. Chi va in montagna lo impara il primo giorno. Nell’Ottocento uno scrittore inglese appassionato di Alpi, John Ruskin, sostenne che Dante doveva essere un pessimo alpinista, a giudicare da come si lamenta delle salite. Hollander lo difende, perché il pellegrino ha un corpo e si porta dietro tutto il peso, mentre la sua guida è un’anima e non pesa niente.",
+      "C’è infine una frecciata agli ipocriti, che sono rimasti là sotto. Quella strada non era «da vestito di cappa». Con un mantello di piombo da lì non si esce."
+     ]
+    },
+    {
+     "a": 34,
+     "b": 45,
+     "p": "Da quella parte la parete era meno alta che dall’altra, altrimenti lui non so, ma quanto a me avrei gettato la spugna. Malebolge infatti va tutta in discesa verso la bocca del pozzo centrale, e quindi ogni fossa è fatta in modo che un argine sia più alto e quello opposto più basso. Comunque sia arrivammo in cima, nel punto in cui finiscono i sassi della frana. Non avevo più un filo di fiato nei polmoni; una volta lassù non riuscii a fare un altro passo, e mi misi a sedere immediatamente.",
+     "c": [
+      "Dante trova il tempo per una spiegazione da geometra. Tutta la conca di Malebolge è in pendenza verso il centro, e perciò di ogni fossato la sponda esterna è più alta e quella interna più bassa. È una fortuna, dice, perché altrimenti si sarebbe arreso. Lo confessa senza imbarazzo.",
+      "«La lena m’era del polmon sì munta». Il fiato gli è stato munto dai polmoni, come si munge il latte. La metafora viene dalla stalla, e chi ha corso dietro a un autobus la sente nel petto. Arriva in cima e si siede subito, sulla prima pietra. È un gesto umanissimo, e sta per costargli una predica."
+     ]
+    }
+   ],
+   "a": 22,
+   "b": 45
+  },
+  {
+   "t": "Alzati",
+   "bl": [
+    {
+     "a": 46,
+     "b": 60,
+     "p": "«Da qui in poi scordati la pigrizia», disse il maestro. «Sui cuscini e sotto il piumino nessuno si è mai fatto un nome, e chi arriva in fondo alla vita senza essersi fatto un nome lascia di sé al mondo quello che lascia il fumo nel vento o la schiuma nell’acqua. Su, in piedi! La volontà vince tutte le battaglie, a meno che non si accasci insieme al corpo che pesa; usala, e vinci l’affanno. Abbiamo davanti una salita ben più lunga, e non basta aver girato le spalle a questa gente. Se hai afferrato, dimostralo». Mi tirai su, facendo finta di avere più energia di quanta ne avevo, e risposi: «Andiamo pure, sono in forma e non ho paura».",
+     "c": [
+      "«Omai convien che tu così ti spoltre». Spoltrirsi è il contrario di poltrire, e dentro c’è la parola poltro, che voleva dire letto. Sulle piume e sotto le coperte, dice Virgilio, non si arriva alla fama, e chi vive senza lasciare un segno è fumo nell’aria e schiuma nell’acqua. Provate a pensare a due cose che spariscano più in fretta.",
+      "È una predica famosa, e si è trovata scritta nei diari, nelle palestre e nelle aule, di solito senza il seguito. Nel seguito c’è la frase più importante. «Più lunga scala convien che si saglia». La frana di adesso è niente, perché li aspetta la montagna del Purgatorio. La scala è anche un’allegoria, la fatica di chi vuole diventare migliore, e Virgilio precisa che scappare dai diavoli non basta.",
+      "Su quella parola, fama, Hollander ha qualche dubbio. Nel Purgatorio Dante incontrerà un miniatore che gli spiegherà quanto poco dura la gloria, un soffio di vento che cambia nome quando cambia direzione. E nel libro biblico della Sapienza il fumo e la schiuma descrivono le speranze dei malvagi. Forse Virgilio, che è un antico, indica a Dante un traguardo un po’ più basso di quello vero. Il consiglio di alzarsi, in ogni caso, resta buono.",
+      "Dante si alza e finge. «Va, ch’i’ son forte e ardito», dice, e intanto ci confida di non averne per niente. È una bugia da principiante orgoglioso, e nessuno di noi l’ha mai detta al primo giorno di lavoro."
+     ]
+    }
+   ],
+   "a": 46,
+   "b": 60
+  },
+  {
+   "t": "Una voce, poi i serpenti",
+   "bl": [
+    {
+     "a": 61,
+     "b": 78,
+     "p": "Cominciammo a risalire il ponte, che era tutto sassi, angusto, scomodo e parecchio più in pendenza del precedente. Io chiacchieravo camminando, perché non si capisse che ero a pezzi, quando dalla fossa vicina venne fuori una voce che non riusciva a comporre delle parole. Stavo già al centro dell’arcata, eppure non la capii; chi l’aveva emessa, però, doveva essere in moto. Mi chinai a guardare, ma era troppo buio perché i miei occhi di vivo toccassero il fondo. Dissi quindi: «Maestro, raggiungiamo l’argine dopo e caliamoci dal muro, perché da quassù sento senza capire e guardo senza riconoscere nulla». Rispose: «La mia risposta è farlo. Quando uno chiede una cosa giusta, la si fa e si sta zitti».",
+     "c": [
+      "Dante parla in continuazione per non far vedere che è stanco, e in quel modo si stanca di più. Dal buio della settima bolgia gli risponde una voce che non riesce a formare parole. Chi aveva una lingua, là sotto, non ce l’ha sempre. Tenete da parte questo dettaglio per il prossimo canto.",
+      "Virgilio gli dà poi una lezione di stile in tre versi. A una richiesta ragionevole si risponde facendola, in silenzio. Chi ha ricevuto una lunga mail per dire che si sarebbe presto risposto alla mail gli darà ragione."
+     ]
+    },
+    {
+     "a": 79,
+     "b": 96,
+     "p": "Alla fine del ponte, dove si appoggia all’ottavo argine, scendemmo, e finalmente potei vedere la fossa. C’era dentro un groviglio spaventoso di serpenti, così strani e così vari che se ci ripenso mi si gela il sangue. Non faccia più la superba la Libia per quello che le esce dalla sabbia, chelidri, iaculi, faree, cencri, anfisbene: di bestie tanto velenose e malvagie non ne ha mai messe in mostra altrettante, neppure aggiungendoci l’Etiopia e le terre lungo il Mar Rosso. Attraverso quel mucchio atroce e desolato passavano di corsa persone senza vestiti, in preda al panico, che non contavano di trovare né una tana né la pietra che fa sparire. Delle serpi tenevano loro le mani strette dietro; capo e coda uscivano lungo i fianchi e si intrecciavano in un nodo sulla pancia.",
+     "c": [
+      "Nella fossa ci sono i serpenti, e non sono i soliti. Dante li ha presi da Lucano, che nel suo poema fa attraversare il deserto della Libia a un esercito romano e racconta, uno per uno, come i serpenti uccidono i soldati. «Chelidri, iaculi e faree», e poi «cencri con anfisibena», che ha una testa a ciascuna estremità. Non occorre sapere com’erano fatti. Basta leggere i nomi ad alta voce, e si sente strisciare.",
+      "In mezzo corre della gente nuda, e ha perso ogni speranza di trovare un buco o l’«elitropia», una pietra che secondo le credenze rendeva invisibili. Boccaccio ci ha costruito sopra una novella, in cui il povero Calandrino è convinto di averla trovata e torna a casa carico di sassi, mentre gli amici fingono di non vederlo. Una pietra che rende invisibili è il sogno di ogni ladro, e questi non ce l’hanno.",
+      "Hanno le mani legate dietro la schiena con delle serpi. Qui il contrappasso non ha bisogno di note. Altri studiosi pensano anche ad Adamo ed Eva, nudi e spaventati dopo avere preso il frutto, con il serpente poco lontano. Il primo furto della storia, in fondo, fu una mela."
+     ]
+    }
+   ],
+   "a": 61,
+   "b": 96
+  },
+  {
+   "t": "La cenere",
+   "bl": [
+    {
+     "a": 97,
+     "b": 111,
+     "p": "Proprio in quel momento un serpente saltò su uno che era dalla nostra parte e lo morse alla base del collo. In meno tempo di quanto occorra per scrivere una O o una I quello s’infiammò, bruciò, si sbriciolò e di lui non restò che cenere; ma la cenere sparsa per terra si ricompose, senza che nessuno la toccasse, e di colpo rifece l’uomo che era prima. Succede lo stesso, dicono i grandi sapienti, alla fenice, che arrivata a cinque secoli muore e poi torna a nascere; non si nutre di erbe né di cereali, ma di gocce d’incenso e di balsamo, e finisce i suoi giorni avvolta nel nardo e nella mirra.",
+     "c": [
+      "Un serpente salta al collo di uno, e l’uomo prende fuoco. Provate a scrivere una O su un foglio, e poi una I. Sono le lettere più veloci dell’alfabeto, perché si fanno con un solo tratto. In quel tempo lui si accende, brucia, diventa cenere, e poi la cenere si raccoglie da sola e lo rimette insieme. Qualcuno ha notato che le due lettere, lette al contrario, fanno io, e che a bruciare è proprio quello.",
+      "Segue la fenice, e il tono si fa di colpo prezioso. Un uccello che vive cinquecento anni, si nutre di lacrime d’incenso e muore avvolto nei profumi. Nei libri medievali la fenice era un simbolo di Cristo che risorge. Vanni Fucci, perché di lui si tratta, risorge continuamente e per restare sempre uguale. È una resurrezione che non serve a niente, e il profumo d’incenso, per uno che aveva derubato una chiesa, sembra una cattiveria."
+     ]
+    },
+    {
+     "a": 112,
+     "b": 120,
+     "p": "Pensate a uno che stramazza senza sapere perché, vuoi per un demonio che lo trascina giù, vuoi per qualche blocco interno che paralizza le persone, e che quando si tira su si guarda in giro stordito dal gran male patito, e sospira. Il peccatore, rialzandosi, era così. Quanto sa essere dura la potenza di Dio, se per fare giustizia abbatte sugli uomini colpi del genere!",
+     "c": [
+      "Un secondo paragone descrive un malato che si riprende da una crisi epilettica. Dante riporta le due spiegazioni che circolavano ai suoi tempi, un demonio oppure un’ostruzione interna, e non sceglie. Gli interessa lo sguardo di chi si rialza, si guarda intorno, non sa che cosa gli è successo, e sospira. È uno sguardo descritto con grande rispetto, prima di sapere a chi appartiene.",
+      "Poi il poeta non si trattiene e si rivolge alla potenza di Dio, «quant’è severa». Ha assistito all’incendio di un uomo e alla sua ricostruzione in meno di un minuto. Tirare il fiato è il minimo."
+     ]
+    }
+   ],
+   "a": 97,
+   "b": 120
+  },
+  {
+   "t": "Vanni Fucci",
+   "bl": [
+    {
+     "a": 121,
+     "b": 139,
+     "p": "Alla domanda della guida, che voleva sapere chi fosse, rispose: «È da poco che sono precipitato dalla Toscana dentro questa strozza spietata. Fare la bestia mi andava a genio più che fare l’uomo, bastardo com’ero. Mi chiamo Vanni Fucci, la bestia, e Pistoia è stata il covo adatto a me». Dissi alla guida: «Non lasciarlo scappare, e fatti dire per quale peccato è finito in questo posto, perché io me lo ricordo sanguinario e attaccabrighe». Lui aveva udito, e non si nascose; mi piantò addosso gli occhi e il pensiero, e il viso gli si colorò di una vergogna cattiva. Quindi: «Essermi fatto trovare da te in questo stato miserabile mi brucia più di quanto mi bruciò morire. Alla tua domanda sono obbligato a rispondere. Mi hanno messo tanto in fondo perché derubai la sagrestia dei begli arredi, e del furto incolparono, a torto, qualcun altro».",
+     "c": [
+      "«Son Vanni Fucci / bestia, e Pistoia mi fu degna tana». Non c’è un altro dannato che si presenti così. Dice di essere piovuto laggiù, di avere preferito la vita delle bestie a quella degli uomini, si dà del mulo, cioè del bastardo, e chiama tana la propria città. Guardate dove finisce la parola bestia, all’inizio del verso, staccata dal nome, come un cognome.",
+      "Dante lo conosceva, e non si fida. Digli che non scappi, e chiedigli che cosa ci fa qui, perché io lo ricordo come un violento. È una domanda cattiva. Un assassino dovrebbe stare nel fiume di sangue, un cerchio più su. Se sta fra i ladri c’è dell’altro, e Dante vuole che lo dica.",
+      "La reazione è la parte migliore. Vanni Fucci arrossisce, «di trista vergogna si dipinse». Non gli importa di avere rubato, gli importa di essere stato visto. E confessa che gli dispiace più adesso, davanti a un conoscente, che quando è morto. Chi ha incrociato per strada un compaesano nel momento sbagliato lo capisce, anche se non è il genere di compagnia che ci si sceglie.",
+      "Il furto avvenne nel 1293, nella cappella di San Jacopo del duomo di Pistoia, dove si conservava il tesoro della città. L’altare d’argento che i ladri danneggiarono esiste ancora, e nel museo della cattedrale si visita la «sagrestia d’i belli arredi», che porta nel nome il verso di Dante. La cosa che al poeta sembra più grave arriva per ultima, quasi di sfuggita. Del furto fu accusato un altro.",
+      "I tesori continuano ad attirare i ladri. Il 19 ottobre 2025, a Parigi, una banda è entrata da una finestra nella Galleria di Apollo del Louvre ed è uscita in sette minuti con otto gioielli della corona francese. Un anno dopo non erano ancora stati ritrovati. Il tempo per scrivere parecchie O e parecchie I, ma non moltissime."
+     ]
+    }
+   ],
+   "a": 121,
+   "b": 139
+  },
+  {
+   "t": "La profezia",
+   "bl": [
+    {
+     "a": 140,
+     "b": 151,
+     "p": "«Non voglio però che tu ti goda la scena, nel caso che da questo buio tu riesca a venirne fuori. Apri bene le orecchie e senti che cosa ti annuncio. Comincerà Pistoia, che si libererà dei Neri; a Firenze, dopo, cambieranno gli uomini e le leggi. Dalla Val di Magra il dio della guerra tirerà su un lampo circondato da nubi nere, e ci sarà battaglia sul Campo Piceno, in mezzo a una bufera rabbiosa e violenta; lui strapperà la nebbia d’un tratto, e di Bianchi non ne resterà uno senza ferite. Te lo dico apposta, perché voglio che ti faccia male!».",
+     "c": [
+      "Adesso tocca a lui. Dante lo ha visto in ginocchio, e non può andarsene contento. «Apri li orecchi», gli ordina, e gli racconta il futuro. Altri dannati gli avevano predetto l’esilio, Ciacco con distacco, Farinata con amarezza, Brunetto con affetto. Questo lo fa per ferire.",
+      "La profezia è scritta come un bollettino meteorologico. Prima i Neri vengono cacciati da Pistoia, poi Firenze cambia padroni, e siamo nel 1301, l’anno in cui il partito di Dante perde il potere. Dalla Val di Magra arriva un fulmine avvolto in nuvole nere, scoppia una tempesta, e ogni Bianco ne resta colpito. Il fulmine è Moroello Malaspina, un marchese della Lunigiana che guidò le truppe dei Neri contro Pistoia. I primi lettori dovevano decifrarla come noi decifriamo una carta del tempo.",
+      "C’è un’ironia che Vanni Fucci non poteva conoscere, e Dante sì. Qualche anno dopo, esule e senza soldi, il poeta trovò ospitalità proprio presso i Malaspina, in Lunigiana. Il fulmine gli avrebbe aperto la porta di casa.",
+      "L’ultimo verso non ha più immagini. «E detto l’ho perché doler ti debbia», e te l’ho detto perché ti deve fare male. È la frase di chi non ha più niente e può ancora rovinare la giornata a qualcuno. Dante la lascia lì e non risponde. La risposta arriverà all’inizio del canto seguente, e Vanni Fucci farà in modo di meritarsela."
+     ]
+    }
+   ],
+   "a": 140,
+   "b": 151
+  }
+ ],
+ "dom": [
+  {
+   "q": "Seguite il contadino dal letto al pascolo (vv. 7-15). In che cosa la sua mattina assomiglia a quella di Dante?",
+   "r": "Tutti e due vedono un segno e lo interpretano nel modo peggiore, poi il segno svanisce. L’errore sta nel giudicare troppo presto.",
+   "o": [],
+   "i": 0
+  },
+  {
+   "q": "Come si divide il lavoro fra Virgilio e Dante in questa salita (vv. 22-33)?",
+   "r": "Virgilio osserva, sceglie, indica e spinge; Dante prova gli appigli e fatica. La guida non lo porta in spalla, come aveva fatto altre volte.",
+   "o": [
+    "Chiediti che cosa distingua chi insegna un mestiere da chi lo fa al posto dell’apprendista."
+   ],
+   "i": 1
+  },
+  {
+   "q": "Virgilio dice che chi non conquista la fama lascia una traccia come il fumo e la schiuma (vv. 49-51). Siete d’accordo?",
+   "r": "Nel mondo antico la fama era la vera sopravvivenza. Puoi pensare a persone importanti per loro e sconosciute a tutti gli altri, un nonno, un formatore, e chiedersi quali altre tracce si lasciano. Il punto del testo resta l’invito a non sprecare la vita.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "Guardate come sono trattate le mani dei ladri (vv. 91-96). Quale altra parte del corpo punireste, per altre colpe che avete incontrato?",
+   "r": "È un modo per ripassare i contrappassi, la testa degli indovini, i piedi dei simoniaci, la bocca dei golosi.",
+   "o": [
+    "Chiediti perché Dante leghi così spesso la pena allo strumento della colpa, e se funzioni come idea di giustizia o soltanto come immagine."
+   ],
+   "i": 3
+  },
+  {
+   "q": "La fenice rinasce, e anche Vanni Fucci (vv. 103-111). Che differenza c’è fra le due rinascite?",
+   "r": "La fenice rinasce per vivere di nuovo, lui per ricominciare la pena. Il paragone nobile rende più triste la scena.",
+   "o": [
+    "Chiediti quando ricominciare da capo è una fortuna e quando invece è una condanna, per esempio nel ripetere sempre lo stesso errore."
+   ],
+   "i": 4
+  },
+  {
+   "q": "Vanni Fucci si vergogna di essere stato visto, non di quello che ha fatto (vv. 130-135). Che differenza c’è fra i due sentimenti?",
+   "r": "Nel primo caso conta lo sguardo degli altri, nel secondo la coscienza. Puoi chiedersi come si capisce se qualcuno si scusa perché è pentito o perché è stato scoperto, e quali parole lo tradiscono.",
+   "o": [],
+   "i": 5
+  },
+  {
+   "q": "Vanni Fucci dice la verità, e la usa per fare male. Si può sbagliare dicendo il vero?",
+   "r": "Sì, quando la verità è usata come un’arma. Vanni Fucci annuncia fatti che si avvereranno, la sconfitta dei Bianchi, e al v. 151 dichiara lo scopo, «E detto l’ho perché doler ti debbia!». Quello che dice è vero, l’intenzione è cattiva. Il canto distingue così la sincerità, che vuole informare o aiutare, dalla crudeltà che si nasconde dietro di essa. Per giudicare una frase vera conviene quindi guardare anche il momento, il modo e il motivo per cui viene detta.",
+   "o": [
+    "Ragiona su quando, come e perché si dà una cattiva notizia, sul lavoro o in famiglia, e sulla differenza fra sincerità e cattiveria."
+   ],
+   "i": 6
+  },
+  {
+   "q": "Nel canto ci sono due modi di rialzarsi, quello di Dante e quello di Vanni Fucci. Che cosa li distingue?",
+   "r": "Dante si alza con fatica, aiutato, e va avanti; Vanni Fucci si rialza intero e ricomincia dallo stesso punto.",
+   "o": [
+    "Chiediti che cosa serve per rialzarsi davvero, e se basti la forza di volontà di cui parla Virgilio."
+   ],
+   "i": -1
+  },
+  {
+   "q": "Dante considera il furto più grave della violenza e lo mette più in basso dell’omicidio. Come lo spiegate?",
+   "r": "Per Dante la frode usa l’intelligenza, che è propria dell’uomo, per ingannare chi non sospetta. Il nostro codice penale ragiona in un altro modo e mette la vita al primo posto. Puoi dire quale delle due graduatorie li convince e perché.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Virgilio incoraggia Dante rimproverandolo (vv. 46-57). Con voi funziona?",
+   "r": "Il testo mostra che Dante si alza, anche se finge. Si può parlare dei modi diversi di incoraggiare, della durezza, della fiducia, dell’esempio, e di che cosa ciascuno ha ricevuto da chi gli ha insegnato un mestiere.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "In quella parte del giovanetto anno",
+  "che ’l sole i crin sotto l’Aquario tempra",
+  "e già le notti al mezzo dì sen vanno,",
+  "quando la brina in su la terra assempra",
+  "l’imagine di sua sorella bianca,",
+  "ma poco dura a la sua penna tempra,",
+  "lo villanello a cui la roba manca,",
+  "si leva, e guarda, e vede la campagna",
+  "biancheggiar tutta: ond’ei si batte l’anca,",
+  "ritorna in casa, e qua e là si lagna,",
+  "come ’l tapin che non sa che si faccia;",
+  "poi riede, e la speranza ringavagna,",
+  "veggendo ’l mondo aver cangiata faccia",
+  "in poco d’ora, e prende suo vincastro",
+  "e fuor le pecorelle a pascer caccia.",
+  "Così mi fece sbigottir lo mastro",
+  "quand’io li vidi sì turbar la fronte,",
+  "e così tosto al mal giunse lo ’mpiastro;",
+  "ché, come noi venimmo al guasto ponte,",
+  "lo duca a me si volse con quel piglio",
+  "dolce ch’io vidi prima a piè del monte.",
+  "Le braccia aperse, dopo alcun consiglio",
+  "eletto seco riguardando prima",
+  "ben la ruina, e diedemi di piglio.",
+  "E come quei ch’adopera ed estima,",
+  "che sempre par che ’nnanzi si proveggia,",
+  "così, levando me sù ver’ la cima",
+  "d’un ronchione, avvisava un’altra scheggia",
+  "dicendo: «Sovra quella poi t’aggrappa;",
+  "ma tenta pria s’è tal ch’ella ti reggia».",
+  "Non era via da vestito di cappa,",
+  "ché noi a pena, ei lieve e io sospinto,",
+  "potavam sù montar di chiappa in chiappa.",
+  "E se non fosse che da quel precinto",
+  "più che da l’altro era la costa corta,",
+  "non so di lui, ma io sarei ben vinto.",
+  "Ma perché Malebolge inver’ la porta",
+  "del bassissimo pozzo tutta pende,",
+  "lo sito di ciascuna valle porta",
+  "che l’una costa surge e l’altra scende;",
+  "noi pur venimmo al fine in su la punta",
+  "onde l’ultima pietra si scoscende.",
+  "La lena m’era del polmon sì munta",
+  "quand’io fui sù, ch’i’ non potea più oltre,",
+  "anzi m’assisi ne la prima giunta.",
+  "«Omai convien che tu così ti spoltre»,",
+  "disse ’l maestro; «ché, seggendo in piuma,",
+  "in fama non si vien, né sotto coltre;",
+  "sanza la qual chi sua vita consuma,",
+  "cotal vestigio in terra di sé lascia,",
+  "qual fummo in aere e in acqua la schiuma.",
+  "E però leva sù; vinci l’ambascia",
+  "con l’animo che vince ogne battaglia,",
+  "se col suo grave corpo non s’accascia.",
+  "Più lunga scala convien che si saglia;",
+  "non basta da costoro esser partito.",
+  "Se tu mi ’ntendi, or fa sì che ti vaglia».",
+  "Leva’mi allor, mostrandomi fornito",
+  "meglio di lena ch’i’ non mi sentia,",
+  "e dissi: «Va, ch’i’ son forte e ardito».",
+  "Su per lo scoglio prendemmo la via,",
+  "ch’era ronchioso, stretto e malagevole,",
+  "ed erto più assai che quel di pria.",
+  "Parlando andava per non parer fievole;",
+  "onde una voce uscì de l’altro fosso,",
+  "a parole formar disconvenevole.",
+  "Non so che disse, ancor che sovra ’l dosso",
+  "fossi de l’arco già che varca quivi;",
+  "ma chi parlava ad ire parea mosso.",
+  "Io era vòlto in giù, ma li occhi vivi",
+  "non poteano ire al fondo per lo scuro;",
+  "per ch’io: «Maestro, fa che tu arrivi",
+  "da l’altro cinghio e dismontiam lo muro;",
+  "ché, com’i’ odo quinci e non intendo,",
+  "così giù veggio e neente affiguro».",
+  "«Altra risposta», disse, «non ti rendo",
+  "se non lo far; ché la dimanda onesta",
+  "si de’ seguir con l’opera tacendo».",
+  "Noi discendemmo il ponte da la testa",
+  "dove s’aggiugne con l’ottava ripa,",
+  "e poi mi fu la bolgia manifesta:",
+  "e vidivi entro terribile stipa",
+  "di serpenti, e di sì diversa mena",
+  "che la memoria il sangue ancor mi scipa.",
+  "Più non si vanti Libia con sua rena;",
+  "ché se chelidri, iaculi e faree",
+  "produce, e cencri con anfisibena,",
+  "né tante pestilenzie né sì ree",
+  "mostrò già mai con tutta l’Etïopia",
+  "né con ciò che di sopra al Mar Rosso èe.",
+  "Tra questa cruda e tristissima copia",
+  "corrëan genti nude e spaventate,",
+  "sanza sperar pertugio o elitropia:",
+  "con serpi le man dietro avean legate;",
+  "quelle ficcavan per le ren la coda",
+  "e ’l capo, ed eran dinanzi aggroppate.",
+  "Ed ecco a un ch’era da nostra proda,",
+  "s’avventò un serpente che ’l trafisse",
+  "là dove ’l collo a le spalle s’annoda.",
+  "Né O sì tosto mai né I si scrisse,",
+  "com’el s’accese e arse, e cener tutto",
+  "convenne che cascando divenisse;",
+  "e poi che fu a terra sì distrutto,",
+  "la polver si raccolse per sé stessa",
+  "e ’n quel medesmo ritornò di butto.",
+  "Così per li gran savi si confessa",
+  "che la fenice more e poi rinasce,",
+  "quando al cinquecentesimo anno appressa;",
+  "erba né biado in sua vita non pasce,",
+  "ma sol d’incenso lagrime e d’amomo,",
+  "e nardo e mirra son l’ultime fasce.",
+  "E qual è quel che cade, e non sa como,",
+  "per forza di demon ch’a terra il tira,",
+  "o d’altra oppilazion che lega l’omo,",
+  "quando si leva, che ’ntorno si mira",
+  "tutto smarrito de la grande angoscia",
+  "ch’elli ha sofferta, e guardando sospira:",
+  "tal era ’l peccator levato poscia.",
+  "Oh potenza di Dio, quant’è severa,",
+  "che cotai colpi per vendetta croscia!",
+  "Lo duca il domandò poi chi ello era;",
+  "per ch’ei rispuose: «Io piovvi di Toscana,",
+  "poco tempo è, in questa gola fiera.",
+  "Vita bestial mi piacque e non umana,",
+  "sì come a mul ch’i’ fui; son Vanni Fucci",
+  "bestia, e Pistoia mi fu degna tana».",
+  "E ïo al duca: «Dilli che non mucci,",
+  "e domanda che colpa qua giù ’l pinse;",
+  "ch’io ’l vidi omo di sangue e di crucci».",
+  "E ’l peccator, che ’ntese, non s’infinse,",
+  "ma drizzò verso me l’animo e ’l volto,",
+  "e di trista vergogna si dipinse;",
+  "poi disse: «Più mi duol che tu m’hai colto",
+  "ne la miseria dove tu mi vedi,",
+  "che quando fui de l’altra vita tolto.",
+  "Io non posso negar quel che tu chiedi;",
+  "in giù son messo tanto perch’io fui",
+  "ladro a la sagrestia d’i belli arredi,",
+  "e falsamente già fu apposto altrui.",
+  "Ma perché di tal vista tu non godi,",
+  "se mai sarai di fuor da’ luoghi bui,",
+  "apri li orecchi al mio annunzio, e odi.",
+  "Pistoia in pria d’i Neri si dimagra;",
+  "poi Fiorenza rinova gente e modi.",
+  "Tragge Marte vapor di Val di Magra",
+  "ch’è di torbidi nuvoli involuto;",
+  "e con tempesta impetüosa e agra",
+  "sovra Campo Picen fia combattuto;",
+  "ond’ei repente spezzerà la nebbia,",
+  "sì ch’ogne Bianco ne sarà feruto.",
+  "E detto l’ho perché doler ti debbia!»."
+ ],
+ "gd": {
+  "q": "Che cosa insegna Virgilio a Dante nei vv. 43-60, e perché proprio qui?",
+  "b": "Dante è esausto e si siede. Virgilio gli dice che chi resta comodo non ottiene niente e non lascia traccia di sé. Bisogna vincere la fatica con la volontà. Dante si alza anche se non si sente pronto, e fa finta di avere più fiato di quello che ha.",
+  "m": "La salita è così ripida che Dante arriva in cima senza fiato e si siede. Virgilio risponde con una serie di immagini concrete, la piuma, le coperte, il fumo nell’aria, la schiuma nell’acqua (vv. 46-51). La vita di chi non lascia nulla svanisce come queste. Poi il consiglio, «vinci l’ambascia / con l’animo che vince ogne battaglia, / se col suo grave corpo non s’accascia» (vv. 52-54). Dante si alza «mostrandomi fornito / meglio di lena ch’i’ non mi sentia» (vv. 58-59), e dice «Va, ch’i’ son forte e ardito» (v. 60). La scena sta in un punto in cui il viaggio diventa più duro, e l’allievo impara che il coraggio, qualche volta, precede le forze.",
+  "a": "Il passo è uno dei più citati nella scuola, e di solito si ferma alla morale. Il contesto lo rende più interessante. Virgilio ha appena scoperto di essere stato ingannato da Malacoda, si è arrabbiato, si è rasserenato, e parla a Dante anche per rimettere in moto sé stesso. La similitudine iniziale del villanello che vede la brina, si dispera e poi riprende il bastone anticipa lo stesso movimento, dallo scoraggiamento alla ripresa.\n\nLa fama di cui parla Virgilio appartiene alla cultura classica. «Qual fummo in aere e in acqua la schiuma» (v. 51) riprende immagini della Bibbia e dei poeti latini per dire la vita che non lascia segno. Per un pagano è l’unica immortalità possibile, e il lettore ricorda Brunetto, che ci si era affidato. Dante autore lascia che la ragione parli con i propri argomenti e più avanti, nel Purgatorio, correggerà il tiro con Oderisi, che chiama la gloria del mondo un fiato di vento.\n\nIl richiamo alla «più lunga scala» (v. 55) allarga la prospettiva. Uscire dall’Inferno non basta, perché resta il monte. Lo sforzo ha quindi una direzione morale oltre che letteraria.\n\nIl contrasto con quello che segue è forte. Dante si rialza per andare avanti, Vanni Fucci, poche terzine dopo, si rialza dalla cenere per ricominciare identico. Il primo cambia a ogni caduta, il secondo ripete. La fenice, nel Medioevo simbolo di risurrezione, diventa la parodia di una rinascita senza salvezza. Chi legge il canto per intero trova due modi di rimettersi in piedi, e la frase di Virgilio prende un senso più preciso. La volontà conta se porta da qualche parte."
+ },
+ "noti": [
+  {
+   "a": 46,
+   "b": 57,
+   "p": "«Ormai è ora che tu ti scuota», disse il maestro, «perché stando seduti sui cuscini o sotto le coperte non si diventa famosi. Chi consuma la sua vita senza conquistare la fama lascia di sé sulla terra una traccia come quella del fumo nell’aria e della schiuma nell’acqua. Perciò alzati, e supera la fatica con la volontà, che vince ogni battaglia se non si lascia schiacciare dal peso del corpo. Bisogna salire una scala più lunga; non basta essersi allontanati da questi dannati. Se mi hai capito, fa’ in modo che ti serva».",
+   "s": "Virgilio scuote Dante, che si è seduto senza fiato. Dice che il riposo non lascia traccia, e usa due immagini di cose che svaniscono, il fumo e la schiuma. La «lunga scala» è la salita che li aspetta davvero, quella del Purgatorio, ed è anche l’impegno di chi vuole diventare migliore."
+  },
+  {
+   "a": 133,
+   "b": 142,
+   "p": "Poi disse: «Mi fa più male che tu mi abbia sorpreso nella miseria in cui mi vedi di quanto mi fece male morire. Non posso rifiutarmi di rispondere. Sono stato messo così in basso perché rubai i begli oggetti sacri da una sagrestia, e la colpa venne data ingiustamente a un altro. Ma perché tu non sia contento di avermi visto così, se mai uscirai da questi luoghi bui, apri le orecchie e ascolta quello che ti annuncio».",
+   "s": "Vanni Fucci non si vergogna di avere rubato. Si vergogna di essere stato visto. È costretto a confessare, e si vendica subito con una profezia che deve fare male. Il rancore passa da una frase all’altra senza una pausa."
+  }
+ ],
+ "parole": [
+  [
+   "«seggendo in piuma, / in fama non si vien, né sotto coltre» (vv. 47-48)",
+   "Virgilio scuote Dante, che si è seduto senza fiato",
+   "si cita per dire che senza fatica non si ottiene niente, spesso scherzando con chi non si alza dal letto"
+  ],
+  [
+   "«qual fummo in aere e in acqua la schiuma» (v. 51)",
+   "la traccia di chi vive senza lasciare un segno",
+   "«andare in fumo», detto di ciò che svanisce"
+  ]
+ ],
+ "aned": [
+  [
+   "Il furto del 1293 nella cappella di San Jacopo, i danni all’altare d’argento, la sagrestia «d’i belli arredi» nel museo della cattedrale",
+   "Visit Pistoia, Itinerari jacopei; Museo della cattedrale di San Zeno"
+  ],
+  [
+   "Il furto al Louvre del 19 ottobre 2025, sette minuti, otto gioielli non ancora ritrovati un anno dopo",
+   "AGI, 18 ottobre 2026. Prima della lezione conviene controllare se ci sono novità"
+  ],
+  [
+   "La mattina con il furgone, il capo che ha dormito male, l’operaio che prepara la mossa dopo, la mail inutile, il primo giorno di lavoro",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "L’edizione SEI, per questo canto, non ha note ai versi. Dal sommario e da «Leggiamo il canto» vengono la pena, il tempo, l’allegoria della scala, la vergogna di Vanni Fucci, la profezia come vendetta. Dal Dante Lab vengono i due stili della prima similitudine (Frankel), il giudizio di Ruskin, i dubbi sulla fama con i rinvii alla Sapienza e a Purg. XI, i serpenti di Lucano, l’elitropia nel Decameron (VIII, 3), le lettere O e I (Darby Chapin), la fenice come parodia di Cristo, Adamo ed Eva, la ricostruzione storica dei vv. 143-151. Da Marino Alberto Balducci vengono il serpente come primo ladro e la differenza fra la metamorfosi antica, che è definitiva, e quella di Dante, che ricomincia sempre. I saggi e le note sono stati letti in sintesi. L’ospitalità dei Malaspina è nel fascicolo sulla biografia di Dante.",
+ "aperte": "Nella similitudine iniziale il segno da interpretare può essere la faccia di Virgilio oppure l’inganno del diavolo (Lansing). Sul «Campo Piceno» si discute, ed è probabilmente un nome preso dagli autori antichi per indicare la campagna intorno a Pistoia.",
+ "coll": "Il primo incontro con Virgilio in Inf. I; le altre profezie dell’esilio in Inf. VI, X e XV; i violenti nel sangue in Inf. XII; il seguito con Vanni Fucci in Inf. XXV, 1-15; la gloria che dura poco in Purg. XI, 91-117; i Malaspina in Purg. VIII.",
+ "bib": [
+  "Marino Alberto Balducci, «Il sacrilegio di Vanni Fucci pistoiese e bestia nella Divina Commedia», in «Romanica Cracoviensia», 4, 2020, pp. 227-238 (ejournals.eu).",
+  "Note a Inferno XXIV, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "In quel periodo dell’anno appena cominciato (*giovanetto*) in cui il sole, nell’Acquario, rinforza (*tempra*) i suoi raggi (*crin*), e le notti vanno ormai verso la metà del giorno,",
+  "quando la brina copia (*assempra*) sul terreno l’immagine della sua sorella bianca, la neve, ma la punta (*tempra*) della sua penna dura poco,",
+  "il contadinello (*villanello*), a cui manca da mangiare (*la roba*), si alza, guarda fuori e vede la campagna tutta bianca; allora si batte una mano sul fianco,",
+  "torna in casa e si lamenta (*si lagna*) su e giù, come un poveretto (*tapin*) che non sa che cosa fare; poi esce di nuovo (*riede*) e riempie ancora il paniere di speranza (*ringavagna*),",
+  "vedendo che il mondo in poco tempo ha cambiato faccia, e prende il suo bastone (*vincastro*) e spinge fuori le pecorelle a pascolare.",
+  "Così mi spaventò (*mi fece sbigottir*) il maestro, quando gli vidi la fronte tanto turbata, e così presto arrivò sulla ferita il cerotto (*’mpiastro*);",
+  "perché, appena giungemmo al ponte rotto (*guasto*), la guida si girò verso di me con quell’espressione (*piglio*) dolce che avevo visto la prima volta ai piedi del colle.",
+  "Prima osservò bene le macerie (*ruina*) e scelse fra sé un piano (*alcun consiglio*), poi aprì le braccia e mi prese (*diedemi di piglio*).",
+  "E come chi lavora e insieme calcola (*estima*), e sembra sempre pensare in anticipo (*’nnanzi si proveggia*) alla mossa dopo, così, sollevandomi verso la cima",
+  "di uno spuntone (*ronchione*), teneva d’occhio (*avvisava*) un’altra roccia (*scheggia*), dicendo: «Poi aggrappati a quella; ma prova prima (*tenta pria*) se riesce a reggerti».",
+  "Non era una strada per chi porta la cappa, se a fatica (*a pena*) noi, lui leggero (*lieve*) e io spinto, riuscivamo a salire da una sporgenza all’altra (*di chiappa in chiappa*).",
+  "E se su quell’argine (*precinto*) la parete non fosse stata più corta che sull’altro, di lui non so, ma io mi sarei arreso di sicuro (*sarei ben vinto*).",
+  "Siccome però Malebolge è tutta in pendenza (*pende*) verso l’apertura (*porta*) del pozzo più basso, la posizione (*sito*) di ogni valle comporta",
+  "che una parete si alzi (*surge*) e l’altra si abbassi; alla fine, comunque (*pur*), arrivammo sulla cima, da cui si stacca (*si scoscende*) l’ultima pietra.",
+  "Quando fui su, il fiato (*lena*) mi era stato così spremuto (*munta*) dai polmoni che non potevo proseguire, anzi mi sedetti appena arrivato (*ne la prima giunta*).",
+  "«Adesso è ora che ti scrolli di dosso la pigrizia (*ti spoltre*)», disse il maestro, «perché seduti sulle piume non si diventa famosi, e nemmeno sotto le coperte (*coltre*);",
+  "e chi senza fama consuma la sua vita lascia di sé sulla terra la stessa traccia (*vestigio*) del fumo nell’aria e della schiuma nell’acqua.",
+  "Perciò alzati: vinci l’affanno (*ambascia*) con l’animo, che vince ogni battaglia, se non si lascia schiacciare (*non s’accascia*) dal peso del suo corpo.",
+  "C’è da salire (*saglia*) una scala più lunga di questa; non basta esserci allontanati da quei diavoli. Se mi capisci, fa’ in modo che ti serva (*ti vaglia*)».",
+  "Mi alzai (*Leva’mi*) allora, mostrando di avere più fiato (*lena*) di quanto me ne sentissi, e dissi: «Va’, sono forte e coraggioso (*ardito*)».",
+  "Prendemmo la strada su per il ponte, che era pieno di spuntoni (*ronchioso*), stretto, difficile (*malagevole*), e molto più ripido (*erto*) di quello di prima.",
+  "Camminavo parlando, per non sembrare debole (*fievole*); e intanto dall’altro fosso uscì una voce, incapace (*disconvenevole*) di formare delle parole.",
+  "Non so che cosa disse, benché (*ancor che*) fossi già sulla schiena (*dosso*) dell’arco che lì fa da passaggio; ma chi parlava sembrava in movimento (*ad ire... mosso*).",
+  "Guardavo in giù, ma gli occhi di un vivo non riuscivano ad arrivare al fondo per il buio (*lo scuro*); e così dissi: «Maestro, cerca di raggiungere",
+  "l’altro argine (*cinghio*), e scendiamo dal muro; perché da qui (*quinci*) sento e non capisco, e allo stesso modo guardo giù e non distinguo niente (*neente affiguro*)».",
+  "«L’unica risposta che ti do (*ti rendo*)», disse, «è farlo; perché a una domanda giusta (*onesta*) si deve rispondere con i fatti, in silenzio».",
+  "Scendemmo dal ponte alla sua estremità (*testa*), dove si unisce (*s’aggiugne*) con l’ottavo argine, e allora la bolgia mi si mostrò;",
+  "e là dentro vidi un terribile ammasso (*stipa*) di serpenti, e di specie (*mena*) così diverse che a ricordarlo il sangue mi si guasta (*scipa*) ancora.",
+  "La Libia non si vanti più della sua sabbia (*rena*); se genera chelidri, iaculi e faree, e cencri e anfisbene,",
+  "non mostrò però mai tanti animali velenosi (*pestilenzie*), né così cattivi (*ree*), nemmeno con tutta l’Etiopia e con la terra che sta sopra il Mar Rosso.",
+  "In questa massa (*copia*) crudele e tristissima correvano persone nude e terrorizzate, senza speranza di un buco dove nascondersi (*pertugio*) o di una pietra che rende invisibili (*elitropia*):",
+  "avevano le mani legate dietro con delle serpi; queste infilavano la testa e la coda lungo la schiena (*ren*), e si annodavano (*aggroppate*) sul davanti.",
+  "Ed ecco, a uno che stava vicino alla nostra riva (*proda*) saltò addosso un serpente e lo trafisse là dove collo e spalle si uniscono (*s’annoda*).",
+  "Nessuno scrisse mai una O o una I così in fretta come lui prese fuoco e bruciò, e cadendo dovette (*convenne*) diventare tutto cenere;",
+  "e quando fu così distrutto a terra, la polvere si radunò da sola (*per sé stessa*) e tornò di colpo (*di butto*) a essere l’uomo di prima (*’n quel medesmo*).",
+  "Allo stesso modo i grandi sapienti (*gran savi*) affermano (*si confessa*) che la fenice muore e poi rinasce, quando si avvicina ai cinquecento anni;",
+  "finché vive non mangia né erba né grano (*biado*), ma solo lacrime d’incenso e di amomo, e il nardo e la mirra sono le sue ultime bende (*fasce*).",
+  "E com’è chi cade e non sa perché (*como*), o per la forza di un demonio che lo tira a terra, o per un’altra ostruzione (*oppilazion*) che blocca (*lega*) l’uomo,",
+  "e quando si rialza si guarda intorno, tutto smarrito per il grande tormento (*angoscia*) che ha provato, e guardando sospira,",
+  "così era il peccatore dopo (*poscia*) che si fu alzato. Oh potenza di Dio, quanto sei severa, se per punire (*per vendetta*) fai cadere (*croscia*) colpi simili!",
+  "La guida gli chiese poi chi fosse; e lui rispose: «Sono piovuto dalla Toscana, poco tempo fa, in questa gola feroce (*fiera*).",
+  "Mi piacque una vita da bestia e non da uomo, da quel bastardo (*mul*) che ero; sono Vanni Fucci, la bestia, e Pistoia fu la tana che mi meritavo (*degna*)».",
+  "E io alla guida: «Digli di non scappare (*che non mucci*), e chiedigli quale colpa lo spinse (*pinse*) quaggiù, perché io l’ho conosciuto come uomo di sangue e di risse (*crucci*)».",
+  "E il peccatore, che aveva sentito, non fece finta di niente (*non s’infinse*), ma puntò su di me l’attenzione (*l’animo*) e lo sguardo, e si colorò di una vergogna rabbiosa (*trista*);",
+  "poi disse: «Che tu mi abbia sorpreso (*colto*) nella miseria in cui mi vedi mi fa più male di quando mi strapparono dall’altra vita.",
+  "Non posso rifiutarti (*negar*) quello che chiedi: sto così in basso perché fui io a rubare in sagrestia i begli arredi sacri,",
+  "e la colpa fu data (*fu apposto*), falsamente, a un altro. Ma perché tu non goda di questo spettacolo (*vista*), se mai uscirai dai luoghi bui,",
+  "apri le orecchie al mio annuncio, e ascolta. Pistoia per prima cosa (*in pria*) si svuota (*si dimagra*) dei Neri; poi Firenze cambia (*rinova*) persone e governo (*modi*).",
+  "Marte fa uscire dalla Val di Magra un fulmine (*vapor*) avvolto (*involuto*) in nuvole scure; e con una tempesta violenta e crudele (*agra*)",
+  "si combatterà (*fia combattuto*) sopra Campo Piceno; e lui all’improvviso (*repente*) squarcerà la nebbia, così che ogni Bianco ne sarà ferito (*feruto*).",
+  "E te l’ho detto perché tu debba soffrirne (*doler ti debbia*)!»."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=ZS5om3DTACQ",
+  "b": []
+ },
+ "img": [
+  [
+   "24-233",
+   91,
+   96,
+   "I ladri fra i serpenti"
+  ]
+ ],
+ "fig": [
+  [
+   "Personificazione",
+   1,
+   2,
+   [
+    "In quella parte del _giovanetto anno_",
+    "che ’l sole _i crin_ sotto l’Aquario tempra"
+   ],
+   "L’anno è un ragazzo, il sole ha i capelli, la brina è una scrivana che copia la neve. La Libia è una signora vanitosa, e le viene detto di smettere."
+  ],
+  [
+   "Personificazione",
+   4,
+   6,
+   [
+    "quando _la brina_ in su la terra _assempra_",
+    "l’imagine di _sua sorella bianca,_",
+    "ma poco dura a _la sua penna_ tempra,"
+   ],
+   "L’anno è un ragazzo, il sole ha i capelli, la brina è una scrivana che copia la neve. La Libia è una signora vanitosa, e le viene detto di smettere."
+  ],
+  [
+   "Similitudine",
+   16,
+   16,
+   [
+    "_Così mi fece sbigottir_ lo mastro"
+   ],
+   "Dal contadino al malato, passando per la fenice, i paragoni accompagnano chi cade e si rialza. È il movimento di tutto il canto."
+  ],
+  [
+   "Metafora",
+   18,
+   18,
+   [
+    "e così tosto al mal giunse _lo ’mpiastro;_"
+   ],
+   "Il sorriso di Virgilio è un cerotto, il fiato viene munto come il latte. Vanni Fucci è piovuto dal cielo, e la sua città è una tana."
+  ],
+  [
+   "Antitesi",
+   32,
+   32,
+   [
+    "ché noi a pena, _ei lieve e io sospinto,_"
+   ],
+   "Virgilio sale senza peso, Dante va spinto. Vanni Fucci ha scelto la bestia contro l’uomo."
+  ],
+  [
+   "Metafora",
+   43,
+   43,
+   [
+    "La lena m’era del polmon _sì munta_"
+   ],
+   "Il sorriso di Virgilio è un cerotto, il fiato viene munto come il latte. Vanni Fucci è piovuto dal cielo, e la sua città è una tana."
+  ],
+  [
+   "Metonimia",
+   47,
+   48,
+   [
+    "disse ’l maestro; «ché, _seggendo in piuma,_",
+    "in fama non si vien, né _sotto coltre;_"
+   ],
+   "La piuma e la coperta stanno per la vita comoda, Marte sta per la guerra."
+  ],
+  [
+   "Similitudine",
+   51,
+   51,
+   [
+    "_qual fummo in aere e in acqua la schiuma._"
+   ],
+   "Dal contadino al malato, passando per la fenice, i paragoni accompagnano chi cade e si rialza. È il movimento di tutto il canto."
+  ],
+  [
+   "Poliptoto",
+   52,
+   53,
+   [
+    "E però leva sù; _vinci_ l’ambascia",
+    "con l’animo che _vince_ ogne battaglia,"
+   ],
+   "Prima il comando e poi la ragione per cui si può eseguire."
+  ],
+  [
+   "Allegoria",
+   55,
+   55,
+   [
+    "_Più lunga scala_ convien che si saglia;"
+   ],
+   "La scala più lunga è la montagna che dovranno ancora salire, ed è insieme il cammino di chi vuole cambiare vita."
+  ],
+  [
+   "Personificazione",
+   85,
+   85,
+   [
+    "_Più non si vanti Libia_ con sua rena;"
+   ],
+   "L’anno è un ragazzo, il sole ha i capelli, la brina è una scrivana che copia la neve. La Libia è una signora vanitosa, e le viene detto di smettere."
+  ],
+  [
+   "Enumerazione",
+   86,
+   87,
+   [
+    "ché se _chelidri, iaculi e faree_",
+    "produce, e _cencri con anfisibena,_"
+   ],
+   "Il primo elenco è fatto di nomi che strisciano e fischiano, il secondo di profumi."
+  ],
+  [
+   "Iperbole",
+   100,
+   100,
+   [
+    "_Né O sì tosto mai né I si scrisse,_"
+   ],
+   "Vanni Fucci brucia in meno tempo di quello che serve per scrivere due lettere fatte con un solo tratto di penna."
+  ],
+  [
+   "Similitudine",
+   106,
+   107,
+   [
+    "_Così_ per li gran savi si confessa",
+    "che _la fenice_ more e poi rinasce,"
+   ],
+   "Dal contadino al malato, passando per la fenice, i paragoni accompagnano chi cade e si rialza. È il movimento di tutto il canto."
+  ],
+  [
+   "Enumerazione",
+   110,
+   111,
+   [
+    "ma sol _d’incenso_ lagrime e _d’amomo,_",
+    "e _nardo e mirra_ son l’ultime fasce."
+   ],
+   "Il primo elenco è fatto di nomi che strisciano e fischiano, il secondo di profumi."
+  ],
+  [
+   "Similitudine",
+   112,
+   112,
+   [
+    "_E qual è quel che cade,_ e non sa como,"
+   ],
+   "Dal contadino al malato, passando per la fenice, i paragoni accompagnano chi cade e si rialza. È il movimento di tutto il canto."
+  ],
+  [
+   "Similitudine",
+   118,
+   118,
+   [
+    "_tal era_ ’l peccator levato poscia."
+   ],
+   "Dal contadino al malato, passando per la fenice, i paragoni accompagnano chi cade e si rialza. È il movimento di tutto il canto."
+  ],
+  [
+   "Apostrofe",
+   119,
+   119,
+   [
+    "_Oh potenza di Dio,_ quant’è severa,"
+   ],
+   "Il poeta interrompe il racconto e si rivolge alla potenza di Dio, quasi spaventato da quello che ha appena descritto."
+  ],
+  [
+   "Metafora",
+   122,
+   122,
+   [
+    "per ch’ei rispuose: _«Io piovvi di Toscana,_"
+   ],
+   "Il sorriso di Virgilio è un cerotto, il fiato viene munto come il latte. Vanni Fucci è piovuto dal cielo, e la sua città è una tana."
+  ],
+  [
+   "Antitesi",
+   124,
+   124,
+   [
+    "_Vita bestial_ mi piacque e _non umana,_"
+   ],
+   "Virgilio sale senza peso, Dante va spinto. Vanni Fucci ha scelto la bestia contro l’uomo."
+  ],
+  [
+   "Metafora",
+   126,
+   126,
+   [
+    "bestia, e _Pistoia mi fu degna tana»._"
+   ],
+   "Il sorriso di Virgilio è un cerotto, il fiato viene munto come il latte. Vanni Fucci è piovuto dal cielo, e la sua città è una tana."
+  ],
+  [
+   "Metonimia",
+   145,
+   145,
+   [
+    "Tragge _Marte_ vapor di Val di Magra"
+   ],
+   "La piuma e la coperta stanno per la vita comoda, Marte sta per la guerra."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c24.1",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché il contadino dei vv. 7-15 prima si dispera e poi si rallegra?",
+   "o": [
+    "Perché un vicino gli porta del fieno per gli animali",
+    "Perché ritrova le pecore che credeva rubate durante la notte",
+    "Perché scambia la brina per neve, e poi la vede sciogliersi",
+    "Perché sogna l’estate, e quando si sveglia è davvero arrivata"
+   ],
+   "a": 2,
+   "s": "«Veggendo ’l mondo aver cangiata faccia / in poco d’ora» (vv. 13-14), prende il bastone e porta le pecore al pascolo."
+  },
+  {
+   "id": "c24.2",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa c’entra il contadino con Dante (vv. 16-21)?",
+   "o": [
+    "Anche Dante ha fame, e Virgilio gli trova qualcosa da mangiare sulla riva",
+    "Anche Dante si spaventa per la faccia di Virgilio, e poi si tranquillizza",
+    "Anche Dante ha freddo, perché sta salendo in montagna",
+    "Anche Dante ha perso qualcosa che gli apparteneva"
+   ],
+   "a": 1,
+   "s": "Il volto turbato di Virgilio è come la brina, e si scioglie presto in quel «piglio / dolce» (vv. 20-21) del primo incontro."
+  },
+  {
+   "id": "c24.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Come salgono i due poeti sulle macerie (vv. 22-36)?",
+   "o": [
+    "Un demonio li trasporta fino in cima in cambio di una preghiera",
+    "Usano le cappe di piombo come se fossero dei gradini",
+    "Dante va avanti da solo, e Virgilio lo controlla dal basso",
+    "Virgilio indica gli appigli e spinge Dante, che fa molta fatica"
+   ],
+   "a": 3,
+   "s": "«Sovra quella poi t’aggrappa; / ma tenta pria s’è tal ch’ella ti reggia» (vv. 29-30). Virgilio è «lieve», Dante viene «sospinto»."
+  },
+  {
+   "id": "c24.4",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa dice Virgilio a Dante che si è seduto (vv. 46-57)?",
+   "o": [
+    "Che può riposare finché vuole, perché il più è fatto",
+    "Che deve pregare, se vuole ritrovare le forze",
+    "Che è stato un errore portarlo fin laggiù",
+    "Che senza fatica non si ottiene la fama, e deve alzarsi"
+   ],
+   "a": 3,
+   "s": "«Seggendo in piuma, / in fama non si vien, né sotto coltre» (vv. 47-48). E c’è una scala più lunga da salire."
+  },
+  {
+   "id": "c24.5",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si comporta Dante dopo il rimprovero (vv. 58-64)?",
+   "o": [
+    "Si offende e continua a camminare da solo per un pezzo",
+    "Scoppia a piangere e chiede di tornare indietro",
+    "Risponde che Virgilio non può capire, perché non ha un corpo",
+    "Si alza e finge di avere più fiato di quello che ha"
+   ],
+   "a": 3,
+   "s": "Si mostra «fornito / meglio di lena ch’i’ non mi sentia» (vv. 58-59), e parla mentre cammina «per non parer fievole»."
+  },
+  {
+   "id": "c24.6",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa vede nella settima bolgia (vv. 82-96)?",
+   "o": [
+    "Un lago ghiacciato da cui spuntano delle mani",
+    "Un ammasso di serpenti, e gente nuda che corre",
+    "Una folla che litiga per un mucchio di monete d’oro",
+    "Delle fiamme che parlano, ognuna con un nome"
+   ],
+   "a": 1,
+   "s": "«Terribile stipa / di serpenti» (vv. 82-83), e in mezzo «genti nude e spaventate» con le mani legate dietro da altre serpi."
+  },
+  {
+   "id": "c24.7",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché ai ladri vengono legate le mani (v. 94)?",
+   "o": [
+    "Perché con le mani hanno rubato",
+    "Perché in vita hanno rifiutato di lavorare la terra",
+    "Perché potrebbero ferire Dante",
+    "Perché nessuno li possa aiutare a fuggire"
+   ],
+   "a": 0,
+   "s": "«Con serpi le man dietro avean legate». È il contrappasso dello strumento con cui hanno peccato."
+  },
+  {
+   "id": "c24.8",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa succede al dannato morso dal serpente (vv. 97-105)?",
+   "o": [
+    "Brucia, diventa cenere, e poi torna com’era prima",
+    "Si divide in due figure uguali che si inseguono",
+    "Diventa di pietra, come chi ha guardato Medusa",
+    "Si trasforma in un serpente e morde il compagno vicino"
+   ],
+   "a": 0,
+   "s": "«La polver si raccolse per sé stessa / e ’n quel medesmo ritornò di butto» (vv. 104-105)."
+  },
+  {
+   "id": "c24.9",
+   "k": "mc",
+   "l": 1,
+   "q": "A quale animale favoloso viene paragonato (vv. 106-111)?",
+   "o": [
+    "All’unicorno, che può essere catturato solo da una fanciulla",
+    "Al cigno, che canta prima di morire",
+    "Alla fenice, che muore e rinasce ogni cinquecento anni",
+    "Al drago, che custodisce un tesoro in una grotta"
+   ],
+   "a": 2,
+   "s": "«La fenice more e poi rinasce, / quando al cinquecentesimo anno appressa» (vv. 107-108)."
+  },
+  {
+   "id": "c24.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si presenta Vanni Fucci (vv. 122-126)?",
+   "o": [
+    "Come un mercante derubato da un servo infedele",
+    "Come un soldato caduto in battaglia contro i Bianchi",
+    "Come un uomo onesto, condannato per errore",
+    "Come una bestia, e chiama tana la sua città"
+   ],
+   "a": 3,
+   "s": "«Son Vanni Fucci / bestia, e Pistoia mi fu degna tana» (vv. 125-126)."
+  },
+  {
+   "id": "c24.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Per quale colpa si trova tra i ladri (vv. 136-139)?",
+   "o": [
+    "Per avere rubato in una sagrestia, lasciando accusare un altro",
+    "Per avere aperto la porta della città ai nemici di notte",
+    "Per avere falsificato le monete del Comune di Pistoia",
+    "Per avere rubato un cavallo a un signore di Firenze"
+   ],
+   "a": 0,
+   "s": "Fu «ladro a la sagrestia d’i belli arredi, / e falsamente già fu apposto altrui» (vv. 138-139)."
+  },
+  {
+   "id": "c24.12",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché racconta a Dante quello che succederà (vv. 140-151)?",
+   "o": [
+    "Per farlo soffrire, perché lo ha visto in quello stato",
+    "Per dimostrare a Virgilio che i morti conoscono il futuro",
+    "Per avvertirlo, così che possa salvare la famiglia",
+    "Per ottenere in cambio che il serpente lo lasci in pace"
+   ],
+   "a": 0,
+   "s": "«E detto l’ho perché doler ti debbia!» (v. 151). Annuncia la sconfitta dei Bianchi, che porterà Dante all’esilio."
+  },
+  {
+   "id": "c24.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio permette a Dante di riposarsi quanto vuole.",
+   "a": 0,
+   "s": "Gli dice che «seggendo in piuma, / in fama non si vien, né sotto coltre» (vv. 47-48)."
+  },
+  {
+   "id": "c24.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Vanni Fucci, morso da un serpente, si trasforma in cenere e poi torna uomo.",
+   "a": 1,
+   "s": "È paragonato alla fenice, che muore e rinasce (vv. 97-111)."
+  },
+  {
+   "id": "c24.15",
+   "k": "vf",
+   "l": 1,
+   "q": "Vanni Fucci si vergogna di essere stato riconosciuto.",
+   "a": 1,
+   "s": "«Più mi duol che tu m’hai colto / ne la miseria dove tu mi vedi» (vv. 133-134)."
+  },
+  {
+   "id": "c24.16",
+   "k": "vf",
+   "l": 1,
+   "q": "La profezia di Vanni Fucci è una buona notizia per Dante.",
+   "a": 0,
+   "s": "Annuncia la sconfitta dei Bianchi, e lo fa apposta per fargli male (v. 151)."
+  },
+  {
+   "id": "c24.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Che cosa fanno i serpenti ai ladri?",
+   "o": [
+    [
+     "Li mordono e li riducono in cenere",
+     1
+    ],
+    [
+     "Si annodano davanti al loro corpo",
+     1
+    ],
+    [
+     "Li trascinano nella pece",
+     0
+    ],
+    [
+     "Legano loro le mani dietro la schiena",
+     1
+    ],
+    [
+     "Li difendono dai diavoli",
+     0
+    ]
+   ],
+   "s": "«Con serpi le man dietro avean legate» (v. 94)."
+  },
+  {
+   "id": "c24.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale bolgia si trovano i ladri?",
+   "a": 7,
+   "s": "Nella settima, a cui sono dedicati i canti XXIV e XXV."
+  },
+  {
+   "id": "c24.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il ladro di Pistoia che profetizza la sconfitta dei Bianchi",
+   "a": [
+    "Vanni Fucci",
+    "vanni",
+    "Fucci"
+   ]
+  },
+  {
+   "id": "c24.20",
+   "k": "br",
+   "l": 2,
+   "q": "L’uccello che muore e rinasce dalle ceneri",
+   "a": [
+    "la fenice",
+    "fenice"
+   ]
+  },
+  {
+   "id": "c24.21",
+   "k": "br",
+   "l": 2,
+   "q": "La città che Vanni chiama sua «degna tana»",
+   "a": [
+    "Pistoia",
+    "pistoia"
+   ]
+  },
+  {
+   "id": "c24.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Il contadino e la brina",
+    "L’arrampicata",
+    "Alzati",
+    "Una voce, poi i serpenti",
+    "La cenere",
+    "Vanni Fucci",
+    "La profezia"
+   ],
+   "y": [
+    "vv. 1-21",
+    "vv. 22-45",
+    "vv. 46-60",
+    "vv. 61-96",
+    "vv. 97-120",
+    "vv. 121-139",
+    "vv. 140-151"
+   ]
+  },
+  {
+   "id": "c24.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 46-54.",
+   "fmt": "v",
+   "a": 46,
+   "b": 54,
+   "v": [
+    "«Omai convien che tu così ti spoltre»,",
+    "disse ’l maestro; «ché, seggendo in piuma,",
+    "in fama non si vien, né sotto {{coltre}};",
+    "sanza la qual chi sua vita consuma,",
+    "cotal vestigio in terra di sé {{lascia}},",
+    "qual fummo in aere e in acqua la {{schiuma}}.",
+    "E però leva sù; vinci l’{{ambascia}}",
+    "con l’animo che vince ogne {{battaglia}},",
+    "se col suo grave corpo non s’accascia."
+   ],
+   "alt": [
+    [
+     "spoltre",
+     "affiguro"
+    ],
+    [
+     "ambascia",
+     "ripa"
+    ],
+    [
+     "consuma",
+     "divenisse"
+    ],
+    [
+     "faccia",
+     "stipa"
+    ],
+    [
+     "saglia",
+     "fiera"
+    ]
+   ],
+   "ex": [
+    "annoda",
+    "angoscia",
+    "fievole"
+   ]
+  },
+  {
+   "id": "c24.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 133-141.",
+   "fmt": "v",
+   "a": 133,
+   "b": 141,
+   "v": [
+    "poi disse: «Più mi duol che tu m’hai colto",
+    "ne la miseria dove tu mi {{vedi}},",
+    "che quando fui de l’altra vita {{tolto}}.",
+    "Io non posso negar quel che tu {{chiedi}};",
+    "in giù son messo tanto perch’io fui",
+    "ladro a la sagrestia d’i belli {{arredi}},",
+    "e falsamente già fu apposto altrui.",
+    "Ma perché di tal vista tu non {{godi}},",
+    "se mai sarai di fuor da’ luoghi bui,"
+   ],
+   "alt": [
+    [
+     "arredi",
+     "spoltre"
+    ],
+    [
+     "colto",
+     "spoltre"
+    ],
+    [
+     "vedi",
+     "colto"
+    ],
+    [
+     "vedi",
+     "fiera"
+    ],
+    [
+     "modi",
+     "aggrappa"
+    ]
+   ],
+   "ex": [
+    "como",
+    "colto",
+    "rendo"
+   ]
+  },
+  {
+   "id": "c24.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 16-21.",
+   "fmt": "v",
+   "a": 16,
+   "b": 21,
+   "v": [
+    "Così mi fece sbigottir lo {{mastro}}",
+    "quand’io li vidi sì turbar la {{fronte}},",
+    "e così tosto al mal giunse lo ’{{mpiastro}};",
+    "ché, come noi venimmo al guasto {{ponte}},",
+    "lo duca a me si volse con quel {{piglio}}",
+    "dolce ch’io vidi prima a piè del monte."
+   ],
+   "alt": [
+    [
+     "vincastro",
+     "consuma"
+    ],
+    [
+     "monte",
+     "scuro"
+    ],
+    [
+     "vincastro",
+     "amomo"
+    ],
+    [
+     "monte",
+     "coda"
+    ],
+    [
+     "consiglio",
+     "vanno"
+    ]
+   ],
+   "ex": [
+    "ardito",
+    "monte",
+    "debbia"
+   ]
+  },
+  {
+   "id": "c24.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 22-30.",
+   "fmt": "v",
+   "a": 22,
+   "b": 30,
+   "v": [
+    "Le braccia aperse, dopo alcun consiglio",
+    "eletto seco riguardando prima",
+    "ben la ruina, e diedemi di {{piglio}}.",
+    "E come quei ch’adopera ed {{estima}},",
+    "che sempre par che ’nnanzi si {{proveggia}},",
+    "così, levando me sù ver’ la cima",
+    "d’un ronchione, avvisava un’altra {{scheggia}}",
+    "dicendo: «Sovra quella poi t’aggrappa;",
+    "ma tenta pria s’è tal ch’ella ti {{reggia}}»."
+   ],
+   "alt": [
+    [
+     "consiglio",
+     "vedi"
+    ],
+    [
+     "prima",
+     "divenisse"
+    ],
+    [
+     "reggia",
+     "feruto"
+    ],
+    [
+     "proveggia",
+     "anca"
+    ],
+    [
+     "proveggia",
+     "Magra"
+    ]
+   ],
+   "ex": [
+    "trafisse",
+    "legate",
+    "croscia"
+   ]
+  },
+  {
+   "id": "c24.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 88-96 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "non mostrò però mai tanti animali velenosi ({{pestilenzie}}), né così cattivi ({{ree}}), nemmeno con tutta l’Etiopia e con la terra che sta sopra il Mar Rosso. In questa massa ({{copia}}) crudele e tristissima correvano persone nude e terrorizzate, senza speranza di un buco dove nascondersi ({{pertugio}}) o di una pietra che rende invisibili ({{elitropia}}): avevano le mani legate dietro con delle serpi; queste infilavano la testa e la coda lungo la schiena ({{ren}}), e si annodavano sul davanti."
+   ],
+   "alt": [
+    [
+     "precinto",
+     "modi"
+    ],
+    [
+     "erto",
+     "proda"
+    ],
+    [
+     "’mpiastro",
+     "si dimagra"
+    ],
+    [
+     "porta",
+     "s’aggiugne"
+    ],
+    [
+     "tempra",
+     "dosso"
+    ],
+    [
+     "quinci",
+     "onesta"
+    ]
+   ],
+   "ex": [
+    "tapin",
+    "mena",
+    "croscia"
+   ],
+   "a": 88,
+   "b": 96
+  },
+  {
+   "id": "c24.28",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 43-51 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "Quando fui su, il fiato ({{lena}}) mi era stato così spremuto ({{munta}}) dai polmoni che non potevo proseguire, anzi mi sedetti appena arrivato. «Adesso è ora che ti scrolli di dosso la pigrizia ({{ti spoltre}})», disse il maestro, «perché seduti sulle piume non si diventa famosi, e nemmeno sotto le coperte ({{coltre}}); e chi senza fama consuma la sua vita lascia di sé sulla terra la stessa traccia ({{vestigio}}) del fumo nell’aria e della schiuma nell’acqua."
+   ],
+   "alt": [
+    [
+     "ronchioso",
+     "s’annoda"
+    ],
+    [
+     "tempra",
+     "ree"
+    ],
+    [
+     "scipa",
+     "in pria"
+    ],
+    [
+     "assempra",
+     "como"
+    ],
+    [
+     "estima",
+     "mena"
+    ]
+   ],
+   "ex": [
+    "ancor che",
+    "sito",
+    "non s’accascia"
+   ],
+   "a": 43,
+   "b": 51
+  },
+  {
+   "id": "c24.29",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "Così mi fece sbigottir lo mastro / quand’io li vidi sì turbar la fronte, / e così tosto al mal giunse lo ’mpiastro;",
+     "Così mi spaventò il maestro, quando gli vidi la fronte tanto turbata, e così presto arrivò sulla ferita il cerotto;"
+    ],
+    [
+     "ché, come noi venimmo al guasto ponte, / lo duca a me si volse con quel piglio / dolce ch’io vidi prima a piè del monte.",
+     "Perché, appena giungemmo al ponte rotto, la guida si girò verso di me con quell’espressione dolce che avevo visto la prima volta ai piedi del colle."
+    ],
+    [
+     "Ed ecco a un ch’era da nostra proda, / s’avventò un serpente che ’l trafisse / là dove ’l collo a le spalle s’annoda.",
+     "Ed ecco, a uno che stava vicino alla nostra riva saltò addosso un serpente e lo trafisse là dove collo e spalle si uniscono."
+    ],
+    [
+     "e falsamente già fu apposto altrui. / Ma perché di tal vista tu non godi, / se mai sarai di fuor da’ luoghi bui,",
+     "E la colpa fu data, falsamente, a un altro. Ma perché tu non goda di questo spettacolo, se mai uscirai dai luoghi bui"
+    ]
+   ],
+   "s": "I versi sono 16-18, 19-21, 97-99, 139-141."
+  },
+  {
+   "id": "c24.30",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "poi disse: «Più mi duol che tu m’hai colto / ne la miseria dove tu mi vedi, / che quando fui de l’altra vita tolto.",
+    "Io non posso negar quel che tu chiedi; / in giù son messo tanto perch’io fui / ladro a la sagrestia d’i belli arredi,",
+    "e falsamente già fu apposto altrui. / Ma perché di tal vista tu non godi, / se mai sarai di fuor da’ luoghi bui,",
+    "apri li orecchi al mio annunzio, e odi. / Pistoia in pria d’i Neri si dimagra; / poi Fiorenza rinova gente e modi.",
+    "Tragge Marte vapor di Val di Magra / ch’è di torbidi nuvoli involuto; / e con tempesta impetüosa e agra"
+   ],
+   "y": [
+    "vv. 133-135",
+    "vv. 136-138",
+    "vv. 139-141",
+    "vv. 142-144",
+    "vv. 145-147"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c24.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’apostrofe.",
+   "v": [
+    "_Oh potenza di Dio,_ quant’è severa,"
+   ],
+   "a": 119,
+   "s": "Il poeta interrompe il racconto e si rivolge alla potenza di Dio, quasi spaventato da quello che ha appena descritto.",
+   "f": "Apostrofe"
+  },
+  {
+   "id": "c24.32",
+   "k": "ev",
+   "l": 3,
+   "q": "Evidenzia le parole che formano la metonimia.",
+   "v": [
+    "Tragge _Marte_ vapor di Val di Magra"
+   ],
+   "a": 145,
+   "s": "La piuma e la coperta stanno per la vita comoda, Marte sta per la guerra.",
+   "f": "Metonimia"
+  },
+  {
+   "id": "c24.33",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_Così mi fece sbigottir_ lo mastro"
+   ],
+   "a": 16,
+   "s": "Dal contadino al malato, passando per la fenice, i paragoni accompagnano chi cade e si rialza. È il movimento di tutto il canto.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c24.34",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_tal era_ ’l peccator levato poscia. (v. 118)",
+     "Similitudine"
+    ],
+    [
+     "bestia, e _Pistoia mi fu degna tana»._ (v. 126)",
+     "Metafora"
+    ],
+    [
+     "_Più lunga scala_ convien che si saglia; (v. 55)",
+     "Allegoria"
+    ],
+    [
+     "_Oh potenza di Dio,_ quant’è severa, (v. 119)",
+     "Apostrofe"
+    ],
+    [
+     "Tragge _Marte_ vapor di Val di Magra (v. 145)",
+     "Metonimia"
+    ]
+   ]
+  },
+  {
+   "id": "c24.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Gianni Schicchi addenta Capocchio",
+    "La fossa degli adulatori",
+    "I ladri fra i serpenti",
+    "La zuffa fra i due diavoli"
+   ],
+   "a": 2,
+   "im": "24-233",
+   "s": "Canto XXIV, vv. 91-96."
+  }
+ ]
+}

@@ -1,0 +1,1464 @@
+{
+ "n": 23,
+ "r": "XXIII",
+ "t": "Gli ipocriti",
+ "br": "Dante pensa che i diavoli beffati li inseguiranno, e ha ragione. Virgilio lo prende in braccio come una madre che scappa dall’incendio con il figlio, e scivola con lui nella sesta bolgia, dove i Malebranche non possono entrare. Qui gli ipocriti camminano piano, sotto cappe dorate fuori e piombo dentro. Due frati bolognesi, Catalano e Loderingo, parlano con Dante. Per terra è crocifisso Caifas, che consigliò la morte di Cristo, e tutti gli passano sopra. Virgilio scopre che Malacoda gli ha mentito sul ponte, e se ne va irritato.",
+ "pt": [
+  "Le cappe dorate e pesanti mostrano l’ipocrisia, un’apparenza bella che costa fatica.",
+  "Virgilio salva Dante con un gesto materno.",
+  "Catalano e Loderingo, scelti per portare la pace a Firenze, governarono in modo ipocrita.",
+  "Caifas è a terra, e sente il peso di tutti gli ipocriti del mondo."
+ ],
+ "sch": [
+  [
+   "Luogo",
+   "Cerchio VIII (Malebolge), sesta bolgia, stretta, con le macerie di un ponte crollato"
+  ],
+  [
+   "Custode",
+   "Nessuno"
+  ],
+  [
+   "Peccatori",
+   "Ipocriti"
+  ],
+  [
+   "Pena",
+   "Camminano lentissimi sotto cappe da monaci dorate fuori e di piombo dentro; Caifa e i suoi sono crocifissi a terra e vengono calpestati"
+  ],
+  [
+   "Tempo",
+   "Sabato 9 aprile 1300, verso le nove del mattino"
+  ]
+ ],
+ "contr": "L’ipocrita in vita si copre con un’apparenza splendida, e sotto tiene nascosta un’altra cosa. All’Inferno porta addosso un mantello fatto allo stesso modo, oro per chi guarda e piombo per chi lo indossa. La pena ci dice anche che fingere pesa. Chi recita tutta la vita cammina piano, perché non può mai posare il costume.",
+ "intro": [
+  "Il canto XXIII comincia con una fuga e finisce con una figuraccia. In mezzo c’è una processione lentissima di gente vestita d’oro che piange, la bolgia degli ipocriti. Virgilio salva Dante con un gesto da madre, e poche pagine dopo scopre, davanti a un frate che lo prende in giro con molta educazione, di essersi fidato di un diavolo.",
+  "Li abbiamo lasciati mentre se ne andavano in punta di piedi. Dietro di loro i dieci diavoli erano occupati a ripescare due colleghi dalla pece, e Dante e Virgilio avevano deciso che era un ottimo momento per togliere il disturbo. Adesso camminano soli sull’argine, e per la prima volta dopo due canti non si sente nessuno gridare.",
+  "In questo canto vedrete cambiare la velocità tre volte. Si comincia al passo di due frati, si passa a una scivolata a rotta di collo, e si arriva in un luogo in cui la gente ci mette un’eternità a fare un metro. Vale la pena di ascoltare anche il ritmo dei versi, che accelera e frena insieme ai personaggi. La parola ipocrita, intanto, tenetela da parte. In greco indicava l’attore, quello che sul palco risponde con una maschera sulla faccia."
+ ],
+ "parti": [
+  {
+   "t": "Due frati in silenzio",
+   "bl": [
+    {
+     "a": 1,
+     "b": 18,
+     "p": "Camminavamo zitti, senza più nessuno intorno, lui davanti e io appresso, come si vedono andare per strada i francescani. La zuffa di prima mi aveva fatto tornare in mente quella storiella di Esopo in cui ci sono una rana e un topo: fra i due casi, guardando con attenzione come cominciano e come vanno a finire, c’è la stessa differenza che passa tra dire ‘mo’ e dire ‘issa’. E siccome da un’idea ne salta fuori un’altra, mi venne subito un pensiero che mi spaventò il doppio. Riflettevo: ‘È a causa nostra se quelli ci hanno rimesso la faccia e le penne, e saranno furibondi. Se la rabbia si somma alla cattiveria che hanno già, ci inseguiranno con più ferocia di un cane che sta per addentare una lepre’.",
+     "c": [
+      "«Taciti, soli, sanza compagnia». Dopo due canti di urla, pernacchie e uncini, il verso scende a un filo di voce. Virgilio sta davanti, Dante dietro, e sembrano due frati minori. San Francesco mandava in giro i suoi a due a due, e il più autorevole camminava per primo. Tenete a mente chi è davanti, perché alla fine del canto la sua autorevolezza avrà qualche ammaccatura.",
+      "Dante cammina e rimugina. La rissa gli ha ricordato una favola. Una rana promette a un topo di aiutarlo ad attraversare uno stagno, si lega la sua zampa alla propria e a metà strada si tuffa per annegarlo. Il topo si dibatte, un nibbio li vede, scende e se li porta via tutti e due. Chi voleva imbrogliare fa la fine dell’imbrogliato. «Mo» e «issa» erano due modi dialettali di dire adesso, e Dante li usa per dire che le due storie sono la stessa storia.",
+      "Gli studiosi si sono divertiti a distribuire le parti. La rana potrebbe essere Alichino, oppure Calcabrina, e qualcuno ha perfino sospettato che sia Virgilio, che porta Dante in un guaio credendo di aiutarlo. Al protagonista, in quel momento, interessa il nibbio. Dopo una favola così viene da guardare in alto.",
+      "Infatti il pensiero ne genera un altro. Quelli ci hanno rimesso la dignità, e per colpa nostra. Dante fa un ragionamento semplice, che chi ha lavorato in un gruppo conosce. Quando una persona prepotente viene umiliata davanti agli altri, cerca qualcuno su cui rifarsi, e raramente sceglie il responsabile."
+     ]
+    }
+   ],
+   "a": 1,
+   "b": 18
+  },
+  {
+   "t": "Lo stesso pensiero",
+   "bl": [
+    {
+     "a": 19,
+     "b": 36,
+     "p": "Mi si stavano rizzando tutti i peli dallo spavento, e tenevo d’occhio la strada alle nostre spalle. «Maestro», gli feci, «o ci nascondi tutti e due alla svelta, o io ho una gran paura dei Malebranche. Li abbiamo alle calcagna; nella mia testa li vedo così chiaramente che mi pare già di udirli». Rispose: «Neanche se fossi uno specchio mi arriverebbe la tua figura così veloce come mi arriva quello che hai dentro. Proprio ora quello che pensavi tu si è incontrato con quello che pensavo io, identico nell’espressione e nell’atteggiamento, e mettendoli insieme ho preso una decisione. Se sulla destra il pendio non è troppo ripido e permette di calarsi nella fossa seguente, quell’inseguimento che abbiamo in testa non ci raggiungerà». Stava ancora esponendo il piano quando me li vidi arrivare: volavano ad ali spiegate, erano già piuttosto vicini e ci volevano catturare.",
+     "c": [
+      "Dante descrive la paura partendo dalla pelle. I peli si rizzano, l’orecchio è teso all’indietro, la voce dice nascondici, e subito. «Io li ’magino sì, che già li sento», li immagino così bene che mi sembra di sentirli. Chiunque abbia camminato di notte in un parcheggio sotterraneo sa che l’immaginazione fa rumore.",
+      "Virgilio gli risponde con un’immagine molto bella, e un po’ lunga, date le circostanze. Se fossi di «piombato vetro», cioè uno specchio, un vetro con il piombo dietro, non rifletterei la tua faccia più in fretta di quanto adesso ricevo i tuoi pensieri. Avevano pensato la stessa cosa nello stesso momento. Per due canti Dante aveva avuto paura e Virgilio lo aveva tranquillizzato. Questa è la prima volta che il maestro gli dà ragione.",
+      "Segnatevi la parola piombo. Qui serve a fare uno specchio, che mostra le persone come sono. Fra trenta versi servirà a fare dei mantelli, che le nascondono.",
+      "«Noi fuggirem l’imaginata caccia», conclude Virgilio, e non fa in tempo a finire. Con le ali aperte la caccia arriva davvero. Guardate come Dante ha preparato il momento. Prima li immagino, poi l’immagine, poi la caccia immaginata, tre parole con la stessa radice, e alla quarta volta li vede."
+     ]
+    }
+   ],
+   "a": 19,
+   "b": 36
+  },
+  {
+   "t": "La madre e il mulino",
+   "bl": [
+    {
+     "a": 37,
+     "b": 57,
+     "p": "Di scatto la mia guida mi strinse a sé. Immaginate una donna che si sveglia per un frastuono e scopre che le brucia la casa intorno: afferra il suo bambino e via, senza voltarsi, e siccome le importa di lui e non di sé stessa non perde tempo a vestirsi e corre fuori in camicia. Così lui, dal ciglio della scarpata, si buttò giù con la schiena contro la roccia che da quel lato fa da muro alla bolgia accanto. Nella roggia di un mulino l’acqua, nel punto in cui sta per colpire la ruota, non va così forte come andò il mio maestro lungo quella sponda, tenendomi sul petto: ero il suo bambino, non un compagno di viaggio. Non aveva ancora appoggiato bene i piedi sul fondo che quelli spuntarono lassù, proprio sopra le nostre teste; ma ormai non c’era pericolo, dato che Dio, nella sua previdenza, li ha messi al servizio della quinta fossa e non lascia a nessuno di loro la facoltà di allontanarsene.",
+     "c": [
+      "Virgilio smette di parlare, lo afferra e si butta. La similitudine che Dante sceglie è sorprendente, perché il suo maestro, il grande poeta, la voce della ragione, diventa una donna in camicia da notte. Una madre si sveglia, vede le fiamme accanto al letto, prende il bambino e corre. Non pensa a vestirsi, e chi la incontra per strada la vedrà così.",
+      "Hollander osserva che per questa immagine non si trova un modello nei poeti antichi. Dante l’aveva presa dalla vita. Le case delle città medievali erano in gran parte di legno, i camini erano pericolosi, e un incendio notturno poteva portarsi via un quartiere. Ogni suo lettore aveva visto una donna così, o era stato quel bambino.",
+      "Poi viene il mulino. L’acqua corre nel canale, e prende velocità nell’ultimo tratto, prima di colpire le pale. Chi vuole vederlo può andare in valle di Muggio, al mulino di Bruzella, che macina ancora il mais. È nominato per la prima volta in un inventario di beni della Chiesa compilato fra il 1296 e il 1298. Quando Dante scriveva questa terzina, quel mulino c’era già.",
+      "La scivolata finisce con un verso che non ha più niente di comico, «come suo figlio, non come compagno». I diavoli arrivano sull’orlo un istante dopo e restano lì, perché scendere non possono. Per quanto facciano i prepotenti, hanno un reparto assegnato, e la Provvidenza non ha dato loro il permesso di uscirne. C’è una certa soddisfazione a scoprire che perfino i Malebranche hanno un regolamento."
+     ]
+    }
+   ],
+   "a": 37,
+   "b": 57
+  },
+  {
+   "t": "Gente dipinta",
+   "bl": [
+    {
+     "a": 58,
+     "b": 72,
+     "p": "In fondo c’erano persone come verniciate, che facevano il giro della fossa a passi lentissimi; piangevano, e dalle facce si capiva che non ne potevano più. Portavano mantelli con il cappuccio tirato giù sugli occhi, dello stesso modello che si usa per i frati di Cluny. A vederli, per l’oro, facevano male agli occhi, ma all’interno erano piombo massiccio, e pesavano al punto che quelli imposti da Federico ai suoi condannati sembravano fatti di paglia. Che fatica, un mantello così, e per sempre! Prendemmo di nuovo a sinistra, nella loro stessa direzione, ascoltando quei lamenti; ma erano talmente sfiniti dal carico, e talmente lenti, che bastava un nostro passo e al nostro fianco c’era già un altro.",
+     "c": [
+      "«Una gente dipinta». Dante non dice subito che cosa vede, dice l’effetto che gli fa, e sono persone che sembrano colorate. Il verso rallenta, «assai con lenti passi», e con il verso rallentiamo anche noi. Dopo la corsa di prima è come uscire dall’autostrada e trovarsi dietro a un trattore.",
+      "Portano delle cappe con il cappuccio, tagliate come quelle dei monaci di Cluny, che erano famose per quanta stoffa ci voleva. Fuori sono d’oro e abbagliano, dentro sono di piombo. Dante conosceva un grande vocabolario del suo tempo, quello di Uguccione da Pisa, che spiegava ipocrita come se venisse dal greco e volesse dire sopra dorato. L’etimologia è sbagliata, e il poeta ci ha costruito sopra una pena perfetta.",
+      "Il piombo è così pesante che quello di Federico II, al confronto, sarebbe paglia. Si raccontava che l’imperatore punisse i traditori chiudendoli in una cappa di piombo e mettendola sul fuoco. Prove non ce ne sono, e probabilmente era una calunnia messa in giro dai suoi nemici. Dante la usa come unità di misura.",
+      "L’oro che copre il piombo ha oggi molti nomi. Uno riguarda le aziende che si dichiarano amiche del clima senza esserlo, e lo si chiama greenwashing, una mano di vernice verde. In Svizzera, dal 1° gennaio 2025, la legge contro la concorrenza sleale chiede che chi vanta l’impatto climatico dei propri prodotti possa dimostrarlo con dati oggettivi e verificabili. Dante avrebbe approvato l’idea di grattare un po’ la superficie."
+     ]
+    }
+   ],
+   "a": 58,
+   "b": 72
+  },
+  {
+   "t": "I due di Bologna",
+   "bl": [
+    {
+     "a": 73,
+     "b": 93,
+     "p": "Dissi allora alla mia guida: «Guarda un po’ in giro, intanto che andiamo, se c’è qualcuno di cui si conosca il nome o quello che ha fatto». Un tale, che mi aveva sentito parlare in toscano, ci gridò alle spalle: «Rallentate, voi due che filate così in questo buio! Può darsi che ti possa rispondere io». La guida si voltò e mi disse: «Fermati, e poi adattati alla sua andatura». Aspettai, e ne notai due che a giudicare dalla faccia morivano dalla voglia di raggiungermi, ma fra il peso e la calca andavano adagio. Arrivati finalmente, mi squadrarono di traverso per un bel po’ senza aprire bocca; quindi si consultarono fra loro: «Questo qui respira, gli si muove la gola, dev’essere vivo. E se invece sono morti, chi ha dato loro il permesso di girare senza questo peso addosso?». Alla fine mi chiesero: «Toscano, tu che sei capitato nel convento dei tristi ipocriti, abbi la bontà di dirci chi sei».",
+     "c": [
+      "La lentezza diventa quasi una gag. Uno sente la parlata toscana e grida ai due poeti di non correre. Stanno camminando, ma per lui vanno come schegge. Poi ci sono due che hanno «gran fretta / de l’animo» e ci mettono un’eternità ad arrivare. La fretta sta tutta nella faccia, perché il corpo non ce la fa.",
+      "Quando arrivano non salutano. Lo guardano di traverso, con l’occhio storto, e si parlano fra loro come se lui non ci fosse. Notano la gola che si muove, e si chiedono per quale privilegio possa girare senza mantello. C’è una punta d’invidia, e la lingua è quella degli uffici, «privilegio», «collegio», «non avere in dispregio». Poi uno si rivolge a Dante con una cortesia impeccabile. Chi ha assistito a certe riunioni riconosce la sequenza, prima l’occhiata, poi il commento sottovoce, poi il sorriso."
+     ]
+    },
+    {
+     "a": 94,
+     "b": 108,
+     "p": "Risposi: «Sono di quella grande città che sta in riva al bell’Arno, ci sono nato e ci sono diventato adulto, e questo è il mio corpo di sempre. Ma voi, a cui il dolore, a quel che vedo, scende a gocce lungo il viso, chi siete? E che cos’è questa pena che vi fa brillare?». Mi spiegò uno dei due: «Questi mantelli color arancio sono di un piombo tanto spesso che noi ci lamentiamo lì sotto come la bilancia quando la si carica troppo. A Bologna eravamo frati gaudenti. Il mio nome era Catalano, il suo Loderingo, e i tuoi concittadini ci vollero in coppia per un compito che di solito va a una persona sola, quello di mantenere l’ordine. Come l’abbiamo svolto, lo si capisce guardando il quartiere del Gardingo».",
+     "c": [
+      "Dante si presenta con calore. Dice il fiume prima della città, «sovra ’l bel fiume d’Arno a la gran villa», e aggiunge con un certo orgoglio che ha ancora il suo corpo. Poi fa una domanda che brilla di ironia. Che pena è, la vostra, che luccica così?",
+      "I due si presentano come frati gaudenti, un ordine nato a Bologna intorno al 1260. Dovevano mettere pace fra le famiglie in guerra e proteggere le vedove e gli orfani, potevano sposarsi e restare a casa propria, e il soprannome fece presto a nascere. Catalano era guelfo e Loderingo ghibellino. Nel 1266 Firenze li chiamò insieme a governare, uno per parte, perché nessuno avesse da ridire.",
+      "Sembrava un’ottima idea, e i due seguirono invece le istruzioni del papa. I ghibellini furono cacciati, e le case degli Uberti, la famiglia di Farinata, nella zona del Gardingo, furono distrutte. Come racconta tutto questo frate Catalano? «E fummo tali, / ch’ancor si pare intorno dal Gardingo». Siamo stati così bravi, che si vede ancora. Non dice di avere fatto del male, dice di andare a guardare. Anche la confessione ha la sua doratura."
+     ]
+    }
+   ],
+   "a": 73,
+   "b": 108
+  },
+  {
+   "t": "L’uomo per terra",
+   "bl": [
+    {
+     "a": 109,
+     "b": 126,
+     "p": "«Frati, il male che voi...», attaccai, e non andai oltre, perché i miei occhi caddero su un uomo inchiodato al suolo con tre paletti, come su una croce. Appena si accorse di me si torse da capo a piedi, e sbuffava nella barba. Frate Catalano lo notò e mi spiegò: «L’uomo trafitto che stai guardando è quello che disse ai Farisei che era meglio sacrificarne uno per il bene di tutti. È steso nudo da un lato all’altro della via, lo vedi anche tu, e gli tocca provare il peso di ognuno che ci cammina sopra. In questa fossa scontano la stessa pena suo suocero e quanti sedevano in quel consiglio, da cui per i Giudei vennero tante sciagure». Mi accorsi allora che Virgilio guardava sbalordito quell’uomo messo in croce per terra, in modo così vergognoso, in un esilio che non finirà.",
+     "c": [
+      "«O frati, i vostri mali...». Dante comincia una frase e non la finisce. Stava per dire che lo facevano soffrire, o che se li erano meritati? I commentatori discutono da sette secoli, e il testo si è fermato prima. La figura si chiama reticenza, e qui ha una causa precisa, perché gli occhi sono arrivati dove la bocca non ha più niente da dire.",
+      "In mezzo alla strada c’è un uomo inchiodato per terra. È Caifa, il sommo sacerdote che secondo il Vangelo di Giovanni consigliò di lasciar morire Gesù, perché conveniva che morisse uno solo per il popolo. Presentò un assassinio come una scelta di responsabilità. Per Dante è il capolavoro dell’ipocrisia, e la pena ne è la copia capovolta. Lui che aveva messo un altro in croce sta in croce, e siccome la croce è sdraiata sulla via, ogni ipocrita che passa, con il suo piombo addosso, gli cammina sopra.",
+      "C’è in questi versi un’espressione che va spiegata, «per li Giudei mala sementa», un cattivo seme per i Giudei. Dante ripete un’idea diffusa al suo tempo, che la distruzione di Gerusalemme fosse il castigo per la morte di Cristo. Quell’idea ha fatto danni immensi per secoli. Nel 1965, con la dichiarazione Nostra aetate, la Chiesa cattolica ha scritto che la morte di Gesù non può essere imputata né a tutti gli Ebrei di allora né a quelli di oggi, e ha condannato l’antisemitismo. Nella bolgia, del resto, Dante mette Caifa, il suocero Anna e chi sedeva in quel consiglio. Punisce degli uomini di potere per una loro decisione.",
+      "Virgilio guarda Caifa e si stupisce. Era già sceso fin quaggiù una volta, poco dopo la propria morte, e quell’uomo non c’era, perché Cristo non era ancora nato. Può essere questa la ragione. Può darsi anche che lo colpisca la parola esilio, «l’etterno essilio», perché è la sua stessa condizione. Castelli fa notare che da questo momento il maestro sicuro di sé comincia ad avere qualche crepa."
+     ]
+    }
+   ],
+   "a": 109,
+   "b": 126
+  },
+  {
+   "t": "La bugia scoperta",
+   "bl": [
+    {
+     "a": 127,
+     "b": 138,
+     "p": "Rivolse poi al frate questa domanda: «Se potete farlo, e se non vi pesa, ci direste se sulla destra si trova un’apertura da cui noi due si possa venir fuori? Così non dovremo scomodare qualche angelo nero per farci portare via da quaggiù». E quello: «C’è, e più vicina di quel che pensi: una roccia che comincia dal muro esterno e attraversa una dopo l’altra tutte queste fosse spietate. Soltanto sopra la nostra è crollata e non fa più da ponte; ma potete arrampicarvi sui detriti, che sono ammassati in basso e si appoggiano al pendio».",
+     "c": [
+      "Virgilio chiede la strada, e la chiede con molte cerimonie. Non vuole dover ricorrere agli «angeli neri», cioè ai diavoli, e si capisce. Il frate gli risponde che c’è un ponte, che attraversa tutte le bolge, e che proprio in quel punto è crollato. Si può passare soltanto arrampicandosi sulle macerie.",
+      "A questo punto qualcuno di voi avrà già fatto il collegamento. Malacoda aveva garantito un ponte intero poco più avanti. Aveva dato la data del crollo, l’ora, una scorta. Adesso un dannato qualunque, in due terzine, dice che di ponti interi sopra quella fossa non ce ne sono."
+     ]
+    },
+    {
+     "a": 139,
+     "b": 148,
+     "p": "La guida stette un momento a capo chino, e poi: «Ci ha dato informazioni sbagliate, l’amico che arpiona i dannati nella fossa accanto». Il frate commentò: «Quando stavo a Bologna, del diavolo mi hanno raccontato parecchi difetti, e uno, ricordo, era che dice bugie, anzi che la menzogna l’ha messa al mondo lui». Al che la guida partì a passi lunghi, e gli si leggeva in faccia un po’ di collera; io mi staccai da quella gente carica, e misi i piedi dove li aveva messi lui, che mi è caro.",
+     "c": [
+      "«Lo duca stette un poco a testa china». Fin qui Virgilio non era mai stato così umano. Ha la testa bassa, sta rifacendo i conti, e capisce che l’allievo spaventato aveva visto giusto e che lui aveva avuto torto. Dice soltanto che Malacoda raccontava male la faccenda. È il modo in cui una persona orgogliosa ammette di essersi fatta imbrogliare.",
+      "E poi c’è il frate. «Io udi’ già dire a Bologna», comincia, a Bologna ho sentito dire una volta, che il diavolo ha parecchi vizi, e fra questi che è bugiardo. A Bologna c’era l’università più famosa d’Italia, ma per sapere che il diavolo mente non occorre una laurea. Catalano lo dice con aria innocente, come chi contribuisce alla discussione. È un ipocrita fino in fondo, e questa volta ha ragione lui. Virgilio non conosceva il Vangelo di Giovanni, da cui viene la frase «padre di menzogna», e il frate glielo fa pesare.",
+      "Virgilio non risponde e se ne va a gran passi, con la faccia scura. Dante avrebbe potuto infierire. Aveva avvertito, aveva pregato di andare da soli, e gli avevano detto di non preoccuparsi. Invece scrive un verso solo, «dietro a le poste de le care piante», dietro alle impronte dei cari piedi. Non gli dice te l’avevo detto, e gli cammina dietro come all’inizio del canto. Chi ha avuto un maestro sa quando è il momento di guardare le sue scarpe e stare zitto."
+     ]
+    }
+   ],
+   "a": 127,
+   "b": 148
+  }
+ ],
+ "dom": [
+  {
+   "q": "Come passa Dante dalla favola alla paura (vv. 4-18)? Ricostruite i passaggi del suo pensiero.",
+   "r": "La rissa richiama la favola, la favola finisce male per chi ingannava, i diavoli hanno subito danno e beffa, la rabbia si aggiunge alla cattiveria, quindi ci inseguiranno. È un ragionamento ordinato.",
+   "o": [
+    "Chiediti quando una preoccupazione è un buon ragionamento e quando invece cresce da sola."
+   ],
+   "i": 0
+  },
+  {
+   "q": "Virgilio dice di ricevere i pensieri di Dante come uno specchio (vv. 25-30). Vi è mai capitato di sapere che cosa pensava un altro senza che parlasse?",
+   "r": "Capita fra persone che lavorano o vivono insieme da molto tempo, o che hanno corso lo stesso pericolo. Nel testo i due leggono gli stessi segnali e arrivano alla stessa conclusione. Si può notare che qui l’allievo non ha più bisogno di convincere il maestro.",
+   "o": [],
+   "i": 1
+  },
+  {
+   "q": "Perché Dante paragona Virgilio a una madre, e non a un padre o a un soldato (vv. 37-51)?",
+   "r": "La madre agisce per istinto e dimentica sé stessa. L’immagine mostra un affetto che il ruolo di maestro teneva nascosto.",
+   "o": [],
+   "i": 2
+  },
+  {
+   "q": "La pena degli ipocriti è portare un peso. Perché fingere, secondo Dante, è faticoso?",
+   "r": "Chi finge deve sorvegliarsi sempre, ricordare che cosa ha detto a ciascuno, nascondere quello che pensa. Puoi distinguere l’ipocrisia dalla buona educazione, dalla riservatezza e dalla prudenza, e chiedersi dove passi il confine, per esempio in un colloquio di lavoro.",
+   "o": [],
+   "i": 3
+  },
+  {
+   "q": "Rileggete come Catalano racconta il proprio governo (vv. 105-108). Che cosa dice, e che cosa evita di dire?",
+   "r": "Dice il compito, mantenere la pace, e accenna al risultato senza nominarlo. Evita le parole distruzione e colpa. Puoi riscrivere la frase in modo diretto, e poi cercare esempi di comunicati che fanno lo stesso, quando un’azienda annuncia un licenziamento o una squadra una sconfitta.",
+   "o": [],
+   "i": 4
+  },
+  {
+   "q": "«Conviene che muoia uno solo per il bene di tutti» (vv. 116-117). Perché questa frase può essere così pericolosa?",
+   "r": "Presenta un’ingiustizia come un calcolo ragionevole, e chi la dice di solito non è quello che muore.",
+   "o": [
+    "Chiediti in quali situazioni, anche meno gravi, si sacrifica qualcuno per proteggere un gruppo, un capro espiatorio in ufficio o in una squadra, e chi dovrebbe opporsi."
+   ],
+   "i": 5
+  },
+  {
+   "q": "Dante si accorge che il maestro ha sbagliato, e sceglie di non dire niente (vv. 145-148). Voi che cosa avreste fatto?",
+   "r": "Il silenzio può essere rispetto, affetto o prudenza. L’aggettivo «care» indica che la stima non è venuta meno.",
+   "o": [
+    "Chiediti quando, sul lavoro, è giusto far notare un errore a chi ci guida, e quando la persona lo ha già capito da sola."
+   ],
+   "i": 6
+  },
+  {
+   "q": "Siamo tutti un po’ ipocriti? Dove finisce la cortesia e dove comincia l’ipocrisia?",
+   "r": "La cortesia protegge l’altro, l’ipocrisia protegge chi parla e lo fa sembrare migliore. Nel canto i dannati sono persone che avevano un ruolo pubblico, e la loro finzione ha causato danni.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "In questo canto Virgilio è prima una madre che salva e poi un uomo che ha sbagliato. Vi piace di più o di meno?",
+   "r": "Le due immagini stanno a pochi versi di distanza, e nessuna cancella l’altra. Puoi dire se una persona autorevole perda o guadagni quando mostra un limite, e da che cosa dipende.",
+   "o": [],
+   "i": -1
+  },
+  {
+   "q": "Come si riconosce una cappa d’oro che dentro è di piombo?",
+   "r": "Si può partire dai segnali che il canto offre, la lentezza, il linguaggio troppo ufficiale, le frasi che accennano senza dire. Poi si passa al presente, alle pubblicità, ai profili professionali, alle promesse, e a quali domande permettano di grattare la superficie.",
+   "o": [],
+   "i": -1
+  }
+ ],
+ "vv": [
+  "Taciti, soli, sanza compagnia",
+  "n’andavam l’un dinanzi e l’altro dopo,",
+  "come frati minor vanno per via.",
+  "Vòlt’era in su la favola d’Isopo",
+  "lo mio pensier per la presente rissa,",
+  "dov’el parlò de la rana e del topo;",
+  "ché più non si pareggia ‘mo’ e ‘issa’",
+  "che l’un con l’altro fa, se ben s’accoppia",
+  "principio e fine con la mente fissa.",
+  "E come l’un pensier de l’altro scoppia,",
+  "così nacque di quello un altro poi,",
+  "che la prima paura mi fé doppia.",
+  "Io pensava così: «Questi per noi",
+  "sono scherniti con danno e con beffa",
+  "sì fatta, ch’assai credo che lor nòi.",
+  "Se l’ira sovra ’l mal voler s’aggueffa,",
+  "ei ne verranno dietro più crudeli",
+  "che ’l cane a quella lievre ch’elli acceffa».",
+  "Già mi sentia tutti arricciar li peli",
+  "de la paura e stava in dietro intento,",
+  "quand’io dissi: «Maestro, se non celi",
+  "te e me tostamente, i’ ho pavento",
+  "d’i Malebranche. Noi li avem già dietro;",
+  "io li ’magino sì, che già li sento».",
+  "E quei: «S’i’ fossi di piombato vetro,",
+  "l’imagine di fuor tua non trarrei",
+  "più tosto a me, che quella dentro ’mpetro.",
+  "Pur mo venieno i tuo’ pensier tra ’ miei,",
+  "con simile atto e con simile faccia,",
+  "sì che d’intrambi un sol consiglio fei.",
+  "S’elli è che sì la destra costa giaccia,",
+  "che noi possiam ne l’altra bolgia scendere,",
+  "noi fuggirem l’imaginata caccia».",
+  "Già non compié di tal consiglio rendere,",
+  "ch’io li vidi venir con l’ali tese",
+  "non molto lungi, per volerne prendere.",
+  "Lo duca mio di sùbito mi prese,",
+  "come la madre ch’al romore è desta",
+  "e vede presso a sé le fiamme accese,",
+  "che prende il figlio e fugge e non s’arresta,",
+  "avendo più di lui che di sé cura,",
+  "tanto che solo una camiscia vesta;",
+  "e giù dal collo de la ripa dura",
+  "supin si diede a la pendente roccia,",
+  "che l’un de’ lati a l’altra bolgia tura.",
+  "Non corse mai sì tosto acqua per doccia",
+  "a volger ruota di molin terragno,",
+  "quand’ella più verso le pale approccia,",
+  "come ’l maestro mio per quel vivagno,",
+  "portandosene me sovra ’l suo petto,",
+  "come suo figlio, non come compagno.",
+  "A pena fuoro i piè suoi giunti al letto",
+  "del fondo giù, ch’e’ furon in sul colle",
+  "sovresso noi; ma non lì era sospetto:",
+  "ché l’alta provedenza che lor volle",
+  "porre ministri de la fossa quinta,",
+  "poder di partirs’indi a tutti tolle.",
+  "Là giù trovammo una gente dipinta",
+  "che giva intorno assai con lenti passi,",
+  "piangendo e nel sembiante stanca e vinta.",
+  "Elli avean cappe con cappucci bassi",
+  "dinanzi a li occhi, fatte de la taglia",
+  "che in Clugnì per li monaci fassi.",
+  "Di fuor dorate son, sì ch’elli abbaglia;",
+  "ma dentro tutte piombo, e gravi tanto,",
+  "che Federigo le mettea di paglia.",
+  "Oh in etterno faticoso manto!",
+  "Noi ci volgemmo ancor pur a man manca",
+  "con loro insieme, intenti al tristo pianto;",
+  "ma per lo peso quella gente stanca",
+  "venìa sì pian, che noi eravam nuovi",
+  "di compagnia ad ogne muover d’anca.",
+  "Per ch’io al duca mio: «Fa che tu trovi",
+  "alcun ch’al fatto o al nome si conosca,",
+  "e li occhi, sì andando, intorno movi».",
+  "E un che ’ntese la parola tosca,",
+  "di retro a noi gridò: «Tenete i piedi,",
+  "voi che correte sì per l’aura fosca!",
+  "Forse ch’avrai da me quel che tu chiedi».",
+  "Onde ’l duca si volse e disse: «Aspetta,",
+  "e poi secondo il suo passo procedi».",
+  "Ristetti, e vidi due mostrar gran fretta",
+  "de l’animo, col viso, d’esser meco;",
+  "ma tardavali ’l carco e la via stretta.",
+  "Quando fuor giunti, assai con l’occhio bieco",
+  "mi rimiraron sanza far parola;",
+  "poi si volsero in sé, e dicean seco:",
+  "«Costui par vivo a l’atto de la gola;",
+  "e s’e’ son morti, per qual privilegio",
+  "vanno scoperti de la grave stola?».",
+  "Poi disser me: «O Tosco, ch’al collegio",
+  "de l’ipocriti tristi se’ venuto,",
+  "dir chi tu se’ non avere in dispregio».",
+  "E io a loro: «I’ fui nato e cresciuto",
+  "sovra ’l bel fiume d’Arno a la gran villa,",
+  "e son col corpo ch’i’ ho sempre avuto.",
+  "Ma voi chi siete, a cui tanto distilla",
+  "quant’i’ veggio dolor giù per le guance?",
+  "e che pena è in voi che sì sfavilla?».",
+  "E l’un rispuose a me: «Le cappe rance",
+  "son di piombo sì grosse, che li pesi",
+  "fan così cigolar le lor bilance.",
+  "Frati godenti fummo, e bolognesi;",
+  "io Catalano e questi Loderingo",
+  "nomati, e da tua terra insieme presi",
+  "come suole esser tolto un uom solingo,",
+  "per conservar sua pace; e fummo tali,",
+  "ch’ancor si pare intorno dal Gardingo».",
+  "Io cominciai: «O frati, i vostri mali...»;",
+  "ma più non dissi, ch’a l’occhio mi corse",
+  "un, crucifisso in terra con tre pali.",
+  "Quando mi vide, tutto si distorse,",
+  "soffiando ne la barba con sospiri;",
+  "e ’l frate Catalan, ch’a ciò s’accorse,",
+  "mi disse: «Quel confitto che tu miri,",
+  "consigliò i Farisei che convenia",
+  "porre un uom per lo popolo a’ martìri.",
+  "Attraversato è, nudo, ne la via,",
+  "come tu vedi, ed è mestier ch’el senta",
+  "qualunque passa, come pesa, pria.",
+  "E a tal modo il socero si stenta",
+  "in questa fossa, e li altri dal concilio",
+  "che fu per li Giudei mala sementa».",
+  "Allor vid’io maravigliar Virgilio",
+  "sovra colui ch’era disteso in croce",
+  "tanto vilmente ne l’etterno essilio.",
+  "Poscia drizzò al frate cotal voce:",
+  "«Non vi dispiaccia, se vi lece, dirci",
+  "s’a la man destra giace alcuna foce",
+  "onde noi amendue possiamo uscirci,",
+  "sanza costrigner de li angeli neri",
+  "che vegnan d’esto fondo a dipartirci».",
+  "Rispuose adunque: «Più che tu non speri",
+  "s’appressa un sasso che da la gran cerchia",
+  "si move e varca tutt’i vallon feri,",
+  "salvo che ’n questo è rotto e nol coperchia;",
+  "montar potrete su per la ruina,",
+  "che giace in costa e nel fondo soperchia».",
+  "Lo duca stette un poco a testa china;",
+  "poi disse: «Mal contava la bisogna",
+  "colui che i peccator di qua uncina».",
+  "E ’l frate: «Io udi’ già dire a Bologna",
+  "del diavol vizi assai, tra ’ quali udi’",
+  "ch’elli è bugiardo e padre di menzogna».",
+  "Appresso il duca a gran passi sen gì,",
+  "turbato un poco d’ira nel sembiante;",
+  "ond’io da li ’ncarcati mi parti’",
+  "dietro a le poste de le care piante."
+ ],
+ "gd": {
+  "q": "In che modo la pena degli ipocriti rispecchia la loro colpa?",
+  "b": "L’ipocrita mostra fuori una cosa e ne nasconde dentro un’altra. All’Inferno indossa una cappa d’oro all’esterno e di piombo all’interno. Il peso lo costringe a camminare piano e a piangere. L’apparenza che in vita lo aiutava adesso lo schiaccia.",
+  "m": "Dante li chiama «gente dipinta» (v. 58), persone truccate. Le cappe imitano quelle dei monaci di Cluny, con i cappucci bassi davanti agli occhi, perché l’ipocrisia si traveste volentieri da devozione. Fuori abbagliano, dentro sono di piombo, tanto pesanti che quelle con cui Federico II puniva i traditori, al confronto, sembravano di paglia. «Oh in etterno faticoso manto!» (v. 67) contiene tutto, la durata, lo sforzo, il vestito. I dannati si muovono così lentamente che Dante cambia compagnia a ogni passo. Fingere, dice l’immagine, è un lavoro. Caifas fa eccezione. Lui è nudo, crocifisso a terra, e sente «qualunque passa, come pesa» (v. 120), perché propose di sacrificare un innocente presentandolo come un vantaggio per tutti.",
+  "a": "La parola ipocrita viene dal greco e indicava l’attore. I lessici medievali, come quello di Uguccione da Pisa, la spiegavano con un’etimologia fantasiosa, sopra e oro, cioè dorato in superficie, e la cappa di Dante sembra illustrarla. Un vangelo offre un’altra fonte, i «sepolcri imbiancati» di Matteo (XXIII, 27), belli fuori e pieni di ossa dentro. La pena è una di quelle in cui la corrispondenza con la colpa si vede a colpo d’occhio.\n\nI due bolognesi portano il tema nella storia. Catalano, guelfo, e Loderingo, ghibellino, erano frati gaudenti, un ordine nato per pacificare le città e presto criticato per la vita comoda. Nel 1266 furono chiamati insieme a Firenze come podestà, proprio perché di parti opposte, e favorirono i guelfi. «E fummo tali, / ch’ancor si pare intorno dal Gardingo» (vv. 107-108) allude alle case degli Uberti distrutte in quella zona. L’imparzialità dichiarata e la parzialità praticata sono la loro cappa.\n\nCon Caifas il discorso si allarga. La frase del Vangelo di Giovanni (XI, 50), secondo cui conviene che un uomo solo muoia per il popolo, nasconde un delitto dietro il bene comune. La posizione, disteso di traverso sul cammino, rovescia la croce di Cristo, e il peso che riceve è quello dell’ipocrisia di tutti. Virgilio, che non era passato di lì dopo la morte di Gesù, si meraviglia.\n\nAnche la cornice narrativa parla di verità e finzione. Virgilio scopre di essere stato ingannato da Malacoda, e un frate gli fa notare, con un sorriso, che a Bologna si sa che il diavolo mente. Il maestro si allontana «turbato un poco d’ira» (v. 146), e Dante segue le orme «de le care piante» (v. 148). L’affetto, che non ha bisogno di apparenze, chiude un canto dedicato alle maschere."
+ },
+ "noti": [
+  {
+   "a": 37,
+   "b": 48,
+   "p": "La mia guida mi prese all’improvviso, come fa la madre che il rumore ha svegliato e che si vede le fiamme vicine: afferra il figlio, scappa e non si ferma, e ci tiene più a lui che a sé stessa, al punto che si mette addosso soltanto una camicia. E giù dal bordo dell’argine si lasciò andare sulla schiena lungo la parete inclinata, che da una parte chiude l’altra bolgia. Nel canale di un mulino di terra l’acqua che fa girare la ruota non è mai corsa tanto veloce, nemmeno quando sta per arrivare alle pale.",
+   "s": "Virgilio non ragiona più, agisce. La similitudine della madre mostra la prontezza e l’affetto, perché lui pensa a Dante prima che a sé. Quella del mulino mostra la velocità. Tutte e due vengono dalla vita di ogni giorno, e rendono credibile una scivolata di due poeti lungo una parete dell’Inferno."
+  },
+  {
+   "a": 139,
+   "b": 148,
+   "p": "La mia guida restò per un po’ con la testa abbassata, poi disse: «Ci ha raccontato male la faccenda, quello che laggiù infilza i peccatori». E il frate: «A Bologna ho sentito dire, una volta, che il diavolo ha molti vizi, e fra questi che è bugiardo e padre della menzogna». Dopo queste parole la guida se ne andò a grandi passi, con il viso un po’ alterato dalla rabbia; e io lasciai quei dannati carichi di piombo, e seguii le orme dei suoi cari piedi.",
+   "s": "Virgilio capisce di essere stato ingannato. Il frate, con finta innocenza, gli ricorda una cosa che sapeva anche un bambino. La ragione scopre il proprio limite, e reagisce con la testa china e poi con la rabbia. Dante non commenta, e con l’aggettivo «care» fa capire che la fiducia nel maestro non è finita."
+  }
+ ],
+ "parole": [
+  [
+   "«padre di menzogna» (v. 144)",
+   "il diavolo, secondo le parole del Vangelo di Giovanni (8, 44)",
+   "«padre della menzogna», per il diavolo e per chi mente di continuo"
+  ],
+  [
+   "«arricciar li peli / de la paura» (vv. 19-20)",
+   "la reazione di Dante al pensiero dei diavoli",
+   "«far rizzare i peli», «far drizzare i capelli in testa»"
+  ]
+ ],
+ "aned": [
+  [
+   "Il mulino di Bruzella in valle di Muggio, citato in un inventario ecclesiastico del 1296-1298, restaurato e di nuovo in funzione dal 1996",
+   "ticino.ch, Mulino di Bruzella; RSI, i mulini in Ticino"
+  ],
+  [
+   "L’obbligo di provare le indicazioni sull’impatto climatico, in vigore dal 1° gennaio 2025 (legge federale contro la concorrenza sleale, art. 3 cpv. 1 lett. x)",
+   "Ufficio federale dell’ambiente, 2 marzo 2026"
+  ],
+  [
+   "La dichiarazione Nostra aetate del 28 ottobre 1965, par. 4, sulla morte di Cristo e sull’antisemitismo",
+   "vatican.va"
+  ],
+  [
+   "Il parcheggio sotterraneo, il trattore, la riunione, il comunicato dell’azienda, il capro espiatorio, il maestro che ha sbagliato",
+   "esperienza comune, senza dati da verificare"
+  ]
+ ],
+ "crit": "L’edizione SEI, per questo canto, non ha note ai versi. Dal sommario e da «Leggiamo il canto» vengono la pena, il tempo, l’etimologia di Uguccione, il linguaggio indiretto degli ipocriti, la polemica contro gli ordini religiosi. Dal Dante Lab vengono i frati a due a due, le interpretazioni della favola, l’assenza di modelli classici per la madre e per il mulino, la leggenda delle cappe di Federico II, i frati gaudenti, lo stupore di Virgilio, la citazione di Giovanni. Da Rosario Castelli vengono l’alternanza di velocità e lentezza, il gesto materno di Virgilio, la lettura politica di Caifa, il maestro beffato due volte. I saggi e le note sono stati letti in sintesi. L’origine greca di ipocrita (attore) e la trama della favola della rana e del topo sono conoscenze comuni, non riprese da una pagina citata.",
+ "aperte": "La fonte della favola è discussa, e nella distribuzione delle parti gli studiosi non sono d’accordo. Al v. 63 «Clugnì» è di solito Cluny, in Borgogna, ma alcuni antichi pensavano a Colonia. Al v. 109 non si sa se Dante volesse compatire o rimproverare. Lo stupore di Virgilio ai vv. 124-126 ha ricevuto spiegazioni diverse. Sui frati gaudenti gli storici sono più cauti di Dante nell’attribuire loro la responsabilità delle distruzioni.",
+ "coll": "La bugia di Malacoda in Inf. XXI, 106-126; Ciampolo e la rissa in Inf. XXII; Farinata e gli Uberti in Inf. X; Federico II in Inf. X, 119; Virgilio come madre nell’addio di Purg. XXX, 43-45; la risalita faticosa sulle macerie in Inf. XXIV.",
+ "bib": [
+  "Rosario Castelli, «“Già mi sentia tutti arricciar li peli / de la paura”: lettura di Inferno XXIII», in «Griseldaonline», 15, 2015 (griseldaonline.unibo.it).",
+  "Note a Inferno XXIII, Dante Lab, Dartmouth College, edizione di Robert e Jean Hollander (dantelab.dartmouth.edu).",
+  "Per gli agganci al presente, le fonti della scheda «Aneddoti e fonti»."
+ ],
+ "ter": [
+  "In silenzio, soli, senza accompagnatori, andavamo uno davanti e l’altro dietro (*dopo*), come vanno per strada i frati minori.",
+  "Il mio pensiero, per la rissa a cui avevo assistito, era andato alla favola di Esopo (*Isopo*) che parla della rana e del topo;",
+  "‘mo’ e ‘issa’, infatti, che vogliono dire entrambe ‘adesso’, non si assomigliano (*si pareggia*) più di quei due fatti, se si confrontano (*s’accoppia*) con attenzione l’inizio e la fine.",
+  "E come un pensiero spunta (*scoppia*) da un altro, così da quello ne nacque un altro, che raddoppiò la mia paura di prima.",
+  "Pensavo così: ‘Per colpa nostra (*per noi*) questi sono stati presi in giro con un danno e una beffa tali che, credo, devono essere molto seccati (*che lor nòi*).",
+  "Se al loro animo cattivo (*mal voler*) si aggiunge (*s’aggueffa*) la rabbia, ci verranno dietro più feroci del cane con la lepre che sta per azzannare (*acceffa*)’.",
+  "Già sentivo tutti i peli rizzarsi (*arricciar*) per la paura, e stavo attento a quello che succedeva alle spalle, quando dissi: «Maestro, se non nascondi",
+  "subito (*tostamente*) te e me, ho paura (*pavento*) dei Malebranche. Ce li abbiamo già dietro; me li immagino così bene che già li sento».",
+  "E lui: «Se fossi uno specchio (*piombato vetro*), non prenderei la tua immagine di fuori più in fretta di quanto ricevo (*’mpetro*) quella di dentro.",
+  "In questo momento (*Pur mo*) i tuoi pensieri entravano fra i miei, con lo stesso gesto (*atto*) e con la stessa faccia, così che da tutti e due ho ricavato una sola decisione (*consiglio*).",
+  "Se la parete (*costa*) di destra è inclinata (*giaccia*) in modo da farci scendere nell’altra bolgia, sfuggiremo alla caccia che ci immaginiamo».",
+  "Non aveva ancora finito di spiegarmi (*rendere*) quell’idea, che li vidi arrivare con le ali aperte, non molto lontano, decisi a prenderci.",
+  "La mia guida mi afferrò di colpo (*di sùbito*), come la madre svegliata (*desta*) dal rumore, che vede le fiamme accese accanto a sé,",
+  "e prende il figlio e scappa senza fermarsi: pensa (*cura*) a lui più che a sé stessa, e così si mette addosso soltanto una camicia;",
+  "e dall’orlo (*collo*) dell’argine di pietra si lasciò scivolare (*si diede*) sulla schiena (*supin*) giù per la roccia in pendenza, che chiude (*tura*) uno dei lati dell’altra bolgia.",
+  "L’acqua non corse mai così in fretta in un canale (*doccia*), per far girare la ruota di un mulino di terra (*terragno*), quando è più vicina (*approccia*) alle pale,",
+  "come il mio maestro lungo quella parete (*vivagno*), portandomi sopra il suo petto come un figlio, e non come un compagno.",
+  "I suoi piedi avevano appena toccato il fondo (*letto*), che loro furono in cima, sopra di noi; ma lì non c’era da temere (*sospetto*),",
+  "perché la Provvidenza, che li ha voluti come servitori (*ministri*) della quinta fossa, toglie a tutti il potere di andarsene (*partirs’indi*) da lì.",
+  "Laggiù trovammo della gente dipinta che girava (*giva*) a passi lentissimi, piangendo, con l’aria (*sembiante*) stanca e sconfitta.",
+  "Avevano cappe con i cappucci calati (*bassi*) davanti agli occhi, tagliate sul modello (*de la taglia*) di quelle che a Cluny (*Clugnì*) si fanno per i monaci.",
+  "Fuori sono dorate, tanto da abbagliare; ma dentro sono tutte di piombo, e così pesanti (*gravi*) che quelle che faceva indossare Federico, al confronto, erano di paglia.",
+  "Oh, mantello che stanca in eterno! Noi girammo ancora a sinistra (*a man manca*), insieme a loro, attenti al loro triste pianto;",
+  "ma quella gente, stanca per il peso, andava così piano che a ogni passo (*muover d’anca*) ci trovavamo accanto a compagni nuovi.",
+  "Perciò dissi alla mia guida: «Cerca di trovare qualcuno conosciuto per le sue azioni (*al fatto*) o per il nome, e gira gli occhi intorno senza smettere di camminare (*sì andando*)».",
+  "E uno, che aveva riconosciuto la parlata toscana, gridò dietro di noi: «Frenate (*Tenete*) i piedi, voi che correte così nell’aria scura (*aura fosca*)!",
+  "Forse da me avrai quello che chiedi». Allora la guida si girò e disse: «Aspetta, e poi cammina al suo passo».",
+  "Mi fermai (*Ristetti*), e ne vidi due che mostravano nel viso una gran fretta di essere con me; ma il carico e la strada stretta li rallentavano (*tardavali*).",
+  "Quando arrivarono, mi osservarono a lungo (*assai*) con occhi storti (*bieco*), senza una parola; poi si girarono l’uno verso l’altro e dicevano fra loro (*seco*):",
+  "«Questo sembra vivo, da come muove (*a l’atto*) la gola; e se sono morti, per quale privilegio vanno in giro senza la pesante cappa (*grave stola*)?».",
+  "Poi mi dissero: «O Toscano, che sei arrivato nella compagnia (*collegio*) dei tristi ipocriti, non disprezzarci (*non avere in dispregio*), e di’ chi sei».",
+  "E io a loro: «Sono nato e cresciuto nella grande città (*gran villa*) sul bel fiume Arno, e sono qui con il corpo che ho sempre avuto.",
+  "Ma voi chi siete, a cui il dolore, per quanto ne vedo, gocciola (*distilla*) tanto giù per le guance? E quale pena avete addosso, che luccica (*sfavilla*) così?».",
+  "E uno mi rispose: «Le cappe dorate (*rance*) sono di un piombo così spesso (*grosse*) che noi sotto cigoliamo, come fanno le bilance sotto i pesi.",
+  "Fummo frati gaudenti (*godenti*), di Bologna: io mi chiamavo Catalano e questo Loderingo, e la tua città (*terra*) ci prese insieme,",
+  "mentre di solito si sceglie un uomo solo (*solingo*), per mantenere la pace; e fummo tali che lo si vede (*si pare*) ancora intorno al Gardingo».",
+  "«O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio (*a l’occhio mi corse*) uno crocifisso a terra con tre pali.",
+  "Quando mi vide si contorse tutto, soffiando sospiri nella barba; e frate Catalano, che se ne accorse,",
+  "mi disse: «Quell’inchiodato (*confitto*) che guardi suggerì (*consigliò*) ai Farisei che conveniva mandare al supplizio un uomo solo per il bene del popolo.",
+  "Sta nudo, messo di traverso (*Attraversato*) sulla strada, come vedi, e deve (*è mestier*) sentire quanto pesa chiunque passi, prima che sia passato (*pria*).",
+  "Allo stesso modo patisce (*si stenta*) in questa fossa suo suocero, con gli altri del consiglio (*concilio*) che per i Giudei fu un seme di sventura (*mala sementa*)».",
+  "Vidi allora Virgilio stupirsi (*maravigliar*) davanti a quello che stava steso in croce, in modo così umiliante (*tanto vilmente*), nell’eterno esilio.",
+  "Poi rivolse al frate queste parole (*cotal voce*): «Se vi è permesso (*se vi lece*), non vi dispiaccia dirci se a destra c’è qualche passaggio (*foce*)",
+  "da cui noi due possiamo uscire, senza obbligare qualcuno degli angeli neri a venire a toglierci (*dipartirci*) da questo fondo».",
+  "Rispose allora: «Più vicino di quanto speri c’è un ponte di roccia (*sasso*) che parte dalla grande cerchia e scavalca tutti i valloni crudeli (*feri*),",
+  "solo che in questo è rotto e non lo copre (*nol coperchia*); potrete salire sulle macerie (*ruina*), che stanno appoggiate alla parete (*in costa*) e si ammucchiano (*soperchia*) sul fondo».",
+  "La guida rimase un poco a testa bassa; poi disse: «Ci raccontava male la faccenda (*bisogna*) quello che di là aggancia (*uncina*) i peccatori».",
+  "E il frate: «A Bologna ho sentito parlare un tempo di molti vizi del diavolo, e fra gli altri che è un bugiardo e il padre della menzogna».",
+  "Allora (*Appresso*) la guida si incamminò (*sen gì*) a grandi passi, con il viso un po’ alterato (*turbato*) dalla rabbia; e io mi allontanai da quei caricati di piombo (*’ncarcati*),",
+  "dietro le impronte (*poste*) dei suoi cari piedi (*piante*)."
+ ],
+ "lk": {
+  "g": "https://www.youtube.com/watch?v=gUG7elvFdtk",
+  "b": []
+ },
+ "img": [
+  [
+   "23-219",
+   52,
+   54,
+   "I Malebranche arrivano sull’orlo, troppo tardi"
+  ],
+  [
+   "23-223",
+   58,
+   63,
+   "Gli ipocriti sotto le cappe dorate"
+  ],
+  [
+   "23-225",
+   109,
+   111,
+   "Caifas crocifisso a terra"
+  ]
+ ],
+ "fig": [
+  [
+   "Enumerazione",
+   1,
+   1,
+   [
+    "_Taciti, soli, sanza compagnia_"
+   ],
+   "Tre modi per dire la stessa solitudine, accostati senza congiunzioni. Dopo due canti di urla, il verso abbassa la voce."
+  ],
+  [
+   "Similitudine",
+   3,
+   3,
+   [
+    "_come frati minor_ vanno per via."
+   ],
+   "Ogni paragone dà una velocità, il passo dei frati, la corsa della madre, l’acqua del mulino."
+  ],
+  [
+   "Figura etimologica",
+   24,
+   24,
+   [
+    "io li _’magino_ sì, che già li sento»."
+   ],
+   "L’immagine nella mente, l’immagine nello specchio, la caccia immaginata. La paura comincia come un pensiero e dopo tre versi diventa vera."
+  ],
+  [
+   "Metafora",
+   25,
+   25,
+   [
+    "E quei: _«S’i’ fossi di piombato vetro,_"
+   ],
+   "Virgilio è uno specchio, il dolore gocciola come da un alambicco, i dannati cigolano come bilance troppo cariche, una cattiva decisione è un seme."
+  ],
+  [
+   "Figura etimologica",
+   26,
+   26,
+   [
+    "_l’imagine_ di fuor tua non trarrei"
+   ],
+   "L’immagine nella mente, l’immagine nello specchio, la caccia immaginata. La paura comincia come un pensiero e dopo tre versi diventa vera."
+  ],
+  [
+   "Figura etimologica",
+   33,
+   33,
+   [
+    "noi fuggirem _l’imaginata_ caccia»."
+   ],
+   "L’immagine nella mente, l’immagine nello specchio, la caccia immaginata. La paura comincia come un pensiero e dopo tre versi diventa vera."
+  ],
+  [
+   "Similitudine",
+   38,
+   38,
+   [
+    "_come la madre_ ch’al romore è desta"
+   ],
+   "Ogni paragone dà una velocità, il passo dei frati, la corsa della madre, l’acqua del mulino."
+  ],
+  [
+   "Similitudine",
+   46,
+   47,
+   [
+    "_Non corse mai sì tosto acqua_ per doccia",
+    "a volger ruota di molin terragno,"
+   ],
+   "Ogni paragone dà una velocità, il passo dei frati, la corsa della madre, l’acqua del mulino."
+  ],
+  [
+   "Antitesi",
+   64,
+   65,
+   [
+    "_Di fuor dorate_ son, sì ch’elli abbaglia;",
+    "ma _dentro tutte piombo,_ e gravi tanto,"
+   ],
+   "Fuori l’oro e dentro il piombo, in mezzo un «ma». È la definizione dell’ipocrisia in due versi."
+  ],
+  [
+   "Iperbole",
+   66,
+   66,
+   [
+    "che _Federigo le mettea di paglia._"
+   ],
+   "Il supplizio più pesante di cui si raccontava, al confronto, era fatto di paglia."
+  ],
+  [
+   "Apostrofe",
+   67,
+   67,
+   [
+    "_Oh in etterno faticoso manto!_"
+   ],
+   "Dante si rivolge al mantello, poi ai due frati, e tutte e due le volte la voce si rompe."
+  ],
+  [
+   "Perifrasi",
+   95,
+   95,
+   [
+    "sovra ’l _bel fiume d’Arno_ a _la gran villa,_"
+   ],
+   "Firenze è il suo fiume e la sua grandezza, i diavoli sono angeli neri. Malacoda, che ha mentito, non merita nemmeno il nome."
+  ],
+  [
+   "Metafora",
+   97,
+   97,
+   [
+    "Ma voi chi siete, a cui tanto _distilla_"
+   ],
+   "Virgilio è uno specchio, il dolore gocciola come da un alambicco, i dannati cigolano come bilance troppo cariche, una cattiva decisione è un seme."
+  ],
+  [
+   "Metafora",
+   102,
+   102,
+   [
+    "fan così _cigolar le lor bilance._"
+   ],
+   "Virgilio è uno specchio, il dolore gocciola come da un alambicco, i dannati cigolano come bilance troppo cariche, una cattiva decisione è un seme."
+  ],
+  [
+   "Apostrofe",
+   109,
+   109,
+   [
+    "Io cominciai: _«O frati,_ i vostri mali...»;"
+   ],
+   "Dante si rivolge al mantello, poi ai due frati, e tutte e due le volte la voce si rompe."
+  ],
+  [
+   "Reticenza",
+   109,
+   109,
+   [
+    "Io cominciai: «O frati, _i vostri mali...»;_"
+   ],
+   "Non sapremo mai se stava per compatirli o per accusarli."
+  ],
+  [
+   "Metafora",
+   123,
+   123,
+   [
+    "che fu per li Giudei _mala sementa»._"
+   ],
+   "Virgilio è uno specchio, il dolore gocciola come da un alambicco, i dannati cigolano come bilance troppo cariche, una cattiva decisione è un seme."
+  ],
+  [
+   "Perifrasi",
+   131,
+   131,
+   [
+    "sanza costrigner de _li angeli neri_"
+   ],
+   "Firenze è il suo fiume e la sua grandezza, i diavoli sono angeli neri. Malacoda, che ha mentito, non merita nemmeno il nome."
+  ],
+  [
+   "Perifrasi",
+   141,
+   141,
+   [
+    "_colui che i peccator di qua uncina»._"
+   ],
+   "Firenze è il suo fiume e la sua grandezza, i diavoli sono angeli neri. Malacoda, che ha mentito, non merita nemmeno il nome."
+  ],
+  [
+   "Ironia",
+   142,
+   144,
+   [
+    "E ’l frate: _«Io udi’ già dire a Bologna_",
+    "del diavol vizi assai, tra ’ quali udi’",
+    "_ch’elli è bugiardo_ e padre di menzogna»."
+   ],
+   "Il frate finge di ricordare una cosa sentita per caso, e intanto dice a Virgilio che lo sapevano tutti."
+  ],
+  [
+   "Sineddoche",
+   148,
+   148,
+   [
+    "dietro a le poste de le _care piante._"
+   ],
+   "Le piante dei piedi stanno per Virgilio intero, e «care» dice che la stima è rimasta."
+  ]
+ ],
+ "es": [
+  {
+   "id": "c23.1",
+   "k": "mc",
+   "l": 1,
+   "q": "Come camminano Dante e Virgilio all’inizio del canto (vv. 1-3)?",
+   "o": [
+    "Di corsa, perché hanno già visto i diavoli alle loro spalle",
+    "Tenendosi per mano, come un padre con il figlio piccolo",
+    "In silenzio, uno davanti all’altro, come due frati",
+    "Accompagnati da due diavoli rimasti lontano dalla rissa"
+   ],
+   "a": 2,
+   "s": "«Taciti, soli, sanza compagnia» (v. 1), come i frati minori per la strada."
+  },
+  {
+   "id": "c23.2",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché Dante pensa a una favola di Esopo (vv. 4-9)?",
+   "o": [
+    "Perché l’ha letta da bambino in un libro di Virgilio",
+    "Perché la rissa appena vista le assomiglia",
+    "Perché nella pece ha visto una rana e un topo",
+    "Perché vuole raccontarla ai dannati della bolgia"
+   ],
+   "a": 1,
+   "s": "Nella favola una rana vuole ingannare un topo, e finiscono male tutti e due. Se si confrontano l’inizio e la fine, le due storie sono uguali quanto «mo» e «issa», che vogliono dire entrambi adesso."
+  },
+  {
+   "id": "c23.3",
+   "k": "mc",
+   "l": 1,
+   "q": "Di che cosa ha paura (vv. 13-24)?",
+   "o": [
+    "Di cadere nella pece insieme ai barattieri",
+    "Di incontrare di nuovo le tre fiere della selva",
+    "Che Virgilio lo abbandoni sull’argine e torni nel Limbo",
+    "Che i diavoli, presi in giro, vengano a vendicarsi"
+   ],
+   "a": 3,
+   "s": "Ci verranno dietro, pensa, «più crudeli / che ’l cane a quella lievre ch’elli acceffa» (vv. 17-18)."
+  },
+  {
+   "id": "c23.4",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa risponde Virgilio (vv. 25-33)?",
+   "o": [
+    "Che un angelo sta arrivando ad aprire la strada",
+    "Che stava pensando la stessa cosa, e che bisogna scendere",
+    "Che i diavoli hanno promesso di non fare loro del male",
+    "Che la paura è un pensiero indegno di un poeta"
+   ],
+   "a": 1,
+   "s": "Dice di riflettere i pensieri di Dante come uno specchio, «piombato vetro» (v. 25), e propone di fuggire nella bolgia vicina."
+  },
+  {
+   "id": "c23.5",
+   "k": "mc",
+   "l": 1,
+   "q": "A chi è paragonato Virgilio mentre prende Dante (vv. 37-42)?",
+   "o": [
+    "A un soldato che porta in salvo un compagno ferito",
+    "A una madre che salva il figlio da un incendio",
+    "A un angelo che vola sopra una città in guerra",
+    "A un pastore che raccoglie un agnello smarrito"
+   ],
+   "a": 1,
+   "s": "La madre pensa al figlio più che a sé, «tanto che solo una camiscia vesta» (v. 42), cioè scappa in camicia."
+  },
+  {
+   "id": "c23.6",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché i diavoli non li inseguono nella sesta bolgia (vv. 52-57)?",
+   "o": [
+    "Perché hanno paura degli ipocriti e delle loro cappe",
+    "Perché Virgilio li ferma con una formula in latino",
+    "Perché la Provvidenza non permette loro di uscire dalla quinta",
+    "Perché hanno le ali bruciate e non riescono più a volare"
+   ],
+   "a": 2,
+   "s": "Dio li ha voluti come «ministri de la fossa quinta» (v. 56), e toglie a tutti la possibilità di andarsene."
+  },
+  {
+   "id": "c23.7",
+   "k": "mc",
+   "l": 1,
+   "q": "Come sono vestiti gli ipocriti (vv. 61-66)?",
+   "o": [
+    "Con armature di ferro che bruciano al contatto con la pelle",
+    "Con cappe da monaci, dorate fuori e di piombo dentro",
+    "Con mantelli di paglia che prendono fuoco e poi ricrescono",
+    "Con stracci grigi, e una corda stretta intorno al collo"
+   ],
+   "a": 1,
+   "s": "«Di fuor dorate son, sì ch’elli abbaglia; / ma dentro tutte piombo» (vv. 64-65)."
+  },
+  {
+   "id": "c23.8",
+   "k": "mc",
+   "l": 2,
+   "q": "Perché la pena è adatta alla loro colpa?",
+   "o": [
+    "Perché in vita hanno camminato troppo in fretta verso il potere",
+    "Perché in vita apparivano belli fuori e nascondevano altro",
+    "Perché in vita hanno rubato l’oro alle chiese e ai conventi più ricchi",
+    "Perché in vita hanno costretto altri a lavorare per loro"
+   ],
+   "a": 1,
+   "s": "L’oro è l’apparenza, il piombo è la realtà. Fingere, per Dante, è una fatica che non finisce."
+  },
+  {
+   "id": "c23.9",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi sono i due che parlano con Dante (vv. 103-108)?",
+   "o": [
+    "Due monaci francesi del monastero di Cluny",
+    "Due giudici lucchesi, corrotti da Bonturo Dati",
+    "Due frati bolognesi, chiamati a Firenze per mantenere la pace",
+    "Due mercanti fiorentini, nemici della famiglia Alighieri"
+   ],
+   "a": 2,
+   "s": "«Frati godenti fummo, e bolognesi; / io Catalano e questi Loderingo». Le rovine intorno al Gardingo mostrano come andò a finire."
+  },
+  {
+   "id": "c23.10",
+   "k": "mc",
+   "l": 1,
+   "q": "Chi è l’uomo crocifisso a terra (vv. 115-123)?",
+   "o": [
+    "Caifa, che consigliò di far morire Gesù per il bene di tutti",
+    "Simon mago, che voleva comprare lo Spirito Santo",
+    "Pilato, che si lavò le mani davanti alla folla",
+    "Giuda, che tradì Gesù per trenta denari"
+   ],
+   "a": 0,
+   "s": "Disse che «convenia / porre un uom per lo popolo a’ martìri» (vv. 116-117). Chi passa deve camminargli sopra."
+  },
+  {
+   "id": "c23.11",
+   "k": "mc",
+   "l": 1,
+   "q": "Che cosa scopre Virgilio alla fine (vv. 133-141)?",
+   "o": [
+    "Che la sesta bolgia non ha nessuna uscita",
+    "Che Malacoda gli ha mentito sul ponte",
+    "Che i frati hanno avvertito i Malebranche",
+    "Che Dante ha parlato ai diavoli di nascosto"
+   ],
+   "a": 1,
+   "s": "Il ponte è crollato anche lì, e si può solo salire sulle macerie. «Mal contava la bisogna / colui che i peccator di qua uncina» (vv. 140-141)."
+  },
+  {
+   "id": "c23.12",
+   "k": "mc",
+   "l": 1,
+   "q": "Come si allontana Virgilio (vv. 145-148)?",
+   "o": [
+    "A grandi passi, con la rabbia sul viso, e Dante lo segue",
+    "In silenzio, dopo avere pregato davanti a Caifa",
+    "Lentamente, perché anche lui sente il peso del piombo",
+    "Ridendo della battuta del frate, con Dante che gli cammina accanto"
+   ],
+   "a": 0,
+   "s": "«A gran passi sen gì, / turbato un poco d’ira nel sembiante» (vv. 145-146). Dante segue le sue «care piante»."
+  },
+  {
+   "id": "c23.13",
+   "k": "vf",
+   "l": 1,
+   "q": "Le cappe degli ipocriti sono di piombo dentro e dorate fuori.",
+   "a": 1,
+   "s": "«Di fuor dorate son, sì ch’elli abbaglia; / ma dentro tutte piombo» (vv. 64-65)."
+  },
+  {
+   "id": "c23.14",
+   "k": "vf",
+   "l": 1,
+   "q": "Virgilio e Dante passano nella sesta bolgia su un ponte.",
+   "a": 0,
+   "s": "Scivolano lungo la roccia, con Virgilio che tiene Dante sul petto (vv. 43-51)."
+  },
+  {
+   "id": "c23.15",
+   "k": "vf",
+   "l": 1,
+   "q": "I Malebranche inseguono i due anche nella sesta bolgia.",
+   "a": 0,
+   "s": "La Provvidenza li ha messi a guardia della quinta, e non possono uscirne (vv. 55-57)."
+  },
+  {
+   "id": "c23.16",
+   "k": "vf",
+   "l": 1,
+   "q": "Malacoda aveva detto la verità sui ponti.",
+   "a": 0,
+   "s": "Catalano spiega che sono tutti crollati, e ricorda che il diavolo «è bugiardo e padre di menzogna» (v. 144)."
+  },
+  {
+   "id": "c23.17",
+   "k": "mr",
+   "l": 2,
+   "q": "Quali personaggi si trovano nella bolgia degli ipocriti?",
+   "o": [
+    [
+     "Caifas",
+     1
+    ],
+    [
+     "Loderingo",
+     1
+    ],
+    [
+     "Vanni Fucci",
+     0
+    ],
+    [
+     "Catalano",
+     1
+    ],
+    [
+     "Ciampolo",
+     0
+    ]
+   ],
+   "s": "Vanni Fucci è un ladro (canto XXIV), Ciampolo un barattiere (canto XXII)."
+  },
+  {
+   "id": "c23.18",
+   "k": "nu",
+   "l": 1,
+   "q": "In quale bolgia si trovano gli ipocriti?",
+   "a": 6,
+   "s": "Nella sesta, quella in cui i due poeti scivolano per sfuggire ai diavoli."
+  },
+  {
+   "id": "c23.19",
+   "k": "br",
+   "l": 2,
+   "q": "Il metallo che appesantisce le cappe degli ipocriti",
+   "a": [
+    "il piombo",
+    "piombo"
+   ]
+  },
+  {
+   "id": "c23.20",
+   "k": "br",
+   "l": 2,
+   "q": "Il sacerdote crocifisso per terra",
+   "a": [
+    "Caifa",
+    "caifas",
+    "Caifas",
+    "Caifàs"
+   ]
+  },
+  {
+   "id": "c23.21",
+   "k": "br",
+   "l": 2,
+   "q": "La città dei due frati, Catalano e Loderingo",
+   "a": [
+    "Bologna",
+    "bologna"
+   ]
+  },
+  {
+   "id": "c23.22",
+   "k": "ord",
+   "l": 1,
+   "q": "Metti in ordine i momenti del canto.",
+   "it": [
+    "Due frati in silenzio",
+    "Lo stesso pensiero",
+    "La madre e il mulino",
+    "Gente dipinta",
+    "I due di Bologna",
+    "L’uomo per terra",
+    "La bugia scoperta"
+   ],
+   "y": [
+    "vv. 1-18",
+    "vv. 19-36",
+    "vv. 37-57",
+    "vv. 58-72",
+    "vv. 73-108",
+    "vv. 109-126",
+    "vv. 127-148"
+   ]
+  },
+  {
+   "id": "c23.23",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 37-45.",
+   "fmt": "v",
+   "a": 37,
+   "b": 45,
+   "v": [
+    "Lo duca mio di sùbito mi {{prese}},",
+    "come la madre ch’al romore è {{desta}}",
+    "e vede presso a sé le fiamme accese,",
+    "che prende il figlio e fugge e non s’{{arresta}},",
+    "avendo più di lui che di sé {{cura}},",
+    "tanto che solo una camiscia {{vesta}};",
+    "e giù dal collo de la ripa dura",
+    "supin si diede a la pendente roccia,",
+    "che l’un de’ lati a l’altra bolgia tura."
+   ],
+   "alt": [
+    [
+     "accese",
+     "martìri"
+    ],
+    [
+     "arresta",
+     "cerchia"
+    ],
+    [
+     "vesta",
+     "menzogna"
+    ],
+    [
+     "tura",
+     "volle"
+    ],
+    [
+     "arresta",
+     "petto"
+    ]
+   ],
+   "ex": [
+    "dipartirci",
+    "piante",
+    "movi"
+   ]
+  },
+  {
+   "id": "c23.24",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 139-147.",
+   "fmt": "v",
+   "a": 139,
+   "b": 147,
+   "v": [
+    "Lo duca stette un poco a testa {{china}};",
+    "poi disse: «Mal contava la bisogna",
+    "colui che i peccator di qua uncina».",
+    "E ’l frate: «Io udi’ già dire a {{Bologna}}",
+    "del diavol vizi assai, tra ’ quali udi’",
+    "ch’elli è bugiardo e padre di {{menzogna}}».",
+    "Appresso il duca a gran passi sen gì,",
+    "turbato un poco d’ira nel {{sembiante}};",
+    "ond’io da li ’ncarcati mi {{parti}}’"
+   ],
+   "alt": [
+    [
+     "ruina",
+     "avuto"
+    ],
+    [
+     "bisogna",
+     "essilio"
+    ],
+    [
+     "bisogna",
+     "tura"
+    ],
+    [
+     "piante",
+     "stenta"
+    ],
+    [
+     "accese",
+     "uncina"
+    ]
+   ],
+   "ex": [
+    "terragno",
+    "quinta",
+    "feri"
+   ]
+  },
+  {
+   "id": "c23.25",
+   "k": "gap",
+   "l": 0,
+   "q": "Completa i versi 127-135.",
+   "fmt": "v",
+   "a": 127,
+   "b": 135,
+   "v": [
+    "Poscia drizzò al frate cotal voce:",
+    "«Non vi dispiaccia, se vi lece, dirci",
+    "s’a la man destra giace alcuna foce",
+    "onde noi amendue possiamo {{uscirci}},",
+    "sanza costrigner de li angeli {{neri}}",
+    "che vegnan d’esto fondo a {{dipartirci}}».",
+    "Rispuose adunque: «Più che tu non speri",
+    "s’appressa un sasso che da la gran {{cerchia}}",
+    "si move e varca tutt’i vallon {{feri}},"
+   ],
+   "alt": [
+    [
+     "dipartirci",
+     "privilegio"
+    ],
+    [
+     "feri",
+     "menzogna"
+    ],
+    [
+     "dirci",
+     "collegio"
+    ],
+    [
+     "soperchia",
+     "cura"
+    ],
+    [
+     "speri",
+     "cura"
+    ]
+   ],
+   "ex": [
+    "voce",
+    "caccia",
+    "tali"
+   ]
+  },
+  {
+   "id": "c23.26",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 136-144 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "solo che in questo è rotto e non lo copre ({{nol coperchia}}); potrete salire sulle macerie ({{ruina}}), che stanno appoggiate alla parete ({{in costa}}) e si ammucchiano ({{soperchia}}) sul fondo». La guida rimase un poco a testa bassa; poi disse: «Ci raccontava male la faccenda ({{bisogna}}) quello che di là aggancia ({{uncina}}) i peccatori». E il frate: «A Bologna ho sentito parlare un tempo di molti vizi del diavolo, e fra gli altri che è un bugiardo e il padre della menzogna»."
+   ],
+   "alt": [
+    [
+     "maravigliar",
+     "dopo"
+    ],
+    [
+     "foce",
+     "tardavali"
+    ],
+    [
+     "grave stola",
+     "consiglio"
+    ],
+    [
+     "feri",
+     "acceffa"
+    ],
+    [
+     "maravigliar",
+     "pria"
+    ],
+    [
+     "bieco",
+     "costa"
+    ]
+   ],
+   "ex": [
+    "per noi",
+    "muover d’anca",
+    "sembiante"
+   ],
+   "a": 136,
+   "b": 144
+  },
+  {
+   "id": "c23.27",
+   "k": "gap",
+   "l": 0,
+   "q": "Nella parafrasi dei vv. 25-33 rimetti le parole usate da Dante.",
+   "fmt": "p",
+   "v": [
+    "E lui: «Se fossi uno specchio ({{piombato vetro}}), non prenderei la tua immagine di fuori più in fretta di quanto ricevo ({{’mpetro}}) quella di dentro. In questo momento ({{Pur mo}}) i tuoi pensieri entravano fra i miei, con lo stesso gesto ({{atto}}) e con la stessa faccia, così che da tutti e due ho ricavato una sola decisione ({{consiglio}}). Se la parete ({{costa}}) di destra è inclinata in modo da farci scendere nell’altra bolgia, sfuggiremo alla caccia che ci immaginiamo»."
+   ],
+   "alt": [
+    [
+     "consigliò",
+     "assai"
+    ],
+    [
+     "piante",
+     "gravi"
+    ],
+    [
+     "si pareggia",
+     "uncina"
+    ],
+    [
+     "scoppia",
+     "maravigliar"
+    ],
+    [
+     "soperchia",
+     "terra"
+    ],
+    [
+     "si pare",
+     "per noi"
+    ]
+   ],
+   "ex": [
+    "giaccia",
+    "per noi",
+    "feri"
+   ],
+   "a": 25,
+   "b": 33
+  },
+  {
+   "id": "c23.28",
+   "k": "ab",
+   "l": 2,
+   "q": "Abbina ogni terzina alla sua parafrasi.",
+   "c": [
+    [
+     "e giù dal collo de la ripa dura / supin si diede a la pendente roccia, / che l’un de’ lati a l’altra bolgia tura.",
+     "E dall’orlo dell’argine di pietra si lasciò scivolare sulla schiena giù per la roccia in pendenza, che chiude uno dei lati dell’altra bolgia."
+    ],
+    [
+     "Elli avean cappe con cappucci bassi / dinanzi a li occhi, fatte de la taglia / che in Clugnì per li monaci fassi.",
+     "Avevano cappe con i cappucci calati davanti agli occhi, tagliate sul modello di quelle che a Cluny si fanno per i monaci."
+    ],
+    [
+     "ma per lo peso quella gente stanca / venìa sì pian, che noi eravam nuovi / di compagnia ad ogne muover d’anca.",
+     "Ma quella gente, stanca per il peso, andava così piano che a ogni passo ci trovavamo accanto a compagni nuovi."
+    ],
+    [
+     "E ’l frate: «Io udi’ già dire a Bologna / del diavol vizi assai, tra ’ quali udi’ / ch’elli è bugiardo e padre di menzogna».",
+     "E il frate: «A Bologna ho sentito parlare un tempo di molti vizi del diavolo, e fra gli altri che è un bugiardo e il padre della menzogna»."
+    ]
+   ],
+   "s": "I versi sono 43-45, 61-63, 70-72, 142-144."
+  },
+  {
+   "id": "c23.29",
+   "k": "ord",
+   "l": 3,
+   "q": "Rimetti in ordine le terzine. La rima del verso centrale ti dice quale viene dopo.",
+   "it": [
+    "Se l’ira sovra ’l mal voler s’aggueffa, / ei ne verranno dietro più crudeli / che ’l cane a quella lievre ch’elli acceffa».",
+    "Già mi sentia tutti arricciar li peli / de la paura e stava in dietro intento, / quand’io dissi: «Maestro, se non celi",
+    "te e me tostamente, i’ ho pavento / d’i Malebranche. Noi li avem già dietro; / io li ’magino sì, che già li sento».",
+    "E quei: «S’i’ fossi di piombato vetro, / l’imagine di fuor tua non trarrei / più tosto a me, che quella dentro ’mpetro.",
+    "Pur mo venieno i tuo’ pensier tra ’ miei, / con simile atto e con simile faccia, / sì che d’intrambi un sol consiglio fei."
+   ],
+   "y": [
+    "vv. 16-18",
+    "vv. 19-21",
+    "vv. 22-24",
+    "vv. 25-27",
+    "vv. 28-30"
+   ],
+   "vs": 1
+  },
+  {
+   "id": "c23.30",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’antitesi.",
+   "v": [
+    "_Di fuor dorate_ son, sì ch’elli abbaglia;",
+    "ma _dentro tutte piombo,_ e gravi tanto,"
+   ],
+   "a": 64,
+   "s": "Fuori l’oro e dentro il piombo, in mezzo un «ma». È la definizione dell’ipocrisia in due versi.",
+   "f": "Antitesi"
+  },
+  {
+   "id": "c23.31",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano la similitudine.",
+   "v": [
+    "_Non corse mai sì tosto acqua_ per doccia",
+    "a volger ruota di molin terragno,"
+   ],
+   "a": 46,
+   "s": "Ogni paragone dà una velocità, il passo dei frati, la corsa della madre, l’acqua del mulino.",
+   "f": "Similitudine"
+  },
+  {
+   "id": "c23.32",
+   "k": "ev",
+   "l": 2,
+   "q": "Evidenzia le parole che formano l’ironia.",
+   "v": [
+    "E ’l frate: _«Io udi’ già dire a Bologna_",
+    "del diavol vizi assai, tra ’ quali udi’",
+    "_ch’elli è bugiardo_ e padre di menzogna»."
+   ],
+   "a": 142,
+   "s": "Il frate finge di ricordare una cosa sentita per caso, e intanto dice a Virgilio che lo sapevano tutti.",
+   "f": "Ironia"
+  },
+  {
+   "id": "c23.33",
+   "k": "ab",
+   "l": 3,
+   "q": "Abbina ogni passo alla sua figura retorica.",
+   "c": [
+    [
+     "_l’imagine_ di fuor tua non trarrei (v. 26)",
+     "Figura etimologica"
+    ],
+    [
+     "fan così _cigolar le lor bilance._ (v. 102)",
+     "Metafora"
+    ],
+    [
+     "_colui che i peccator di qua uncina»._ (v. 141)",
+     "Perifrasi"
+    ],
+    [
+     "E ’l frate: _«Io udi’ già dire a Bologna_ / del diavol vizi assai, tra ’ quali udi’ / _ch’elli è bugiardo_ e padre di menzogna». (v. 142)",
+     "Ironia"
+    ],
+    [
+     "Io cominciai: _«O frati,_ i vostri mali...»; (v. 109)",
+     "Apostrofe"
+    ]
+   ]
+  },
+  {
+   "id": "c23.34",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "I Malebranche arrivano sull’orlo, troppo tardi",
+    "I ladri fra i serpenti",
+    "Agnello si fonde con il serpente",
+    "Alichino insegue Ciampolo che si tuffa"
+   ],
+   "a": 0,
+   "im": "23-219",
+   "s": "Canto XXIII, vv. 52-54."
+  },
+  {
+   "id": "c23.35",
+   "k": "mc",
+   "l": 1,
+   "q": "Quale momento racconta questa incisione di Gustave Doré?",
+   "o": [
+    "Dante davanti al papa piantato a testa in giù",
+    "Gerione si posa sull’orlo del burrone",
+    "Il volo in groppa a Gerione",
+    "Gli ipocriti sotto le cappe dorate"
+   ],
+   "a": 3,
+   "im": "23-223",
+   "s": "Canto XXIII, vv. 58-63."
+  },
+  {
+   "id": "c23.36",
+   "k": "et",
+   "l": 1,
+   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "im": "23-225",
+   "z": [
+    [
+     "Caifas",
+     23,
+     70,
+     83,
+     91
+    ],
+    [
+     "Gli ipocriti",
+     11,
+     54,
+     48,
+     69
+    ],
+    [
+     "I due poeti",
+     60,
+     40,
+     83,
+     74
+    ]
+   ],
+   "s": "Caifas crocifisso a terra, vv. 109-111."
+  },
+  {
+   "id": "c23.37",
+   "k": "seg",
+   "l": 1,
+   "q": "Tocca il dannato che sente il peso di tutti quelli che passano.",
+   "im": "23-225",
+   "z": [
+    [
+     23,
+     70,
+     83,
+     91
+    ]
+   ],
+   "s": "Caifas. Caifas crocifisso a terra, vv. 109-111."
+  },
+  {
+   "id": "c23.38",
+   "k": "imm",
+   "l": 1,
+   "q": "Abbina ogni incisione al suo momento.",
+   "c": [
+    [
+     "23-219",
+     "I Malebranche arrivano sull’orlo, troppo tardi"
+    ],
+    [
+     "23-223",
+     "Gli ipocriti sotto le cappe dorate"
+    ],
+    [
+     "23-225",
+     "Caifas crocifisso a terra"
+    ]
+   ]
+  }
+ ]
+}
