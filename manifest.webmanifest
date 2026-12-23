@@ -1,0 +1,67 @@
+{
+ "name": "Ripasso su Dante",
+ "short_name": "Dante",
+ "description": "I trentaquattro canti dell’Inferno con versi, parafrasi, commento ed esercizi a tre livelli.",
+ "lang": "it",
+ "dir": "ltr",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0d1b26",
+ "theme_color": "#0d1b26",
+ "categories": [
+  "education",
+  "books"
+ ],
+ "icons": [
+  {
+   "src": "icone/icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone/icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone/icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Allenamento",
+   "url": "./#allenamento"
+  },
+  {
+   "name": "Figure retoriche",
+   "url": "./#figure"
+  },
+  {
+   "name": "Chiedi",
+   "url": "./#chiedi"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "icone/schermo-telefono.jpg",
+   "sizes": "780x1688",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "La discesa nell’Inferno, un canto alla volta"
+  },
+  {
+   "src": "icone/schermo-computer.jpg",
+   "sizes": "1280x800",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "La pagina di un canto"
+  }
+ ]
+}
