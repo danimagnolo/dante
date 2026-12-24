@@ -12,7 +12,9 @@ const ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'X
 const zona = n => n < 4 ? 'selva' : n < 9 ? 'vento' : n < 18 ? 'dite' : n < 31 ? 'ferro' : 'gelo';
 const LV = ['', 'Base', 'Medio', 'Avanzato'], LVD = ['', 'L’essenziale, in parole semplici', 'Versi, parafrasi e commento', 'Anche fonti, critici e questioni aperte'];
 const vv = (a, b) => a === b ? `v. ${a}` : `vv. ${a}-${b}`;
-const par = L => (L || []).map(p => `<p>${fmt(p)}</p>`).join('');
+/* il disegno che accompagna i vv. 70-81 dell’ultimo canto */
+const disegno = p => `<figure class="dor dis"><button type="button" data-inc="34-schema" aria-label="Schema del passaggio per il centro della Terra. Apri lo schema intero"><picture><source media="(max-width:700px)" srcset="img/34-schemat.jpg" width="1120" height="2861"><img src="img/34-schema.jpg" alt="" loading="lazy" width="1995" height="1356"></picture>${svg(IC.apri)}</button><figcaption>${fmt(p)}</figcaption></figure>`;
+const par = L => (L || []).map(p => p.startsWith('Schema dei vv. 70-81') ? disegno(p) : `<p>${fmt(p)}</p>`).join('');
 const versi = (c, a, b, num = true) => `<p class="v">${c.vv.slice(a - 1, b).map((l, i) => `<span class="l">${num && (a + i) % 3 === 0 ? `<i>${a + i}</i>` : ''}${fmt(l)}</span>`).join('')}</p>`;
 const chiudi = s => s.replace(/[,;:]\s*$/, '.');
 const foto = (k, alt, L) => `<button type="button" data-inc="${k}"${L ? ` data-l="${L}"` : ''} aria-label="${esc(alt)}. Apri l’incisione intera"><div class="inc"><img src="img/${k}.jpg" alt="" loading="lazy" width="${I.dim[k][0]}" height="${I.dim[k][1]}"></div>${svg(IC.apri)}</button>`;
@@ -69,7 +71,7 @@ async function schedaF(n) {
 /* incisione intera, con ingrandimento */
 async function lente(k, L = [k]) {
   let i = Math.max(0, L.indexOf(k)), z = 1, x = 0, y = 0; const P = new Map();
-  const d = finestra('len', `<div class="su"><div class="cm"><button type="button" data-l="-" aria-label="Rimpicciolisci">−</button><button type="button" data-l="+" aria-label="Ingrandisci">+</button></div><div class="cm">${L.length > 1 ? `<button type="button" data-l="p" aria-label="Incisione precedente">${svg(IC.ind)}</button><button type="button" data-l="n" aria-label="Incisione successiva">${svg(IC.av)}</button>` : ''}<button type="button" data-chiudi aria-label="Chiudi">${svg(IC.chi)}</button></div></div><div class="pa"><img alt="" draggable="false"></div><div class="di" aria-live="polite"></div>`, 'Incisione di Gustave Doré');
+  const d = finestra('len', `<div class="su"><div class="cm"><button type="button" data-l="-" aria-label="Rimpicciolisci">−</button><button type="button" data-l="+" aria-label="Ingrandisci">+</button></div><div class="cm">${L.length > 1 ? `<button type="button" data-l="p" aria-label="Incisione precedente">${svg(IC.ind)}</button><button type="button" data-l="n" aria-label="Incisione successiva">${svg(IC.av)}</button>` : ''}<button type="button" data-chiudi aria-label="Chiudi">${svg(IC.chi)}</button></div></div><div class="pa"><img alt="" draggable="false"></div><div class="di" aria-live="polite"></div>`, k === '34-schema' ? 'Schema' : 'Incisione di Gustave Doré');
   const im = $('img', d), pa = $('.pa', d);
   const agg = () => { const w = im.offsetWidth * z, h = im.offsetHeight * z, mx = Math.max(0, (w - pa.clientWidth) / 2), my = Math.max(0, (h - pa.clientHeight) / 2); x = Math.max(-mx, Math.min(mx, x)); y = Math.max(-my, Math.min(my, y)); im.style.transform = `translate(${x}px,${y}px) scale(${z})`; $('[data-l="-"]', d).disabled = z <= 1; $('[data-l="+"]', d).disabled = z >= 5; };
   const zoom = (n, cx = 0, cy = 0) => { n = Math.max(1, Math.min(5, n)); x = cx - (cx - x) * n / z; y = cy - (cy - y) * n / z; z = n; agg(); };
