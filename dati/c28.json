@@ -904,7 +904,7 @@
    "l": 1,
    "q": "Mosca dei Lamberti ha le mani mozzate.",
    "a": 1,
-   "s": "Dante vede «un ch’avea l’una e l’altra man mozza» (v. 103)."
+   "s": "Dante vede «un ch’avea l’una e l’altra man mozza» (v. 103). E uno, che aveva tutte e due le mani tagliate, alzando i moncherini nell’aria scura, così che il sangue gli sporcava la faccia …"
   },
   {
    "id": "c28.17",
@@ -957,7 +957,8 @@
     "bertran",
     "Bertram dal Bornio",
     "Bertram"
-   ]
+   ],
+   "s": "«I’ son Bertram dal Bornio» (v. 134). Fu un trovatore e un signore del Périgord. Mise il figlio contro il re Enrico II, e porta la testa staccata dal corpo come lui staccò il figlio dal padre."
   },
   {
    "id": "c28.20",
@@ -968,7 +969,8 @@
     "Mosca dei Lamberti",
     "mosca",
     "il Mosca"
-   ]
+   ],
+   "s": "«Capo ha cosa fatta» (v. 107), cioè quello che è fatto è fatto. Con queste parole Mosca spinse a uccidere Buondelmonte nel 1216, e da lì si facevano cominciare le lotte fra guelfi e ghibellini."
   },
   {
    "id": "c28.21",
@@ -978,7 +980,8 @@
    "a": [
     "contrapasso",
     "contrappasso"
-   ]
+   ],
+   "s": "«Così s’osserva in me lo contrapasso» (v. 142). È l’ultimo verso del canto e l’unico punto della *Commedia* in cui compare la parola. Viene dal latino, e significa subire in cambio."
   },
   {
    "id": "c28.22",
@@ -998,7 +1001,8 @@
     "vv. 64-102",
     "vv. 103-111",
     "vv. 112-142"
-   ]
+   ],
+   "s": "Dante confessa che nessuna parola basterebbe per descrivere la nona bolgia. Nemmeno i campi delle grandi battaglie del Sud mostrerebbero tante ferite. Un diavolo con la spada taglia chi in vita ha diviso gli altri, e le ferite si richiudono a ogni giro prima del colpo successivo. Maometto è aperto dal mento al ventre, Pier da Medicina ha la gola forata, Curione la lingua tagliata, Mosca le mani mozzate. L’ultimo è Bertran de Born, che porta la propria testa in mano come una lanterna."
   },
   {
    "id": "c28.23",
@@ -1045,7 +1049,8 @@
     "francheggia",
     "fello",
     "matta"
-   ]
+   ],
+   "s": "*Parafrasi.* E uno, che aveva tutte e due le mani tagliate, alzando i moncherini nell’aria scura, così che il sangue gli sporcava la faccia, gridò: «Ti ricorderai anche del Mosca, che disse, me sventurato!, ‘Cosa fatta capo ha’, parole che per la gente toscana furono un seme di sciagura». E io aggiunsi: «E la morte della tua famiglia»; e lui, con un dolore in più sopra l’altro, si allontanò disperato e fuori di sé."
   },
   {
    "id": "c28.24",
@@ -1092,7 +1097,8 @@
     "Angiolello",
     "ribelli",
     "Alardo"
-   ]
+   ],
+   "s": "*Parafrasi.* E perché tu possa portare notizie di me, sappi che sono Bertran de Born, quello che al re giovane diede i cattivi consigli. Misi l’uno contro l’altro il padre e il figlio; Achitofel non fece di peggio con Assalonne e Davide, con le sue malvagie istigazioni. Siccome separai persone così unite, porto il mio cervello separato, me infelice!, dalla sua origine, che sta in questo busto."
   },
   {
    "id": "c28.25",
@@ -1139,7 +1145,8 @@
     "matta",
     "porti",
     "gola"
-   ]
+   ],
+   "s": "*Parafrasi.* E io a lui: «Mostrami e spiegami, se vuoi che porti tue notizie lassù, chi è quello a cui vedere quella città fu amaro». Allora afferrò per la mascella uno dei suoi compagni e gli spalancò la bocca, gridando: «Eccolo, è lui, e non parla. Questo, cacciato da Roma, spense in Cesare il dubbio, sostenendo che a chi è pronto aspettare ha sempre fatto danno»."
   },
   {
    "id": "c28.26",
@@ -1182,7 +1189,13 @@
     "mezzul"
    ],
    "a": 82,
-   "b": 90
+   "b": 90,
+   "vd": [
+    28,
+    82,
+    90
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c28.27",
@@ -1225,7 +1238,13 @@
     "Oh me"
    ],
    "a": 49,
-   "b": 57
+   "b": 57,
+   "vd": [
+    28,
+    49,
+    57
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c28.28",
@@ -1250,7 +1269,14 @@
      "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge;"
     ]
    ],
-   "s": "I versi sono 34-36, 46-48, 106-108, 118-120."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E tutti gli altri che vedi qui seminarono, da vivi, scandalo e scisma, e per questo (*però*) sono spaccati così.",
+    "«Né la morte l’ha ancora raggiunto, né una colpa lo porta qui», rispose il mio maestro, «a essere tormentato; ma, per dargli una conoscenza completa (*esperïenza piena*) …»",
+    "… gridò: «Ti ricorderai anche del Mosca, che disse, me sventurato (*lasso*)!, ‘Cosa fatta capo ha’, parole che per la gente toscana furono un seme di sciagura (*mal seme*)».",
+    "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge (*greggia*) …"
+   ]
   },
   {
    "id": "c28.29",
@@ -1271,7 +1297,15 @@
     "vv. 61-63",
     "vv. 64-66"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «riguardarmi». La terzina dopo riprende la rima con «s’armi» e «seguitarmi».",
+    "Il verso centrale finisce con «breve». La terzina dopo riprende la rima con «neve» e «leve».",
+    "Il verso centrale finisce con «Noarese». La terzina dopo riprende la rima con «sospese» e «distese».",
+    "Il verso centrale finisce con «parola». La terzina dopo riprende la rima con «gola» e «sola».",
+    "Riprende con «gola» e «sola» la rima lasciata dal verso centrale della terzina prima, «parola»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c28.30",
@@ -1338,6 +1372,13 @@
      "se non che _coscïenza m’assicura,_ / _la buona compagnia_ che l’uom francheggia (v. 115)",
      "Personificazione"
     ]
+   ],
+   "sp": [
+    "Una botte sfondata. L’oggetto da cantina toglie al corpo ogni dignità.",
+    "Tre volte Bertran chiede di guardare. Nessuna pena, dice, è grande come la sua.",
+    "Dolore aggiunto a dolore. La risposta di Dante ferisce Mosca più della pena.",
+    "I due di Fano non avranno più bisogno di pregare contro il vento, perché saranno già morti.",
+    "La coscienza a posto è un’amica che cammina accanto a noi e ci fa coraggio."
    ]
   },
   {
@@ -1353,7 +1394,7 @@
    ],
    "a": 1,
    "im": "28-259",
-   "s": "Canto XXVIII, vv. 28-31."
+   "s": "Canto XXVIII, vv. 28-31. Mentre mi fisso tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio!»"
   },
   {
    "id": "c28.35",
@@ -1368,13 +1409,13 @@
    ],
    "a": 2,
    "im": "28-261",
-   "s": "Canto XXVIII, vv. 73-75."
+   "s": "Canto XXVIII, vv. 73-75. … ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò."
   },
   {
    "id": "c28.36",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "28-265",
    "z": [
     [
@@ -1399,7 +1440,7 @@
      87
     ]
    ],
-   "s": "Bertran de Born con la testa in mano, vv. 118-123."
+   "s": "Bertran de Born con la testa in mano, vv. 118-123. Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge; e teneva per i capelli la testa tagliata, appesa alla mano come una lanterna; e quella ci guardava e diceva: «Ahimè!»."
   },
   {
    "id": "c28.37",
@@ -1415,7 +1456,7 @@
      31
     ]
    ],
-   "s": "La testa. Bertran de Born con la testa in mano, vv. 118-123."
+   "s": "La testa. Bertran de Born con la testa in mano, vv. 118-123. Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge; e teneva per i capelli la testa tagliata, appesa alla mano come una lanterna; e quella ci guardava e diceva: «Ahimè!»."
   },
   {
    "id": "c28.38",
@@ -1435,6 +1476,11 @@
      "28-265",
      "Bertran de Born con la testa in mano"
     ]
+   ],
+   "sp": [
+    "Mentre mi fisso tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio!»",
+    "… ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò.",
+    "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge …"
    ]
   },
   {
@@ -1472,7 +1518,15 @@
      "L’uomo della frase che divise Firenze"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Cammina senza testa, e la tiene per i capelli. Si avvicina al ponte e solleva il braccio perché Dante possa sentirlo meglio.",
+    "Dante lo incontra per primo e lo sente parlare di fra Dolcino.",
+    "Cammina davanti a Maometto, in lacrime.",
+    "È ancora vivo. Maometto gli manda a dire di procurarsi viveri, perché la neve lo farà cadere.",
+    "Ha la gola forata, il naso tagliato e un orecchio solo. Annuncia l’assassinio di due uomini di Fano.",
+    "Pier gli apre la bocca con le mani, per mostrare che non ha più la lingua.",
+    "Alza le braccia senza mani nell’aria buia, e il sangue gli cade sul viso."
+   ]
   },
   {
    "id": "c28.102",
@@ -1505,7 +1559,14 @@
      "Bertran de Born"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Ma chi sei tu, che te ne stai a guardare dal ponte, forse per rinviare la pena a cui sei condannato per le colpe che hai confessato?. «Né la morte l’ha ancora raggiunto, né una colpa lo porta qui», rispose il mio maestro, «a essere tormentato; ma, per dargli una conoscenza completa …»",
+    "… ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò.",
+    "Allora afferrò per la mascella uno dei suoi compagni e gli spalancò la bocca, gridando: «Eccolo, è lui, e non parla».",
+    "… gridò: «Ti ricorderai anche del Mosca, che disse, me sventurato!, ‘Cosa fatta capo ha’, parole che per la gente toscana furono un seme di sciagura».",
+    "E io aggiunsi: «E la morte della tua famiglia»; e lui, con un dolore in più sopra l’altro, si allontanò disperato e fuori di sé.",
+    "Così si vede rispettata in me la legge del contrappasso."
+   ]
   },
   {
    "id": "c28.103",
@@ -1542,7 +1603,15 @@
      "tronco del corpo"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«e l’altra il cui ossame ancor s’accoglie». … insieme a quella che sentì il dolore dei colpi per opporsi a Roberto il Guiscardo; e all’altra, di cui si raccolgono ancora le ossa …",
+    "«com’io vidi un, così non si pertugia». Nemmeno una botte che ha perso la doga di mezzo o quella di lato si apre come uno che vidi, spaccato dal mento fin dove si scorreggia.",
+    "«fuor vivi, e però son fessi così». E tutti gli altri che vedi qui seminarono, da vivi, scandalo e scisma, e per questo sono spaccati così.",
+    "«con li altri, innanzi a li altri aprì la canna». … rimasto a guardare con gli altri per lo stupore, prima degli altri aprì la gola, che fuori era rossa dappertutto …",
+    "«non da pirate, non da gente argolica». Fra l’isola di Cipro e quella di Maiorca, Nettuno non vide mai un delitto così grande, né dei pirati né dei Greci.",
+    "«E io li aggiunsi: ‘E morte di tua schiatta’». E io aggiunsi: «E la morte della tua famiglia»; e lui, con un dolore in più sopra l’altro, si allontanò disperato e fuori di sé.",
+    "«dal suo principio ch’è in questo troncone». Siccome separai persone così unite, porto il mio cervello separato, me infelice!, dalla sua origine, che sta in questo busto."
+   ]
   },
   {
    "id": "c28.104",
@@ -1571,7 +1640,15 @@
      "Di sé stesso faceva luce a sé stesso, ed erano due in uno e uno in due: come sia possibile, lo sa colui che dispone così."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… e se chi mostrasse un membro trafitto (*forato*) e chi uno tagliato (*mozzo*), non sarebbe niente per eguagliare (*d’aequar*) l’orribile spettacolo (*modo... sozzo*) della nona bolgia.",
+    "Le budella (*minugia*) gli pendevano fra le gambe; si vedevano (*pareva*) il cuore con i polmoni (*corata*) e lo schifoso (*tristo*) sacco che cambia in merda quello che si inghiotte (*si trangugia*).",
+    "… quando abbiamo fatto tutto il giro (*volta*) della strada dolorosa; perché le ferite si sono richiuse prima che uno gli torni davanti (*li rivada*).",
+    "Allora afferrò per la mascella uno dei suoi compagni e gli spalancò la bocca, gridando: «Eccolo, è lui (*desso*), e non parla (*non favella*)».",
+    "Di sé stesso faceva luce (*lucerna*) a sé stesso, ed erano due in uno e uno in due: come sia possibile, lo sa colui che dispone così (*sì governa*)."
+   ]
   },
   {
    "id": "c28.105",
@@ -1600,7 +1677,15 @@
      "li farà venire a un colloquio con lui; poi farà in modo che contro il vento di Focara non abbiano bisogno né di voti né di preghiere»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Di sicuro ogni lingua sarebbe insufficiente (*verria meno*), perché il nostro linguaggio (*sermone*) e la nostra mente hanno poco spazio (*poco seno*) per contenere tanto.",
+    "Mentre mi fisso (*m’attacco*) tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio (*mi dilacco*)!»",
+    "… io, che sono morto, devo (*convien*) accompagnarlo per l’Inferno, da un cerchio all’altro (*di giro in giro*), fin quaggiù; ed è la verità (*ver*), come è la verità che ti sto parlando.",
+    "Fra l’isola di Cipro e quella di Maiorca (*Maiolica*), Nettuno non vide mai un delitto (*fallo*) così grande, né dei pirati né dei Greci (*gente argolica*).",
+    "… li farà venire a un colloquio (*parlamento*) con lui; poi farà in modo che contro il vento di Focara non abbiano bisogno (*mestier*) né di voti né di preghiere."
+   ]
   },
   {
    "id": "c28.106",
@@ -1633,7 +1718,14 @@
      "partito porto il mio cerebro, lasso!,"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "E io a lui: «Mostrami e spiegami, se vuoi che porti tue notizie lassù, chi è quello a cui vedere quella città fu amaro».",
+    "Allora afferrò per la mascella uno dei suoi compagni e gli spalancò la bocca, gridando: «Eccolo, è lui, e non parla».",
+    "… gridò: «Ti ricorderai anche del Mosca, che disse, me sventurato!, ‘Cosa fatta capo ha’, parole che per la gente toscana furono un seme di sciagura».",
+    "Misi l’uno contro l’altro il padre e il figlio; Achitofel non fece di peggio con Assalonne e Davide, con le sue malvagie istigazioni.",
+    "Misi l’uno contro l’altro il padre e il figlio; Achitofel non fece di peggio con Assalonne e Davide, con le sue malvagie istigazioni.",
+    "Siccome separai persone così unite, porto il mio cervello separato, me infelice!, dalla sua origine, che sta in questo busto."
+   ]
   },
   {
    "id": "c28.107",
@@ -1666,7 +1758,15 @@
      "Il dubbio di Cesare è affondato come una nave"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "La stessa parola torna a breve distanza in una forma diversa, per esempio con un altro tempo del verbo o un altro numero.",
+    "Una parola torna più volte, in qualunque punto della frase.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Una domanda che contiene già la risposta e serve ad affermare qualcosa.",
+    "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come»."
+   ]
   },
   {
    "id": "c28.108",
@@ -1687,7 +1787,7 @@
     "vv. 103-111",
     "vv. 118-142"
    ],
-   "s": ""
+   "s": "Dante va dalla discordia religiosa a quella politica, e chiude con quella dentro una famiglia. Le ferite cambiano insieme alla colpa."
   },
   {
    "id": "c28.109",
@@ -1708,7 +1808,7 @@
     "v. 41",
     "v. 42"
    ],
-   "s": ""
+   "s": "La pena si ripete senza fine. La ferita guarisce durante il giro, e il diavolo la riapre, come le divisioni che queste persone hanno creato e che non si chiudono."
   },
   {
    "id": "c28.110",
@@ -1733,7 +1833,15 @@
     "v. 103",
     "v. 112"
    ],
-   "s": ""
+   "sp": [
+    "Il profeta dell’Islam, che Dante considera autore di uno scisma.",
+    "Il genero di Maometto, legato alla divisione fra sunniti e sciiti. «Dinanzi a me sen va piangendo Alì».",
+    "Il predicatore che sarà assediato fra le montagne. «Or dì a fra Dolcin dunque che s’armi».",
+    "Il seminatore di liti fra i signori di Romagna.",
+    "Il romano che spinse Cesare alla guerra civile.",
+    "L’uomo della frase che divise Firenze.",
+    "Il poeta che porta la propria testa come una lanterna."
+   ]
   },
   {
    "id": "c28.111",
@@ -1756,7 +1864,14 @@
     "v. 109",
     "v. 142"
    ],
-   "s": ""
+   "sp": [
+    "Ma chi sei tu, che te ne stai a guardare dal ponte, forse per rinviare la pena a cui sei condannato per le colpe che hai confessato?. «Né la morte l’ha ancora raggiunto, né una colpa lo porta qui», rispose il mio maestro, «a essere tormentato; ma, per dargli una conoscenza completa …»",
+    "… ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò.",
+    "Allora afferrò per la mascella uno dei suoi compagni e gli spalancò la bocca, gridando: «Eccolo, è lui, e non parla».",
+    "… gridò: «Ti ricorderai anche del Mosca, che disse, me sventurato!, ‘Cosa fatta capo ha’, parole che per la gente toscana furono un seme di sciagura».",
+    "E io aggiunsi: «E la morte della tua famiglia»; e lui, con un dolore in più sopra l’altro, si allontanò disperato e fuori di sé.",
+    "Così si vede rispettata in me la legge del contrappasso."
+   ]
   },
   {
    "id": "c28.112",
@@ -1776,7 +1891,7 @@
     "v. 106"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «mozza» e «sozza». Il secondo finisce con «fosca» e prepara la rima della terzina dopo, «Mosca». E uno, che aveva tutte e due le mani tagliate, alzando i moncherini nell’aria scura, così che il sangue gli sporcava la faccia, gridò: «Ti ricorderai anche del Mosca, che disse, me sventurato!, ‘Cosa fatta capo ha’, parole che per la gente toscana furono un seme di sciagura»."
   },
   {
    "id": "c28.113",
@@ -1800,7 +1915,7 @@
     "v. 96"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «dichiara» e «amara». Il secondo finisce con «novella» e prepara la rima della terzina dopo, «mascella» e «favella». E io a lui: «Mostrami e spiegami, se vuoi che porti tue notizie lassù, chi è quello a cui vedere quella città fu amaro». Allora afferrò per la mascella uno dei suoi compagni e gli spalancò la bocca, gridando: «Eccolo, è lui, e non parla»."
   },
   {
    "id": "c28.114",
@@ -1978,7 +2093,7 @@
     "e l’altra il cui _ossame_ ancor s’accoglie"
    ],
    "a": 13,
-   "s": "«ossame», v. 15."
+   "s": "«Ossame» (v. 15) è la parola di Dante per «ossa». … insieme a quella che sentì il dolore dei colpi per opporsi a Roberto il Guiscardo; e all’altra, di cui si raccolgono ancora le ossa …"
   },
   {
    "id": "c28.128",
@@ -1991,7 +2106,7 @@
     "rotto dal mento infin dove si trulla."
    ],
    "a": 22,
-   "s": "«pertugia», v. 23."
+   "s": "«Pertugia» (v. 23) è la parola di Dante per «buca, sfonda». Nemmeno una botte che ha perso la doga di mezzo o quella di lato si apre come uno che vidi, spaccato dal mento fin dove si scorreggia."
   },
   {
    "id": "c28.129",
@@ -2004,7 +2119,7 @@
     "fuor vivi, e però son _fessi_ così."
    ],
    "a": 34,
-   "s": "«fessi», v. 36."
+   "s": "«Fessi» (v. 36) è la parola di Dante per «spaccati». E tutti gli altri che vedi qui seminarono, da vivi, scandalo e scisma, e per questo sono spaccati così."
   },
   {
    "id": "c28.130",
@@ -2017,7 +2132,7 @@
     "ch’era di fuor d’ogne parte vermiglia,"
    ],
    "a": 67,
-   "s": "«canna», v. 68."
+   "s": "«Canna» (v. 68) è la parola di Dante per «gola». … rimasto a guardare con gli altri per lo stupore, prima degli altri aprì la gola, che fuori era rossa dappertutto …"
   },
   {
    "id": "c28.131",
@@ -2030,7 +2145,7 @@
     "non da pirate, non da gente _argolica._"
    ],
    "a": 82,
-   "s": "«argolica», v. 84."
+   "s": "«Argolica» (v. 84) è la parola di Dante per «greca». Fra l’isola di Cipro e quella di Maiorca, Nettuno non vide mai un delitto così grande, né dei pirati né dei Greci."
   },
   {
    "id": "c28.132",
@@ -2043,7 +2158,7 @@
     "sen gio come persona trista e matta."
    ],
    "a": 109,
-   "s": "«schiatta», v. 109."
+   "s": "«Schiatta» (v. 109) è la parola di Dante per «famiglia, stirpe». E io aggiunsi: «E la morte della tua famiglia»; e lui, con un dolore in più sopra l’altro, si allontanò disperato e fuori di sé."
   },
   {
    "id": "c28.133",
@@ -2089,13 +2204,22 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Il dubbio di Cesare è affondato come una nave. Curione lo ha annegato con una frase.",
+    "Una frase è stata un seme cattivo, e ne sono nate le lotte dei Toscani.",
+    "La coscienza pulita è una corazza che protegge chi racconta cose incredibili.",
+    "Una botte sfondata. L’oggetto da cantina toglie al corpo ogni dignità.",
+    "La testa portata come una lanterna. L’orrore ha la semplicità di un oggetto di casa.",
+    "Il dolce piano è la pianura Padana, dal Piemonte alla foce del Po. Per un dannato è un paradiso perduto.",
+    "Da Cipro a Maiorca vuol dire in tutto il Mediterraneo. Due isole fanno da confini.",
+    "Chi vede con un occhio solo è Malatestino da Rimini. Il difetto fisico sostituisce il nome."
+   ]
   },
   {
    "id": "c28.134",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "28-261",
    "z": [
     [
@@ -2127,7 +2251,7 @@
      44
     ]
    ],
-   "s": "Pier da Medicina parla a Dante, vv. 73-75.",
+   "s": "Pier da Medicina parla a Dante, vv. 73-75. … ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò.",
    "p": [
     [
      59.0,
@@ -2151,7 +2275,7 @@
    "id": "c28.135",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "28-265",
    "z": [
     [
@@ -2176,7 +2300,7 @@
      86
     ]
    ],
-   "s": "Bertran de Born con la testa in mano, vv. 118-123."
+   "s": "Bertran de Born con la testa in mano, vv. 118-123. Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge; e teneva per i capelli la testa tagliata, appesa alla mano come una lanterna; e quella ci guardava e diceva: «Ahimè!»."
   },
   {
    "id": "c28.136",
@@ -2192,7 +2316,7 @@
      31
     ]
    ],
-   "s": "«E ’l capo tronco tenea per le chiome», v. 121."
+   "s": "«E ’l capo tronco tenea per le chiome», v. 121. … e teneva per i capelli la testa tagliata, appesa alla mano come una lanterna; e quella ci guardava e diceva: «Ahimè!»."
   },
   {
    "id": "c28.137",
@@ -2208,7 +2332,7 @@
      45
     ]
    ],
-   "s": "«Un diavolo è qua dietro che n’accisma», v. 37."
+   "s": "«Un diavolo è qua dietro che n’accisma», v. 37. Qua dietro c’è un diavolo che ci sistema in questo modo crudele, passando di nuovo per il filo della spada ciascuno di questa compagnia …"
   },
   {
    "id": "c28.138",
@@ -2224,7 +2348,7 @@
      89
     ]
    ],
-   "s": "Bertran si avvicina al ponte per farsi sentire da loro, vv. 127-129."
+   "s": "Bertran si avvicina al ponte per farsi sentire da loro, vv. 127-129. Quando fu proprio ai piedi del ponte, alzò il braccio con tutta la testa per avvicinarci le sue parole …"
   },
   {
    "id": "c28.139",
@@ -2239,7 +2363,7 @@
     "Mirra"
    ],
    "a": 0,
-   "s": "Bertran de Born con la testa in mano, vv. 118-123."
+   "s": "Bertran de Born con la testa in mano, vv. 118-123. Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge; e teneva per i capelli la testa tagliata, appesa alla mano come una lanterna; e quella ci guardava e diceva: «Ahimè!»."
   },
   {
    "id": "c28.140",
@@ -2268,7 +2392,13 @@
      "Canto XXXI"
     ]
    ],
-   "s": "Canto XXV, agnello si fonde con il serpente. Canto XXVIII, maometto mostra la ferita. Canto XXIX, dante guarda indietro, cercando un parente. Canto XXX, mirra. Canto XXXI, anteo posa i due viaggiatori sul fondo."
+   "sp": [
+    "Agnello si fonde con il serpente, vv. 67-69.",
+    "Maometto mostra la ferita, vv. 28-31.",
+    "Dante guarda indietro, cercando un parente, vv. 1-6.",
+    "Mirra, vv. 37-39.",
+    "Anteo posa i due viaggiatori sul fondo, vv. 142-145."
+   ]
   },
   {
    "id": "c28.141",
@@ -2302,7 +2432,13 @@
      "canto XXXI"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno».",
+    "Mentre mi fisso tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio!»",
+    "Le tante persone e le terribili ferite avevano ubriacato i miei occhi, a tal punto che avevano voglia di fermarsi a piangere.",
+    "E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito».",
+    "Ma ci posò con leggerezza sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo …"
+   ]
   },
   {
    "id": "c28.142",
@@ -2323,7 +2459,11 @@
      "«Io vidi certo, e ancor par ch’io ’l veggia»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Maometto mostra la ferita. Mentre mi fisso tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio!»",
+    "Pier da Medicina parla a Dante. … ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò.",
+    "Bertran de Born con la testa in mano. Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge …"
+   ]
   },
   {
    "id": "c28.143",
@@ -2347,7 +2487,11 @@
      "vv. 118-123"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Mentre mi fisso tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio!»",
+    "… ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò.",
+    "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge …"
+   ]
   }
  ],
  "pers": [

@@ -1010,7 +1010,7 @@
    "l": 1,
    "q": "Farinata riconosce Dante dal modo di parlare.",
    "a": 1,
-   "s": "«La tua loquela ti fa manifesto» (v. 25)."
+   "s": "«La tua loquela ti fa manifesto» (v. 25). Il tuo modo di parlare mostra chiaramente che sei nato in quella nobile patria a cui forse ho fatto troppo male."
   },
   {
    "id": "c10.14",
@@ -1026,7 +1026,7 @@
    "l": 1,
    "q": "Farinata ha difeso Firenze quando gli altri ghibellini volevano distruggerla.",
    "a": 1,
-   "s": "Fu lui solo «colui che la difesi a viso aperto» (v. 93)."
+   "s": "Fu lui solo «colui che la difesi a viso aperto» (v. 93). Ma fui io solo, là dove tutti accettavano di cancellare Firenze, a difenderla a viso aperto."
   },
   {
    "id": "c10.16",
@@ -1085,7 +1085,8 @@
    "a": [
     "Farinata degli Uberti",
     "farinata"
-   ]
+   ],
+   "s": "Farinata si alza «da la cintola in sù» (v. 33). Guidò i ghibellini fiorentini e vinse a Montaperti nel 1260. Sta fra gli epicurei, che negavano l’immortalità dell’anima."
   },
   {
    "id": "c10.20",
@@ -1095,7 +1096,8 @@
    "a": [
     "Guido Cavalcanti",
     "guido"
-   ]
+   ],
+   "s": "Il padre chiede «mio figlio ov’è? e perché non è teco?» (v. 60). Guido Cavalcanti, poeta, era il primo amico di Dante. Nella primavera del 1300 è ancora vivo, e morirà in agosto."
   },
   {
    "id": "c10.21",
@@ -1105,7 +1107,8 @@
    "a": [
     "l'Arbia",
     "arbia"
-   ]
+   ],
+   "s": "Dante ricorda a Farinata lo strazio «che fece l’Arbia colorata in rosso» (v. 86). L’Arbia scorre vicino a Montaperti, dove nel 1260 i ghibellini sconfissero i guelfi di Firenze."
   },
   {
    "id": "c10.22",
@@ -1127,7 +1130,8 @@
     "vv. 73-93",
     "vv. 94-114",
     "vv. 115-136"
-   ]
+   ],
+   "s": "Fra le tombe degli eretici una voce riconosce Dante dalla parlata toscana. È Farinata degli Uberti, il capo ghibellino, che si alza dritto dalla cintola in su, come se disprezzasse l’Inferno. I due discutono delle guerre di Firenze. Li interrompe Cavalcante, che cerca suo figlio Guido, amico di Dante, e lo crede morto per un verbo al passato. Farinata riprende come se niente fosse, annuncia a Dante l’esilio e gli spiega che i dannati vedono il futuro e ignorano il presente."
   },
   {
    "id": "c10.23",
@@ -1174,7 +1178,8 @@
     "faci",
     "umano",
     "disposto"
-   ]
+   ],
+   "s": "*Parafrasi.* Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce non colpisce più i suoi occhi?». Quando si accorse di un certo indugio che facevo prima di rispondergli, ricadde all’indietro e non si mostrò più fuori. Ma quell’altro, dall’animo grande, per desiderio del quale mi ero fermato, non cambiò espressione, non girò il collo, non piegò il fianco …"
   },
   {
    "id": "c10.24",
@@ -1221,7 +1226,8 @@
     "faci",
     "dispitto",
     "adduce"
-   ]
+   ],
+   "s": "*Parafrasi.* E io a lui: «Il massacro e la grande strage che tinsero di rosso l’Arbia fanno prendere decisioni simili nel nostro consiglio». Dopo aver scosso la testa sospirando, disse: «A quello non partecipai da solo, e di sicuro un motivo per muovermi con gli altri l’avevo. Ma fui io solo, là dove tutti accettavano di cancellare Firenze, a difenderla a viso aperto»."
   },
   {
    "id": "c10.25",
@@ -1268,7 +1274,8 @@
     "certo",
     "Fiorenza",
     "Come"
-   ]
+   ],
+   "s": "*Parafrasi.* Ora il mio maestro avanza per un sentiero nascosto, fra il muro della città e le tombe dei tormenti, e io gli vado dietro. «O altissima virtù, che mi fai girare come vuoi tu per questi cerchi crudeli», cominciai, «parlami, e accontenta i miei desideri. Si potrebbe vedere la gente stesa in questi sepolcri? I coperchi sono già tutti alzati, e nessuno fa la guardia»."
   },
   {
    "id": "c10.26",
@@ -1315,7 +1322,8 @@
     "levata",
     "antico",
     "martìri"
-   ]
+   ],
+   "s": "*Parafrasi.* E lui a me: «Verranno tutti chiusi quando le anime torneranno qui dalla valle di Giosafat con i corpi che hanno lasciato lassù. Da questa parte hanno il loro cimitero Epicuro e tutti i suoi seguaci, per i quali l’anima muore insieme al corpo. Perciò alla domanda che mi fai avrai presto una risposta qui dentro, e anche al desiderio che non mi dici»."
   },
   {
    "id": "c10.27",
@@ -1354,7 +1362,13 @@
     "maggior"
    ],
    "a": 64,
-   "b": 72
+   "b": 72,
+   "vd": [
+    10,
+    64,
+    72
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c10.28",
@@ -1393,7 +1407,13 @@
     "secreto calle"
    ],
    "a": 52,
-   "b": 60
+   "b": 60,
+   "vd": [
+    10,
+    52,
+    60
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c10.29",
@@ -1418,7 +1438,14 @@
      "Sembra, se sento bene, che vediate in anticipo ciò che il tempo porta con sé, e che con il presente per voi sia diverso»."
     ]
    ],
-   "s": "I versi sono 4-6, 67-69, 91-93, 97-99."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "«O altissima virtù, che mi fai girare (*volvi*) come vuoi tu per questi cerchi crudeli (*empi giri*)», cominciai, «parlami, e accontenta i miei desideri».",
+    "Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce (*lume*) non colpisce (*non fiere*) più i suoi occhi?».",
+    "Ma fui io solo, là dove tutti accettavano (*sofferto fu*) di cancellare (*tòrre via*) Firenze, a difenderla a viso aperto.",
+    "Sembra (*El par*), se sento bene, che vediate in anticipo (*dinanzi*) ciò che il tempo porta (*adduce*) con sé, e che con il presente per voi sia diverso (*altro modo*)."
+   ]
   },
   {
    "id": "c10.30",
@@ -1439,7 +1466,15 @@
     "vv. 46-48",
     "vv. 49-51"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «lui». La terzina dopo riprende la rima con «fui» e «tui».",
+    "Il verso centrale finisce con «sdegnoso». La terzina dopo riprende la rima con «disideroso» e «suso».",
+    "Il verso centrale finisce con «gliel’apersi». La terzina dopo riprende la rima con «avversi» e «dispersi».",
+    "Il verso centrale finisce con «parte». La terzina dopo riprende la rima con «parte» e «quell’arte».",
+    "Riprende con «parte» e «quell’arte» la rima lasciata dal verso centrale della terzina prima, «parte»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c10.31",
@@ -1504,6 +1539,13 @@
      "Di sùbito drizzato gridò: _«Come?_ / dicesti ‘elli ebbe’? _non viv’elli ancora?_ / _non fiere li occhi suoi lo dolce lume?»._ (v. 67)",
      "Climax"
     ]
+   ],
+   "sp": [
+    "Il sangue della battaglia di Montaperti ha cambiato colore a un fiume.",
+    "Vedono come un presbite, bene da lontano e male da vicino.",
+    "Per loro l’anima muore con il corpo. L’eresia è spiegata in un verso.",
+    "I dannati vedono il futuro e non il presente. La loro conoscenza è rovesciata rispetto alla nostra.",
+    "Le domande di Cavalcante si accorciano e poi si aprono, dallo stupore alla certezza che il figlio sia morto."
    ]
   },
   {
@@ -1524,6 +1566,11 @@
      "«a viso aperto» (v. 93)",
      "il modo in cui Farinata difese Firenze"
     ]
+   ],
+   "sp": [
+    "Oggi si usa «dalla cintola in su» per descrivere una persona vista a metà.",
+    "Oggi si cita per chi resta impassibile.",
+    "Oggi vuol dire agire o parlare senza nascondersi, prendendosi la responsabilità."
    ]
   },
   {
@@ -1539,13 +1586,13 @@
    ],
    "a": 3,
    "im": "10-109",
-   "s": "Canto X, vv. 32-36."
+   "s": "Canto X, vv. 32-36. E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su»."
   },
   {
    "id": "c10.37",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "10-109",
    "z": [
     [
@@ -1570,7 +1617,7 @@
      84
     ]
    ],
-   "s": "Farinata si alza dalla tomba, vv. 32-36."
+   "s": "Farinata si alza dalla tomba, vv. 32-36. E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su». Io avevo già piantato i miei occhi nei suoi; e lui si innalzava con il petto e con la fronte, come se avesse per l’Inferno un grande disprezzo."
   },
   {
    "id": "c10.38",
@@ -1586,7 +1633,7 @@
      77
     ]
    ],
-   "s": "Farinata. Farinata si alza dalla tomba, vv. 32-36."
+   "s": "Farinata. Farinata si alza dalla tomba, vv. 32-36. E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su». Io avevo già piantato i miei occhi nei suoi; e lui si innalzava con il petto e con la fronte, come se avesse per l’Inferno un grande disprezzo."
   },
   {
    "id": "c10.101",
@@ -1619,7 +1666,14 @@
      "Ottaviano degli Ubaldini, uomo di Chiesa e ghibellino"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Si alza dalla tomba con il petto e la fronte, «com’avesse l’inferno a gran dispitto». La prima cosa che chiede a Dante è chi fossero i suoi antenati.",
+    "Si affaccia dalla stessa tomba, forse in ginocchio, e guarda se con Dante ci sia qualcun altro. Quando crede che il figlio sia morto ricade indietro e scompare.",
+    "Il padre lo cerca, e Dante risponde che forse Guido ha avuto a disdegno qualcuno o qualcosa.",
+    "Lui e i suoi seguaci occupano questa parte del cimitero.",
+    "Farinata lo nomina di passaggio, come compagno di tomba.",
+    "Basta il titolo per farlo riconoscere."
+   ]
   },
   {
    "id": "c10.102",
@@ -1656,7 +1710,15 @@
      "Farinata"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«O Toscano che vai vivo per la città del fuoco, e parli in modo così nobile, ti faccia piacere fermarti in questo punto».",
+    "E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su».",
+    "Quando fui ai piedi della sua tomba, mi guardò un poco, e poi, quasi con sdegno, mi chiese: «Chi furono i tuoi antenati?».",
+    "… disse piangendo: «Se vai per questo carcere buio grazie all’altezza del tuo ingegno, dov’è mio figlio? E perché non è con te?».",
+    "E io a lui: «Non vengo di mia iniziativa: colui che aspetta là mi porta per questa via, forse da colei che il vostro Guido disprezzò».",
+    "Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce non colpisce più i suoi occhi?».",
+    "Ma fui io solo, là dove tutti accettavano di cancellare Firenze, a difenderla a viso aperto."
+   ]
   },
   {
    "id": "c10.103",
@@ -1693,7 +1755,15 @@
      "in fretta"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Ora sen va per un secreto calle». Ora il mio maestro avanza per un sentiero nascosto, fra il muro della città e le tombe dei tormenti, e io gli vado dietro.",
+    "«O Tosco che per la città del foco». «O Toscano che vai vivo per la città del fuoco, e parli in modo così nobile, ti faccia piacere fermarti in questo punto».",
+    "«La tua loquela ti fa manifesto». Il tuo modo di parlare mostra chiaramente che sei nato in quella nobile patria a cui forse ho fatto troppo male.",
+    "«com’avesse l’inferno a gran dispitto». Io avevo già piantato i miei occhi nei suoi; e lui si innalzava con il petto e con la fronte, come se avesse per l’Inferno un grande disprezzo.",
+    "«dicendo: ‘Le parole tue sien conte’». E le mani della guida, incoraggianti e svelte, mi spinsero fra le sepolture fino a lui, mentre diceva: «Scegli parole adatte».",
+    "«Deh, se riposi mai vostra semenza». «Ah, possano trovare pace un giorno i vostri discendenti», lo pregai, «scioglietemi quel nodo che qui ha aggrovigliato il mio giudizio».",
+    "«per ch’i’ pregai lo spirto più avaccio». E ormai il mio maestro mi richiamava; perciò pregai lo spirito di dirmi più in fretta chi stava lì con lui."
+   ]
   },
   {
    "id": "c10.104",
@@ -1722,7 +1792,15 @@
      "Dopo aver scosso la testa sospirando, disse: «A quello non partecipai da solo, e di sicuro un motivo per muovermi con gli altri l’avevo."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E lui a me: «Verranno tutti chiusi (*serrati*) quando le anime torneranno qui dalla valle di Giosafat con i corpi che hanno lasciato lassù».",
+    "Il tuo modo di parlare (*loquela*) mostra chiaramente (*ti fa manifesto*) che sei nato (*natio*) in quella nobile patria a cui forse ho fatto troppo male (*fui troppo molesto*).",
+    "Io avevo già piantato (*fitto*) i miei occhi nei suoi; e lui si innalzava (*s’ergea*) con il petto e con la fronte, come se avesse per l’Inferno un grande disprezzo (*dispitto*).",
+    "«Se furono cacciati, tornarono da tutte le parti», gli risposi, «sia la prima sia la seconda volta; i vostri invece quell’arte non l’hanno imparata bene».",
+    "Dopo aver scosso (*mosso*) la testa sospirando, disse: «A quello non partecipai da solo, e di sicuro un motivo (*cagion*) per muovermi con gli altri l’avevo (*certo*)»."
+   ]
   },
   {
    "id": "c10.105",
@@ -1751,7 +1829,15 @@
      "Mi disse: «Sono steso qui con più di mille: qua dentro ci sono Federico II e il Cardinale; degli altri non parlo»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Ora il mio maestro avanza per un sentiero nascosto (*secreto calle*), fra il muro della città (*terra*) e le tombe dei tormenti (*martìri*), e io gli vado dietro (*dopo le spalle*).",
+    "Si potrebbe vedere la gente stesa (*giace*) in questi sepolcri? I coperchi sono già tutti alzati (*levati*), e nessuno fa la guardia.",
+    "E io a lui: «Non vengo di mia iniziativa (*Da me stesso*): colui che aspetta là mi porta per questa via, forse da colei che il vostro Guido disprezzò (*ebbe a disdegno*)».",
+    "«Ah, possano trovare pace un giorno i vostri discendenti (*semenza*)», lo pregai, «scioglietemi quel nodo che qui ha aggrovigliato (*’nviluppata*) il mio giudizio (*sentenza*)».",
+    "Mi disse: «Sono steso qui con più di mille: qua dentro ci sono Federico II e il Cardinale; degli altri non parlo (*mi taccio*)»."
+   ]
   },
   {
    "id": "c10.106",
@@ -1784,7 +1870,14 @@
      "sanza cagion con li altri sarei mosso."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Si potrebbe vedere la gente stesa in questi sepolcri? I coperchi sono già tutti alzati, e nessuno fa la guardia.",
+    "E lui a me: «Verranno tutti chiusi quando le anime torneranno qui dalla valle di Giosafat con i corpi che hanno lasciato lassù».",
+    "Perciò alla domanda che mi fai avrai presto una risposta qui dentro, e anche al desiderio che non mi dici.",
+    "Quando si accorse di un certo indugio che facevo prima di rispondergli, ricadde all’indietro e non si mostrò più fuori.",
+    "Ma quell’altro, dall’animo grande, per desiderio del quale mi ero fermato, non cambiò espressione, non girò il collo, non piegò il fianco …",
+    "Dopo aver scosso la testa sospirando, disse: «A quello non partecipai da solo, e di sicuro un motivo per muovermi con gli altri l’avevo»."
+   ]
   },
   {
    "id": "c10.107",
@@ -1817,7 +1910,15 @@
      "Tornare dall’esilio diventa un mestiere, e Dante fa notare a Farinata che i suoi non lo hanno imparato"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Un’espressione più mite prende il posto di una troppo dura, come «è mancato» per «è morto».",
+    "Chi parla si ferma, o tace una parte, e lascia capire il resto.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Gli elementi di un elenco sono legati da molte congiunzioni, di solito «e».",
+    "Si dice una cosa per farne capire un’altra, di solito opposta."
+   ]
   },
   {
    "id": "c10.108",
@@ -1840,7 +1941,7 @@
     "vv. 79-81",
     "vv. 127-132"
    ],
-   "s": ""
+   "s": "Fra le tombe degli eretici una voce riconosce Dante dalla parlata toscana. È Farinata degli Uberti, il capo ghibellino, che si alza dritto dalla cintola in su, come se disprezzasse l’Inferno. I due discutono delle guerre di Firenze. Li interrompe Cavalcante, che cerca suo figlio Guido, amico di Dante, e lo crede morto per un verbo al passato. Farinata riprende come se niente fosse, annuncia a Dante l’esilio e gli spiega che i dannati vedono il futuro e ignorano il presente."
   },
   {
    "id": "c10.109",
@@ -1861,7 +1962,7 @@
     "vv. 70-71",
     "v. 72"
    ],
-   "s": ""
+   "s": "Tutto dipende da un verbo al passato. Dante dice che Guido forse «ebbe a disdegno» (v. 63), e il padre capisce che il figlio non vive più."
   },
   {
    "id": "c10.110",
@@ -1884,7 +1985,14 @@
     "v. 118",
     "v. 120"
    ],
-   "s": ""
+   "sp": [
+    "Il filosofo greco per cui l’anima muore con il corpo.",
+    "Il capo ghibellino, dritto nella tomba dalla cintola in su.",
+    "Il padre che cerca il figlio accanto a Dante.",
+    "Il poeta amico di Dante, assente dal viaggio.",
+    "L’imperatore svevo, nella stessa tomba.",
+    "Ottaviano degli Ubaldini, uomo di Chiesa e ghibellino. «e ’l Cardinale; e de li altri mi taccio»."
+   ]
   },
   {
    "id": "c10.111",
@@ -1907,7 +2015,14 @@
     "v. 61",
     "v. 68"
    ],
-   "s": ""
+   "sp": [
+    "«O Toscano che vai vivo per la città del fuoco, e parli in modo così nobile, ti faccia piacere fermarti in questo punto».",
+    "E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su».",
+    "Quando fui ai piedi della sua tomba, mi guardò un poco, e poi, quasi con sdegno, mi chiese: «Chi furono i tuoi antenati?».",
+    "… disse piangendo: «Se vai per questo carcere buio grazie all’altezza del tuo ingegno, dov’è mio figlio? E perché non è con te?».",
+    "E io a lui: «Non vengo di mia iniziativa: colui che aspetta là mi porta per questa via, forse da colei che il vostro Guido disprezzò».",
+    "Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce non colpisce più i suoi occhi?»."
+   ]
   },
   {
    "id": "c10.112",
@@ -1927,7 +2042,7 @@
     "v. 70"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «Come» e «lume». Il secondo finisce con «ancora» e prepara la rima della terzina dopo, «dimora». Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce non colpisce più i suoi occhi?». Quando si accorse di un certo indugio che facevo prima di rispondergli, ricadde all’indietro e non si mostrò più fuori."
   },
   {
    "id": "c10.113",
@@ -1951,7 +2066,7 @@
     "v. 15"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «serrati» e «lasciati». Il secondo finisce con «torneranno» e prepara la rima della terzina dopo, «hanno» e «fanno». E lui a me: «Verranno tutti chiusi quando le anime torneranno qui dalla valle di Giosafat con i corpi che hanno lasciato lassù. Da questa parte hanno il loro cimitero Epicuro e tutti i suoi seguaci, per i quali l’anima muore insieme al corpo»."
   },
   {
    "id": "c10.114",
@@ -2156,7 +2271,7 @@
     "lo mio maestro, e io dopo le spalle."
    ],
    "a": 1,
-   "s": "«calle», v. 1."
+   "s": "«Calle» (v. 1) è la parola di Dante per «sentiero». Ora il mio maestro avanza per un sentiero nascosto, fra il muro della città e le tombe dei tormenti, e io gli vado dietro."
   },
   {
    "id": "c10.130",
@@ -2169,7 +2284,7 @@
     "piacciati di restare in questo loco."
    ],
    "a": 22,
-   "s": "«Tosco», v. 22."
+   "s": "«Tosco» (v. 22) è la parola di Dante per «toscano». «O Toscano che vai vivo per la città del fuoco, e parli in modo così nobile, ti faccia piacere fermarti in questo punto»."
   },
   {
    "id": "c10.131",
@@ -2182,7 +2297,7 @@
     "a la qual forse fui troppo molesto»."
    ],
    "a": 25,
-   "s": "«loquela», v. 25."
+   "s": "«Loquela» (v. 25) è la parola di Dante per «modo di parlare». Il tuo modo di parlare mostra chiaramente che sei nato in quella nobile patria a cui forse ho fatto troppo male."
   },
   {
    "id": "c10.132",
@@ -2195,7 +2310,7 @@
     "com’avesse l’inferno a gran _dispitto._"
    ],
    "a": 34,
-   "s": "«dispitto», v. 36."
+   "s": "«Dispitto» (v. 36) è la parola di Dante per «disprezzo». Io avevo già piantato i miei occhi nei suoi; e lui si innalzava con il petto e con la fronte, come se avesse per l’Inferno un grande disprezzo."
   },
   {
    "id": "c10.133",
@@ -2208,7 +2323,7 @@
     "dicendo: «Le parole tue sien _conte»._"
    ],
    "a": 37,
-   "s": "«conte», v. 39."
+   "s": "«Conte» (v. 39) è la parola di Dante per «chiare, misurate». E le mani della guida, incoraggianti e svelte, mi spinsero fra le sepolture fino a lui, mentre diceva: «Scegli parole adatte»."
   },
   {
    "id": "c10.134",
@@ -2221,7 +2336,7 @@
     "che qui ha ’nviluppata mia sentenza."
    ],
    "a": 94,
-   "s": "«semenza», v. 94."
+   "s": "«Semenza» (v. 94) è la parola di Dante per «discendenza». «Ah, possano trovare pace un giorno i vostri discendenti», lo pregai, «scioglietemi quel nodo che qui ha aggrovigliato il mio giudizio»."
   },
   {
    "id": "c10.135",
@@ -2267,7 +2382,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "L’Inferno è una prigione senza luce. Il padre pensa subito agli occhi del figlio.",
+    "La tomba infuocata è un letto, e la sconfitta politica brucia di più.",
+    "Le leggi contro gli Uberti sono preghiere al contrario, recitate in un tempio.",
+    "Farinata guarda l’Inferno con disprezzo, come se fosse lui a giudicarlo.",
+    "Cavalcante guarda intorno a Dante, come se cercasse qualcun altro. Il figlio non è ancora nominato e già si sente.",
+    "Vedono come un presbite, bene da lontano e male da vicino.",
+    "A Montaperti c’erano in tanti, a difendere Firenze c’era lui da solo. L’orgoglio sta fra i due «solo».",
+    "I dannati vedono il futuro e non il presente. La loro conoscenza è rovesciata rispetto alla nostra."
+   ]
   },
   {
    "id": "c10.136",
@@ -2300,13 +2424,19 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 22. «O Toscano che vai vivo per la città del fuoco, e parli in modo così nobile, ti faccia piacere fermarti in questo punto».",
+    "V. 42. Quando fui ai piedi della sua tomba, mi guardò un poco, e poi, quasi con sdegno, mi chiese: «Chi furono i tuoi antenati?».",
+    "V. 93. Ma fui io solo, là dove tutti accettavano di cancellare Firenze, a difenderla a viso aperto.",
+    "V. 60. … disse piangendo: «Se vai per questo carcere buio grazie all’altezza del tuo ingegno, dov’è mio figlio? E perché non è con te?».",
+    "V. 68. Scattato in piedi di colpo, gridò: «Come? Hai detto ‘ebbe’? Non vive più? La dolce luce non colpisce più i suoi occhi?»."
+   ]
   },
   {
    "id": "c10.137",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "10-109",
    "z": [
     [
@@ -2338,7 +2468,7 @@
      70
     ]
    ],
-   "s": "Farinata si alza dalla tomba, vv. 32-36.",
+   "s": "Farinata si alza dalla tomba, vv. 32-36. E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su». Io avevo già piantato i miei occhi nei suoi; e lui si innalzava con il petto e con la fronte, come se avesse per l’Inferno un grande disprezzo.",
    "p": [
     [
      32.0,
@@ -2372,7 +2502,7 @@
      79
     ]
    ],
-   "s": "«Da la cintola in sù tutto ’l vedrai», v. 33."
+   "s": "«Da la cintola in sù tutto ’l vedrai», v. 33. E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su»."
   },
   {
    "id": "c10.139",
@@ -2388,7 +2518,7 @@
      63
     ]
    ],
-   "s": "Virgilio spinge Dante verso la tomba, vv. 37-39."
+   "s": "Virgilio spinge Dante verso la tomba, vv. 37-39. E le mani della guida, incoraggianti e svelte, mi spinsero fra le sepolture fino a lui, mentre diceva: «Scegli parole adatte»."
   },
   {
    "id": "c10.140",
@@ -2429,7 +2559,12 @@
      "Le Arpie nella selva dei suicidi"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto VIII, vv. 28-30. Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri.",
+    "Canto VIII, vv. 40-42. Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su».",
+    "Canto XIII, vv. 10-15. Qui fanno il nido le orrende Arpie, che scacciarono i Troiani dalle Strofadi annunciando loro tristemente la sventura che li attendeva."
+   ]
   },
   {
    "id": "c10.142",
@@ -2458,7 +2593,13 @@
      "Canto XIII"
     ]
    ],
-   "s": "Canto VIII, virgilio respinge Filippo Argenti. Canto IX, le tombe infuocate degli eretici. Canto X, farinata si alza dalla tomba. Canto XII, i Centauri minacciano i due viaggiatori. Canto XIII, le Arpie nella selva dei suicidi."
+   "sp": [
+    "Virgilio respinge Filippo Argenti, vv. 40-42.",
+    "Le tombe infuocate degli eretici, vv. 127-129.",
+    "Farinata si alza dalla tomba, vv. 32-36.",
+    "I Centauri minacciano i due viaggiatori, vv. 58-63.",
+    "Le Arpie nella selva dei suicidi, vv. 10-15."
+   ]
   },
   {
    "id": "c10.143",
@@ -2492,7 +2633,13 @@
      "canto XIII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "E lui a me: «Qui ci sono i capi delle eresie e i loro discepoli, setta per setta, e le tombe sono assai più affollate di quanto pensi».",
+    "E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su».",
+    "Quando ci videro scendere, ciascuno si fermò, e dal gruppo si staccarono in tre con archi e frecce scelte prima …",
+    "Qui fanno il nido le orrende Arpie, che scacciarono i Troiani dalle Strofadi annunciando loro tristemente la sventura che li attendeva."
+   ]
   }
  ],
  "pers": [

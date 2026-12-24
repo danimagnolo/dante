@@ -1034,7 +1034,7 @@
     "Di non avere riconosciuto nessuno dei cinque ladri"
    ],
    "a": 2,
-   "s": "«E qui mi scusi / la novità se fior la penna abborra» (vv. 143-144)."
+   "s": "«E qui mi scusi / la novità se fior la penna abborra» (vv. 143-144). Così vidi cambiare e scambiarsi la gentaglia della settima bolgia; e qui la novità mi scusi, se la mia penna è un po’ confusa."
   },
   {
    "id": "c25.13",
@@ -1103,7 +1103,7 @@
    "l": 1,
    "q": "Quanti piedi ha il serpente che si avvinghia ad Agnello?",
    "a": 6,
-   "s": "«Un serpente con sei piè si lancia» (v. 50)."
+   "s": "«Un serpente con sei piè si lancia» (v. 50). Mentre tenevo gli occhi alzati su di loro, ecco un serpente a sei zampe che si scaglia contro uno di loro, e gli si attacca addosso con tutto il corpo."
   },
   {
    "id": "c25.19",
@@ -1113,7 +1113,8 @@
    "a": [
     "Caco",
     "caco"
-   ]
+   ],
+   "s": "«Questi è Caco» (v. 25). Nell’*Eneide* è un mostro che sputa fuoco e ruba i buoi a Ercole. Dante ne fa un centauro, con bisce sulla groppa e un drago dietro la nuca."
   },
   {
    "id": "c25.20",
@@ -1123,7 +1124,8 @@
    "a": [
     "Ovidio",
     "ovidio"
-   ]
+   ],
+   "s": "Dante gli dice di tacere, «Taccia di Cadmo e d’Aretusa Ovidio» (v. 97). Ovidio trasformava un essere alla volta. Dante fa scambiare forma a due nature, l’una di fronte all’altra."
   },
   {
    "id": "c25.21",
@@ -1134,7 +1136,8 @@
     "l'edera",
     "edera",
     "ellera"
-   ]
+   ],
+   "s": "«Ellera abbarbicata mai non fue / ad alber sì» (vv. 58-59). Il paragone serve a mostrare il serpente che si stringe al corpo del ladro prima di fondersi con lui."
   },
   {
    "id": "c25.22",
@@ -1158,7 +1161,8 @@
     "vv. 79-102",
     "vv. 103-141",
     "vv. 142-151"
-   ]
+   ],
+   "s": "Vanni Fucci fa un gesto osceno verso Dio, e i serpenti lo zittiscono. Arriva il centauro Caco, coperto di bisce e con un drago sulle spalle. Poi compaiono tre fiorentini. Un serpente a sei piedi si avvinghia a uno di loro e i due corpi si fondono in una figura che non è né due né uno. Subito dopo un serpentello morde un altro dannato, e i due si scambiano la natura, l’uomo diventa serpente e il serpente uomo. Dante sfida Lucano e Ovidio, che non avevano mai raccontato niente di simile."
   },
   {
    "id": "c25.23",
@@ -1205,7 +1209,8 @@
     "dipela",
     "presta",
     "stanzi"
-   ]
+   ],
+   "s": "*Parafrasi.* Ah, Pistoia, Pistoia, perché non decidi di bruciarti, così da non esistere più, visto che nel fare il male superi i tuoi antenati? In tutti i cerchi bui dell’Inferno non vidi uno spirito così superbo contro Dio, nemmeno quello che a Tebe cadde giù dalle mura. Lui scappò via senza dire più una parola; e io vidi venire un centauro furioso, che gridava: «Dov’è, dov’è quel ribelle?»."
   },
   {
    "id": "c25.24",
@@ -1252,7 +1257,8 @@
     "ritenne",
     "abbia",
     "mutato"
-   ]
+   ],
+   "s": "*Parafrasi.* Faccia silenzio ormai Lucano, dove parla dello sventurato Sabello e di Nasidio, e stia a sentire che cosa adesso sta per partire. Faccia silenzio Ovidio su Cadmo e su Aretusa: se nei suoi versi trasforma lui in serpente e lei in fonte, io non lo invidio, perché non mutò mai due nature l’una di fronte all’altra, in modo che tutte e due le forme fossero pronte a scambiarsi la materia."
   },
   {
    "id": "c25.25",
@@ -1299,7 +1305,8 @@
     "forse",
     "pronte",
     "avanzi"
-   ]
+   ],
+   "s": "*Parafrasi.* Finito di parlare, il ladro alzò le mani facendo con tutte e due il gesto osceno delle fiche, e gridò: «Prendi, Dio, sono per te!». Da allora in poi le serpi mi furono amiche, perché una in quel momento gli si avvolse al collo, come per dire ‘Non voglio che parli ancora’; e un’altra gli si avvolse alle braccia e lo legò di nuovo, annodandosi così stretta sul davanti che con quelle non poteva fare nemmeno un movimento."
   },
   {
    "id": "c25.26",
@@ -1346,7 +1353,8 @@
     "naso",
     "riguardava",
     "tempie"
-   ]
+   ],
+   "s": "*Parafrasi.* Il mio maestro disse: «Questo è Caco, che sotto la roccia del monte Aventino fece tante volte un lago di sangue. Non sta sulla stessa strada dei suoi fratelli per il furto che fece con l’inganno della grande mandria che aveva vicino; e le sue azioni malvagie finirono sotto la clava di Ercole, che gli diede forse cento colpi, e lui non ne sentì nemmeno dieci»."
   },
   {
    "id": "c25.27",
@@ -1389,7 +1397,13 @@
     "s’appiccar"
    ],
    "a": 118,
-   "b": 126
+   "b": 126,
+   "vd": [
+    25,
+    118,
+    126
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c25.28",
@@ -1432,7 +1446,13 @@
     "resta"
    ],
    "a": 103,
-   "b": 111
+   "b": 111,
+   "vd": [
+    25,
+    103,
+    111
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c25.29",
@@ -1457,7 +1477,14 @@
      "L’anima che era diventata una bestia fugge fischiando per la valle, e l’altro, dietro di lei, parla e sputa."
     ]
    ],
-   "s": "I versi sono 34-36, 97-99, 127-129, 136-138."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Mentre Virgilio parlava così, ecco che lui passò oltre (*trascorse*), e sotto di noi arrivarono tre spiriti, di cui né io né la mia guida ci accorgemmo …",
+    "Faccia silenzio Ovidio su Cadmo e su Aretusa: se nei suoi versi (*poetando*) trasforma (*converte*) lui in serpente e lei in fonte, io non lo invidio …",
+    "… la parte di quel di più (*soverchio*) che non andò indietro, e rimase ferma (*si ritenne*), fece il naso alla faccia e ingrossò le labbra quanto serviva (*convenne*).",
+    "L’anima che era diventata una bestia fugge fischiando (*suffolando*) per la valle, e l’altro, dietro di lei, parla e sputa."
+   ]
   },
   {
    "id": "c25.30",
@@ -1478,7 +1505,15 @@
     "vv. 100-102",
     "vv. 103-105"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «bocca». La terzina dopo riprende la rima con «tocca» e «scocca».",
+    "Il verso centrale finisce con «Nasidio». La terzina dopo riprende la rima con «Ovidio» e «’nvidio».",
+    "Il verso centrale finisce con «fonte». La terzina dopo riprende la rima con «fronte» e «pronte».",
+    "Il verso centrale finisce con «forme». La terzina dopo riprende la rima con «norme» e «l’orme».",
+    "Riprende con «norme» e «l’orme» la rima lasciata dal verso centrale della terzina prima, «forme»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c25.31",
@@ -1542,6 +1577,13 @@
      "che non è nero ancora e _’l bianco more._ (v. 66)",
      "Personificazione"
     ]
+   ],
+   "sp": [
+    "Dante previene il dubbio. Anche lui, che ha visto, fatica a crederci.",
+    "Il nome di Francesco Cavalcanti si ricava dal dolore di Gaville.",
+    "La cera calda perde la forma e si mescola. Così due corpi smettono di essere due.",
+    "Né due né uno. La grammatica non ha un numero per questa creatura.",
+    "Il bianco muore sulla carta. Anche un colore può finire come una persona."
    ]
   },
   {
@@ -1557,7 +1599,7 @@
    ],
    "a": 2,
    "im": "25-239",
-   "s": "Canto XXV, vv. 67-69."
+   "s": "Canto XXV, vv. 67-69. Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno»."
   },
   {
    "id": "c25.101",
@@ -1594,7 +1636,15 @@
      "L’unico che resta com’era"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Alza le mani verso il cielo con un insulto. Due serpi gli saltano addosso, una al collo e una alle braccia, e lui fugge senza dire più nulla.",
+    "Galoppa pieno di rabbia in cerca di Vanni. Ha la schiena coperta di bisce e un drago dalle ali aperte che sputa fuoco.",
+    "Un serpente a sei zampe gli salta addosso e lo avvolge come l’edera. I due corpi si mescolano come cera calda, e la creatura che ne esce se ne va lentamente.",
+    "I compagni chiedono dove sia finito. Subito dopo compare il serpente a sei zampe, ed è lui.",
+    "Un serpentello lo morde all’ombelico. Lui resta fermo e sbadiglia, mentre i due corpi si scambiano la forma pezzo per pezzo.",
+    "È piccolo, livido e nero come un grano di pepe. Alla fine recupera il corpo umano rubandolo a Buoso.",
+    "Dante lo riconosce proprio perché è zoppo e non può correre via in fretta."
+   ]
   },
   {
    "id": "c25.102",
@@ -1627,7 +1677,14 @@
      "Francesco de’ Cavalcanti"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Finito di parlare, il ladro alzò le mani facendo con tutte e due il gesto osceno delle fiche, e gridò: «Prendi, Dio, sono per te!».",
+    "Lui scappò via senza dire più una parola; e io vidi venire un centauro furioso, che gridava: «Dov’è, dov’è quel ribelle?».",
+    "Il mio maestro disse: «Questo è Caco, che sotto la roccia del monte Aventino fece tante volte un lago di sangue».",
+    "… finché non gridarono: «Chi siete voi?»; così il nostro discorso si interruppe, e da allora badammo soltanto a loro.",
+    "Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno».",
+    "Poi le girò le spalle appena fatte, e disse al terzo: «Voglio che Buoso corra, come ho fatto io, a quattro zampe per questo sentiero»."
+   ]
   },
   {
    "id": "c25.103",
@@ -1664,7 +1721,15 @@
      "lumaca"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«che non potea con esse dare un crollo». … e un’altra gli si avvolse alle braccia e lo legò di nuovo, annodandosi così stretta sul davanti che con quelle non poteva fare nemmeno un movimento.",
+    "«con l’ali aperte li giacea un draco». Sopra le spalle, dietro la nuca, gli stava un drago con le ali aperte, che brucia chiunque gli capiti davanti.",
+    "«del grande armento ch’elli ebbe a vicino». Non sta sulla stessa strada dei suoi fratelli per il furto che fece con l’inganno della grande mandria che aveva vicino …",
+    "«Fersi le braccia due di quattro liste». Da quattro arti si formarono due braccia; le cosce, le gambe, il ventre e il torace diventarono membra che nessuno aveva mai visto.",
+    "«Sovra le spalle, dietro da la coppa». Sopra le spalle, dietro la nuca, gli stava un drago con le ali aperte, che brucia chiunque gli capiti davanti.",
+    "«suffolando si fugge per la valle». L’anima che era diventata una bestia fugge fischiando per la valle, e l’altro, dietro di lei, parla e sputa.",
+    "«come face le corna la lumaccia». Quello che era steso spinge il muso in avanti, e ritira le orecchie nella testa, come la lumaca fa con le corna …"
+   ]
   },
   {
    "id": "c25.104",
@@ -1693,7 +1758,15 @@
      "uno si alzò e l’altro cadde giù, senza però distogliere gli occhi malvagi, sotto i quali ciascuno cambiava muso."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Non credo che la Maremma abbia tante bisce quante ne aveva lui su per la groppa, fino al punto in cui comincia la nostra figura umana (*labbia*).",
+    "Le due teste erano già diventate una sola, quando ci apparvero due figure mescolate in una faccia sola, dove quelle due si erano perse.",
+    "… perché non mutò mai due nature l’una di fronte all’altra, in modo che tutte e due le forme fossero pronte a scambiarsi la materia.",
+    "Si corrisposero secondo queste regole (*tai norme*): il serpente divise (*fesse*) la coda a forca, e il ferito (*feruto*) strinse insieme i piedi (*l’orme*).",
+    "… uno si alzò e l’altro cadde giù, senza però distogliere gli occhi malvagi (*lucerne empie*), sotto i quali ciascuno cambiava muso."
+   ]
   },
   {
    "id": "c25.105",
@@ -1722,7 +1795,15 @@
      "La coda spaccata prendeva la forma che dall’altra parte si perdeva, e la sua pelle diventava morbida, e quella dell’uomo dura."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Finito di parlare, il ladro alzò le mani facendo con tutte e due il gesto osceno delle fiche, e gridò: «Prendi (*Togli*), Dio, sono per te (*a te le squadro*)!».",
+    "… e un’altra gli si avvolse alle braccia e lo legò di nuovo (*rilegollo*), annodandosi (*ribadendo sé stessa*) così stretta sul davanti che con quelle non poteva fare nemmeno un movimento (*crollo*).",
+    "Un’edera (*Ellera*) non fu mai avvinghiata (*abbarbicata*) a un albero come quella bestia orribile attorcigliò (*avviticchiò*) le sue membra a quelle dell’altro.",
+    "Ogni aspetto di prima (*primaio*) lì era cancellato (*casso*): quell’immagine stravolta (*perversa*) sembrava due persone e nessuna; e così se ne andò (*sen gio*) a passo lento.",
+    "La coda spaccata (*fessa*) prendeva la forma (*figura*) che dall’altra parte si perdeva, e la sua pelle diventava morbida (*molle*), e quella dell’uomo dura."
+   ]
   },
   {
    "id": "c25.106",
@@ -1755,7 +1836,14 @@
      "gliene diè cento, e non sentì le diece»."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Da allora in poi le serpi mi furono amiche, perché una in quel momento gli si avvolse al collo, come per dire ‘Non voglio che parli ancora’ …",
+    "… e un’altra gli si avvolse alle braccia e lo legò di nuovo, annodandosi così stretta sul davanti che con quelle non poteva fare nemmeno un movimento.",
+    "Non sta sulla stessa strada dei suoi fratelli per il furto che fece con l’inganno della grande mandria che aveva vicino …",
+    "Non sta sulla stessa strada dei suoi fratelli per il furto che fece con l’inganno della grande mandria che aveva vicino …",
+    "… e le sue azioni malvagie finirono sotto la clava di Ercole, che gli diede forse cento colpi, e lui non ne sentì nemmeno dieci.",
+    "… e le sue azioni malvagie finirono sotto la clava di Ercole, che gli diede forse cento colpi, e lui non ne sentì nemmeno dieci."
+   ]
   },
   {
    "id": "c25.107",
@@ -1788,7 +1876,15 @@
      "La Maremma era piena di bisce, e Caco ne porta di più sulla groppa"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Un animale, un oggetto o un’idea agiscono, parlano o sentono come una persona.",
+    "Un’esagerazione voluta, che ingrandisce o rimpicciolisce una cosa per farla sentire di più."
+   ]
   },
   {
    "id": "c25.108",
@@ -1811,7 +1907,7 @@
     "vv. 82-86",
     "vv. 100-138"
    ],
-   "s": ""
+   "s": "Vanni Fucci fa un gesto osceno verso Dio, e i serpenti lo zittiscono. Arriva il centauro Caco, coperto di bisce e con un drago sulle spalle. Poi compaiono tre fiorentini. Un serpente a sei piedi si avvinghia a uno di loro e i due corpi si fondono in una figura che non è né due né uno. Subito dopo un serpentello morde un altro dannato, e i due si scambiano la natura, l’uomo diventa serpente e il serpente uomo. Dante sfida Lucano e Ovidio, che non avevano mai raccontato niente di simile."
   },
   {
    "id": "c25.109",
@@ -1832,7 +1928,7 @@
     "v. 121",
     "vv. 124-135"
    ],
-   "s": ""
+   "s": "I due corpi cambiano insieme, pezzo per pezzo. L’uomo diventa serpente mentre il serpente diventa uomo, e il ladro perde anche la propria forma."
   },
   {
    "id": "c25.110",
@@ -1857,7 +1953,15 @@
     "v. 82",
     "v. 148"
    ],
-   "s": ""
+   "sp": [
+    "Il ladro che fa un gesto osceno contro Dio.",
+    "Il centauro con un drago sulle spalle.",
+    "Il ladro scomparso, diventato serpente.",
+    "Il fiorentino che si fonde con un serpente.",
+    "L’uomo che diventa serpente.",
+    "Il serpentello che torna uomo.",
+    "L’unico che resta com’era. «ch’i’ non scorgessi ben Puccio Sciancato»."
+   ]
   },
   {
    "id": "c25.111",
@@ -1880,7 +1984,14 @@
     "v. 68",
     "vv. 140-141"
    ],
-   "s": ""
+   "sp": [
+    "Finito di parlare, il ladro alzò le mani facendo con tutte e due il gesto osceno delle fiche, e gridò: «Prendi, Dio, sono per te!».",
+    "Lui scappò via senza dire più una parola; e io vidi venire un centauro furioso, che gridava: «Dov’è, dov’è quel ribelle?».",
+    "Il mio maestro disse: «Questo è Caco, che sotto la roccia del monte Aventino fece tante volte un lago di sangue».",
+    "… finché non gridarono: «Chi siete voi?»; così il nostro discorso si interruppe, e da allora badammo soltanto a loro.",
+    "Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno».",
+    "Poi le girò le spalle appena fatte, e disse al terzo: «Voglio che Buoso corra, come ho fatto io, a quattro zampe per questo sentiero»."
+   ]
   },
   {
    "id": "c25.112",
@@ -1900,7 +2011,7 @@
     "v. 13"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «stanzi» e «avanzi». Il secondo finisce con «duri» e prepara la rima della terzina dopo, «scuri». Ah, Pistoia, Pistoia, perché non decidi di bruciarti, così da non esistere più, visto che nel fare il male superi i tuoi antenati? In tutti i cerchi bui dell’Inferno non vidi uno spirito così superbo contro Dio, nemmeno quello che a Tebe cadde giù dalle mura."
   },
   {
    "id": "c25.113",
@@ -1924,7 +2035,7 @@
     "v. 30"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «Caco» e «laco». Il secondo finisce con «Aventino» e prepara la rima della terzina dopo, «cammino» e «vicino». Il mio maestro disse: «Questo è Caco, che sotto la roccia del monte Aventino fece tante volte un lago di sangue. Non sta sulla stessa strada dei suoi fratelli per il furto che fece con l’inganno della grande mandria che aveva vicino …»"
   },
   {
    "id": "c25.114",
@@ -2120,7 +2231,7 @@
     "che non potea con esse dare un _crollo._"
    ],
    "a": 7,
-   "s": "«crollo», v. 9."
+   "s": "«Crollo» (v. 9) è la parola di Dante per «scossa». … e un’altra gli si avvolse alle braccia e lo legò di nuovo, annodandosi così stretta sul davanti che con quelle non poteva fare nemmeno un movimento."
   },
   {
    "id": "c25.130",
@@ -2133,7 +2244,7 @@
     "e quello affuoca qualunque s’intoppa."
    ],
    "a": 22,
-   "s": "«draco», v. 23."
+   "s": "«Draco» (v. 23) è la parola di Dante per «drago». Sopra le spalle, dietro la nuca, gli stava un drago con le ali aperte, che brucia chiunque gli capiti davanti."
   },
   {
    "id": "c25.131",
@@ -2146,7 +2257,7 @@
     "del grande _armento_ ch’elli ebbe a vicino;"
    ],
    "a": 28,
-   "s": "«armento», v. 30."
+   "s": "«Armento» (v. 30) è la parola di Dante per «mandria». Non sta sulla stessa strada dei suoi fratelli per il furto che fece con l’inganno della grande mandria che aveva vicino …"
   },
   {
    "id": "c25.132",
@@ -2159,7 +2270,7 @@
     "divenner membra che non fuor mai viste."
    ],
    "a": 73,
-   "s": "«liste», v. 73."
+   "s": "«Liste» (v. 73) è la parola di Dante per «strisce». Da quattro arti si formarono due braccia; le cosce, le gambe, il ventre e il torace diventarono membra che nessuno aveva mai visto."
   },
   {
    "id": "c25.133",
@@ -2172,7 +2283,7 @@
     "e quello affuoca qualunque s’intoppa."
    ],
    "a": 22,
-   "s": "«coppa», v. 22."
+   "s": "«Coppa» (v. 22) è la parola di Dante per «nuca». Sopra le spalle, dietro la nuca, gli stava un drago con le ali aperte, che brucia chiunque gli capiti davanti."
   },
   {
    "id": "c25.134",
@@ -2185,7 +2296,7 @@
     "e l’altro dietro a lui parlando sputa."
    ],
    "a": 136,
-   "s": "«suffolando», v. 137."
+   "s": "«Suffolando» (v. 137) è la parola di Dante per «sibilando». L’anima che era diventata una bestia fugge fischiando per la valle, e l’altro, dietro di lei, parla e sputa."
   },
   {
    "id": "c25.135",
@@ -2235,13 +2346,23 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "L’edera si attacca all’albero con mille radici. Il serpente stringe ancora di più.",
+    "La cera calda perde la forma e si mescola. Così due corpi smettono di essere due.",
+    "La carta che brucia diventa scura prima del fuoco. Dante fissa un colore che dura un istante.",
+    "Né due né uno. La grammatica non ha un numero per questa creatura.",
+    "Due e nessuno. Dalla somma di due persone è uscito il nulla.",
+    "Da una parte la pelle si fa molle, dall’altra dura. I due corpi si scambiano i materiali.",
+    "La fersa è la frusta del sole d’estate, che colpisce la campagna.",
+    "Il racconto è una freccia pronta sull’arco.",
+    "Gli occhi sono lampade malvagie, e restano fissi mentre tutto il corpo cambia."
+   ]
   },
   {
    "id": "c25.136",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "25-239",
    "z": [
     [
@@ -2266,7 +2387,7 @@
      80
     ]
    ],
-   "s": "Agnello si fonde con il serpente, vv. 67-69."
+   "s": "Agnello si fonde con il serpente, vv. 67-69. Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno»."
   },
   {
    "id": "c25.137",
@@ -2282,7 +2403,7 @@
      92
     ]
    ],
-   "s": "«Ellera abbarbicata mai non fue / ad alber sì», vv. 58-59."
+   "s": "«Ellera abbarbicata mai non fue / ad alber sì», vv. 58-59. Un’edera non fu mai avvinghiata a un albero come quella bestia orribile attorcigliò le sue membra a quelle dell’altro."
   },
   {
    "id": "c25.138",
@@ -2304,7 +2425,7 @@
      64
     ]
    ],
-   "s": "«Li altri due ’l riguardavano», v. 67."
+   "s": "«Li altri due ’l riguardavano», v. 67. Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno»."
   },
   {
    "id": "c25.139",
@@ -2351,7 +2472,12 @@
      "Pier da Medicina parla a Dante"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno».",
+    "Canto XXVI, vv. 46-48. E la guida, che mi vide così attento, disse: «Gli spiriti stanno dentro i fuochi; ciascuno è fasciato da ciò che lo brucia».",
+    "Canto XXVIII, vv. 28-31. Mentre mi fisso tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio!»",
+    "Canto XXVIII, vv. 73-75. … ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò."
+   ]
   },
   {
    "id": "c25.141",
@@ -2380,7 +2506,13 @@
      "Canto XXVIII"
     ]
    ],
-   "s": "Canto XXII, la zuffa fra i due diavoli. Canto XXIII, i Malebranche arrivano sull’orlo, troppo tardi. Canto XXV, agnello si fonde con il serpente. Canto XXVI, virgilio e Dante davanti alla fiamma. Canto XXVIII, maometto mostra la ferita."
+   "sp": [
+    "La zuffa fra i due diavoli, vv. 136-141.",
+    "I Malebranche arrivano sull’orlo, troppo tardi, vv. 52-54.",
+    "Agnello si fonde con il serpente, vv. 67-69.",
+    "Virgilio e Dante davanti alla fiamma, vv. 46-48.",
+    "Maometto mostra la ferita, vv. 28-31."
+   ]
   },
   {
    "id": "c25.142",
@@ -2414,7 +2546,13 @@
      "canto XXVIII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… e quando il barattiere fu sparito, girò subito gli artigli contro il suo compagno, e si avvinghiò a lui sopra il fosso.",
+    "I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …",
+    "Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno».",
+    "E la guida, che mi vide così attento, disse: «Gli spiriti stanno dentro i fuochi; ciascuno è fasciato da ciò che lo brucia».",
+    "Mentre mi fisso tutto a guardarlo, lui mi guardò e con le mani si aprì il petto, dicendo: «Guarda ora come mi squarcio!»"
+   ]
   }
  ],
  "pers": [

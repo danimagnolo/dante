@@ -1107,7 +1107,7 @@
    "l": 1,
    "q": "Avari e prodighi sono puniti nello stesso cerchio.",
    "a": 1,
-   "s": "Gli uni gridano «Perché tieni?», gli altri «Perché burli?» (v. 30)."
+   "s": "Gli uni gridano «Perché tieni?», gli altri «Perché burli?» (v. 30). Si scontravano, e in quel punto preciso ciascuno si voltava e tornava indietro, gridando: «Perché tieni stretto?» e «Perché butti via?»."
   },
   {
    "id": "c07.15",
@@ -1123,7 +1123,7 @@
    "l": 1,
    "q": "Sotto l’acqua dello Stige ci sono altri dannati, che fanno salire bolle in superficie.",
    "a": 1,
-   "s": "«E fanno pullular quest’acqua al summo» (v. 119)."
+   "s": "«E fanno pullular quest’acqua al summo» (v. 119). … che sotto l’acqua c’è altra gente che sospira, e fa salire bolle alla superficie, come l’occhio ti mostra da qualunque parte si giri."
   },
   {
    "id": "c07.17",
@@ -1170,7 +1170,8 @@
    "a": [
     "lo Stige",
     "stige"
-   ]
+   ],
+   "s": "Il ruscello del quinto cerchio «in la palude va c’ha nome Stige» (v. 106). Gli iracondi si picchiano in superficie, e altri dannati sospirano sotto il fango."
   },
   {
    "id": "c07.20",
@@ -1180,7 +1181,8 @@
    "a": [
     "la Fortuna",
     "fortuna"
-   ]
+   ],
+   "s": "Virgilio la presenta ai vv. 77-96 come una «general ministra e duce» (v. 78). La Fortuna sposta le ricchezze da un popolo all’altro per volontà di Dio, e gli uomini la insultano a torto."
   },
   {
    "id": "c07.21",
@@ -1190,7 +1192,8 @@
    "a": [
     "Pluto",
     "pluto"
-   ]
+   ],
+   "s": "Il grido apre il canto. Gli studiosi ne discutono ancora il senso, e l’effetto di minaccia arriva comunque. Virgilio risponde «Taci, maladetto lupo!» (v. 8), e Pluto cade a terra come una vela senza vento."
   },
   {
    "id": "c07.22",
@@ -1212,7 +1215,8 @@
     "vv. 67-96",
     "vv. 97-114",
     "vv. 115-130"
-   ]
+   ],
+   "s": "Pluto grida parole incomprensibili, e Virgilio lo fa crollare. Nel quarto cerchio avari e prodighi spingono grandi massi con il petto, si scontrano, si insultano e tornano indietro. Sono irriconoscibili, e fra loro ci sono molti uomini di Chiesa. Virgilio spiega che cos’è la Fortuna, una ministra di Dio che sposta le ricchezze da una mano all’altra. Poi i due scendono alla palude dello Stige. In superficie gli iracondi si picchiano, sotto il fango gli accidiosi gorgogliano la loro tristezza."
   },
   {
    "id": "c07.23",
@@ -1259,7 +1263,8 @@
     "costei",
     "anche",
     "roccia"
-   ]
+   ],
+   "s": "*Parafrasi.* Il dare male e il tenere male li hanno privati del mondo bello, il Paradiso, e messi in questa rissa: per dire com’è fatta non cerco parole ornate. Ora, figliolo, puoi vedere quanto dura poco l’inganno dei beni affidati alla fortuna, per i quali la gente si azzuffa; perché tutto l’oro che esiste sotto la luna, e che è esistito in passato, non basterebbe a dare riposo a una sola di queste anime sfinite."
   },
   {
    "id": "c07.24",
@@ -1306,7 +1311,8 @@
     "riva",
     "inteso",
     "compunto"
-   ]
+   ],
+   "s": "*Parafrasi.* … che sotto l’acqua c’è altra gente che sospira, e fa salire bolle alla superficie, come l’occhio ti mostra da qualunque parte si giri. Piantati nel fango dicono: ‘Fummo tristi nell’aria dolce che il sole rallegra, perché avevamo dentro la nebbia dell’accidia: adesso ci rattristiamo nella melma nera’. Questa cantilena la gorgogliano in gola, perché non riescono a dirla con parole intere."
   },
   {
    "id": "c07.25",
@@ -1350,7 +1356,8 @@
     "pantano",
     "riversa",
     "sepulcro"
-   ]
+   ],
+   "s": "*Parafrasi.* «Oh Satana, oh Satana, dio!», si mise a gridare Pluto con la sua voce rauca; e quel saggio gentile, che capì ogni cosa, mi disse per darmi coraggio: «Non lasciarti danneggiare dalla paura; per quanto potere abbia, non potrà toglierci la discesa lungo questa roccia»."
   },
   {
    "id": "c07.26",
@@ -1397,7 +1404,8 @@
     "mézzo",
     "vedi",
     "veloce"
-   ]
+   ],
+   "s": "*Parafrasi.* Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia. Se andiamo verso il fondo un motivo c’è: lo si vuole nell’alto dei cieli, dove l’arcangelo Michele punì la ribellione superba». Come le vele gonfie di vento cadono tutte aggrovigliate quando l’albero della nave si spezza, così crollò a terra quella belva crudele."
   },
   {
    "id": "c07.27",
@@ -1440,7 +1448,13 @@
     "scipa"
    ],
    "a": 46,
-   "b": 54
+   "b": 54,
+   "vd": [
+    7,
+    46,
+    54
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c07.28",
@@ -1483,7 +1497,13 @@
     "bige"
    ],
    "a": 43,
-   "b": 51
+   "b": 51,
+   "vd": [
+    7,
+    43,
+    51
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c07.29",
@@ -1508,7 +1528,14 @@
      "Piantati nel fango dicono: ‘Fummo tristi nell’aria dolce che il sole rallegra, perché avevamo dentro la nebbia dell’accidia:"
     ]
    ],
-   "s": "I versi sono 52-54, 64-66, 76-78, 121-123."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E lui a me: «È un pensiero inutile quello che ti viene (*aduni*): la vita senza discernimento (*sconoscente*) che li insudiciò (*i fé sozzi*) adesso li rende irriconoscibili (*bruni*) a chiunque».",
+    "… perché tutto l’oro che esiste sotto la luna, e che è esistito in passato, non basterebbe a dare riposo a una sola di queste anime sfinite.",
+    "… distribuendola con equità (*igualmente*). Allo stesso modo, per gli splendori del mondo, stabilì una ministra e guida (*duce*) generale …",
+    "Piantati (*Fitti*) nel fango (*limo*) dicono: ‘Fummo tristi nell’aria dolce che il sole rallegra, perché avevamo dentro la nebbia (*fummo*) dell’accidia …"
+   ]
   },
   {
    "id": "c07.30",
@@ -1529,7 +1556,15 @@
     "vv. 79-81",
     "vv. 82-84"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «v’offende». La terzina dopo riprende la rima con «trascende» e «splende».",
+    "Il verso centrale finisce con «conduce». La terzina dopo riprende la rima con «luce» e «duce».",
+    "Il verso centrale finisce con «mondani». La terzina dopo riprende la rima con «vani» e «umani».",
+    "Il verso centrale finisce con «sangue». La terzina dopo riprende la rima con «langue» e «l’angue».",
+    "Riprende con «langue» e «l’angue» la rima lasciata dal verso centrale della terzina prima, «sangue»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c07.31",
@@ -1593,6 +1628,13 @@
      "gridando: _«Perché tieni?»_ e _«Perché burli?»._ (v. 30)",
      "Anafora"
     ]
+   ],
+   "sp": [
+    "Il sangue sta per la famiglia, che cambia fortuna con le generazioni.",
+    "Mani, testa, petto, piedi. Il corpo intero diventa un’arma.",
+    "La spiegazione si riceve come un boccone, messo in bocca a un bambino.",
+    "Le altre prime creature sono gli angeli, creati insieme ai cieli.",
+    "Il «perché» ripetuto trasforma i due insulti in un ritornello senza fine."
    ]
   },
   {
@@ -1613,6 +1655,11 @@
      "«a brano a brano» (v. 114)",
      "gli iracondi si strappano la carne con i denti"
     ]
+   ],
+   "sp": [
+    "Oggi si cita per scherzo davanti a un discorso incomprensibile o solenne senza motivo.",
+    "Oggi «mettere in croce» qualcuno vuol dire tormentarlo con critiche o insistenze.",
+    "Un brano è un pezzo strappato. Dalla stessa parola vengono «cadere a brani» e «sbranare»."
    ]
   },
   {
@@ -1628,7 +1675,7 @@
    ],
    "a": 3,
    "im": "07-075",
-   "s": "Canto VII, vv. 8-9."
+   "s": "Canto VII, vv. 8-9. Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia»."
   },
   {
    "id": "c07.37",
@@ -1643,7 +1690,7 @@
    ],
    "a": 3,
    "im": "07-079",
-   "s": "Canto VII, vv. 25-27."
+   "s": "Canto VII, vv. 25-27. Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto."
   },
   {
    "id": "c07.38",
@@ -1663,6 +1710,11 @@
      "07-083",
      "Gli iracondi nella palude dello Stige"
     ]
+   ],
+   "sp": [
+    "Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto.",
+    "Il buon maestro disse: «Figlio, adesso vedi le anime di quelli che furono vinti dall’ira; e voglio che tu creda come cosa certa …»"
    ]
   },
   {
@@ -1692,7 +1744,13 @@
      "Le anime sommerse che gorgogliano"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Accoglie i due poeti con un grido incomprensibile e la voce chioccia. Virgilio lo chiama «maladetto lupo» e lui crolla come una vela quando si spezza l’albero.",
+    "Sono divisi in due gruppi. Fanno mezzo cerchio spingendo un peso con il petto, si urtano, si insultano, tornano indietro e ricominciano.",
+    "Virgilio la descrive come una creatura beata, incaricata da Dio di far passare le ricchezze da un popolo all’altro e da una famiglia all’altra.",
+    "Sono nudi, coperti di fango, con il volto offeso. Si colpiscono con le mani, la testa, il petto e i piedi e si mordono a pezzi.",
+    "Stanno sotto l’acqua e nessuno li vede. Le bolle in superficie rivelano la loro presenza."
+   ]
   },
   {
    "id": "c07.102",
@@ -1729,7 +1787,15 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Oh Satana, oh Satana, dio!», si mise a gridare Pluto con la sua voce rauca; e quel saggio gentile, che capì ogni cosa …",
+    "Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "Si scontravano, e in quel punto preciso ciascuno si voltava e tornava indietro, gridando: «Perché tieni stretto?» e «Perché butti via?».",
+    "… dissi: «Maestro mio, spiegami adesso che gente è questa, e se erano tutti uomini di Chiesa questi con la tonsura alla nostra sinistra».",
+    "E lui a me: «Oh creature sciocche, quanto è grande l’ignoranza che vi danneggia! Voglio che tu riceva bene il mio pensiero, come un boccone».",
+    "Piantati nel fango dicono: ‘Fummo tristi nell’aria dolce che il sole rallegra, perché avevamo dentro la nebbia dell’accidia …",
+    "«Maestro mio», gli dissi, «spiegami anche questo: la fortuna a cui accenni che cos’è, se tiene così fra le sue grinfie i beni del mondo?»."
+   ]
   },
   {
    "id": "c07.103",
@@ -1766,7 +1832,15 @@
      "fango"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«cominciò Pluto con la voce chioccia». «Oh Satana, oh Satana, dio!», si mise a gridare Pluto con la sua voce rauca; e quel saggio gentile, che capì ogni cosa …",
+    "«Così scendemmo ne la quarta lacca». Scendemmo allora nel quarto avvallamento, inoltrandoci di più lungo la dolorosa parete che racchiude tutto il male dell’universo.",
+    "«gridando: ‘Perché tieni?’ e ‘Perché burli?’». Si scontravano, e in quel punto preciso ciascuno si voltava e tornava indietro, gridando: «Perché tieni stretto?» e «Perché butti via?».",
+    "«Mal dare e mal tener lo mondo pulcro». Il dare male e il tenere male li hanno privati del mondo bello, il Paradiso, e messi in questa rissa: per dire com’è fatta non cerco parole ornate.",
+    "«Così tornavan per lo cerchio tetro». Così ripercorrevano il cerchio buio da tutti e due i lati fino al punto opposto, e intanto si gridavano ancora il loro ritornello offensivo …",
+    "«Or puoi, figliuol, veder la corta buffa». Ora, figliolo, puoi vedere quanto dura poco l’inganno dei beni affidati alla fortuna, per i quali la gente si azzuffa …",
+    "«Fitti nel limo dicon: ‘Tristi fummo». Piantati nel fango dicono: ‘Fummo tristi nell’aria dolce che il sole rallegra, perché avevamo dentro la nebbia dell’accidia …"
+   ]
   },
   {
    "id": "c07.104",
@@ -1795,7 +1869,15 @@
      "Così, fra la riva asciutta e il fradicio, girammo attorno a un largo arco di quella pozza sporca, guardando chi inghiotte fango."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Scendemmo allora nel quarto avvallamento (*lacca*), inoltrandoci di più lungo la dolorosa parete che racchiude (*insacca*) tutto il male dell’universo.",
+    "Si scontravano (*Percotëansi*), e in quel punto preciso (*pur lì*) ciascuno si voltava e tornava indietro, gridando: «Perché tieni stretto?» e «Perché butti via (*burli*)?».",
+    "E lui a me: «Nella prima vita (*primaia*) ebbero tutti la mente così storta (*guerci*) che non fecero mai una spesa (*spendio*) con misura».",
+    "Attraversammo (*ricidemmo*) il cerchio fino all’altra riva, sopra una sorgente (*fonte*) che bolle e versa la sua acqua in un fosso scavato da lei.",
+    "Così, fra la riva asciutta (*secca*) e il fradicio (*mézzo*), girammo attorno a un largo arco di quella pozza sporca (*lorda*), guardando chi inghiotte (*ingozza*) fango."
+   ]
   },
   {
    "id": "c07.105",
@@ -1824,7 +1906,15 @@
      "adesso ci rattristiamo nella melma nera’. Questa cantilena la gorgogliano in gola, perché non riescono a dirla con parole intere»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Come le vele gonfie di vento cadono tutte aggrovigliate (*avvolte*) quando l’albero della nave si spezza (*fiacca*), così crollò a terra quella belva crudele.",
+    "E io: «Maestro, in mezzo a gente come questa (*cotali*) dovrei riconoscere senza difficoltà qualcuno che si sporcò (*furo immondi*) di questi peccati».",
+    "… che al momento giusto (*a tempo*) trasferisse i beni passeggeri (*vani*) da popolo a popolo e da una famiglia (*sangue*) all’altra, senza che l’intelligenza umana (*senni umani*) potesse impedirlo (*oltre la difension*).",
+    "I suoi cambiamenti (*permutazion*) non hanno pausa (*triegue*); la necessità la obbliga a essere rapida, e perciò è così frequente che a qualcuno cambi la sorte (*vicenda consegue*).",
+    "… adesso ci rattristiamo nella melma (*belletta*) nera’. Questa cantilena (*inno*) la gorgogliano in gola (*strozza*), perché non riescono a dirla con parole intere (*integra*)."
+   ]
   },
   {
    "id": "c07.106",
@@ -1857,7 +1947,14 @@
      "e che già fu, di quest’anime stanche"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "Come le vele gonfie di vento cadono tutte aggrovigliate quando l’albero della nave si spezza, così crollò a terra quella belva crudele.",
+    "Il dare male e il tenere male li hanno privati del mondo bello, il Paradiso, e messi in questa rissa: per dire com’è fatta non cerco parole ornate.",
+    "Ora, figliolo, puoi vedere quanto dura poco l’inganno dei beni affidati alla fortuna, per i quali la gente si azzuffa …",
+    "… perché tutto l’oro che esiste sotto la luna, e che è esistito in passato, non basterebbe a dare riposo a una sola di queste anime sfinite."
+   ]
   },
   {
    "id": "c07.107",
@@ -1890,7 +1987,15 @@
      "L’insulto lega il demone alla lupa del canto I, cioè alla cupidigia"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come»."
+   ]
   },
   {
    "id": "c07.108",
@@ -1913,7 +2018,7 @@
     "vv. 109-114",
     "v. 130"
    ],
-   "s": ""
+   "s": "Pluto grida parole incomprensibili, e Virgilio lo fa crollare. Nel quarto cerchio avari e prodighi spingono grandi massi con il petto, si scontrano, si insultano e tornano indietro. Sono irriconoscibili, e fra loro ci sono molti uomini di Chiesa. Virgilio spiega che cos’è la Fortuna, una ministra di Dio che sposta le ricchezze da una mano all’altra. Poi i due scendono alla palude dello Stige. In superficie gli iracondi si picchiano, sotto il fango gli accidiosi gorgogliano la loro tristezza."
   },
   {
    "id": "c07.109",
@@ -1934,7 +2039,7 @@
     "vv. 31-33",
     "vv. 34-35"
    ],
-   "s": ""
+   "s": "Il movimento è circolare e non porta da nessuna parte. Si urtano, si insultano, tornano indietro e ricominciano, come faceva il denaro nelle loro mani."
   },
   {
    "id": "c07.110",
@@ -1955,7 +2060,13 @@
     "v. 109",
     "v. 117"
    ],
-   "s": ""
+   "sp": [
+    "Il custode del quarto cerchio, demone della ricchezza.",
+    "Le due schiere che si scontrano spingendo massi. «Come fa l’onda là sovra Cariddi».",
+    "L’intelligenza celeste che distribuisce i beni del mondo.",
+    "Le anime che si straziano nella palude.",
+    "Le anime sommerse che gorgogliano."
+   ]
   },
   {
    "id": "c07.111",
@@ -1978,7 +2089,14 @@
     "vv. 67-68",
     "v. 70"
    ],
-   "s": ""
+   "sp": [
+    "«Oh Satana, oh Satana, dio!», si mise a gridare Pluto con la sua voce rauca; e quel saggio gentile, che capì ogni cosa …",
+    "Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "Si scontravano, e in quel punto preciso ciascuno si voltava e tornava indietro, gridando: «Perché tieni stretto?» e «Perché butti via?».",
+    "… dissi: «Maestro mio, spiegami adesso che gente è questa, e se erano tutti uomini di Chiesa questi con la tonsura alla nostra sinistra».",
+    "«Maestro mio», gli dissi, «spiegami anche questo: la fortuna a cui accenni che cos’è, se tiene così fra le sue grinfie i beni del mondo?».",
+    "E lui a me: «Oh creature sciocche, quanto è grande l’ignoranza che vi danneggia! Voglio che tu riceva bene il mio pensiero, come un boccone»."
+   ]
   },
   {
    "id": "c07.112",
@@ -1998,7 +2116,7 @@
     "v. 61"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «pulcro» e «appulcro». Il secondo finisce con «zuffa» e prepara la rima della terzina dopo, «buffa». Il dare male e il tenere male li hanno privati del mondo bello, il Paradiso, e messi in questa rissa: per dire com’è fatta non cerco parole ornate. Ora, figliolo, puoi vedere quanto dura poco l’inganno dei beni affidati alla fortuna, per i quali la gente si azzuffa …"
   },
   {
    "id": "c07.113",
@@ -2022,7 +2140,7 @@
     "v. 12"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «labbia» e «rabbia». Il secondo finisce con «lupo» e prepara la rima della terzina dopo, «cupo» e «strupo». Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia. Se andiamo verso il fondo un motivo c’è: lo si vuole nell’alto dei cieli, dove l’arcangelo Michele punì la ribellione superba»."
   },
   {
    "id": "c07.114",
@@ -2264,7 +2382,7 @@
     "e quel savio gentil, che tutto seppe,"
    ],
    "a": 1,
-   "s": "«chioccia», v. 2."
+   "s": "«Chioccia» (v. 2) è la parola di Dante per «rauca, stridula». «Oh Satana, oh Satana, dio!», si mise a gridare Pluto con la sua voce rauca; e quel saggio gentile, che capì ogni cosa …"
   },
   {
    "id": "c07.133",
@@ -2277,7 +2395,7 @@
     "che ’l mal de l’universo tutto insacca."
    ],
    "a": 16,
-   "s": "«lacca», v. 16."
+   "s": "«Lacca» (v. 16) è la parola di Dante per «fossa, avvallamento». Scendemmo allora nel quarto avvallamento, inoltrandoci di più lungo la dolorosa parete che racchiude tutto il male dell’universo."
   },
   {
    "id": "c07.134",
@@ -2290,7 +2408,7 @@
     "gridando: «Perché tieni?» e «Perché _burli?»._"
    ],
    "a": 28,
-   "s": "«burli», v. 30."
+   "s": "«Burli» (v. 30) è la parola di Dante per «butti via». Si scontravano, e in quel punto preciso ciascuno si voltava e tornava indietro, gridando: «Perché tieni stretto?» e «Perché butti via?»."
   },
   {
    "id": "c07.135",
@@ -2303,7 +2421,7 @@
     "qual ella sia, parole non ci appulcro."
    ],
    "a": 58,
-   "s": "«pulcro», v. 58."
+   "s": "«Pulcro» (v. 58) è la parola di Dante per «bello». Il dare male e il tenere male li hanno privati del mondo bello, il Paradiso, e messi in questa rissa: per dire com’è fatta non cerco parole ornate."
   },
   {
    "id": "c07.136",
@@ -2316,7 +2434,7 @@
     "gridandosi anche loro ontoso metro;"
    ],
    "a": 31,
-   "s": "«tetro», v. 31."
+   "s": "«Tetro» (v. 31) è la parola di Dante per «buio, cupo». Così ripercorrevano il cerchio buio da tutti e due i lati fino al punto opposto, e intanto si gridavano ancora il loro ritornello offensivo …"
   },
   {
    "id": "c07.137",
@@ -2329,7 +2447,7 @@
     "per che l’umana gente si rabuffa;"
    ],
    "a": 61,
-   "s": "«buffa», v. 61."
+   "s": "«Buffa» (v. 61) è la parola di Dante per «inganno, beffa». Ora, figliolo, puoi vedere quanto dura poco l’inganno dei beni affidati alla fortuna, per i quali la gente si azzuffa …"
   },
   {
    "id": "c07.138",
@@ -2379,7 +2497,17 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "L’insulto lega il demone alla lupa del canto I, cioè alla cupidigia.",
+    "Avere la mente guercia vuol dire vedere storto il valore del denaro.",
+    "Nella domanda di Dante la fortuna ha gli artigli di una belva.",
+    "Trattenere e buttare via. I due peccati opposti stanno in un solo verso.",
+    "Chi comanda e chi decade stanno sulla stessa ruota.",
+    "L’aria dolce di prima e la melma nera di adesso. Fra le due c’è una vita sprecata.",
+    "Senza il suo sostegno la vela si affloscia. Così Pluto, che era solo aria.",
+    "Le due schiere si urtano come le onde nello stretto di Messina, e si infrangono allo stesso modo.",
+    "Il serpente nell’erba c’è, e nessuno lo vede. Così il giudizio della Fortuna."
+   ]
   },
   {
    "id": "c07.139",
@@ -2408,13 +2536,18 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 8. Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "V. 70. E lui a me: «Oh creature sciocche, quanto è grande l’ignoranza che vi danneggia! Voglio che tu riceva bene il mio pensiero, come un boccone».",
+    "Vv. 38-39. … dissi: «Maestro mio, spiegami adesso che gente è questa, e se erano tutti uomini di Chiesa questi con la tonsura alla nostra sinistra».",
+    "V. 68. «Maestro mio», gli dissi, «spiegami anche questo: la fortuna a cui accenni che cos’è, se tiene così fra le sue grinfie i beni del mondo?»."
+   ]
   },
   {
    "id": "c07.140",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "07-075",
    "z": [
     [
@@ -2432,13 +2565,13 @@
      72
     ]
    ],
-   "s": "Virgilio mette a tacere Pluto, vv. 8-9."
+   "s": "Virgilio mette a tacere Pluto, vv. 8-9. Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia»."
   },
   {
    "id": "c07.141",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "07-079",
    "z": [
     [
@@ -2463,13 +2596,13 @@
      74
     ]
    ],
-   "s": "Avari e prodighi spingono i massi, vv. 25-27."
+   "s": "Avari e prodighi spingono i massi, vv. 25-27. Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto."
   },
   {
    "id": "c07.142",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "07-083",
    "z": [
     [
@@ -2494,7 +2627,7 @@
      95
     ]
    ],
-   "s": "Gli iracondi nella palude dello Stige, vv. 115-117."
+   "s": "Gli iracondi nella palude dello Stige, vv. 115-117. Il buon maestro disse: «Figlio, adesso vedi le anime di quelli che furono vinti dall’ira; e voglio che tu creda come cosa certa …»"
   },
   {
    "id": "c07.143",
@@ -2510,7 +2643,7 @@
      91
     ]
    ],
-   "s": "Si rode dentro, come gli ha detto Virgilio al v. 9."
+   "s": "Si rode dentro, come gli ha detto Virgilio al v. 9. Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia»."
   },
   {
    "id": "c07.144",
@@ -2544,7 +2677,7 @@
      50
     ]
    ],
-   "s": "«Voltando pesi per forza di poppa», v. 27."
+   "s": "«Voltando pesi per forza di poppa», v. 27. Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto."
   },
   {
    "id": "c07.145",
@@ -2560,7 +2693,7 @@
      95
     ]
    ],
-   "s": "Vv. 112-114, si colpiscono e si mordono."
+   "s": "Vv. 112-114, si colpiscono e si mordono. Si picchiavano non soltanto con le mani, ma anche con la testa, con il petto e con i piedi, e si strappavano la carne a morsi, un pezzo dopo l’altro."
   },
   {
    "id": "c07.146",
@@ -2575,7 +2708,7 @@
     "Il Messo del cielo apre la porta di Dite"
    ],
    "a": 0,
-   "s": "Gli iracondi nella palude dello Stige, vv. 115-117."
+   "s": "Gli iracondi nella palude dello Stige, vv. 115-117. Il buon maestro disse: «Figlio, adesso vedi le anime di quelli che furono vinti dall’ira; e voglio che tu creda come cosa certa …»"
   },
   {
    "id": "c07.147",
@@ -2604,7 +2737,13 @@
      "Canto X"
     ]
    ],
-   "s": "Canto V, paolo e Francesca volano insieme. Canto VII, virgilio mette a tacere Pluto. Canto VIII, virgilio va a trattare con i diavoli di Dite. Canto IX, il Messo del cielo apre la porta di Dite. Canto X, farinata si alza dalla tomba."
+   "sp": [
+    "Paolo e Francesca volano insieme, vv. 73-75.",
+    "Virgilio mette a tacere Pluto, vv. 8-9.",
+    "Virgilio va a trattare con i diavoli di Dite, vv. 112-114.",
+    "Il Messo del cielo apre la porta di Dite, vv. 88-90.",
+    "Farinata si alza dalla tomba, vv. 32-36."
+   ]
   },
   {
    "id": "c07.148",
@@ -2638,7 +2777,13 @@
      "canto X"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Cominciai: «Poeta, parlerei volentieri a quei due che vanno insieme, e che sul vento sembrano tanto leggeri».",
+    "Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara.",
+    "Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta, senza trovare nessuna resistenza.",
+    "E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su»."
+   ]
   },
   {
    "id": "c07.149",
@@ -2659,7 +2804,11 @@
      "«Lo buon maestro disse: «Figlio, or vedi»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Virgilio mette a tacere Pluto. Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "Avari e prodighi spingono i massi. Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto.",
+    "Gli iracondi nella palude dello Stige. Il buon maestro disse: «Figlio, adesso vedi le anime di quelli che furono vinti dall’ira; e voglio che tu creda come cosa certa …»"
+   ]
   },
   {
    "id": "c07.150",
@@ -2683,7 +2832,11 @@
      "vv. 115-117"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia».",
+    "Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto.",
+    "Il buon maestro disse: «Figlio, adesso vedi le anime di quelli che furono vinti dall’ira; e voglio che tu creda come cosa certa …»"
+   ]
   }
  ],
  "pers": [

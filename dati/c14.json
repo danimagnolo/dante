@@ -945,7 +945,7 @@
    "l": 1,
    "q": "Le falde di fuoco cadono lente, come neve in montagna senza vento.",
    "a": 1,
-   "s": "«Come di neve in alpe sanza vento» (v. 30)."
+   "s": "«Come di neve in alpe sanza vento» (v. 30). Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento."
   },
   {
    "id": "c14.14",
@@ -1020,7 +1020,8 @@
    "a": [
     "Capaneo",
     "capaneo"
-   ]
+   ],
+   "s": "Capaneo è uno dei sette re che assediarono Tebe. Sfidò Giove e fu colpito da un fulmine. Sotto la pioggia di fuoco ripete «Qual io fui vivo, tal son morto» (v. 51)."
   },
   {
    "id": "c14.20",
@@ -1030,7 +1031,8 @@
    "a": [
     "Creta",
     "creta"
-   ]
+   ],
+   "s": "Virgilio la descrive al v. 95, «che s’appella Creta». Dentro il monte Ida sta il Veglio, e le sue lacrime formano i fiumi dell’Inferno."
   },
   {
    "id": "c14.21",
@@ -1040,7 +1042,8 @@
    "a": [
     "l'oro",
     "oro"
-   ]
+   ],
+   "s": "«La sua testa è di fin oro formata» (v. 106). Scendendo verso i piedi i materiali valgono sempre meno, come le età del mondo che peggiorano. L’immagine viene dal libro biblico di Daniele."
   },
   {
    "id": "c14.22",
@@ -1062,7 +1065,8 @@
     "vv. 76-93",
     "vv. 94-120",
     "vv. 121-142"
-   ]
+   ],
+   "s": "Nel terzo girone c’è un deserto di sabbia su cui piovono larghe falde di fuoco. I bestemmiatori sono distesi sulla schiena, gli usurai siedono raccolti, i sodomiti camminano senza fermarsi. Capaneo, un re che assediò Tebe, disprezza ancora Giove, e Virgilio gli dice che la sua pena peggiore è la propria rabbia. Lungo un ruscello di sangue Virgilio racconta l’origine dei fiumi infernali. A Creta c’è la statua di un grande vecchio, fatta di metalli sempre più poveri, e dalle sue lacrime nascono Acheronte, Stige, Flegetonte e Cocito."
   },
   {
    "id": "c14.23",
@@ -1109,7 +1113,8 @@
     "gregge",
     "veglio",
     "dove"
-   ]
+   ],
+   "s": "*Parafrasi.* Una parte stava stesa a terra sulla schiena, una parte sedeva tutta rannicchiata, e un’altra andava avanti senza fermarsi mai. Quella che girava intorno era più numerosa; era di meno quella che giaceva al tormento, ma per il dolore aveva la lingua più sciolta. Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento."
   },
   {
    "id": "c14.24",
@@ -1156,7 +1161,8 @@
     "legge",
     "compito",
     "pregi"
-   ]
+   ],
+   "s": "*Parafrasi.* Allora la mia guida parlò con una forza tale che non l’avevo mai sentito alzare tanto la voce: «O Capaneo, proprio perché non si spegne la tua superbia, sei punito di più: nessun tormento, tranne la tua stessa rabbia, sarebbe per il tuo furore un dolore adatto». Poi si rivolse a me con un’espressione più dolce, dicendo: «Quello fu uno dei sette re che assediarono Tebe; ebbe, e sembra avere ancora …»"
   },
   {
    "id": "c14.25",
@@ -1203,7 +1209,8 @@
     "parte",
     "molta",
     "punito"
-   ]
+   ],
+   "s": "*Parafrasi.* «In mezzo al mare c’è un paese in rovina», disse allora, «che si chiama Creta; sotto il suo re il mondo fu un tempo innocente. C’è una montagna, di nome Ida, che un tempo era ridente di acque e di fronde; adesso è abbandonata come una cosa vecchia. Rea la scelse un giorno come culla sicura per suo figlio Giove, e per nasconderlo meglio, quando piangeva, faceva fare dei grandi strepiti»."
   },
   {
    "id": "c14.26",
@@ -1246,7 +1253,13 @@
     "ghirlanda"
    ],
    "a": 55,
-   "b": 63
+   "b": 63,
+   "vd": [
+    14,
+    55,
+    63
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c14.27",
@@ -1289,7 +1302,13 @@
     "scostarsi"
    ],
    "a": 67,
-   "b": 75
+   "b": 75,
+   "vd": [
+    14,
+    67,
+    75
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c14.28",
@@ -1314,7 +1333,14 @@
      "Il Letè lo vedrai, ma fuori da questa fossa, là dove vanno a lavarsi le anime quando la colpa di cui ci si è pentiti è cancellata»."
     ]
    ],
-   "s": "I versi sono 67-69, 91-93, 100-102, 136-138."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Poi si rivolse a me con un’espressione più dolce (*miglior labbia*), dicendo: «Quello fu uno dei sette re che assediarono (*assiser*) Tebe; ebbe, e sembra avere ancora …»",
+    "Queste furono le parole della mia guida, e io la pregai di offrirmi (*largisse*) il cibo di cui mi aveva messo voglia (*largito... il disio*).",
+    "Rea la scelse un giorno come culla (*cuna*) sicura (*fida*) per suo figlio Giove, e per nasconderlo meglio, quando piangeva, faceva fare dei grandi strepiti (*le grida*).",
+    "Il Letè lo vedrai, ma fuori da questa fossa, là dove vanno a lavarsi le anime quando la colpa di cui ci si è pentiti (*pentuta*) è cancellata (*rimossa*)."
+   ]
   },
   {
    "id": "c14.29",
@@ -1335,7 +1361,15 @@
     "vv. 61-63",
     "vv. 64-66"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «aguta». La terzina dopo riprende la rima con «muta» e «aiuta!’».",
+    "Il verso centrale finisce con «negra». La terzina dopo riprende la rima con «Flegra» e «allegra».",
+    "Il verso centrale finisce con «forza». La terzina dopo riprende la rima con «forza» e «s’ammorza».",
+    "Il verso centrale finisce con «udito». La terzina dopo riprende la rima con «punito» e «compito».",
+    "Riprende con «punito» e «compito» la rima lasciata dal verso centrale della terzina prima, «udito»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c14.30",
@@ -1401,6 +1435,13 @@
      "Ciascuna parte, _fuor che l’oro, è rotta_ / d’una fessura _che lagrime goccia,_ (v. 112)",
      "Allegoria"
     ]
+   ],
+   "sp": [
+    "«Mi strinse» arriva all’inizio del verso, e l’affetto si sente come una stretta.",
+    "Dante parla alla giustizia di Dio, e mette in guardia chi legge.",
+    "La porta che nessuno trova chiusa è quella dell’Inferno. Entrare è facile.",
+    "La tresca era un ballo di campagna. Le mani che scacciano il fuoco sembrano danzare.",
+    "Solo l’oro è intatto. Da quando l’innocenza è finita, l’umanità piange."
    ]
   },
   {
@@ -1416,7 +1457,7 @@
    ],
    "a": 0,
    "im": "14-147",
-   "s": "Canto XIV, vv. 28-30."
+   "s": "Canto XIV, vv. 28-30. Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento."
   },
   {
    "id": "c14.35",
@@ -1516,7 +1557,20 @@
       "v"
      ]
     ]
-   }
+   },
+   "sp": [
+    "Pier dice «Io son colui che tenni ambo le chiavi / del cor di Federigo» (vv. 58-59), una per aprire e una per chiudere. Fu il suo consigliere più ascoltato, fino all’arresto del 1249.",
+    "«Sieti raccomandato il mio Tesoro, / nel qual io vivo ancora» (vv. 119-120). È il *Tresor*, un’enciclopedia che Brunetto scrisse in francese durante l’esilio.",
+    "«Quivi le brutte Arpie lor nidi fanno» (v. 10). Vengono dal III libro dell’*Eneide*, dove cacciano i Troiani dalle isole Strofadi. Mangiano le foglie della selva e danno dolore alle anime.",
+    "Dante lo riconosce malgrado il viso bruciato, «Siete voi qui, ser Brunetto?» (v. 30). Gli dà del voi e cammina a testa bassa, in segno di rispetto.",
+    "Virgilio la descrive al v. 95, «che s’appella Creta». Dentro il monte Ida sta il Veglio, e le sue lacrime formano i fiumi dell’Inferno.",
+    "È «la riviera del sangue in la qual bolle / qual che per vïolenza in altrui noccia» (vv. 47-48). Il nome Flegetonte arriva solo nel canto XIV, quando Virgilio spiega i fiumi dell’Inferno.",
+    "Virgilio lo indica al v. 71, «il gran Chirón, il qual nodrì Achille». Fra i Centauri è quello più saggio, e concede ai due viaggiatori la guida di Nesso.",
+    "Brunetto si allontana come chi corre «a Verona il drappo verde / per la campagna» (vv. 122-123). Era una gara a piedi, e il premio andava al più veloce. Dante conosceva Verona, dove fu ospite.",
+    "Dante lo chiama «l’infamïa di Creti» (v. 12). Nacque dall’unione di Pasifae con un toro, viveva nel Labirinto e fu ucciso da Teseo. Metà uomo e metà bestia, rappresenta la violenza.",
+    "Capaneo è uno dei sette re che assediarono Tebe. Sfidò Giove e fu colpito da un fulmine. Sotto la pioggia di fuoco ripete «Qual io fui vivo, tal son morto» (v. 51).",
+    "«La sua testa è di fin oro formata» (v. 106). Scendendo verso i piedi i materiali valgono sempre meno, come le età del mondo che peggiorano. L’immagine viene dal libro biblico di Daniele."
+   ]
   },
   {
    "id": "c14.101",
@@ -1545,7 +1599,13 @@
      "La madre che nascose Giove a Creta"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Sta sdraiato, «dispettoso e torto», e sembra non sentire le fiamme. Grida che è rimasto da morto quello che era da vivo.",
+    "È un vecchio enorme, in piedi dentro il monte Ida. Volta le spalle all’Oriente e guarda verso Roma. Dalle sue crepe scendono le lacrime che formano i fiumi infernali.",
+    "Rimprovera Capaneo con una forza che Dante non aveva mai sentito. Poi racconta del Veglio e risponde alle domande sui fiumi.",
+    "Serve a un paragone. Ordinò ai soldati di calpestare il terreno, per spegnere le fiamme una alla volta.",
+    "Scelse il monte Ida come culla per il figlio. Quando il bambino piangeva faceva alzare grandi grida, per coprire la sua voce."
+   ]
   },
   {
    "id": "c14.102",
@@ -1578,7 +1638,14 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Cominciai: «Maestro, tu che vinci ogni ostacolo, tranne quei diavoli ostinati che ci vennero contro mentre entravamo dalla porta di Dite …»",
+    "… chi è quel grande che non sembra fare caso all’incendio, e sta sdraiato sprezzante e con lo sguardo storto, tanto che la pioggia non pare tormentarlo?",
+    "E proprio quello, accortosi che chiedevo di lui alla mia guida, gridò: «Come sono stato da vivo, così sono da morto».",
+    "Allora la mia guida parlò con una forza tale che non l’avevo mai sentito alzare tanto la voce: «O Capaneo, proprio perché non si spegne la tua superbia, sei punito di più: nessun tormento, tranne la tua stessa rabbia, sarebbe per il tuo furore un dolore adatto».",
+    "«In mezzo al mare c’è un paese in rovina», disse allora, «che si chiama Creta; sotto il suo re il mondo fu un tempo innocente».",
+    "E io ancora: «Maestro, dove si trovano Flegetonte e Letè? Di uno infatti non parli, e dell’altro dici che nasce da questa pioggia di lacrime»."
+   ]
   },
   {
    "id": "c14.103",
@@ -1615,7 +1682,15 @@
      "orlo"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«dico che arrivammo ad una landa». Per far capire bene le cose mai viste, dico che giungemmo a una pianura che respinge ogni pianta dal suo terreno.",
+    "«Lo spazzo era una rena arida e spessa». Il suolo era una sabbia asciutta e compatta, fatta nello stesso modo di quella calpestata un tempo dai piedi di Catone.",
+    "«Sanza riposo mai era la tresca». La danza di quelle povere mani non aveva mai riposo: ora da una parte, ora dall’altra, si scuotevano via il nuovo bruciore.",
+    "«sono al suo petto assai debiti fregi». Dio in disprezzo, e mostra di stimarlo poco; ma, come gli ho detto, i suoi insulti sono per il suo petto le decorazioni che si merita.",
+    "«Dentro dal monte sta dritto un gran veglio». Dentro il monte sta in piedi un vecchio enorme, che volta le spalle verso Damiata, in Egitto, e guarda Roma come nel suo specchio.",
+    "«e Roma guarda come süo speglio». Dentro il monte sta in piedi un vecchio enorme, che volta le spalle verso Damiata, in Egitto, e guarda Roma come nel suo specchio.",
+    "«perché ci appar pur a questo vivagno?». E io a lui: «Se questo ruscello scende così dal nostro mondo, perché ci appare soltanto su questo bordo?»."
+   ]
   },
   {
    "id": "c14.104",
@@ -1644,7 +1719,15 @@
      "E io a lui: «Se questo ruscello scende così dal nostro mondo, perché ci appare soltanto su questo bordo?»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Vidi molti gruppi (*gregge*) di anime nude, che piangevano tutte in modo davvero straziante (*miseramente*), e sembrava che a ciascun gruppo fosse imposta (*posta*) una regola diversa (*diversa legge*).",
+    "La danza (*tresca*) di quelle povere mani non aveva mai riposo: ora da una parte, ora dall’altra (*or quindi or quinci*), si scuotevano via il nuovo bruciore (*arsura fresca*).",
+    "«In mezzo al mare c’è (*siede*) un paese in rovina (*guasto*)», disse allora, «che si chiama Creta; sotto il suo re il mondo fu un tempo innocente (*casto*)».",
+    "… da lì in giù è tutto di ferro scelto (*eletto*), salvo il piede destro, che è di terracotta (*terra cotta*); e su quello si regge dritto più che sull’altro.",
+    "E io a lui: «Se questo ruscello (*rigagno*) scende così dal nostro mondo, perché ci appare soltanto (*pur*) su questo bordo (*vivagno*)?»."
+   ]
   },
   {
    "id": "c14.105",
@@ -1673,7 +1756,15 @@
      "E io ancora: «Maestro, dove si trovano Flegetonte e Letè? Di uno infatti non parli, e dell’altro dici che nasce da questa pioggia di lacrime»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Il suolo (*spazzo*) era una sabbia asciutta e compatta (*spessa*), fatta nello stesso modo (*foggia*) di quella calpestata (*soppressa*) un tempo dai piedi di Catone.",
+    "… così scendeva l’incendio eterno (*etternale ardore*), e la sabbia prendeva fuoco, come l’esca sotto l’acciarino (*focile*), per raddoppiare (*doppiar*) la sofferenza.",
+    "… chi è quel grande che non sembra fare caso all’incendio, e sta sdraiato sprezzante (*dispettoso*) e con lo sguardo storto (*torto*), tanto che la pioggia non pare tormentarlo (*marturi*)?",
+    "Senza parlare arrivammo (*divenimmo*) là dove dalla selva sgorga (*spiccia*) un piccolo fiumicello, così rosso che ancora mi fa rabbrividire (*mi raccapriccia*).",
+    "E io ancora: «Maestro, dove si trovano Flegetonte e Letè? Di uno infatti non parli (*taci*), e dell’altro dici che nasce da questa pioggia (*piova*) di lacrime»."
+   ]
   },
   {
    "id": "c14.106",
@@ -1706,7 +1797,14 @@
      "sotto ’l cui rege fu già ’l mondo casto."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Quella che girava intorno era più numerosa; era di meno quella che giaceva al tormento, ma per il dolore aveva la lingua più sciolta.",
+    "Quella che girava intorno era più numerosa; era di meno quella che giaceva al tormento, ma per il dolore aveva la lingua più sciolta.",
+    "Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento.",
+    "… la tua superbia, sei punito di più: nessun tormento, tranne la tua stessa rabbia, sarebbe per il tuo furore un dolore adatto.",
+    "Poi si rivolse a me con un’espressione più dolce, dicendo: «Quello fu uno dei sette re che assediarono Tebe; ebbe, e sembra avere ancora …»",
+    "«In mezzo al mare c’è un paese in rovina», disse allora, «che si chiama Creta; sotto il suo re il mondo fu un tempo innocente»."
+   ]
   },
   {
    "id": "c14.107",
@@ -1739,7 +1837,15 @@
      "Il gran vecchio è l’umanità, sempre più lontana dalla sua età felice"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole di suono quasi uguale e di significato diverso stanno vicine.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Una scena o una figura che ha un senso letterale e, insieme, un secondo senso, morale o religioso."
+   ]
   },
   {
    "id": "c14.108",
@@ -1762,7 +1868,7 @@
     "vv. 94-120",
     "vv. 139-142"
    ],
-   "s": ""
+   "s": "Nel terzo girone c’è un deserto di sabbia su cui piovono larghe falde di fuoco. I bestemmiatori sono distesi sulla schiena, gli usurai siedono raccolti, i sodomiti camminano senza fermarsi. Capaneo, un re che assediò Tebe, disprezza ancora Giove, e Virgilio gli dice che la sua pena peggiore è la propria rabbia. Lungo un ruscello di sangue Virgilio racconta l’origine dei fiumi infernali. A Creta c’è la statua di un grande vecchio, fatta di metalli sempre più poveri, e dalle sue lacrime nascono Acheronte, Stige, Flegetonte e Cocito."
   },
   {
    "id": "c14.109",
@@ -1783,7 +1889,7 @@
     "v. 109",
     "v. 110"
    ],
-   "s": ""
+   "s": "I metalli valgono sempre meno, come le età della storia umana. Il Veglio poggia più sul piede di terracotta che sull’altro, e per questo è fragile."
   },
   {
    "id": "c14.110",
@@ -1802,7 +1908,12 @@
     "v. 94",
     "v. 100"
    ],
-   "s": ""
+   "sp": [
+    "Il condottiero che vide piovere fiamme in India. «Quali Alessandro in quelle parti calde».",
+    "Il re che sfida ancora Giove sotto la pioggia di fuoco.",
+    "La statua gigante da cui nascono i fiumi dell’Inferno.",
+    "La madre che nascose Giove a Creta. «Rëa la scelse già per cuna fida»."
+   ]
   },
   {
    "id": "c14.111",
@@ -1825,7 +1936,14 @@
     "vv. 94-95",
     "vv. 130-131"
    ],
-   "s": ""
+   "sp": [
+    "Cominciai: «Maestro, tu che vinci ogni ostacolo, tranne quei diavoli ostinati che ci vennero contro mentre entravamo dalla porta di Dite …»",
+    "… chi è quel grande che non sembra fare caso all’incendio, e sta sdraiato sprezzante e con lo sguardo storto, tanto che la pioggia non pare tormentarlo?",
+    "E proprio quello, accortosi che chiedevo di lui alla mia guida, gridò: «Come sono stato da vivo, così sono da morto».",
+    "Allora la mia guida parlò con una forza tale che non l’avevo mai sentito alzare tanto la voce: «O Capaneo, proprio perché non si spegne la tua superbia, sei punito di più: nessun tormento, tranne la tua stessa rabbia, sarebbe per il tuo furore un dolore adatto».",
+    "«In mezzo al mare c’è un paese in rovina», disse allora, «che si chiama Creta; sotto il suo re il mondo fu un tempo innocente».",
+    "E io ancora: «Maestro, dove si trovano Flegetonte e Letè? Di uno infatti non parli, e dell’altro dici che nasce da questa pioggia di lacrime»."
+   ]
   },
   {
    "id": "c14.112",
@@ -1845,7 +1963,7 @@
     "v. 25"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «gente» e «continüamente». Il secondo finisce con «raccolta» e prepara la rima della terzina dopo, «molta». Una parte stava stesa a terra sulla schiena, una parte sedeva tutta rannicchiata, e un’altra andava avanti senza fermarsi mai. Quella che girava intorno era più numerosa; era di meno quella che giaceva al tormento, ma per il dolore aveva la lingua più sciolta."
   },
   {
    "id": "c14.113",
@@ -1869,7 +1987,7 @@
     "v. 99"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «guasto» e «casto». Il secondo finisce con «Creta» e prepara la rima della terzina dopo, «lieta» e «vieta». «In mezzo al mare c’è un paese in rovina», disse allora, «che si chiama Creta; sotto il suo re il mondo fu un tempo innocente. C’è una montagna, di nome Ida, che un tempo era ridente di acque e di fronde; adesso è abbandonata come una cosa vecchia»."
   },
   {
    "id": "c14.114",
@@ -2061,7 +2179,7 @@
     "che dal suo letto ogne pianta rimove."
    ],
    "a": 7,
-   "s": "«landa», v. 8."
+   "s": "«Landa» (v. 8) è la parola di Dante per «pianura». Per far capire bene le cose mai viste, dico che giungemmo a una pianura che respinge ogni pianta dal suo terreno."
   },
   {
    "id": "c14.129",
@@ -2074,7 +2192,7 @@
     "che fu da’ piè di Caton già soppressa."
    ],
    "a": 13,
-   "s": "«rena», v. 13."
+   "s": "«Rena» (v. 13) è la parola di Dante per «sabbia». Il suolo era una sabbia asciutta e compatta, fatta nello stesso modo di quella calpestata un tempo dai piedi di Catone."
   },
   {
    "id": "c14.130",
@@ -2087,7 +2205,7 @@
     "escotendo da sé l’arsura fresca."
    ],
    "a": 40,
-   "s": "«tresca», v. 40."
+   "s": "«Tresca» (v. 40) è la parola di Dante per «ballo agitato». La danza di quelle povere mani non aveva mai riposo: ora da una parte, ora dall’altra, si scuotevano via il nuovo bruciore."
   },
   {
    "id": "c14.131",
@@ -2100,7 +2218,7 @@
     "sono al suo petto assai debiti _fregi._"
    ],
    "a": 70,
-   "s": "«fregi», v. 72."
+   "s": "«Fregi» (v. 72) è la parola di Dante per «decorazioni». Dio in disprezzo, e mostra di stimarlo poco; ma, come gli ho detto, i suoi insulti sono per il suo petto le decorazioni che si merita."
   },
   {
    "id": "c14.132",
@@ -2113,7 +2231,7 @@
     "e Roma guarda come süo speglio."
    ],
    "a": 103,
-   "s": "«veglio», v. 103."
+   "s": "«Veglio» (v. 103) è la parola di Dante per «vecchio». Dentro il monte sta in piedi un vecchio enorme, che volta le spalle verso Damiata, in Egitto, e guarda Roma come nel suo specchio."
   },
   {
    "id": "c14.133",
@@ -2126,7 +2244,7 @@
     "e Roma guarda come süo _speglio._"
    ],
    "a": 103,
-   "s": "«speglio», v. 105."
+   "s": "«Speglio» (v. 105) è la parola di Dante per «specchio». Dentro il monte sta in piedi un vecchio enorme, che volta le spalle verso Damiata, in Egitto, e guarda Roma come nel suo specchio."
   },
   {
    "id": "c14.134",
@@ -2172,7 +2290,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Il fuoco cade lento come la neve sui monti senza vento. La calma dell’immagine fa più paura delle fiamme.",
+    "Le fiamme cadevano già su Alessandro in India. Un’avventura favolosa aiuta a immaginare la pena.",
+    "La sabbia prende fuoco come l’esca sotto l’acciarino. Il dolore viene dall’alto e dal basso.",
+    "La selva circonda la sabbia come una corona. Una ghirlanda di dolore al posto dei fiori.",
+    "La tresca era un ballo di campagna. Le mani che scacciano il fuoco sembrano danzare.",
+    "Il racconto è un pasto. Virgilio ha fatto venire fame a Dante.",
+    "Vivo o morto, Capaneo è lo stesso. Crede di vantarsi, e dice la sua condanna.",
+    "Un tempo lieta, oggi deserta. Il monte Ida ha seguito il destino degli uomini."
+   ]
   },
   {
    "id": "c14.135",
@@ -2205,13 +2332,19 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "Vv. 43-44. Cominciai: «Maestro, tu che vinci ogni ostacolo, tranne quei diavoli ostinati che ci vennero contro mentre entravamo dalla porta di Dite …»",
+    "Vv. 46-47. … chi è quel grande che non sembra fare caso all’incendio, e sta sdraiato sprezzante e con lo sguardo storto, tanto che la pioggia non pare tormentarlo?",
+    "Vv. 130-131. E io ancora: «Maestro, dove si trovano Flegetonte e Letè? Di uno infatti non parli, e dell’altro dici che nasce da questa pioggia di lacrime».",
+    "Vv. 63-64. Allora la mia guida parlò con una forza tale che non l’avevo mai sentito alzare tanto la voce: «O Capaneo, proprio perché non si spegne la tua superbia, sei punito di più: nessun tormento, tranne la tua stessa rabbia, sarebbe per il tuo furore un dolore adatto».",
+    "V. 94. «In mezzo al mare c’è un paese in rovina», disse allora, «che si chiama Creta; sotto il suo re il mondo fu un tempo innocente»."
+   ]
   },
   {
    "id": "c14.136",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "14-147",
    "z": [
     [
@@ -2236,7 +2369,7 @@
      92
     ]
    ],
-   "s": "La pioggia di fuoco sul deserto di sabbia, vv. 28-30."
+   "s": "La pioggia di fuoco sul deserto di sabbia, vv. 28-30. Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento."
   },
   {
    "id": "c14.137",
@@ -2252,7 +2385,7 @@
      67
     ]
    ],
-   "s": "Restano vicini al bosco, per non toccare la sabbia, vv. 73-75."
+   "s": "Restano vicini al bosco, per non toccare la sabbia, vv. 73-75. Adesso vienimi dietro, e bada ancora di non mettere i piedi sulla sabbia bruciata: tienili sempre accostati al bosco."
   },
   {
    "id": "c14.138",
@@ -2280,7 +2413,7 @@
      83
     ]
    ],
-   "s": "«Supin giacea in terra alcuna gente», v. 22."
+   "s": "«Supin giacea in terra alcuna gente», v. 22. Una parte stava stesa a terra sulla schiena, una parte sedeva tutta rannicchiata, e un’altra andava avanti senza fermarsi mai."
   },
   {
    "id": "c14.139",
@@ -2296,7 +2429,7 @@
      28
     ]
    ],
-   "s": "«Piovean di foco dilatate falde», v. 29."
+   "s": "«Piovean di foco dilatate falde», v. 29. Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento."
   },
   {
    "id": "c14.140",
@@ -2321,7 +2454,12 @@
      "Il volo in groppa a Gerione"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XII, vv. 58-63. Quando ci videro scendere, ciascuno si fermò, e dal gruppo si staccarono in tre con archi e frecce scelte prima …",
+    "Canto XIII, vv. 31-33. Allora allungai un poco la mano e staccai un ramoscello da un grande cespuglio spinoso; e il suo tronco gridò: «Perché mi rompi?».",
+    "Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento.",
+    "Canto XVII, vv. 115-117. Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto."
+   ]
   },
   {
    "id": "c14.141",
@@ -2350,7 +2488,13 @@
      "Canto XVII"
     ]
    ],
-   "s": "Canto XI, la tomba di papa Anastasio, sull’orlo del burrone. Canto XII, i Centauri minacciano i due viaggiatori. Canto XIII, dante spezza un ramo, e il tronco grida. Canto XIV, la pioggia di fuoco sul deserto di sabbia. Canto XVII, il volo in groppa a Gerione."
+   "sp": [
+    "La tomba di papa Anastasio, sull’orlo del burrone, vv. 4-9.",
+    "I Centauri minacciano i due viaggiatori, vv. 58-63.",
+    "Dante spezza un ramo, e il tronco grida, vv. 31-33.",
+    "La pioggia di fuoco sul deserto di sabbia, vv. 28-30.",
+    "Il volo in groppa a Gerione, vv. 115-117."
+   ]
   },
   {
    "id": "c14.142",
@@ -2384,7 +2528,13 @@
      "canto XVII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… e lì, per l’eccesso insopportabile della puzza che l’abisso profondo manda fuori, ci tirammo indietro, al riparo del coperchio …",
+    "Quando ci videro scendere, ciascuno si fermò, e dal gruppo si staccarono in tre con archi e frecce scelte prima …",
+    "Allora allungai un poco la mano e staccai un ramoscello da un grande cespuglio spinoso; e il suo tronco gridò: «Perché mi rompi?».",
+    "Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento.",
+    "Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto."
+   ]
   }
  ],
  "pers": [

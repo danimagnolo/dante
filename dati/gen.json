@@ -1478,7 +1478,8 @@
     "a": [
      "Minosse",
      "minosse"
-    ]
+    ],
+    "s": "Minosse sta all’entrata del secondo cerchio (canto V). Ascolta la confessione delle anime e avvolge la coda tante volte quanti sono i cerchi che devono scendere."
    },
    {
     "id": "struttura.13",
@@ -1488,7 +1489,8 @@
     "a": [
      "Dite",
      "dite"
-    ]
+    ],
+    "s": "Le mura di Dite dividono l’alto Inferno dal basso (canti VIII e IX). Fuori stanno gli incontinenti, dentro chi ha scelto il male con la volontà."
    },
    {
     "id": "struttura.14",
@@ -1498,7 +1500,8 @@
     "a": [
      "Cocito",
      "cocito"
-    ]
+    ],
+    "s": "Cocito occupa tutto il nono cerchio. Il vento delle ali di Lucifero lo gela, e i traditori stanno chiusi nel ghiaccio in modi diversi secondo la zona."
    },
    {
     "id": "struttura.15",
@@ -1508,7 +1511,8 @@
     "a": [
      "la Giudecca",
      "giudecca"
-    ]
+    ],
+    "s": "È l’ultima delle quattro zone di Cocito, quella dei traditori dei benefattori (canto XXXIV). Le anime sono coperte dal ghiaccio per intero, come pagliuzze nel vetro."
    },
    {
     "id": "struttura.16",
@@ -1558,7 +1562,8 @@
      "gironi",
      "golosi",
      "avarizia"
-    ]
+    ],
+    "s": "È la spiegazione che Virgilio dà nel canto XI. La gravità cresce scendendo, e l’inganno pesa più della violenza perché usa la ragione, che è propria dell’uomo."
    },
    {
     "id": "struttura.17",
@@ -1606,6 +1611,18 @@
       "Cerchio IX",
       "Traditori"
      ]
+    ],
+    "sp": [
+     "Non presero mai posizione. Corrono sulla riva dell’Acheronte, fuori dai cerchi veri (canto III).",
+     "Il Limbo raccoglie chi visse bene senza il battesimo. La pena è un desiderio senza speranza (canto IV).",
+     "Una bufera li trascina, come in vita li trascinava il desiderio (canto V).",
+     "Stanno nel fango sotto la pioggia, e Cerbero li graffia (canto VI).",
+     "Spingono massi in direzioni opposte e si scontrano (canto VII).",
+     "Sono immersi nello Stige, gli uni in superficie e gli altri sotto il fango (canti VII e VIII).",
+     "Sono i primi dentro le mura di Dite, chiusi in tombe di fuoco (canti IX-XI).",
+     "Tre gironi, secondo chi ha subìto la violenza (canti XII-XVII).",
+     "Dieci bolge, per dieci modi di ingannare chi non si fida (canti XVIII-XXX).",
+     "Hanno ingannato chi si fidava di loro, e stanno nel ghiaccio (canti XXXII-XXXIV)."
     ]
    },
    {
@@ -1658,6 +1675,19 @@
       "Cerchio IX, il centro",
       "Lucifero"
      ]
+    ],
+    "sp": [
+     "Traghetta le anime sul primo fiume (canto III).",
+     "Giudica le anime all’entrata e assegna il cerchio con la coda (canto V).",
+     "Il cane a tre teste latra sopra i golosi (canto VI).",
+     "Grida parole oscure davanti agli avari e ai prodighi (canto VII).",
+     "Porta la barca sulla palude degli iracondi (canto VIII).",
+     "Sta disteso in cima alla frana, prima del fiume di sangue (canto XII).",
+     "Fanno il nido sugli alberi dei suicidi e ne mangiano le foglie (canto XIII).",
+     "Porta i due poeti in volo dal settimo all’ottavo cerchio (canto XVII).",
+     "Con gli uncini tengono sotto i barattieri (canti XXI e XXII).",
+     "Posa Dante e Virgilio sul ghiaccio (canto XXXI).",
+     "Sta conficcato nel centro della Terra e mastica tre traditori (canto XXXIV)."
     ]
    },
    {
@@ -1706,6 +1736,18 @@
       "Bolgia 10",
       "Falsari"
      ]
+    ],
+    "sp": [
+     "Diavoli con le corna li frustano (canto XVIII).",
+     "Stanno immersi nello sterco, come le parole che dicevano (canto XVIII).",
+     "Sono piantati a testa in giù nei fori della roccia, con i piedi in fiamme (canto XIX).",
+     "Camminano con la testa girata all’indietro, loro che volevano vedere avanti (canto XX).",
+     "Bollono nella pece, sotto gli uncini dei Malebranche (canti XXI e XXII).",
+     "Portano cappe d’oro fuori e di piombo dentro (canto XXIII).",
+     "I serpenti rubano loro perfino il corpo (canti XXIV e XXV).",
+     "Una fiamma li nasconde, come loro nascondevano l’inganno (canti XXVI e XXVII).",
+     "Un diavolo li divide con la spada, perché hanno diviso gli altri (canto XXVIII).",
+     "Malattie orribili sfigurano chi ha falsificato metalli, persone, monete e parole (canti XXIX e XXX)."
     ]
    },
    {
@@ -1754,6 +1796,18 @@
       "Cerchio IX, bocca di Lucifero",
       "Bruto"
      ]
+    ],
+    "sp": [
+     "È «il maestro di color che sanno», nel nobile castello del Limbo (canto IV).",
+     "Racconta il suo amore per Paolo nella bufera dei lussuriosi (canto V).",
+     "Parla dal fango dei golosi e predice le lotte di Firenze (canto VI).",
+     "Si aggrappa alla barca di Flegiàs e viene respinto (canto VIII).",
+     "Si alza dalla tomba degli eretici (canto X).",
+     "È un tronco nella selva dei suicidi (canto XIII).",
+     "Cammina sotto la pioggia di fuoco, sul bordo della sabbia (canto XV).",
+     "Parla dalla fiamma con due punte, fra i consiglieri fraudolenti (canto XXVI).",
+     "Morde la nuca dell’arcivescovo Ruggieri, nel ghiaccio di chi tradì la patria (canti XXXII e XXXIII).",
+     "È uno dei tre traditori masticati, insieme a Giuda e a Cassio (canto XXXIV)."
     ]
    },
    {
@@ -1802,6 +1856,17 @@
       "Traditori",
       1
      ]
+    ],
+    "sp": [
+     "Secondo cerchio. Hanno ceduto al desiderio.",
+     "Terzo cerchio. Hanno perso la misura nel mangiare.",
+     "Quarto cerchio. Hanno trattenuto troppo il denaro.",
+     "Quinto cerchio, nello Stige. Hanno perso la misura nella rabbia.",
+     "Settimo cerchio, primo girone, nel fiume di sangue.",
+     "Settimo cerchio, terzo girone. L’usura è violenza contro il lavoro.",
+     "Ottavo cerchio, settima bolgia.",
+     "Ottavo cerchio, sesta bolgia.",
+     "Nono cerchio, nel ghiaccio di Cocito."
     ]
    },
    {
@@ -1892,6 +1957,17 @@
       "Filippo Argenti",
       0
      ]
+    ],
+    "sp": [
+     "Ha lasciato vincere il desiderio (canto V).",
+     "Ha vissuto per la gola (canto VI).",
+     "Bestemmia contro Giove, e la bestemmia è violenza contro Dio (canto XIV).",
+     "Si è tolto la vita, e Dante lo considera violento contro sé stesso (canto XIII).",
+     "È fra i tiranni immersi nel sangue (canto XII).",
+     "Rubò nella sacrestia del duomo di Pistoia (canto XXIV).",
+     "Ha usato l’intelligenza per ingannare, a partire dal cavallo di Troia (canto XXVI).",
+     "Falsificò il fiorino (canto XXX).",
+     "È fra gli iracondi, che non governano la rabbia (canto VIII)."
     ]
    },
    {
@@ -1920,6 +1996,13 @@
       "Iracondi",
       "Si percuotono e si mordono immersi in una palude"
      ]
+    ],
+    "sp": [
+     "In vita non scelsero mai una parte. Adesso inseguono una bandiera qualsiasi.",
+     "La passione li travolgeva, e ora li travolge il vento.",
+     "Vivevano per il piacere della tavola. Adesso giacciono nella sporcizia.",
+     "Il peso è la ricchezza, che gli uni hanno trattenuto e gli altri buttato via.",
+     "La rabbia continua, corpo a corpo, nel fango."
     ]
    },
    {
@@ -1948,6 +2031,13 @@
       "Barattieri",
       "Stanno immersi nella pece bollente, sorvegliati da diavoli con gli uncini"
      ]
+    ],
+    "sp": [
+     "Credevano che l’anima morisse con il corpo. Adesso vivono in una tomba.",
+     "Hanno rifiutato il corpo umano, e ne hanno perso la forma.",
+     "Hanno fatto a pezzi i loro beni, e le cagne fanno a pezzi loro.",
+     "Volevano guardare troppo avanti, e possono vedere solo indietro.",
+     "I loro affari restavano coperti, come adesso li copre la pece."
     ]
    },
    {
@@ -1976,6 +2066,13 @@
       "Traditori dei benefattori",
       "Sono coperti interamente dal ghiaccio, come pagliuzze nel vetro"
      ]
+    ],
+    "sp": [
+     "La cappa è bella fuori e pesante dentro, come una bugia.",
+     "Le mani che rubavano sono legate, e i serpenti portano via il corpo.",
+     "Il loro consiglio nascondeva l’inganno, e la fiamma nasconde loro.",
+     "Neanche il pianto trova sfogo, perché si gela sugli occhi.",
+     "Hanno tradito chi li aveva aiutati, e restano senza voce e senza movimento."
     ]
    },
    {
@@ -2000,6 +2097,12 @@
       "Cocito",
       "Un lago di ghiaccio, trasparente come il vetro"
      ]
+    ],
+    "sp": [
+     "È il primo fiume, fra l’Antinferno e il Limbo (canto III).",
+     "Circonda la città di Dite (canti VII e VIII).",
+     "È nel settimo cerchio e punisce i violenti contro il prossimo (canto XII).",
+     "Occupa tutto il fondo, e lo gelano le ali di Lucifero (canto XXXII)."
     ]
    },
    {
@@ -2163,6 +2266,14 @@
       "Lucifero confitto nel ghiaccio",
       "canto XXXIV"
      ]
+    ],
+    "sp": [
+     "A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta.",
+     "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+     "Cominciai: «Poeta, parlerei volentieri a quei due che vanno insieme, e che sul vento sembrano tanto leggeri».",
+     "E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su».",
+     "E la guida, che mi vide così attento, disse: «Gli spiriti stanno dentro i fuochi; ciascuno è fasciato da ciò che lo brucia».",
+     "L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …"
     ]
    },
    {
@@ -2206,6 +2317,15 @@
       "Il volo in groppa a Gerione",
       "canto XVII"
      ]
+    ],
+    "sp": [
+     "Io che ti mando sono Beatrice; vengo dal luogo dove desidero tornare; mi ha mossa l’amore, che mi fa parlare.",
+     "Vidi così riunirsi la bella compagnia di quel maestro della poesia più alta, che vola sopra gli altri come un’aquila.",
+     "E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate.",
+     "Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+     "Quando ci videro scendere, ciascuno si fermò, e dal gruppo si staccarono in tre con archi e frecce scelte prima …",
+     "Qui fanno il nido le orrende Arpie, che scacciarono i Troiani dalle Strofadi annunciando loro tristemente la sventura che li attendeva.",
+     "Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto."
     ]
    },
    {
@@ -2254,6 +2374,16 @@
       "Mirra",
       "canto XXX"
      ]
+    ],
+    "sp": [
+     "Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento.",
+     "… di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi.",
+     "«Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola».",
+     "Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto».",
+     "Laggiù trovammo della gente dipinta che girava a passi lentissimi, piangendo, con l’aria stanca e sconfitta.",
+     "In questa massa crudele e tristissima correvano persone nude e terrorizzate, senza speranza di un buco dove nascondersi o di una pietra che rende invisibili …",
+     "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge …",
+     "E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito»."
     ]
    },
    {
@@ -2278,6 +2408,12 @@
       "07-075",
       "Virgilio mette a tacere Pluto"
      ]
+    ],
+    "sp": [
+     "Canto III, vv. 82-84. Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»",
+     "Canto V, vv. 4-6. Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda.",
+     "Canto VI, vv. 25-27. E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate.",
+     "Canto VII, vv. 8-9. Poi si girò verso quel muso gonfio e disse: «Zitto, lupo maledetto! Consumati dentro con la tua rabbia»."
     ]
    },
    {
@@ -2302,6 +2438,12 @@
       "09-097",
       "Le tre Furie sopra la torre"
      ]
+    ],
+    "sp": [
+     "Canto XXXIV, vv. 28-33. L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …",
+     "Canto XVII, vv. 7-9. E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva.",
+     "Canto XII, vv. 11-15. … così era la discesa di quel burrone; e sull’orlo della parete spaccata stava sdraiata la vergogna di Creta, il Minotauro …",
+     "Canto IX, vv. 43-45. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni»."
     ]
    },
    {
@@ -2326,6 +2468,12 @@
       "32-305",
       "Bocca degli Abati, fra i traditori"
      ]
+    ],
+    "sp": [
+     "Dalla tomba scoperchiata esce dalla cintola in su (canto X, v. 33).",
+     "Il maestro cammina in basso, Dante sull’argine (canto XV).",
+     "Il papa è piantato a testa in giù nella roccia (canto XIX).",
+     "Dante gli tira i capelli per sapere il nome (canto XXXII)."
     ]
    },
    {
@@ -2350,6 +2498,12 @@
       "18-181",
       "Adulatori"
      ]
+    ],
+    "sp": [
+     "Il ramo spezzato parla e sanguina (canto XIII).",
+     "Capaneo sta disteso sotto le fiamme e non si piega (canto XIV).",
+     "Le cappe di piombo li costringono a camminare piano (canto XXIII).",
+     "Stanno in fondo a una fossa di sterco (canto XVIII)."
     ]
    },
    {
@@ -2382,6 +2536,14 @@
       "03-035",
       "«per cenni come augel per suo richiamo»"
      ]
+    ],
+    "sp": [
+     "Francesca racconta il bacio (canto V, v. 137).",
+     "Il Messo apre la porta di Dite (canto IX, v. 89).",
+     "Anteo si rialza dopo avere posato i due poeti (canto XXXI, v. 145).",
+     "Gaddo chiama Ugolino prima di morire (canto XXXIII, v. 69).",
+     "È l’ultimo verso della cantica (canto XXXIV, v. 139).",
+     "Le anime si gettano verso la barca come falchi richiamati dal padrone (canto III, v. 117)."
     ]
    },
    {
@@ -2482,7 +2644,20 @@
        "v"
       ]
      ]
-    }
+    },
+    "sp": [
+     "I diavoli lo mandano a trattare, «Vada Malacoda!» (v. 76). Malacoda mescola una notizia vera, il ponte crollato, e una falsa, un altro ponte ancora intero. Virgilio gli crede.",
+     "Al v. 7 Dante lo chiama «quella sozza imagine di froda». Ha «faccia d’uom giusto» (v. 10), corpo di serpente e una coda velenosa, come l’inganno, che si presenta bene e colpisce alla fine.",
+     "Paolo e Francesca leggevano «di Lancialotto come amor lo strinse» (v. 128). Lancillotto è il cavaliere che si innamora di Ginevra, la moglie di re Artù, e la loro storia assomiglia a quella dei due lettori.",
+     "È l’ultima delle quattro zone di Cocito, quella dei traditori dei benefattori (canto XXXIV). Le anime sono coperte dal ghiaccio per intero, come pagliuzze nel vetro.",
+     "È «la riviera del sangue in la qual bolle / qual che per vïolenza in altrui noccia» (vv. 47-48). Il nome Flegetonte arriva solo nel canto XIV, quando Virgilio spiega i fiumi dell’Inferno.",
+     "Gli altri dannati gridano «A Filippo Argenti!» (v. 61). Era un cavaliere fiorentino della famiglia degli Adimari, noto per la superbia e per gli scatti d’ira.",
+     "Bocca chiede «Or tu chi se’ che vai per l’Antenora» (v. 88). Il nome viene da Antenore, che nelle leggende medievali aprì Troia ai Greci.",
+     "Il nome «ignavi» viene dai commentatori. Dante li presenta al v. 36, «sanza ’nfamia e sanza lodo», e li mette prima dell’Acheronte, perché nella vita evitarono ogni scelta.",
+     "Dante lo chiama «l’infamïa di Creti» (v. 12). Nacque dall’unione di Pasifae con un toro, viveva nel Labirinto e fu ucciso da Teseo. Metà uomo e metà bestia, rappresenta la violenza.",
+     "«Lo ’mperador del doloroso regno» (v. 28). Il canto lo chiama anche Dite, Belzebù e Lucifero. Era l’angelo più bello, e adesso è un corpo immenso piantato nel ghiaccio.",
+     "Virgilio gli chiede un passaggio, e Anteo li lascia con leggerezza «al fondo che divora / Lucifero con Giuda» (vv. 142-143). È l’unico gigante libero dalle catene, perché non combatté contro gli dèi."
+    ]
    },
    {
     "id": "struttura.42",
@@ -2510,6 +2685,13 @@
       "Malebranche",
       "La bolgia dei barattieri"
      ]
+    ],
+    "sp": [
+     "È il traghettatore del primo fiume (canto III).",
+     "Graffia i golosi stesi nel fango (canto VI).",
+     "Il dio della ricchezza sorveglia chi l’ha usata male (canto VII).",
+     "Fanno il nido sui rami (canto XIII).",
+     "Il loro nome vuol dire «artigli malvagi» (canto XXI)."
     ]
    },
    {
@@ -2534,6 +2716,12 @@
       "Giudecca",
       "Da Giuda, che tradì Cristo"
      ]
+    ],
+    "sp": [
+     "Qui stanno i traditori dei parenti.",
+     "Qui stanno i traditori della patria e del partito.",
+     "Qui stanno i traditori degli ospiti.",
+     "Qui stanno i traditori dei benefattori."
     ]
    },
    {
@@ -2566,6 +2754,14 @@
       "Il centro della Terra",
       "Lungo il corpo di Lucifero"
      ]
+    ],
+    "sp": [
+     "Il barcaiolo crede di avere catturato un’anima (canto VIII).",
+     "I diavoli hanno chiuso la porta in faccia a Virgilio (canti VIII e IX).",
+     "È Nesso, che indica i tiranni lungo la riva (canto XII).",
+     "Virgilio lo chiama gettando la corda di Dante (canti XVI e XVII).",
+     "Virgilio lo convince promettendogli la fama (canto XXXI).",
+     "All’altezza dell’anca Virgilio si capovolge, e la discesa diventa salita (canto XXXIV)."
     ]
    },
    {
@@ -2615,7 +2811,8 @@
      "canto VIII",
      "canto XVIII",
      "canto XXXII"
-    ]
+    ],
+    "s": "Il viaggio passa da un confine all’altro. Dante supera una porta, tre fiumi, una città e un burrone prima di arrivare al ghiaccio."
    },
    {
     "id": "struttura.47",
@@ -2633,7 +2830,8 @@
      "palude",
      "sangue",
      "ghiaccio"
-    ]
+    ],
+    "s": "Nel canto XIV Virgilio spiega che i quattro fiumi nascono dalle lacrime del Veglio di Creta. È la stessa acqua che scende e cambia aspetto."
    },
    {
     "id": "struttura.48",
@@ -2670,6 +2868,14 @@
       "Gli scialacquatori",
       1
      ]
+    ],
+    "sp": [
+     "Re degli Unni, è immerso nel sangue fra i tiranni (canto XII).",
+     "Si è tolto la vita in carcere (canto XIII).",
+     "Sfida Giove con le parole (canto XIV).",
+     "Guadagnano senza lavorare, contro la regola data da Dio (canto XVII).",
+     "Signore ghibellino della Marca trevigiana, sta fra i tiranni (canto XII).",
+     "Distrussero i propri beni con furia, e Dante li mette accanto ai suicidi (canto XIII)."
     ]
    },
    {
@@ -2708,6 +2914,14 @@
       "Il conte Ugolino",
       1
      ]
+    ],
+    "sp": [
+     "Alessandro e Napoleone, fratelli, si uccisero a vicenda (canto XXXII).",
+     "A Montaperti tradì i guelfi fiorentini (canto XXXII).",
+     "Fece uccidere i parenti invitati a tavola (canto XXXIII).",
+     "Uccise Cesare, che lo aveva protetto (canto XXXIV).",
+     "Uccise il suocero Michele Zanche durante un banchetto (canto XXXIII).",
+     "Fu accusato di avere ceduto alcuni castelli di Pisa (canto XXXIII)."
     ]
    },
    {
@@ -2870,7 +3084,8 @@
     "a": [
      "Gerione",
      "gerione"
-    ]
+    ],
+    "s": "Gerione rappresenta la frode, con il viso di un uomo onesto e la coda velenosa. Nel canto XVII porta i due poeti in volo dal settimo all’ottavo cerchio."
    },
    {
     "id": "struttura.62",
@@ -2880,7 +3095,8 @@
     "a": [
      "Anteo",
      "anteo"
-    ]
+    ],
+    "s": "Anteo è l’unico gigante senza catene (canto XXXI). Prende i due poeti nel palmo della mano, si china e li lascia sul lago di Cocito."
    },
    {
     "id": "struttura.63",
@@ -2890,7 +3106,8 @@
     "a": [
      "natural burella",
      "burella"
-    ]
+    ],
+    "s": "Al v. 98 del canto XXXIV Dante la chiama «natural burella», un corridoio scavato dalla natura. Un ruscello lo percorre, e il suo suono guida i due poeti verso l’uscita."
    },
    {
     "id": "struttura.64",
@@ -2949,7 +3166,8 @@
       "Roma",
       "ignavi"
      ]
-    ]
+    ],
+    "s": "Lo racconta Virgilio alla fine del canto XXXIV. La caduta di Lucifero spiega insieme la forma dell’Inferno e la nascita della montagna del Purgatorio."
    }
   ]
  },
@@ -3675,7 +3893,8 @@
      "san Bernardo",
      "bernardo",
      "Bernardo di Chiaravalle"
-    ]
+    ],
+    "s": "San Bernardo di Chiaravalle, monaco del XII secolo, prende il posto di Beatrice nell’ultima parte del *Paradiso*. Prega Maria perché Dante possa vedere Dio."
    },
    {
     "id": "commedia.27",
@@ -3686,7 +3905,8 @@
      "Boccaccio",
      "boccaccio",
      "Giovanni Boccaccio"
-    ]
+    ],
+    "s": "Boccaccio usa l’aggettivo nel suo libro sulla vita di Dante, alla metà del Trecento. «Divina» entra nel titolo a stampa solo nel 1555, a Venezia."
    },
    {
     "id": "commedia.28",
@@ -3696,7 +3916,8 @@
     "a": [
      "la terzina",
      "terzina"
-    ]
+    ],
+    "s": "La terzina ha tre endecasillabi con rima incatenata, ABA BCB CDC. Il verso centrale prepara la rima della terzina che segue, e il racconto va avanti senza fermarsi."
    },
    {
     "id": "commedia.29",
@@ -3706,7 +3927,8 @@
     "a": [
      "l'allegoria",
      "allegoria"
-    ]
+    ],
+    "s": "La selva è un bosco e insieme lo smarrimento morale, il colle è un colle e insieme la salvezza. I lettori medievali erano abituati a cercare più significati nello stesso testo."
    },
    {
     "id": "commedia.30",
@@ -3726,6 +3948,11 @@
       "San Bernardo",
       "La contemplazione di Dio"
      ]
+    ],
+    "sp": [
+     "Porta Dante attraverso l’Inferno e il Purgatorio, fin dove arriva la ragione.",
+     "Lo accoglie in cima al Purgatorio e lo guida nei cieli.",
+     "Lo accompagna davanti a Dio e prega Maria per lui."
     ]
    },
    {
@@ -3772,7 +3999,8 @@
      "baciata",
      "trentatré",
      "settenari"
-    ]
+    ],
+    "s": "Le tre cantiche hanno trentaquattro, trentatré e trentatré canti. Il tre ricorda la Trinità, e cento è il numero della perfezione."
    },
    {
     "id": "commedia.32",
@@ -3872,7 +4100,20 @@
        "v"
       ]
      ]
-    }
+    },
+    "sp": [
+     "La terzina ha tre endecasillabi con rima incatenata, ABA BCB CDC. Il verso centrale prepara la rima della terzina che segue, e il racconto va avanti senza fermarsi.",
+     "La selva è un bosco e insieme lo smarrimento morale, il colle è un colle e insieme la salvezza. I lettori medievali erano abituati a cercare più significati nello stesso testo.",
+     "San Bernardo di Chiaravalle, monaco del XII secolo, prende il posto di Beatrice nell’ultima parte del *Paradiso*. Prega Maria perché Dante possa vedere Dio.",
+     "Cocito occupa tutto il nono cerchio. Il vento delle ali di Lucifero lo gela, e i traditori stanno chiusi nel ghiaccio in modi diversi secondo la zona.",
+     "Il notaio Giacomo da Lentini lo creò alla corte di Federico II. Ha due quartine e due terzine di endecasillabi, e da ottocento anni i poeti lo usano ancora.",
+     "È l’ultima delle quattro zone di Cocito, quella dei traditori dei benefattori (canto XXXIV). Le anime sono coperte dal ghiaccio per intero, come pagliuzze nel vetro.",
+     "La canzone di Guinizzelli comincia con «Al cor gentil rempaira sempre amore». La gentilezza sta nell’animo e non dipende dalla famiglia. Francesca riprende l’idea nel canto V.",
+     "Alla corte di Federico II, fra il 1230 e il 1266, funzionari e notai scrivono d’amore in volgare siciliano. È la prima scuola di poesia italiana.",
+     "Boccaccio usa l’aggettivo nel suo libro sulla vita di Dante, alla metà del Trecento. «Divina» entra nel titolo a stampa solo nel 1555, a Venezia.",
+     "Minosse sta all’entrata del secondo cerchio (canto V). Ascolta la confessione delle anime e avvolge la coda tante volte quanti sono i cerchi che devono scendere.",
+     "Le mura di Dite dividono l’alto Inferno dal basso (canti VIII e IX). Fuori stanno gli incontinenti, dentro chi ha scelto il male con la volontà."
+    ]
    }
   ]
  },
@@ -5534,7 +5775,8 @@
     "a": [
      "Ravenna",
      "ravenna"
-    ]
+    ],
+    "s": "Dante passò gli ultimi anni alla corte di Guido Novello da Polenta e morì a Ravenna nel settembre del 1321. La tomba è ancora lì, vicino alla chiesa di San Francesco."
    },
    {
     "id": "vita.29",
@@ -5544,7 +5786,8 @@
     "a": [
      "priorato",
      "priore"
-    ]
+    ],
+    "s": "I priori erano i sei magistrati al governo di Firenze, e restavano in carica due mesi. Dante lo fu dal 15 giugno al 15 agosto 1300, e in una lettera scrisse che da lì erano cominciate tutte le sue disgrazie."
    },
    {
     "id": "vita.30",
@@ -5554,7 +5797,8 @@
     "a": [
      "Campaldino",
      "campaldino"
-    ]
+    ],
+    "s": "L’11 giugno 1289 Firenze sconfisse i ghibellini di Arezzo. Dante, a ventiquattro anni, combatté fra i cavalieri della prima fila. Un ricordo della battaglia torna nel canto XXII."
    },
    {
     "id": "vita.31",
@@ -5565,7 +5809,8 @@
      "Donati",
      "donati",
      "Gemma Donati"
-    ]
+    ],
+    "s": "Si chiamava Gemma Donati. Il contratto di matrimonio risale al 1277, quando Dante aveva circa dodici anni. I Donati guidavano i Neri, la parte che poi lo mandò in esilio."
    },
    {
     "id": "vita.32",
@@ -5575,7 +5820,8 @@
     "a": [
      "Bonifacio VIII",
      "bonifacio"
-    ]
+    ],
+    "s": "Bonifacio VIII mandò a Firenze Carlo di Valois, che aprì la strada ai Neri. Dante gli prepara un posto fra i simoniaci nel canto XIX, quando il papa è ancora vivo."
    },
    {
     "id": "vita.33",
@@ -5599,7 +5845,8 @@
      "1302",
      "1315",
      "1321"
-    ]
+    ],
+    "s": "Fra il priorato e la condanna passano meno di due anni. L’esilio dura quasi venti anni, un terzo della vita di Dante, e in quel tempo nasce la *Commedia*."
    },
    {
     "id": "vita.34",
@@ -5645,7 +5892,8 @@
      "Verona",
      "neri",
      "eresia"
-    ]
+    ],
+    "s": "A Firenze chi era di famiglia nobile entrava in politica solo con l’iscrizione a una corporazione. La baratteria era l’accusa di avere usato la carica per arricchirsi."
    },
    {
     "id": "vita.35",
@@ -5673,6 +5921,13 @@
       "Arrigo VII",
       "L’imperatore in cui Dante sperò"
      ]
+    ],
+    "sp": [
+     "Dante la vede la prima volta a nove anni. Nella *Commedia* tornerà come guida.",
+     "Dante, da priore, votò il confino dei capi delle due parti, e fra loro c’era l’amico.",
+     "Mandò Carlo di Valois a Firenze e trattenne Dante a Roma.",
+     "Dante gli dedica il *Paradiso*.",
+     "La sua morte, nel 1313, chiude le speranze di ritorno."
     ]
    },
    {
@@ -5709,6 +5964,14 @@
       "Rientrarono con Carlo di Valois nel 1301",
       1
      ]
+    ],
+    "sp": [
+     "Vieri de’ Cerchi guidava i Bianchi. Erano mercanti e banchieri diventati ricchi da poco.",
+     "Corso Donati guidava i Neri. Era una famiglia antica, e la moglie di Dante ne faceva parte.",
+     "Fu condannato quando i Neri presero il potere.",
+     "I Neri cercarono l’appoggio del papa per vincere a Firenze.",
+     "I Bianchi temevano che il papa comandasse in città.",
+     "Carlo di Valois entrò il 1° novembre 1301, e con lui rientrarono i Neri esiliati."
     ]
    },
    {
@@ -5793,7 +6056,18 @@
        "v"
       ]
      ]
-    }
+    },
+    "sp": [
+     "I priori erano i sei magistrati al governo di Firenze, e restavano in carica due mesi. Dante lo fu dal 15 giugno al 15 agosto 1300, e in una lettera scrisse che da lì erano cominciate tutte le sue disgrazie.",
+     "Nel *Convivio* Dante offre un banchetto di sapere a chi non ha potuto studiare. Le canzoni sono le vivande e il commento in volgare è il pane. L’opera resta incompiuta al quarto trattato.",
+     "L’11 giugno 1289 Firenze sconfisse i ghibellini di Arezzo. Dante, a ventiquattro anni, combatté fra i cavalieri della prima fila. Un ricordo della battaglia torna nel canto XXII.",
+     "Le rime petrose parlano di una donna fredda come la pietra. La lingua si fa aspra, piena di suoni duri e di parole rare. Dante riuserà quei suoni nel fondo dell’Inferno.",
+     "Cangrande della Scala, signore di Verona, ospitò Dante. L’*Epistola XIII* gli dedica il *Paradiso* e spiega come leggere il poema. Gli studiosi discutono se sia tutta di Dante.",
+     "Bonifacio VIII mandò a Firenze Carlo di Valois, che aprì la strada ai Neri. Dante gli prepara un posto fra i simoniaci nel canto XIX, quando il papa è ancora vivo.",
+     "La *Vita nova* unisce poesie e prosa e racconta l’amore per Beatrice, dal primo incontro alla promessa di scrivere ancora di lei. Fu composta fra il 1293 e il 1295.",
+     "Si chiamava Gemma Donati. Il contratto di matrimonio risale al 1277, quando Dante aveva circa dodici anni. I Donati guidavano i Neri, la parte che poi lo mandò in esilio.",
+     "Dante passò gli ultimi anni alla corte di Guido Novello da Polenta e morì a Ravenna nel settembre del 1321. La tomba è ancora lì, vicino alla chiesa di San Francesco."
+    ]
    },
    {
     "id": "vita.38",
@@ -5821,6 +6095,13 @@
       "Lapo Gianni",
       "Il poeta invitato sulla barca incantata insieme a Guido"
      ]
+    ],
+    "sp": [
+     "Dante gli dedica la *Vita nova*. Nel canto X è il padre a cercarlo.",
+     "I due si ritrovano nel *Purgatorio*, fra i golosi.",
+     "Canta una canzone di Dante, e le anime si fermano ad ascoltare (*Purgatorio* II).",
+     "Sta seduto all’ombra con la testa fra le ginocchia (*Purgatorio* IV).",
+     "Il sonetto è «Guido, i’ vorrei che tu e Lapo ed io»."
     ]
    },
    {
@@ -5901,7 +6182,8 @@
      "1311",
      "1315",
      "1321"
-    ]
+    ],
+    "s": "Dopo la Lastra Dante si allontana dagli altri esuli. Da quel momento vive presso i signori che lo ospitano e lavora per loro come segretario e ambasciatore."
    },
    {
     "id": "vita.42",
@@ -5925,7 +6207,8 @@
      "1° novembre 1301",
      "27 gennaio 1302",
      "10 marzo 1302"
-    ]
+    ],
+    "s": "In meno di due anni una rissa diventa una guerra fra partiti. Quando Carlo di Valois apre la porta ai Neri, Dante è a Roma come ambasciatore e viene condannato da assente."
    },
    {
     "id": "vita.43",
@@ -5945,7 +6228,8 @@
      "1677",
      "1865",
      "1944-1945"
-    ]
+    ],
+    "s": "Ravenna rifiutò sempre di restituire Dante a Firenze. Nel 1519 i messi del papa trovarono l’arca vuota, perché i frati francescani avevano nascosto le ossa."
    },
    {
     "id": "vita.44",
@@ -5981,6 +6265,14 @@
       "Il fabbro a cui butta in strada gli attrezzi",
       1
      ]
+    ],
+    "sp": [
+     "Si legge nei registri della corporazione.",
+     "È scritta nella sentenza del 27 gennaio 1302.",
+     "L’atto porta la data del 6 ottobre 1306 e il nome di Dante.",
+     "Lo racconta Boccaccio, che non conobbe Dante.",
+     "Anche questa storia viene da Boccaccio.",
+     "È una novella di Franco Sacchetti, scritta decenni dopo."
     ]
    },
    {
@@ -6013,6 +6305,13 @@
       "Deve all’altro la reverenza di un figlio",
       1
      ]
+    ],
+    "sp": [
+     "Nella *Monarchia* il papa si occupa della vita dopo la morte.",
+     "L’imperatore si occupa della vita terrena.",
+     "I ghibellini erano il partito dell’Impero.",
+     "I guelfi erano il partito del papa.",
+     "È l’immagine con cui si chiude la *Monarchia*. I due poteri restano distinti, e il rispetto li lega."
     ]
    },
    {
@@ -6229,7 +6528,8 @@
      "Brunetto Latini",
      "brunetto",
      "ser Brunetto"
-    ]
+    ],
+    "s": "Brunetto Latini era notaio, politico e scrittore. Dante gli riconosce di avergli insegnato «come l’uom s’etterna» (canto XV, v. 85), cioè come si diventa immortali con le opere."
    },
    {
     "id": "vita.60",
@@ -6241,7 +6541,8 @@
      "arrigo",
      "Enrico VII",
      "enrico"
-    ]
+    ],
+    "s": "Arrigo VII di Lussemburgo scese in Italia nel 1310 per riportare la pace e l’autorità dell’Impero. Morì nel 1313 vicino a Siena, e con lui finì la speranza di Dante di rientrare a Firenze."
    },
    {
     "id": "vita.61",
@@ -6251,7 +6552,8 @@
     "a": [
      "Cacciaguida",
      "cacciaguida"
-    ]
+    ],
+    "s": "Cacciaguida è il trisavolo di Dante. Nei canti XV-XVII del *Paradiso* racconta la Firenze antica e gli annuncia l’esilio con parole chiare."
    },
    {
     "id": "vita.62",
@@ -6261,7 +6563,8 @@
     "a": [
      "Libro del Chiodo",
      "chiodo"
-    ]
+    ],
+    "s": "Si dice che il registro prenda il nome dal chiodo della sua copertina. Raccoglie le condanne contro i ribelli di Firenze, e fra queste ci sono le due sentenze contro Dante del 1302."
    },
    {
     "id": "vita.63",
@@ -6324,7 +6627,8 @@
       "eresia",
       "Arrigo"
      ]
-    ]
+    ],
+    "s": "Firenze offrì l’amnistia in cambio di una multa e di una cerimonia umiliante. Dante rispose che avrebbe trovato un’altra strada, degna del suo nome."
    }
   ]
  },
@@ -7386,7 +7690,8 @@
      "Vita nova",
      "vitanova",
      "Vita nuova"
-    ]
+    ],
+    "s": "La *Vita nova* unisce poesie e prosa e racconta l’amore per Beatrice, dal primo incontro alla promessa di scrivere ancora di lei. Fu composta fra il 1293 e il 1295."
    },
    {
     "id": "opere.9",
@@ -7396,7 +7701,8 @@
     "a": [
      "Convivio",
      "convivio"
-    ]
+    ],
+    "s": "Nel *Convivio* Dante offre un banchetto di sapere a chi non ha potuto studiare. Le canzoni sono le vivande e il commento in volgare è il pane. L’opera resta incompiuta al quarto trattato."
    },
    {
     "id": "opere.10",
@@ -7407,7 +7713,8 @@
      "Cangrande",
      "cangrande",
      "Cangrande della Scala"
-    ]
+    ],
+    "s": "Cangrande della Scala, signore di Verona, ospitò Dante. L’*Epistola XIII* gli dedica il *Paradiso* e spiega come leggere il poema. Gli studiosi discutono se sia tutta di Dante."
    },
    {
     "id": "opere.11",
@@ -7418,7 +7725,8 @@
      "petrose",
      "petrose",
      "rime petrose"
-    ]
+    ],
+    "s": "Le rime petrose parlano di una donna fredda come la pietra. La lingua si fa aspra, piena di suoni duri e di parole rare. Dante riuserà quei suoni nel fondo dell’Inferno."
    },
    {
     "id": "opere.12",
@@ -7450,6 +7758,14 @@
       "Commedia",
       "Un viaggio nei tre regni dell’aldilà"
      ]
+    ],
+    "sp": [
+     "È il primo libro di Dante, scritto dopo la morte di Beatrice.",
+     "Il titolo vuol dire banchetto. Doveva avere quindici trattati, e ne restano quattro.",
+     "È scritto in latino, perché si rivolge ai dotti.",
+     "Dante difende l’autonomia dell’imperatore.",
+     "Ne restano tredici, tutte in latino.",
+     "Inferno, Purgatorio e Paradiso, in cento canti."
     ]
    },
    {
@@ -7496,7 +7812,8 @@
      "Epistole",
      "fiorentino",
      "re"
-    ]
+    ],
+    "s": "Dante sceglie la lingua secondo il pubblico. Usa il volgare per raggiungere più persone, il latino per discutere con i dotti."
    },
    {
     "id": "opere.14",
@@ -7536,6 +7853,15 @@
       "Epistole",
       1
      ]
+    ],
+    "sp": [
+     "Il racconto d’amore si rivolge anche alle donne, che di solito non leggevano il latino.",
+     "Dante vuole raggiungere chi non ha potuto studiare.",
+     "È la scelta che i dotti gli rimproverano.",
+     "Sono poesie, scritte lungo tutta la vita.",
+     "Difende il volgare in latino, per convincere i dotti.",
+     "È un trattato politico per tutta l’Europa colta.",
+     "Il latino era la lingua delle lettere ufficiali."
     ]
    },
    {
@@ -7560,6 +7886,12 @@
       "Egloghe",
       "Latino, versi con pastori"
      ]
+    ],
+    "sp": [
+     "La prosa racconta e spiega le poesie.",
+     "Ogni terzina è legata alla seguente dalla rima.",
+     "Ogni libro risponde a una domanda.",
+     "Dante risponde nello stile di Virgilio a Giovanni del Virgilio."
     ]
    },
    {
@@ -7588,6 +7920,13 @@
       "De vulgari eloquentia",
       "La lingua di Adamo, corretta"
      ]
+    ],
+    "sp": [
+     "Alla fine della *Vita nova* Dante promette di dire di lei quello che non fu mai detto di nessuna.",
+     "Dante chiede «rime aspre e chiocce» per il ghiaccio di Cocito.",
+     "I due dannati si scambiano insulti come nei sonetti (canto XXX).",
+     "Il papa e l’imperatore illuminano due strade diverse (*Purgatorio* XVI).",
+     "Nel trattato la prima lingua era rimasta uguale. Nel *Paradiso* Adamo dice che era già cambiata."
     ]
    },
    {
@@ -7616,6 +7955,13 @@
       "Ai cardinali italiani",
       "Per chiedere un papa che torni a Roma"
      ]
+    ],
+    "sp": [
+     "È una lettera del 1311. Dante teme che l’imperatore perda tempo in Lombardia.",
+     "È del 1311, e comincia rivolgendosi agli «scelleratissimi Fiorentini».",
+     "È del 1315. Tornare voleva dire presentarsi in chiesa come un penitente.",
+     "Spiega anche i diversi significati del poema.",
+     "È del 1314, dopo la morte di Clemente V, che aveva portato la sede del papato in Francia."
     ]
    },
    {
@@ -7640,6 +7986,12 @@
       "Curiale",
       "Segue le regole della corte"
      ]
+    ],
+    "sp": [
+     "Come una luce, dà valore a chi lo usa.",
+     "La porta gira sul cardine, le parlate girano intorno a questa lingua.",
+     "*Aula* in latino è la reggia. L’Italia non ne ha una.",
+     "*Curia* è la corte, e anche il tribunale più alto."
     ]
    },
    {
@@ -7660,6 +8012,11 @@
       "Terzo",
       "Se il potere dell’imperatore dipende dal papa"
      ]
+    ],
+    "sp": [
+     "Dante risponde di sì, perché solo un’autorità unica garantisce la pace.",
+     "Dante richiama la storia di Roma e la volontà di Dio.",
+     "Dante risponde di no. Tutti e due i poteri vengono da Dio."
     ]
    },
    {
@@ -7684,7 +8041,8 @@
      "cap. XVIII",
      "cap. XXVIII",
      "cap. XLII"
-    ]
+    ],
+    "s": "Il libro segue una crescita. Dante cerca il saluto, lo perde e scopre che gli basta lodare Beatrice. Dopo la morte di lei promette un’opera nuova."
    },
    {
     "id": "opere.21",
@@ -7702,7 +8060,8 @@
      "1296 circa",
      "1304-1307",
      "1320"
-    ]
+    ],
+    "s": "La *Vita nova* chiude la giovinezza e le petrose provano uno stile duro. Il *Convivio* appartiene all’esilio, la *Questio* è una lezione tenuta a Verona un anno prima della morte."
    },
    {
     "id": "opere.22",
@@ -7738,6 +8097,14 @@
       "Suoni aspri e parole rare",
       1
      ]
+    ],
+    "sp": [
+     "Il saluto di Beatrice è anche salvezza.",
+     "Il nome delle rime viene da qui.",
+     "Il corpo del poeta reagisce alla presenza di lei.",
+     "Vorrebbe afferrarla per i capelli, in *Così nel mio parlar voglio esser aspro*.",
+     "È la lingua dello Stilnovo.",
+     "I suoni torneranno nel canto XXXII dell’*Inferno*."
     ]
    },
    {
@@ -7774,6 +8141,14 @@
       "Racconta la torre di Babele",
       1
      ]
+    ],
+    "sp": [
+     "Si rivolge a chi non sa il latino.",
+     "Si rivolge ai dotti, che disprezzano il volgare.",
+     "Le canzoni sono le vivande, il commento è il pane.",
+     "Nessuna gli sembra abbastanza alta.",
+     "Per Dante la nobiltà dipende dalla virtù, non dalla famiglia.",
+     "Da Babele viene la divisione delle lingue."
     ]
    },
    {
@@ -7995,7 +8370,8 @@
     "a": [
      "Arnaut Daniel",
      "arnaut"
-    ]
+    ],
+    "s": "Arnaut Daniel inventò la sestina, che Dante imitò nelle petrose. Nel canto XXVI del *Purgatorio* lo incontra e lo fa parlare in provenzale."
    },
    {
     "id": "opere.39",
@@ -8005,7 +8381,8 @@
     "a": [
      "Forese Donati",
      "forese"
-    ]
+    ],
+    "s": "Forese era un cugino lontano della moglie di Dante. I sei sonetti della tenzone sono pieni di accuse pesanti. Nel *Purgatorio* i due si ritrovano con affetto, fra i golosi."
    },
    {
     "id": "opere.40",
@@ -8016,7 +8393,8 @@
      "Beatrice",
      "beatrice",
      "Bice"
-    ]
+    ],
+    "s": "Beatrice, che la tradizione riconosce in Bice Portinari, muore nel 1290. Nella *Vita nova* è la donna che dà salvezza con il saluto, nella *Commedia* diventa la guida del Paradiso."
    },
    {
     "id": "opere.41",
@@ -8026,7 +8404,8 @@
     "a": [
      "Giovanni del Virgilio",
      "del Virgilio"
-    ]
+    ],
+    "s": "Giovanni del Virgilio lo invitò a scrivere un poema in latino per ottenere la corona di poeta. Dante rispose con due egloghe, in versi latini, e difese la scelta del volgare."
    },
    {
     "id": "opere.42",
@@ -8085,7 +8464,8 @@
       "sette",
       "lode"
      ]
-    ]
+    ],
+    "s": "Il nove torna in tutto il libro, perché per Dante Beatrice è legata al numero dei miracoli. Diciotto è due volte nove."
    }
   ]
  },
@@ -8858,7 +9238,8 @@
     "a": [
      "il senhal",
      "senhal"
-    ]
+    ],
+    "s": "Il senhal protegge il nome della donna, che di solito era sposata. Il trovatore la chiama con un soprannome, come «Bel Vezer». Il segreto è una regola dell’amor cortese."
    },
    {
     "id": "prima.21",
@@ -8868,7 +9249,8 @@
     "a": [
      "Federico II",
      "federico"
-    ]
+    ],
+    "s": "Alla corte di Federico II, fra il 1230 e il 1266, funzionari e notai scrivono d’amore in volgare siciliano. È la prima scuola di poesia italiana."
    },
    {
     "id": "prima.22",
@@ -8879,7 +9261,8 @@
      "gentil",
      "gentile",
      "gentile"
-    ]
+    ],
+    "s": "La canzone di Guinizzelli comincia con «Al cor gentil rempaira sempre amore». La gentilezza sta nell’animo e non dipende dalla famiglia. Francesca riprende l’idea nel canto V."
    },
    {
     "id": "prima.23",
@@ -8889,7 +9272,8 @@
     "a": [
      "il sonetto",
      "sonetto"
-    ]
+    ],
+    "s": "Il notaio Giacomo da Lentini lo creò alla corte di Federico II. Ha due quartine e due terzine di endecasillabi, e da ottocento anni i poeti lo usano ancora."
    },
    {
     "id": "prima.24",
@@ -8909,7 +9293,8 @@
      "intorno al 1270",
      "1293-1295",
      "dal 1306"
-    ]
+    ],
+    "s": "La poesia d’amore viaggia da sud a nord. Dalla Provenza passa alla Sicilia, poi a Bologna e a Firenze. Dante eredita tutto e lo porta oltre."
    },
    {
     "id": "prima.25",
@@ -8933,6 +9318,12 @@
       "Vita nova",
       "Una donna da lodare senza chiedere ricompensa"
      ]
+    ],
+    "sp": [
+     "Il poeta usa le parole della società feudale, in cui il vassallo giura fedeltà al signore.",
+     "Giacomo da Lentini spiega come l’amore nasce dallo sguardo.",
+     "Guinizzelli e poi Dante la avvicinano a un angelo.",
+     "Dopo il saluto negato, Dante trova la felicità nella lode."
     ]
    },
    {
@@ -8979,7 +9370,8 @@
      "Cavalcanti",
      "romanzo",
      "nobile"
-    ]
+    ],
+    "s": "Ogni scuola prende qualcosa dalla precedente. I Siciliani lasciano la musica e inventano il sonetto, Guinizzelli sposta la nobiltà dalla famiglia al cuore."
    },
    {
     "id": "prima.27",
@@ -9024,6 +9416,16 @@
       "L’invenzione del sonetto",
       1
      ]
+    ],
+    "sp": [
+     "È il soprannome segreto della donna.",
+     "Notaio alla corte di Federico II, inventò il sonetto.",
+     "Per Guinizzelli amore e cuore gentile stanno sempre insieme.",
+     "Alla sua corte si scriveva in volgare siciliano.",
+     "È la lingua del sud della Francia, detta anche provenzale.",
+     "Bolognese, Dante lo chiama padre nel *Purgatorio*.",
+     "È l’immagine della canzone *Al cor gentil*.",
+     "È opera di Giacomo da Lentini."
     ]
    }
   ]

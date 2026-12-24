@@ -1156,7 +1156,7 @@
    "l": 1,
    "q": "Dante parla direttamente con Ulisse.",
    "a": 0,
-   "s": "Parla Virgilio, «Lascia parlare a me» (v. 73)."
+   "s": "Parla Virgilio, «Lascia parlare a me» (v. 73). Lascia che parli io, che ho capito quello che vuoi; perché loro, che furono greci, forse si mostrerebbero restii alle tue parole."
   },
   {
    "id": "c26.15",
@@ -1164,7 +1164,7 @@
    "l": 1,
    "q": "Ulisse aveva con sé molti giovani marinai.",
    "a": 0,
-   "s": "I compagni erano pochi, e «vecchi e tardi» (v. 106) come lui."
+   "s": "I compagni erano pochi, e «vecchi e tardi» (v. 106) come lui. Io e i compagni eravamo vecchi e lenti, quando arrivammo a quello stretto dove Ercole mise i suoi segnali di confine …"
   },
   {
    "id": "c26.16",
@@ -1209,7 +1209,7 @@
    "l": 1,
    "q": "In quale bolgia si trovano i consiglieri fraudolenti?",
    "a": 8,
-   "s": "«Tutta risplendea / l’ottava bolgia» (vv. 31-32)."
+   "s": "«Tutta risplendea / l’ottava bolgia» (vv. 31-32). … di altrettante fiamme risplendeva tutta l’ottava bolgia, come notai appena fui nel punto da cui si vedeva il fondo."
   },
   {
    "id": "c26.19",
@@ -1219,7 +1219,8 @@
    "a": [
     "Diomede",
     "diomede"
-   ]
+   ],
+   "s": "«Là dentro si martira / Ulisse e Dïomede» (vv. 55-56). Hanno ingannato insieme e insieme bruciano. La punta più alta della fiamma è Ulisse, che parla."
   },
   {
    "id": "c26.20",
@@ -1230,7 +1231,8 @@
     "la semenza",
     "semenza",
     "vostra semenza"
-   ]
+   ],
+   "s": "«Considerate la vostra semenza» (v. 118). Ulisse ricorda ai compagni che sono uomini, nati per cercare virtù e conoscenza, e li convince a superare le colonne d’Ercole."
   },
   {
    "id": "c26.21",
@@ -1240,7 +1242,8 @@
    "a": [
     "il cavallo",
     "cavallo"
-   ]
+   ],
+   "s": "Virgilio ricorda «l’agguato del caval» (v. 59). Dentro il cavallo c’erano i soldati greci. L’inganno fece cadere Troia, e dalla porta aperta uscì Enea, da cui nacque Roma."
   },
   {
    "id": "c26.22",
@@ -1266,7 +1269,8 @@
     "vv. 85-111",
     "vv. 112-123",
     "vv. 124-142"
-   ]
+   ],
+   "s": "Dante si rivolge con amarezza a Firenze, che ha tanti cittadini fra i ladri. L’ottava bolgia brilla di fiamme, come una valle piena di lucciole. In ogni fiamma c’è un consigliere fraudolento. In una fiamma con due punte stanno Ulisse e Diomede. Virgilio chiede a Ulisse come morì, e lui racconta l’ultimo viaggio. Vecchio, con pochi compagni, passò le colonne d’Ercole e spronò i suoi con un breve discorso. Dopo cinque mesi videro una montagna altissima, e un vortice li affondò."
   },
   {
    "id": "c26.23",
@@ -1313,7 +1317,8 @@
     "Gaeta",
     "morta",
     "atteso"
-   ]
+   ],
+   "s": "*Parafrasi.* ‘Fratelli’, dissi, ‘che attraverso centomila pericoli siete arrivati all’estremo occidente, a questa veglia così breve dei nostri sensi, a quel poco di vita che ci rimane, non vogliate negare l’esperienza, seguendo il sole, del mondo senza abitanti. Pensate alla vostra origine: non siete stati creati per vivere come bestie, ma per inseguire la virtù e la conoscenza’."
   },
   {
    "id": "c26.24",
@@ -1358,7 +1363,8 @@
     "atteso",
     "riguardi",
     "levorsi"
-   ]
+   ],
+   "s": "*Parafrasi.* Noi ci rallegrammo, e la gioia diventò presto pianto; perché dalla nuova terra nacque un vortice di vento, che colpì la nave sul davanti. Tre volte la fece girare insieme a tutte le acque; alla quarta fece alzare la poppa in su e andare la prua in giù, come volle qualcun altro, Dio, finché il mare non si fu richiuso sopra di noi."
   },
   {
    "id": "c26.25",
@@ -1402,7 +1408,8 @@
     "priego",
     "loco",
     "degna"
-   ]
+   ],
+   "s": "*Parafrasi.* Sii contenta, Firenze, perché la tua grandezza batte le ali su terre e mari, e perfino all’Inferno si sente dappertutto il tuo nome! Fra i ladri trovai cinque tuoi cittadini di un tale rango che me ne vergogno, e tu non ne guadagni un grande onore."
   },
   {
    "id": "c26.26",
@@ -1446,7 +1453,8 @@
     "sola",
     "degna",
     "esperto"
-   ]
+   ],
+   "s": "*Parafrasi.* Ma se verso il mattino si sogna il vero, fra poco tempo proverai quello che Prato, per non dire altri, desidera per te. E se fosse già successo, non sarebbe troppo presto. Magari fosse così, visto che deve succedere! Più invecchio, infatti, più mi peserà."
   },
   {
    "id": "c26.27",
@@ -1489,7 +1497,13 @@
     "alto passo"
    ],
    "a": 52,
-   "b": 60
+   "b": 60,
+   "vd": [
+    26,
+    52,
+    60
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c26.28",
@@ -1532,7 +1546,13 @@
     "frati"
    ],
    "a": 82,
-   "b": 90
+   "b": 90,
+   "vd": [
+    26,
+    82,
+    90
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c26.29",
@@ -1557,7 +1577,14 @@
      "Riuscirono a vincere dentro di me il desiderio bruciante che ebbi di conoscere il mondo, e i vizi e le virtù degli uomini;"
     ]
    ],
-   "s": "I versi sono 28-30, 73-75, 94-96, 97-99."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… nell’ora in cui la mosca lascia il posto (*cede*) alla zanzara, quante lucciole giù per la valle (*vallea*), forse proprio dove vendemmia e ara …",
+    "Lascia che parli io, che ho capito (*concetto*) quello che vuoi; perché loro, che furono greci, forse si mostrerebbero restii (*schivi*) alle tue parole.",
+    "… né la tenerezza (*dolcezza*) per mio figlio, né il rispetto (*pieta*) per il vecchio padre, né l’amore dovuto (*debito*), che avrebbe fatto felice Penelope …",
+    "… riuscirono a vincere dentro di me il desiderio bruciante (*ardore*) che ebbi di conoscere il mondo (*del mondo esperto*), e i vizi e le virtù (*valore*) degli uomini …"
+   ]
   },
   {
    "id": "c26.30",
@@ -1578,7 +1605,15 @@
     "vv. 133-135",
     "vv. 136-138"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «volo». La terzina dopo riprende la rima con «polo» e «suolo».",
+    "Il verso centrale finisce con «basso». La terzina dopo riprende la rima con «casso» e «passo».",
+    "Il verso centrale finisce con «luna». La terzina dopo riprende la rima con «bruna» e «alcuna».",
+    "Il verso centrale finisce con «tanto». La terzina dopo riprende la rima con «pianto» e «canto».",
+    "Riprende con «pianto» e «canto» la rima lasciata dal verso centrale della terzina prima, «tanto»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c26.31",
@@ -1644,6 +1679,13 @@
      "_come fosse la lingua_ che parlasse, (v. 89)",
      "Similitudine"
     ]
+   ],
+   "sp": [
+    "Il complimento è una condanna, e la fama di Firenze arriva fino all’Inferno.",
+    "Virgilio ripete la formula del merito, e la seconda volta la corregge con modestia.",
+    "«Non vogliate negar» è un invito gentile, e nasconde un ordine.",
+    "È il sole, nel periodo in cui le giornate sono più lunghe.",
+    "La punta del fuoco si muove come una lingua, e la lingua era stata lo strumento della colpa."
    ]
   },
   {
@@ -1664,6 +1706,11 @@
      "«folle volo» (v. 125)",
      "la navigazione oltre le colonne d’Ercole"
     ]
+   ],
+   "sp": [
+    "Oggi si cita quando una città o un paese si distingue in negativo.",
+    "Oggi si cita per difendere lo studio, la ricerca, la dignità umana.",
+    "Oggi indica un’impresa temeraria, quasi sempre finita male."
    ]
   },
   {
@@ -1679,7 +1726,7 @@
    ],
    "a": 2,
    "im": "26-245",
-   "s": "Canto XXVI, vv. 46-48."
+   "s": "Canto XXVI, vv. 46-48. E la guida, che mi vide così attento, disse: «Gli spiriti stanno dentro i fuochi; ciascuno è fasciato da ciò che lo brucia»."
   },
   {
    "id": "c26.37",
@@ -1779,7 +1826,20 @@
       "v"
      ]
     ]
-   }
+   },
+   "sp": [
+    "Il ladro brucia e si ricompone come «la fenice more e poi rinasce, / quando al cinquecentesimo anno appressa» (vv. 107-108). Dante prende l’immagine da Ovidio.",
+    "Guido lo chiama «lo principe d’i novi Farisei» (v. 85). Il papa voleva sapere come prendere Palestrina, la fortezza dei Colonna, e gli promise l’assoluzione prima del peccato.",
+    "«Dimmi se Romagnuoli han pace o guerra» (v. 28). Guido era di Montefeltro e aveva combattuto a lungo in quella terra. Dante risponde passando in rassegna le città, una per terzina.",
+    "«Là dentro si martira / Ulisse e Dïomede» (vv. 55-56). Hanno ingannato insieme e insieme bruciano. La punta più alta della fiamma è Ulisse, che parla.",
+    "«L’opere mie / non furon leonine, ma di volpe» (vv. 74-75). Il leone vince con la forza, la volpe con l’astuzia. Due secoli dopo Machiavelli userà gli stessi due animali.",
+    "Si presenta come «Vanni Fucci / bestia» (vv. 125-126). Rubò gli arredi sacri del duomo di Pistoia e un altro rischiò la condanna. Predice la sconfitta dei Bianchi per far soffrire Dante.",
+    "«E Pistoia mi fu degna tana» (v. 126). Chi si definisce bestia chiama tana la propria città, e così offende sé stesso e i concittadini.",
+    "«Considerate la vostra semenza» (v. 118). Ulisse ricorda ai compagni che sono uomini, nati per cercare virtù e conoscenza, e li convince a superare le colonne d’Ercole.",
+    "Virgilio ricorda «l’agguato del caval» (v. 59). Dentro il cavallo c’erano i soldati greci. L’inganno fece cadere Troia, e dalla porta aperta uscì Enea, da cui nacque Roma.",
+    "Dante gli dice di tacere, «Taccia di Cadmo e d’Aretusa Ovidio» (v. 97). Ovidio trasformava un essere alla volta. Dante fa scambiare forma a due nature, l’una di fronte all’altra.",
+    "«Ellera abbarbicata mai non fue / ad alber sì» (vv. 58-59). Il paragone serve a mostrare il serpente che si stringe al corpo del ladro prima di fondersi con lui."
+   ]
   },
   {
    "id": "c26.101",
@@ -1812,7 +1872,14 @@
      "L’interprete che parla ai Greci al posto di Dante"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "È dentro una fiamma a due punte, e parla dalla più alta. Racconta di aver lasciato Circe, di aver superato lo stretto di Gibilterra con pochi compagni vecchi e stanchi, e di essere naufragato davanti a una montagna altissima.",
+    "Sta nella punta più bassa e non parla. Ha condiviso con Ulisse gli inganni, e condivide la pena.",
+    "Ulisse la nomina insieme al figlio e al vecchio padre. Nessuno dei tre è riuscito a trattenerlo.",
+    "Il racconto comincia con la partenza da lei, vicino a Gaeta.",
+    "Sono pochi, «vecchi e tardi». Bastano nove versi di discorso a convincerli.",
+    "Chiede a Dante di tacere, perché i Greci potrebbero essere «schivi». Li interroga in nome dei suoi «alti versi»."
+   ]
   },
   {
    "id": "c26.102",
@@ -1849,7 +1916,15 @@
      "Ulisse"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… chi c’è in quel fuoco che arriva così diviso in cima, che sembra alzarsi dal rogo dove Eteocle fu messo con il fratello?",
+    "Lascia che parli io, che ho capito quello che vuoi; perché loro, che furono greci, forse si mostrerebbero restii alle tue parole.",
+    "«O voi che siete in due dentro un solo fuoco, se ho avuto qualche merito verso di voi mentre ero vivo, se l’ho avuto, grande o piccolo …»",
+    "… ma mi misi per il mare profondo e aperto con una sola nave e con quel piccolo gruppo di compagni che non mi aveva abbandonato.",
+    "Pensate alla vostra origine: non siete stati creati per vivere come bestie, ma per inseguire la virtù e la conoscenza’.",
+    "«Se da dentro quelle fiamme possono parlare», dissi, «maestro, te ne prego tanto, e te ne prego ancora, e la mia preghiera ne valga mille …»",
+    "Tre volte la fece girare insieme a tutte le acque; alla quarta fece alzare la poppa in su e andare la prua in giù, come volle qualcun altro, Dio …"
+   ]
   },
   {
    "id": "c26.103",
@@ -1890,7 +1965,16 @@
      "tempesta di vento"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Noi ci partimmo, e su per le scalee». Ce ne andammo, e su per la scala di roccia che prima, nello scendere, ci aveva fatti impallidire, la mia guida risalì e tirò su anche me …",
+    "«e proseguendo la solinga via». … e proseguendo per la via solitaria, fra le schegge e gli spuntoni del ponte, il piede non avanzava senza l’aiuto della mano.",
+    "«di sopra, che par surger de la pira». … chi c’è in quel fuoco che arriva così diviso in cima, che sembra alzarsi dal rogo dove Eteocle fu messo con il fratello?",
+    "«L’un lito e l’altro vidi infin la Spagna». Vidi tutte e due le coste, fino alla Spagna, fino al Marocco, e la Sardegna, e le altre isole bagnate tutt’intorno da quel mare.",
+    "«perigli siete giunti a l’occidente». ‘Fratelli’, dissi, ‘che attraverso centomila pericoli siete arrivati all’estremo occidente, a questa veglia così breve …",
+    "«Considerate la vostra semenza». Pensate alla vostra origine: non siete stati creati per vivere come bestie, ma per inseguire la virtù e la conoscenza’.",
+    "«fatti non foste a viver come bruti». Pensate alla vostra origine: non siete stati creati per vivere come bestie, ma per inseguire la virtù e la conoscenza’.",
+    "«ché de la nova terra un turbo nacque». Noi ci rallegrammo, e la gioia diventò presto pianto; perché dalla nuova terra nacque un vortice di vento, che colpì la nave sul davanti."
+   ]
   },
   {
    "id": "c26.104",
@@ -1919,7 +2003,15 @@
      "Noi ci rallegrammo, e la gioia diventò presto pianto; perché dalla nuova terra nacque un vortice di vento, che colpì la nave sul davanti."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E se fosse già successo, non sarebbe troppo presto (*per tempo*). Magari fosse così, visto che deve succedere (*esser dee*)! Più invecchio (*m’attempo*), infatti, più mi peserà (*mi graverà*).",
+    "… di altrettante (*tante*) fiamme risplendeva tutta l’ottava bolgia, come notai appena (*tosto che*) fui nel punto da cui si vedeva (*parea*) il fondo.",
+    "E la guida, che mi vide così attento (*atteso*), disse: «Gli spiriti stanno dentro i fuochi; ciascuno (*catun*) è fasciato da ciò che lo brucia (*inceso*)».",
+    "… ma mi misi per il mare profondo (*alto*) e aperto con una sola nave (*legno*) e con quel piccolo gruppo di compagni (*compagna*) che non mi aveva abbandonato (*non fui diserto*).",
+    "Noi ci rallegrammo, e la gioia diventò presto pianto (*tosto tornò in pianto*); perché dalla nuova terra nacque un vortice di vento (*turbo*), che colpì (*percosse*) la nave sul davanti (*primo canto*)."
+   ]
   },
   {
    "id": "c26.105",
@@ -1948,7 +2040,15 @@
      "quando ci apparve una montagna, scura per la distanza, e mi sembrò tanto alta quanto non ne avevo mai viste."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Ma se verso il mattino si sogna il vero, fra poco tempo (*di qua da picciol tempo*) proverai quello che Prato, per non dire altri (*non ch’altri*), desidera (*agogna*) per te.",
+    "… e proseguendo per la via solitaria (*solinga*), fra le schegge e gli spuntoni (*rocchi*) del ponte, il piede non avanzava (*non si spedia*) senza l’aiuto della mano.",
+    "… perché non corra dove la virtù non lo guida; così che, se una buona stella o qualcosa di meglio, Dio, mi ha dato questo bene, non sia io a privarmene (*nol m’invidi*).",
+    "… dei nostri sensi, a quel poco di vita che ci rimane, non vogliate negare l’esperienza, seguendo (*di retro*) il sole, del mondo senza abitanti.",
+    "… quando ci apparve una montagna, scura (*bruna*) per la distanza, e mi sembrò tanto alta quanto non ne avevo mai viste."
+   ]
   },
   {
    "id": "c26.106",
@@ -1981,7 +2081,14 @@
      "a la quarta levar la poppa in suso"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Sii contenta, Firenze, perché la tua grandezza batte le ali su terre e mari, e perfino all’Inferno si sente dappertutto il tuo nome!",
+    "Ma se verso il mattino si sogna il vero, fra poco tempo proverai quello che Prato, per non dire altri, desidera per te.",
+    "E se fosse già successo, non sarebbe troppo presto. Magari fosse così, visto che deve succedere! Più invecchio, infatti, più mi peserà.",
+    "‘Fratelli’, dissi, ‘che attraverso centomila pericoli siete arrivati all’estremo occidente, a questa veglia così breve …",
+    "Noi ci rallegrammo, e la gioia diventò presto pianto; perché dalla nuova terra nacque un vortice di vento, che colpì la nave sul davanti.",
+    "Tre volte la fece girare insieme a tutte le acque; alla quarta fece alzare la poppa in su e andare la prua in giù, come volle qualcun altro, Dio …"
+   ]
   },
   {
    "id": "c26.107",
@@ -2014,7 +2121,15 @@
      "È il sole, nel periodo in cui le giornate sono più lunghe"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Si afferma una cosa negando il suo contrario, come «non è sciocco» per dire «è intelligente».",
+    "La stessa parola torna a breve distanza in una forma diversa, per esempio con un altro tempo del verbo o un altro numero.",
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento."
+   ]
   },
   {
    "id": "c26.108",
@@ -2037,7 +2152,7 @@
     "vv. 130-132",
     "vv. 133-142"
    ],
-   "s": ""
+   "s": "Ulisse parte da Circe, attraversa il Mediterraneo e supera il limite delle colonne d’Ercole. La montagna che vede è quella del Purgatorio, e nessun vivo può arrivarci senza l’aiuto di Dio."
   },
   {
    "id": "c26.109",
@@ -2060,7 +2175,7 @@
     "vv. 79-84",
     "vv. 90-142"
    ],
-   "s": ""
+   "s": "Dante si rivolge con amarezza a Firenze, che ha tanti cittadini fra i ladri. L’ottava bolgia brilla di fiamme, come una valle piena di lucciole. In ogni fiamma c’è un consigliere fraudolento. In una fiamma con due punte stanno Ulisse e Diomede. Virgilio chiede a Ulisse come morì, e lui racconta l’ultimo viaggio. Vecchio, con pochi compagni, passò le colonne d’Ercole e spronò i suoi con un breve discorso. Dopo cinque mesi videro una montagna altissima, e un vortice li affondò."
   },
   {
    "id": "c26.110",
@@ -2083,7 +2198,14 @@
     "v. 94",
     "v. 100"
    ],
-   "s": ""
+   "sp": [
+    "L’interprete che parla ai Greci al posto di Dante.",
+    "L’eroe che racconta la sua ultima navigazione.",
+    "Il compagno chiuso nella stessa fiamma.",
+    "La maga che trattenne Ulisse più di un anno.",
+    "La moglie lasciata per amore della conoscenza.",
+    "L’equipaggio piccolo e invecchiato."
+   ]
   },
   {
    "id": "c26.111",
@@ -2106,7 +2228,14 @@
     "v. 100",
     "vv. 119-120"
    ],
-   "s": ""
+   "sp": [
+    "… chi c’è in quel fuoco che arriva così diviso in cima, che sembra alzarsi dal rogo dove Eteocle fu messo con il fratello?",
+    "«Se da dentro quelle fiamme possono parlare», dissi, «maestro, te ne prego tanto, e te ne prego ancora, e la mia preghiera ne valga mille …»",
+    "Lascia che parli io, che ho capito quello che vuoi; perché loro, che furono greci, forse si mostrerebbero restii alle tue parole.",
+    "«O voi che siete in due dentro un solo fuoco, se ho avuto qualche merito verso di voi mentre ero vivo, se l’ho avuto, grande o piccolo …»",
+    "… ma mi misi per il mare profondo e aperto con una sola nave e con quel piccolo gruppo di compagni che non mi aveva abbandonato.",
+    "Pensate alla vostra origine: non siete stati creati per vivere come bestie, ma per inseguire la virtù e la conoscenza’."
+   ]
   },
   {
    "id": "c26.112",
@@ -2126,7 +2255,7 @@
     "v. 115"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «milia» e «vigilia». Il secondo finisce con «l’occidente» e prepara la rima della terzina dopo, «rimanente». ‘Fratelli’, dissi, ‘che attraverso centomila pericoli siete arrivati all’estremo occidente, a questa veglia così breve dei nostri sensi, a quel poco di vita che ci rimane, non vogliate negare l’esperienza, seguendo il sole, del mondo senza abitanti."
   },
   {
    "id": "c26.113",
@@ -2150,7 +2279,7 @@
     "v. 12"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «sogna» e «t’agogna». Il secondo finisce con «tempo» e prepara la rima della terzina dopo, «tempo» e «m’attempo». Ma se verso il mattino si sogna il vero, fra poco tempo proverai quello che Prato, per non dire altri, desidera per te. E se fosse già successo, non sarebbe troppo presto. Magari fosse così, visto che deve succedere! Più invecchio, infatti, più mi peserà."
   },
   {
    "id": "c26.114",
@@ -2387,7 +2516,7 @@
     "rimontò ’l duca mio e trasse mee;"
    ],
    "a": 13,
-   "s": "«scalee», v. 13."
+   "s": "«Scalee» (v. 13) è la parola di Dante per «gradini». Ce ne andammo, e su per la scala di roccia che prima, nello scendere, ci aveva fatti impallidire, la mia guida risalì e tirò su anche me …"
   },
   {
    "id": "c26.133",
@@ -2400,7 +2529,7 @@
     "lo piè sanza la man non si spedia."
    ],
    "a": 16,
-   "s": "«solinga», v. 16."
+   "s": "«Solinga» (v. 16) è la parola di Dante per «solitaria». … e proseguendo per la via solitaria, fra le schegge e gli spuntoni del ponte, il piede non avanzava senza l’aiuto della mano."
   },
   {
    "id": "c26.134",
@@ -2413,7 +2542,7 @@
     "dov’Eteòcle col fratel fu miso?»."
    ],
    "a": 52,
-   "s": "«pira», v. 53."
+   "s": "«Pira» (v. 53) è la parola di Dante per «rogo». … chi c’è in quel fuoco che arriva così diviso in cima, che sembra alzarsi dal rogo dove Eteocle fu messo con il fratello?"
   },
   {
    "id": "c26.135",
@@ -2426,7 +2555,7 @@
     "e l’altre che quel mare intorno bagna."
    ],
    "a": 103,
-   "s": "«lito», v. 103."
+   "s": "«Lito» (v. 103) è la parola di Dante per «riva, costa». Vidi tutte e due le coste, fino alla Spagna, fino al Marocco, e la Sardegna, e le altre isole bagnate tutt’intorno da quel mare."
   },
   {
    "id": "c26.136",
@@ -2439,7 +2568,7 @@
     "a questa tanto picciola vigilia"
    ],
    "a": 112,
-   "s": "«perigli», v. 113."
+   "s": "«Perigli» (v. 113) è la parola di Dante per «pericoli». ‘Fratelli’, dissi, ‘che attraverso centomila pericoli siete arrivati all’estremo occidente, a questa veglia così breve …"
   },
   {
    "id": "c26.137",
@@ -2452,7 +2581,7 @@
     "ma per seguir virtute e canoscenza’."
    ],
    "a": 118,
-   "s": "«semenza», v. 118."
+   "s": "«Semenza» (v. 118) è la parola di Dante per «origine». Pensate alla vostra origine: non siete stati creati per vivere come bestie, ma per inseguire la virtù e la conoscenza’."
   },
   {
    "id": "c26.138",
@@ -2498,7 +2627,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Le lucciole viste dal contadino la sera. Una pena tremenda ha l’aspetto di una notte d’estate.",
+    "Il paragone si chiude, e ogni lucciola diventa una fiamma con un’anima dentro.",
+    "Il profeta Eliseo guarda il carro di Elia sparire in cielo. Resta solo una fiammella che sale.",
+    "La città ha le ali e vola dappertutto. Alcuni versi dopo saranno le ali di Ulisse.",
+    "La fiamma ruba il peccatore e non mostra il furto. Chi nascondeva le intenzioni è nascosto.",
+    "Il tempo che resta da vivere è una breve veglia, prima del sonno.",
+    "Da una parte gli animali, dall’altra gli uomini. Ulisse mette i compagni davanti a una scelta che non si può rifiutare.",
+    "L’allegria dura mezzo verso. Subito dopo c’è già il pianto."
+   ]
   },
   {
    "id": "c26.139",
@@ -2540,13 +2678,21 @@
      2
     ]
    ],
-   "s": ""
+   "sp": [
+    "Vv. 52-53. … chi c’è in quel fuoco che arriva così diviso in cima, che sembra alzarsi dal rogo dove Eteocle fu messo con il fratello?",
+    "Vv. 65-66. «Se da dentro quelle fiamme possono parlare», dissi, «maestro, te ne prego tanto, e te ne prego ancora, e la mia preghiera ne valga mille …»",
+    "V. 73. Lascia che parli io, che ho capito quello che vuoi; perché loro, che furono greci, forse si mostrerebbero restii alle tue parole.",
+    "V. 79. «O voi che siete in due dentro un solo fuoco, se ho avuto qualche merito verso di voi mentre ero vivo, se l’ho avuto, grande o piccolo …»",
+    "V. 100. … ma mi misi per il mare profondo e aperto con una sola nave e con quel piccolo gruppo di compagni che non mi aveva abbandonato.",
+    "V. 119. Pensate alla vostra origine: non siete stati creati per vivere come bestie, ma per inseguire la virtù e la conoscenza’.",
+    "V. 141. Tre volte la fece girare insieme a tutte le acque; alla quarta fece alzare la poppa in su e andare la prua in giù, come volle qualcun altro, Dio …"
+   ]
   },
   {
    "id": "c26.140",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "26-245",
    "z": [
     [
@@ -2571,7 +2717,7 @@
      96
     ]
    ],
-   "s": "Virgilio e Dante davanti alla fiamma, vv. 46-48."
+   "s": "Virgilio e Dante davanti alla fiamma, vv. 46-48. E la guida, che mi vide così attento, disse: «Gli spiriti stanno dentro i fuochi; ciascuno è fasciato da ciò che lo brucia»."
   },
   {
    "id": "c26.141",
@@ -2587,7 +2733,7 @@
      68
     ]
    ],
-   "s": "Dante deve aggrapparsi per non cadere, vv. 43-45."
+   "s": "Dante deve aggrapparsi per non cadere, vv. 43-45. Stavo sul ponte, dritto in piedi per vedere, tanto che, se non mi fossi tenuto a una roccia, sarei caduto giù senza bisogno di una spinta."
   },
   {
    "id": "c26.142",
@@ -2603,7 +2749,7 @@
      98
     ]
    ],
-   "s": "«Di tante fiamme tutta risplendea / l’ottava bolgia», vv. 31-32."
+   "s": "«Di tante fiamme tutta risplendea / l’ottava bolgia», vv. 31-32. … di altrettante fiamme risplendeva tutta l’ottava bolgia, come notai appena fui nel punto da cui si vedeva il fondo."
   },
   {
    "id": "c26.143",
@@ -2628,7 +2774,12 @@
      "Dante guarda indietro, cercando un parente"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XXIII, vv. 52-54. I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …",
+    "Canto XXIII, vv. 109-111. «O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali.",
+    "E la guida, che mi vide così attento, disse: «Gli spiriti stanno dentro i fuochi; ciascuno è fasciato da ciò che lo brucia».",
+    "Canto XXIX, vv. 1-6. Le tante persone e le terribili ferite avevano ubriacato i miei occhi, a tal punto che avevano voglia di fermarsi a piangere."
+   ]
   },
   {
    "id": "c26.144",
@@ -2657,7 +2808,13 @@
      "Canto XXIX"
     ]
    ],
-   "s": "Canto XXIII, caifas crocifisso a terra. Canto XXIV, i ladri fra i serpenti. Canto XXVI, virgilio e Dante davanti alla fiamma. Canto XXVIII, bertran de Born con la testa in mano. Canto XXIX, dante guarda indietro, cercando un parente."
+   "sp": [
+    "Caifas crocifisso a terra, vv. 109-111.",
+    "I ladri fra i serpenti, vv. 91-96.",
+    "Virgilio e Dante davanti alla fiamma, vv. 46-48.",
+    "Bertran de Born con la testa in mano, vv. 118-123.",
+    "Dante guarda indietro, cercando un parente, vv. 1-6."
+   ]
   },
   {
    "id": "c26.145",
@@ -2691,7 +2848,13 @@
      "canto XXIX"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali.",
+    "In questa massa crudele e tristissima correvano persone nude e terrorizzate, senza speranza di un buco dove nascondersi o di una pietra che rende invisibili …",
+    "E la guida, che mi vide così attento, disse: «Gli spiriti stanno dentro i fuochi; ciascuno è fasciato da ciò che lo brucia».",
+    "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge …",
+    "Le tante persone e le terribili ferite avevano ubriacato i miei occhi, a tal punto che avevano voglia di fermarsi a piangere."
+   ]
   }
  ],
  "pers": [

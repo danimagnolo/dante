@@ -1013,7 +1013,7 @@
    "l": 1,
    "q": "Caronte non vuole traghettare Dante perché è vivo.",
    "a": 1,
-   "s": "Gli grida di separarsi «da cotesti che son morti» (v. 89)."
+   "s": "Gli grida di separarsi «da cotesti che son morti» (v. 89). E tu che stai lì, anima viva, va’ via da questi che sono morti. Ma quando vide che non me ne andavo …"
   },
   {
    "id": "c03.22",
@@ -1060,7 +1060,8 @@
    "a": [
     "Caronte",
     "caronte"
-   ]
+   ],
+   "s": "Caronte arriva ai vv. 82-83 su una barca, «un vecchio, bianco per antico pelo». Dante lo riprende dal VI libro dell’*Eneide* e gli dà «occhi di bragia» (v. 109)."
   },
   {
    "id": "c03.25",
@@ -1070,7 +1071,8 @@
    "a": [
     "l'Acheronte",
     "acheronte"
-   ]
+   ],
+   "s": "L’Acheronte è il primo fiume dell’Inferno, «la trista riviera d’Acheronte» (v. 78). Le anime si raccolgono sulla riva e aspettano la barca di Caronte."
   },
   {
    "id": "c03.26",
@@ -1081,7 +1083,8 @@
     "gli ignavi",
     "ignavi",
     "ignavo"
-   ]
+   ],
+   "s": "Il nome «ignavi» viene dai commentatori. Dante li presenta al v. 36, «sanza ’nfamia e sanza lodo», e li mette prima dell’Acheronte, perché nella vita evitarono ogni scelta."
   },
   {
    "id": "c03.27",
@@ -1103,7 +1106,8 @@
     "vv. 70-99",
     "vv. 100-129",
     "vv. 130-136"
-   ]
+   ],
+   "s": "Dante legge le parole scritte sulla porta dell’Inferno e ne ha paura. Virgilio lo prende per mano e lo fa entrare. Nel buio si sentono pianti e grida. Sono gli ignavi, che in vita non hanno mai preso posizione, e adesso corrono nudi dietro una bandiera, punti da mosconi e vespe. Più avanti c’è l’Acheronte, dove Caronte carica le anime sulla sua barca. Non vuole Dante, che è vivo, e Virgilio lo zittisce. La terra trema, un lampo rosso acceca il pellegrino, e lui cade svenuto."
   },
   {
    "id": "c03.28",
@@ -1147,7 +1151,8 @@
     "denti",
     "colui",
     "porti"
-   ]
+   ],
+   "s": "*Parafrasi.* E lui a me: «In questa condizione miserevole stanno le anime infelici di quelli che sono vissuti senza infamia e senza lode. Stanno mescolate a quel vile gruppo di angeli che non si ribellarono e non furono fedeli a Dio, ma pensarono a sé»."
   },
   {
    "id": "c03.29",
@@ -1194,7 +1199,8 @@
     "malvagia",
     "fuoro",
     "riconosciuto"
-   ]
+   ],
+   "s": "*Parafrasi.* «Passando da me si va nella città del dolore, passando da me si va nella sofferenza eterna, passando da me si va fra la gente perduta. La giustizia spinse il mio alto creatore: mi fecero la potenza di Dio, la somma sapienza e il primo amore. Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate»."
   },
   {
    "id": "c03.30",
@@ -1238,7 +1244,8 @@
     "piglia",
     "passare",
     "dolente"
-   ]
+   ],
+   "s": "*Parafrasi.* Queste parole, di colore scuro, le vidi scritte in cima a una porta; e dissi: «Maestro, il loro significato per me è duro». E lui a me, da persona che aveva capito: «Qui bisogna lasciare ogni esitazione; ogni vigliaccheria qui deve morire»."
   },
   {
    "id": "c03.31",
@@ -1282,7 +1289,8 @@
     "intrate",
     "disio",
     "nsegna"
-   ]
+   ],
+   "s": "*Parafrasi.* Siamo arrivati nel luogo dove ti ho detto che vedrai la gente che soffre, e che ha perso il bene dell’intelletto, cioè la vista di Dio. E dopo aver messo la sua mano sulla mia, con un viso sereno che mi confortò, mi fece entrare fra le cose nascoste ai vivi."
   },
   {
    "id": "c03.32",
@@ -1325,7 +1333,13 @@
     "pronte"
    ],
    "a": 121,
-   "b": 129
+   "b": 129,
+   "vd": [
+    3,
+    121,
+    129
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c03.33",
@@ -1368,7 +1382,13 @@
     "’nsegna"
    ],
    "a": 118,
-   "b": 126
+   "b": 126,
+   "vd": [
+    3,
+    118,
+    126
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c03.34",
@@ -1393,7 +1413,14 @@
      "Finito questo discorso, la pianura buia tremò così forte che il ricordo di quello spavento mi bagna ancora di sudore."
     ]
    ],
-   "s": "I versi sono 34-36, 82-84, 103-105, 130-132."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E lui a me: «In questa condizione (*modo*) miserevole stanno le anime infelici (*triste*) di quelli che sono vissuti senza infamia e senza lode».",
+    "Ed ecco venire verso di noi, su una barca (*nave*), un vecchio, bianco per i capelli di tanti anni (*antico pelo*), che gridava: «Guai a voi, anime malvagie (*prave*)!»",
+    "Bestemmiavano Dio e i propri genitori (*parenti*), il genere umano (*umana spezie*), e il luogo, il tempo e il seme da cui erano stati concepiti e messi al mondo.",
+    "Finito questo discorso, la pianura (*campagna*) buia tremò così forte che il ricordo (*la mente*) di quello spavento mi bagna ancora di sudore."
+   ]
   },
   {
    "id": "c03.35",
@@ -1414,7 +1441,15 @@
     "vv. 49-51",
     "vv. 52-54"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «riceve». La terzina dopo riprende la rima con «greve» e «breve».",
+    "Il verso centrale finisce con «forte». La terzina dopo riprende la rima con «morte» e «sorte».",
+    "Il verso centrale finisce con «bassa». La terzina dopo riprende la rima con «lassa» e «passa».",
+    "Il verso centrale finisce con «sdegna». La terzina dopo riprende la rima con «’nsegna» e «indegna».",
+    "Riprende con «’nsegna» e «indegna» la rima lasciata dal verso centrale della terzina prima, «sdegna»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c03.36",
@@ -1478,6 +1513,13 @@
      "_Diverse lingue, orribili favelle,_ / parole di dolore, accenti d’ira, / voci alte e fioche, e suon di man con elle (v. 25)",
      "Enumerazione"
     ]
+   ],
+   "sp": [
+    "Le grida girano nell’aria buia come sabbia sollevata dal vento.",
+    "«Qui» e «ogne» si scambiano di posto, e il rimprovero di Virgilio si chiude come un cerchio.",
+    "Caronte si rivolge alle anime e toglie loro ogni speranza.",
+    "La stessa frase tre volte, come tre colpi alla porta. Chi legge sente chiudersi ogni altra strada.",
+    "Il frastuono cresce, dalle parole alle grida, fino al battere delle mani."
    ]
   },
   {
@@ -1498,6 +1540,11 @@
      "«non ragioniam di lor, ma guarda e passa» (v. 51)",
      "non perdere tempo con loro"
     ]
+   ],
+   "sp": [
+    "Oggi si dice per scherzo davanti a un esame, a un ufficio o a un luogo temuto.",
+    "Oggi «senza infamia e senza lode» vuol dire mediocre, senza meriti né colpe.",
+    "Oggi si cita spesso in una forma sbagliata, «non ti curar di lor»."
    ]
   },
   {
@@ -1513,7 +1560,7 @@
    ],
    "a": 1,
    "im": "03-027",
-   "s": "Canto III, vv. 7-9."
+   "s": "Canto III, vv. 7-9. Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate."
   },
   {
    "id": "c03.42",
@@ -1528,13 +1575,13 @@
    ],
    "a": 3,
    "im": "03-031",
-   "s": "Canto III, vv. 82-84."
+   "s": "Canto III, vv. 82-84. Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»"
   },
   {
    "id": "c03.43",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "03-031",
    "z": [
     [
@@ -1559,7 +1606,7 @@
      99
     ]
    ],
-   "s": "Caronte arriva gridando sulla barca, vv. 82-84."
+   "s": "Caronte arriva gridando sulla barca, vv. 82-84. Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»"
   },
   {
    "id": "c03.44",
@@ -1575,7 +1622,7 @@
      84
     ]
    ],
-   "s": "Il remo. Caronte arriva gridando sulla barca, vv. 82-84."
+   "s": "Il remo. Caronte arriva gridando sulla barca, vv. 82-84. Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»"
   },
   {
    "id": "c03.45",
@@ -1595,6 +1642,11 @@
      "03-035",
      "Le anime si gettano verso la barca"
     ]
+   ],
+   "sp": [
+    "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»",
+    "… così i cattivi figli di Adamo si buttano da quella riva uno alla volta, a un segno, come un uccello al suo richiamo."
    ]
   },
   {
@@ -1695,7 +1747,20 @@
       "v"
      ]
     ]
-   }
+   },
+   "sp": [
+    "Maria chiama Lucia, «nimica di ciascun crudele» (v. 100), e Lucia corre da Beatrice. Tre donne si passano la richiesta di aiuto, dall’alto fino al Limbo.",
+    "Virgilio dice di avere avuto genitori lombardi, «mantoani per patrïa ambedui» (v. 69). La città torna nel canto XX, dove racconta come è nata.",
+    "L’Acheronte è il primo fiume dell’Inferno, «la trista riviera d’Acheronte» (v. 78). Le anime si raccolgono sulla riva e aspettano la barca di Caronte.",
+    "Virgilio era «tra color che son sospesi» (v. 52), cioè nel Limbo, quando Beatrice venne a cercarlo. È il posto di chi visse bene ma senza battesimo.",
+    "Dante lo ricorda ai vv. 13-27, insieme a san Paolo. Enea scese fra i morti nel VI libro dell’*Eneide* e da lui nacque Roma. Per questo Dante si sente indegno, «Io non Enëa, io non Paulo sono» (v. 32).",
+    "Virgilio lo annuncia al v. 101. Il veltro si nutrirà di «sapïenza, amore e virtute» (v. 104) e ricaccerà la lupa nell’Inferno. Dante lascia aperta la sua identità.",
+    "Aristotele siede in mezzo ai filosofi, che lo guardano e lo onorano (vv. 131-133). Dante non scrive il suo nome, perché per i lettori del Trecento bastava la perifrasi.",
+    "Dante lo vede «solo, in parte» (v. 129). Il sultano che riconquistò Gerusalemme nel 1187 era famoso anche fra i cristiani per la sua generosità, e Dante lo mette fra le anime nobili del Limbo.",
+    "Caronte arriva ai vv. 82-83 su una barca, «un vecchio, bianco per antico pelo». Dante lo riprende dal VI libro dell’*Eneide* e gli dà «occhi di bragia» (v. 109).",
+    "Il nome «ignavi» viene dai commentatori. Dante li presenta al v. 36, «sanza ’nfamia e sanza lodo», e li mette prima dell’Acheronte, perché nella vita evitarono ogni scelta.",
+    "Omero arriva per primo, con la spada in mano, ed è «poeta sovrano» (v. 88). La spada ricorda le guerre dell’*Iliade*, che Dante conosceva solo per sentito dire, dato che leggeva il latino e non il greco."
+   ]
   },
   {
    "id": "c03.101",
@@ -1724,7 +1789,13 @@
      "La guida che prende Dante per mano sulla soglia"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "È un vecchio dai capelli bianchi, con gli occhi cerchiati di fuoco. Porta le anime dei dannati sull’altra riva e colpisce con il remo chi rallenta.",
+    "Corrono senza fine dietro un’insegna, nudi, punti da mosconi e vespe. Il loro sangue, mescolato alle lacrime, viene raccolto dai vermi.",
+    "Stanno mescolati agli ignavi. Durante la rivolta di Lucifero non furono «ribelli» e nemmeno «fedeli», pensarono soltanto a sé.",
+    "Dante lo vede e lo conosce, però non ne dice il nome. Di lui resta un gesto, un rifiuto fatto «per viltade».",
+    "Accompagna Dante oltre la porta, gli stringe la mano, risponde a Caronte al suo posto e gli spiega chi sono le anime."
+   ]
   },
   {
    "id": "c03.102",
@@ -1761,7 +1832,15 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "Queste parole, di colore scuro, le vidi scritte in cima a una porta; e dissi: «Maestro, il loro significato per me è duro».",
+    "E lui a me, da persona che aveva capito: «Qui bisogna lasciare ogni esitazione; ogni vigliaccheria qui deve morire».",
+    "Il mondo non lascia che di loro resti un ricordo; misericordia e giustizia li disprezzano: non parliamone, guarda e va’ oltre.",
+    "Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»",
+    "E tu che stai lì, anima viva, va’ via da questi che sono morti. Ma quando vide che non me ne andavo …",
+    "E io, che avevo la testa stretta dal dubbio, dissi: «Maestro, che cos’è quello che sento? E che gente è, che pare così vinta dal dolore?»."
+   ]
   },
   {
    "id": "c03.103",
@@ -1798,7 +1877,15 @@
      "appena, subito"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Quivi sospiri, pianti e alti guai». Qui sospiri, pianti e forti lamenti risuonavano nell’aria senza stelle, e perciò all’inizio ne piansi.",
+    "«come la rena quando turbo spira». … facevano un frastuono che gira sempre in quell’aria eternamente scura, come la sabbia quando tira il vento a mulinello.",
+    "«che girando correva tanto ratta». E io, guardando meglio, vidi una bandiera che correva in tondo così veloce da sembrarmi incapace di ogni sosta …",
+    "«gridando: ‘Guai a voi, anime prave!’». Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»",
+    "«sì che la tema si volve in disio». … e sono pronti ad attraversare il fiume perché la giustizia di Dio li pungola, così che la paura si trasforma in desiderio.",
+    "«gittansi di quel lito ad una ad una». … così i cattivi figli di Adamo si buttano da quella riva uno alla volta, a un segno, come un uccello al suo richiamo.",
+    "«ratto che ’nteser le parole crude». Ma quelle anime, che erano stanche e nude, cambiarono colore e batterono i denti, non appena capirono le parole crudeli."
+   ]
   },
   {
    "id": "c03.104",
@@ -1827,7 +1914,15 @@
      "Questi sciagurati, che non furono mai davvero vivi, erano nudi e punti senza tregua da mosconi e vespe che stavano lì."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E lui a me, da persona che aveva capito (*accorta*): «Qui bisogna lasciare ogni esitazione (*sospetto*); ogni vigliaccheria (*viltà*) qui deve morire».",
+    "E dopo aver messo (*puose*) la sua mano sulla mia, con un viso sereno (*lieto*) che mi confortò, mi fece entrare fra le cose nascoste ai vivi (*segrete*).",
+    "Qui sospiri, pianti e forti lamenti (*alti guai*) risuonavano nell’aria senza stelle, e perciò all’inizio (*al cominciar*) ne piansi.",
+    "Li scacciano i cieli, per non essere meno belli, e non li prende l’Inferno profondo, perché i dannati (*rei*) potrebbero vantarsi di non essere come loro.",
+    "Questi sciagurati, che non furono mai davvero vivi, erano nudi e punti (*stimolati*) senza tregua da mosconi e vespe che stavano lì."
+   ]
   },
   {
    "id": "c03.105",
@@ -1856,7 +1951,15 @@
      "Ma quelle anime, che erano stanche e nude, cambiarono colore e batterono i denti, non appena capirono le parole crudeli."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "La giustizia spinse (*mosse*) il mio alto creatore (*fattore*): mi fecero la potenza di Dio, la somma sapienza e il primo amore.",
+    "Queste parole, di colore scuro (*oscuro*), le vidi scritte in cima a una porta; e dissi: «Maestro, il loro significato (*senso*) per me è duro».",
+    "… disse: «Per un’altra via, per altri porti arriverai alla spiaggia (*piaggia*), non passando da qui: è una barca (*legno*) più leggera che deve portarti».",
+    "E la guida a lui: «Caronte, non arrabbiarti (*non ti crucciare*): si vuole così là dove si può tutto quello che si vuole, e non chiedere altro».",
+    "Ma quelle anime, che erano stanche (*lasse*) e nude, cambiarono colore e batterono i denti, non appena (*ratto che*) capirono le parole crudeli."
+   ]
   },
   {
    "id": "c03.106",
@@ -1889,7 +1992,14 @@
      "de li angeli che non furon ribelli"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "E lui a me, da persona che aveva capito: «Qui bisogna lasciare ogni esitazione; ogni vigliaccheria qui deve morire».",
+    "E lui a me, da persona che aveva capito: «Qui bisogna lasciare ogni esitazione; ogni vigliaccheria qui deve morire».",
+    "E lui a me: «In questa condizione miserevole stanno le anime infelici di quelli che sono vissuti senza infamia e senza lode».",
+    "E lui a me: «In questa condizione miserevole stanno le anime infelici di quelli che sono vissuti senza infamia e senza lode».",
+    "Stanno mescolate a quel vile gruppo di angeli che non si ribellarono e non furono fedeli a Dio, ma pensarono a sé."
+   ]
   },
   {
    "id": "c03.107",
@@ -1922,7 +2032,15 @@
      "Dio è indicato con il suo potere"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole unite da «e» esprimono una sola idea.",
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "Due coppie di parole si rispondono in ordine incrociato, secondo lo schema A B B A.",
+    "Due parole di significato contrario sono unite nella stessa espressione, come «silenzio assordante».",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento."
+   ]
   },
   {
    "id": "c03.108",
@@ -1945,7 +2063,7 @@
     "vv. 112-117",
     "vv. 130-136"
    ],
-   "s": ""
+   "s": "Dante legge le parole scritte sulla porta dell’Inferno e ne ha paura. Virgilio lo prende per mano e lo fa entrare. Nel buio si sentono pianti e grida. Sono gli ignavi, che in vita non hanno mai preso posizione, e adesso corrono nudi dietro una bandiera, punti da mosconi e vespe. Più avanti c’è l’Acheronte, dove Caronte carica le anime sulla sua barca. Non vuole Dante, che è vivo, e Virgilio lo zittisce. La terra trema, un lampo rosso acceca il pellegrino, e lui cade svenuto."
   },
   {
    "id": "c03.109",
@@ -1966,7 +2084,7 @@
     "vv. 94-96",
     "vv. 100-102"
    ],
-   "s": ""
+   "s": "Caronte minaccia due volte, prima le anime e poi Dante. Virgilio lo ferma con la formula «vuolsi così colà dove si puote / ciò che si vuole» (vv. 95-96)."
   },
   {
    "id": "c03.110",
@@ -1987,7 +2105,13 @@
     "v. 58",
     "v. 82"
    ],
-   "s": ""
+   "sp": [
+    "La guida che prende Dante per mano sulla soglia.",
+    "Le anime che in vita non hanno mai scelto.",
+    "Le creature che non si schierarono quando Lucifero si ribellò.",
+    "L’unica ombra che Dante riconosce fra gli ignavi.",
+    "Il traghettatore dell’Acheronte."
+   ]
   },
   {
    "id": "c03.111",
@@ -2010,7 +2134,14 @@
     "v. 51",
     "v. 84"
    ],
-   "s": ""
+   "sp": [
+    "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "Queste parole, di colore scuro, le vidi scritte in cima a una porta; e dissi: «Maestro, il loro significato per me è duro».",
+    "E lui a me, da persona che aveva capito: «Qui bisogna lasciare ogni esitazione; ogni vigliaccheria qui deve morire».",
+    "E io, che avevo la testa stretta dal dubbio, dissi: «Maestro, che cos’è quello che sento? E che gente è, che pare così vinta dal dolore?».",
+    "Il mondo non lascia che di loro resti un ricordo; misericordia e giustizia li disprezzano: non parliamone, guarda e va’ oltre.",
+    "Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»"
+   ]
   },
   {
    "id": "c03.112",
@@ -2030,7 +2161,7 @@
     "v. 37"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «modo» e «lodo». Il secondo finisce con «coloro» e prepara la rima della terzina dopo, «coro». E lui a me: «In questa condizione miserevole stanno le anime infelici di quelli che sono vissuti senza infamia e senza lode. Stanno mescolate a quel vile gruppo di angeli che non si ribellarono e non furono fedeli a Dio, ma pensarono a sé»."
   },
   {
    "id": "c03.113",
@@ -2054,7 +2185,7 @@
     "v. 21"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «detto» e «l’intelletto». Il secondo finisce con «dolorose» e prepara la rima della terzina dopo, «puose» e «cose». Siamo arrivati nel luogo dove ti ho detto che vedrai la gente che soffre, e che ha perso il bene dell’intelletto, cioè la vista di Dio. E dopo aver messo la sua mano sulla mia, con un viso sereno che mi confortò, mi fece entrare fra le cose nascoste ai vivi."
   },
   {
    "id": "c03.114",
@@ -2211,7 +2342,7 @@
     "per ch’io al cominciar ne lagrimai."
    ],
    "a": 22,
-   "s": "«guai», v. 22."
+   "s": "«Guai» (v. 22) è la parola di Dante per «lamenti». Qui sospiri, pianti e forti lamenti risuonavano nell’aria senza stelle, e perciò all’inizio ne piansi."
   },
   {
    "id": "c03.126",
@@ -2224,7 +2355,7 @@
     "come la rena quando _turbo_ spira."
    ],
    "a": 28,
-   "s": "«turbo», v. 30."
+   "s": "«Turbo» (v. 30) è la parola di Dante per «vento che gira». … facevano un frastuono che gira sempre in quell’aria eternamente scura, come la sabbia quando tira il vento a mulinello."
   },
   {
    "id": "c03.127",
@@ -2237,7 +2368,7 @@
     "che d’ogne posa mi parea indegna;"
    ],
    "a": 52,
-   "s": "«ratta», v. 53."
+   "s": "«Ratta» (v. 53) è la parola di Dante per «veloce». E io, guardando meglio, vidi una bandiera che correva in tondo così veloce da sembrarmi incapace di ogni sosta …"
   },
   {
    "id": "c03.128",
@@ -2250,7 +2381,7 @@
     "gridando: «Guai a voi, anime _prave!_"
    ],
    "a": 82,
-   "s": "«prave», v. 84."
+   "s": "«Prave» (v. 84) è la parola di Dante per «malvagie». Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»"
   },
   {
    "id": "c03.129",
@@ -2263,7 +2394,7 @@
     "sì che la _tema_ si volve in disio."
    ],
    "a": 124,
-   "s": "«tema», v. 126."
+   "s": "«Tema» (v. 126) è la parola di Dante per «paura». … e sono pronti ad attraversare il fiume perché la giustizia di Dio li pungola, così che la paura si trasforma in desiderio."
   },
   {
    "id": "c03.130",
@@ -2276,7 +2407,7 @@
     "per cenni come augel per suo richiamo."
    ],
    "a": 115,
-   "s": "«lito», v. 116."
+   "s": "«Lito» (v. 116) è la parola di Dante per «riva». … così i cattivi figli di Adamo si buttano da quella riva uno alla volta, a un segno, come un uccello al suo richiamo."
   },
   {
    "id": "c03.131",
@@ -2318,7 +2449,15 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Le grida girano nell’aria buia come sabbia sollevata dal vento.",
+    "Le anime cadono una alla volta come foglie, poi obbediscono come un falco al richiamo. L’immagine delle foglie viene dal VI libro dell’*Eneide*.",
+    "Dante sviene come chi si addormenta di colpo, e il canto si interrompe con lui.",
+    "L’Inferno comincia con un rumore. Dante sente prima di vedere.",
+    "Il frastuono cresce, dalle parole alle grida, fino al battere delle mani.",
+    "Il caldo e il gelo in tre parole. Sono le pene opposte che aspettano le anime.",
+    "La paura si trasforma in desiderio, perché la giustizia di Dio spinge i dannati verso la loro pena."
+   ]
   },
   {
    "id": "c03.132",
@@ -2356,13 +2495,20 @@
      2
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 12. Queste parole, di colore scuro, le vidi scritte in cima a una porta; e dissi: «Maestro, il loro significato per me è duro».",
+    "V. 32. E io, che avevo la testa stretta dal dubbio, dissi: «Maestro, che cos’è quello che sento? E che gente è, che pare così vinta dal dolore?».",
+    "V. 15. E lui a me, da persona che aveva capito: «Qui bisogna lasciare ogni esitazione; ogni vigliaccheria qui deve morire».",
+    "V. 51. Il mondo non lascia che di loro resti un ricordo; misericordia e giustizia li disprezzano: non parliamone, guarda e va’ oltre.",
+    "V. 84. Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»",
+    "V. 88. E tu che stai lì, anima viva, va’ via da questi che sono morti. Ma quando vide che non me ne andavo …"
+   ]
   },
   {
    "id": "c03.133",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "03-027",
    "z": [
     [
@@ -2387,13 +2533,13 @@
      32
     ]
    ],
-   "s": "La porta dell’Inferno, vv. 7-9."
+   "s": "La porta dell’Inferno, vv. 7-9. Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate."
   },
   {
    "id": "c03.134",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "03-031",
    "z": [
     [
@@ -2418,13 +2564,13 @@
      78
     ]
    ],
-   "s": "Caronte arriva gridando sulla barca, vv. 82-84."
+   "s": "Caronte arriva gridando sulla barca, vv. 82-84. Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»"
   },
   {
    "id": "c03.135",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "03-035",
    "z": [
     [
@@ -2449,7 +2595,7 @@
      96
     ]
    ],
-   "s": "Le anime si gettano verso la barca, vv. 115-117."
+   "s": "Le anime si gettano verso la barca, vv. 115-117. … così i cattivi figli di Adamo si buttano da quella riva uno alla volta, a un segno, come un uccello al suo richiamo."
   },
   {
    "id": "c03.136",
@@ -2465,7 +2611,7 @@
      64
     ]
    ],
-   "s": "V. 111, batte con il remo chi si attarda."
+   "s": "V. 111, batte con il remo chi si attarda. Il demonio Caronte, con occhi di brace, le raduna tutte facendo loro dei segni; e picchia con il remo chiunque se la prende comoda."
   },
   {
    "id": "c03.137",
@@ -2481,7 +2627,7 @@
      83
     ]
    ],
-   "s": "Con quello colpisce le anime più lente, v. 111."
+   "s": "Con quello colpisce le anime più lente, v. 111. Il demonio Caronte, con occhi di brace, le raduna tutte facendo loro dei segni; e picchia con il remo chiunque se la prende comoda."
   },
   {
    "id": "c03.138",
@@ -2497,7 +2643,7 @@
      81
     ]
    ],
-   "s": "«Mi mise dentro a le segrete cose», v. 21."
+   "s": "«Mi mise dentro a le segrete cose», v. 21. E dopo aver messo la sua mano sulla mia, con un viso sereno che mi confortò, mi fece entrare fra le cose nascoste ai vivi."
   },
   {
    "id": "c03.139",
@@ -2512,7 +2658,7 @@
     "Le anime del Limbo, che vivono nel desiderio"
    ],
    "a": 0,
-   "s": "Le anime si gettano verso la barca, vv. 115-117."
+   "s": "Le anime si gettano verso la barca, vv. 115-117. … così i cattivi figli di Adamo si buttano da quella riva uno alla volta, a un segno, come un uccello al suo richiamo."
   },
   {
    "id": "c03.140",
@@ -2541,7 +2687,13 @@
      "Canto V"
     ]
    ],
-   "s": "Canto I, la lonza sbarra la strada a Dante. Canto II, scende la sera, prima della partenza. Canto III, la porta dell’Inferno. Canto IV, le anime del Limbo, che vivono nel desiderio. Canto V, la bufera trascina i lussuriosi."
+   "sp": [
+    "La lonza sbarra la strada a Dante, vv. 31-33.",
+    "Scende la sera, prima della partenza, vv. 1-3.",
+    "La porta dell’Inferno, vv. 7-9.",
+    "Le anime del Limbo, che vivono nel desiderio, vv. 40-42.",
+    "La bufera trascina i lussuriosi, vv. 31-33."
+   ]
   },
   {
    "id": "c03.141",
@@ -2575,7 +2727,13 @@
      "canto V"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Ed ecco, quasi dove cominciava la salita, una lonza agile e molto veloce, con la pelle tutta a macchie …",
+    "Il giorno stava finendo, e l’aria scura della sera liberava dalle loro fatiche tutti gli esseri viventi della terra; io, da solo …",
+    "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "Per questa mancanza, e per nessun’altra colpa, siamo perduti, e il nostro castigo è soltanto questo, vivere nel desiderio senza speranza.",
+    "La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli."
+   ]
   },
   {
    "id": "c03.142",
@@ -2596,7 +2754,11 @@
      "«similemente il mal seme d’Adamo»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "La porta dell’Inferno. Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "Caronte arriva gridando sulla barca. Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»",
+    "Le anime si gettano verso la barca. … così i cattivi figli di Adamo si buttano da quella riva uno alla volta, a un segno, come un uccello al suo richiamo."
+   ]
   },
   {
    "id": "c03.143",
@@ -2620,7 +2782,11 @@
      "vv. 115-117"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»",
+    "… così i cattivi figli di Adamo si buttano da quella riva uno alla volta, a un segno, come un uccello al suo richiamo."
+   ]
   }
  ],
  "pers": [

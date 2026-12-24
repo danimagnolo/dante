@@ -1201,7 +1201,7 @@
    "l": 1,
    "q": "Dante esita perché teme di non essere degno del viaggio.",
    "a": 1,
-   "s": "Lo dice lui stesso, «Io non Enëa, io non Paulo sono» (v. 32)."
+   "s": "Lo dice lui stesso, «Io non Enëa, io non Paulo sono» (v. 32). Ma io, perché dovrei venirci? E chi me lo permette? Io non sono Enea, io non sono Paolo; né io né altri mi crediamo degno di questo."
   },
   {
    "id": "c02.18",
@@ -1262,7 +1262,7 @@
    "l": 1,
    "q": "Quante sono le donne che, dal cielo, si preoccupano per Dante?",
    "a": 3,
-   "s": "Le «tre donne benedette» (v. 124) sono Maria, Lucia e Beatrice."
+   "s": "Le «tre donne benedette» (v. 124) sono Maria, Lucia e Beatrice. … dal momento che tre donne beate come queste si prendono cura di te nella corte del cielo, e le mie parole ti promettono una felicità così grande?"
   },
   {
    "id": "c02.23",
@@ -1272,7 +1272,8 @@
    "a": [
     "santa Lucia",
     "lucia"
-   ]
+   ],
+   "s": "Maria chiama Lucia, «nimica di ciascun crudele» (v. 100), e Lucia corre da Beatrice. Tre donne si passano la richiesta di aiuto, dall’alto fino al Limbo."
   },
   {
    "id": "c02.24",
@@ -1282,7 +1283,8 @@
    "a": [
     "Enea",
     "enea"
-   ]
+   ],
+   "s": "Dante lo ricorda ai vv. 13-27, insieme a san Paolo. Enea scese fra i morti nel VI libro dell’*Eneide* e da lui nacque Roma. Per questo Dante si sente indegno, «Io non Enëa, io non Paulo sono» (v. 32)."
   },
   {
    "id": "c02.25",
@@ -1292,7 +1294,8 @@
    "a": [
     "il Limbo",
     "limbo"
-   ]
+   ],
+   "s": "Virgilio era «tra color che son sospesi» (v. 52), cioè nel Limbo, quando Beatrice venne a cercarlo. È il posto di chi visse bene ma senza battesimo."
   },
   {
    "id": "c02.26",
@@ -1320,7 +1323,8 @@
     "vv. 94-114",
     "vv. 115-126",
     "vv. 127-142"
-   ]
+   ],
+   "s": "Scende la sera, e tutti si riposano tranne Dante, che si prepara a due guerre, la fatica del cammino e la pietà. Prima di partire però gli viene un dubbio. Nell’aldilà sono andati Enea e san Paolo, e lui non si sente alla loro altezza. Virgilio gli dice che quella è viltà e gli racconta chi lo ha mandato. La Vergine Maria si è commossa, ha chiamato santa Lucia, Lucia è andata da Beatrice, e Beatrice è scesa nel Limbo a chiedere aiuto. Dante riprende coraggio come un fiore che si apre al mattino."
   },
   {
    "id": "c02.27",
@@ -1364,7 +1368,8 @@
     "smarrito",
     "campare",
     "Rachele"
-   ]
+   ],
+   "s": "*Parafrasi.* Ma io, perché dovrei venirci? E chi me lo permette? Io non sono Enea, io non sono Paolo; né io né altri mi crediamo degno di questo. Perciò, se decido di venire senza rifletterci, temo che la mia venuta sia un azzardo. Tu sei saggio, e capisci meglio di come io mi spiego."
   },
   {
    "id": "c02.28",
@@ -1408,7 +1413,8 @@
     "mando",
     "bella",
     "crudele"
-   ]
+   ],
+   "s": "*Parafrasi.* Come i fiorellini, piegati e chiusi dal gelo della notte, quando il sole li illumina si raddrizzano tutti aperti sul loro stelo, così feci io con le mie forze stanche, e mi corse al cuore un coraggio così buono che cominciai a parlare come una persona libera dalla paura …"
   },
   {
    "id": "c02.29",
@@ -1452,7 +1458,8 @@
     "disio",
     "proposta",
     "danno"
-   ]
+   ],
+   "s": "*Parafrasi.* Il giorno stava finendo, e l’aria scura della sera liberava dalle loro fatiche tutti gli esseri viventi della terra; io, da solo, mi preparavo ad affrontare la dura prova del cammino e della compassione, che la memoria racconterà senza sbagliare."
   },
   {
    "id": "c02.30",
@@ -1496,7 +1503,8 @@
     "nobilitate",
     "crede",
     "talento"
-   ]
+   ],
+   "s": "*Parafrasi.* Cominciai: «Poeta che mi fai da guida, valuta se le mie forze sono sufficienti, prima di affidarmi a un’impresa così difficile. Tu racconti che il padre di Silvio, Enea, quando era ancora vivo, andò nel mondo eterno, e ci andò con il suo corpo»."
   },
   {
    "id": "c02.31",
@@ -1539,7 +1547,13 @@
     "principio"
    ],
    "a": 127,
-   "b": 135
+   "b": 135,
+   "vd": [
+    2,
+    127,
+    135
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c02.32",
@@ -1582,7 +1596,13 @@
     "fioretti"
    ],
    "a": 130,
-   "b": 138
+   "b": 138,
+   "vd": [
+    2,
+    130,
+    138
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c02.33",
@@ -1607,7 +1627,14 @@
      "Ora va’, perché abbiamo tutti e due un’unica volontà: tu sei la mia guida, il mio signore, il mio maestro». Così gli dissi; e quando si mosse"
     ]
    ],
-   "s": "I versi sono 67-69, 115-117, 121-123, 139-141."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Va’ dunque (*Or movi*), e con la tua parola abile (*ornata*) e con tutto ciò che serve (*c’ha mestieri*) per salvarlo (*al suo campare*), aiutalo, così che io ne sia consolata.",
+    "Dopo avermi detto (*ragionato*) questo, girò gli occhi lucenti di lacrime, e così mi rese ancora più rapido (*presto*) nel venire.",
+    "Dunque, che cos’hai? Perché, perché resti fermo (*restai*)? Perché ospiti (*allette*) nel cuore tanta viltà? Perché non hai coraggio e sicurezza (*ardire e franchezza*) …",
+    "Ora va’, perché abbiamo tutti e due un’unica volontà (*un sol volere*): tu sei la mia guida (*duca*), il mio signore, il mio maestro. Così gli dissi; e quando si mosse …"
+   ]
   },
   {
    "id": "c02.34",
@@ -1628,7 +1655,15 @@
     "vv. 115-117",
     "vv. 118-120"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «combatte». La terzina dopo riprende la rima con «ratte» e «fatte».",
+    "Il verso centrale finisce con «danno». La terzina dopo riprende la rima con «scanno» e «l’hanno’».",
+    "Il verso centrale finisce con «onesto». La terzina dopo riprende la rima con «questo» e «presto».",
+    "Il verso centrale finisce con «volse». La terzina dopo riprende la rima con «volse» e «tolse».",
+    "Riprende con «volse» e «tolse» la rima lasciata dal verso centrale della terzina prima, «volse»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c02.35",
@@ -1693,6 +1728,13 @@
      "_come_ falso veder bestia quand’ombra. (v. 48)",
      "Similitudine"
     ]
+   ],
+   "sp": [
+    "La ripetizione scandisce l’insicurezza di Dante. Due modelli immensi, e lui si sente niente.",
+    "La sentenza di Dio diventa un oggetto duro, e la preghiera di Maria riesce a spezzarlo.",
+    "La grandezza d’animo di Virgilio sta accanto alla viltà di Dante, e la fa risaltare.",
+    "Il successore di Pietro è il papa. Il giro di parole ricorda da chi viene la sua autorità.",
+    "Un animale si spaventa per un’ombra che ha visto male. La paura di Dante ha lo stesso valore."
    ]
   },
   {
@@ -1708,7 +1750,7 @@
    ],
    "a": 1,
    "im": "02-017",
-   "s": "Canto II, vv. 1-3."
+   "s": "Canto II, vv. 1-3. Il giorno stava finendo, e l’aria scura della sera liberava dalle loro fatiche tutti gli esseri viventi della terra; io, da solo …"
   },
   {
    "id": "c02.40",
@@ -1723,7 +1765,7 @@
    ],
    "a": 2,
    "im": "02-021",
-   "s": "Canto II, vv. 70-72."
+   "s": "Canto II, vv. 70-72. Io che ti mando sono Beatrice; vengo dal luogo dove desidero tornare; mi ha mossa l’amore, che mi fa parlare."
   },
   {
    "id": "c02.101",
@@ -1756,7 +1798,14 @@
      "La donna biblica seduta accanto a Beatrice"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "È lei che manda Virgilio. Scende nel Limbo, gli racconta che l’«amico» suo è in pericolo e lo prega di soccorrerlo.",
+    "È la seconda delle tre donne. Chiamata dalla Vergine, va da Beatrice e le chiede perché non soccorra chi l’ha amata tanto.",
+    "Nessuno ne pronuncia il nome. Virgilio riferisce soltanto che nel cielo c’è una donna gentile che si addolora per Dante e piega la giustizia severa di Dio.",
+    "Dante lo ricorda come «di Silvïo il parente», cioè il padre di Silvio. Da vivo, con il suo corpo, è andato nel regno dei morti.",
+    "È il «Vas d’elezïone», il vaso scelto da Dio. Dante lo cita come l’altro uomo che ha visto l’aldilà da vivo.",
+    "Quando Lucia arriva, Beatrice sta seduta «con l’antica Rachele»."
+   ]
   },
   {
    "id": "c02.102",
@@ -1793,7 +1842,15 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Cominciai: «Poeta che mi fai da guida, valuta se le mie forze sono sufficienti, prima di affidarmi a un’impresa così difficile».",
+    "Ma io, perché dovrei venirci? E chi me lo permette? Io non sono Enea, io non sono Paolo; né io né altri mi crediamo degno di questo.",
+    "«Se ho capito bene le tue parole», rispose l’anima di quel grande, «la viltà ha avuto la meglio sul tuo animo …»",
+    "Io che ti mando sono Beatrice; vengo dal luogo dove desidero tornare; mi ha mossa l’amore, che mi fa parlare.",
+    "Disse: – Beatrice, vera lode di Dio, perché non soccorri colui che ti amò tanto, e che per te si staccò dalla massa della gente comune?",
+    "Dunque, che cos’hai? Perché, perché resti fermo? Perché ospiti nel cuore tanta viltà? Perché non hai coraggio e sicurezza …",
+    "Ora va’, perché abbiamo tutti e due un’unica volontà: tu sei la mia guida, il mio signore, il mio maestro. Così gli dissi; e quando si mosse …"
+   ]
   },
   {
    "id": "c02.103",
@@ -1830,7 +1887,15 @@
      "paura, mancanza di coraggio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Al mondo non fur mai persone ratte». Al mondo nessuno è mai stato così veloce nel cercare un vantaggio o nello scappare da un pericolo quanto lo fui io, dopo aver sentito queste parole …",
+    "«ch’i’ cominciai come persona franca». … così feci io con le mie forze stanche, e mi corse al cuore un coraggio così buono che cominciai a parlare come una persona libera dalla paura …",
+    "«perché tanta viltà nel core allette». Dunque, che cos’hai? Perché, perché resti fermo? Perché ospiti nel cuore tanta viltà? Perché non hai coraggio e sicurezza …",
+    "«sì che duro giudicio là sù frange». In cielo c’è una donna nobile che si addolora per l’ostacolo contro cui ti mando, tanto da spezzare lassù la severa sentenza di Dio.",
+    "«sì che dal cominciar tutto si tolle». E come chi non vuole più ciò che voleva, e per nuovi pensieri cambia proposito, tanto da rinunciare del tutto a ciò che stava cominciando …",
+    "«Non odi tu la pieta del suo pianto». Non senti l’angoscia del suo pianto? Non vedi la morte che gli fa guerra sul fiume in piena, là dove nemmeno il mare riesce a vincerlo? –.",
+    "«l’anima tua è da viltade offesa». «Se ho capito bene le tue parole», rispose l’anima di quel grande, «la viltà ha avuto la meglio sul tuo animo …»"
+   ]
   },
   {
    "id": "c02.104",
@@ -1859,7 +1924,15 @@
      "E venni da te come lei volle: ti tolsi da davanti a quella belva che ti aveva impedito la via breve verso il bel monte."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Durante quel viaggio (*andata*), per cui tu lo celebri (*li dai tu vanto*), Enea apprese (*intese*) cose che portarono alla sua vittoria e all’autorità dei papi (*papale ammanto*).",
+    "… così diventai io su quel pendio buio (*oscura costa*), perché a forza di pensarci esaurii (*consumai*) l’impresa, che avevo iniziato con tanta fretta (*cotanto tosta*).",
+    "‘Visto che vuoi sapere la cosa così a fondo (*cotanto a dentro*), ti dirò in breve’, mi rispose, ‘perché non ho paura di venire qua dentro.",
+    "Lucia, nemica di ogni crudeltà (*ciascun crudele*), si mosse e venne nel luogo dov’ero io, seduta accanto all’antica Rachele.",
+    "E venni da te come lei volle (*volse*): ti tolsi (*ti levai*) da davanti a quella belva (*fiera*) che ti aveva impedito la via breve (*corto andar*) verso il bel monte."
+   ]
   },
   {
    "id": "c02.105",
@@ -1888,7 +1961,15 @@
      "«Oh, pietosa colei che mi ha soccorso! E generoso tu, che hai ubbidito subito alle parole vere che ti ha rivolto!"
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… che molte volte (*molte fïate*) ostacola (*ingombra*) l’uomo e lo fa tornare indietro (*lo rivolve*) davanti a un’impresa che gli farebbe onore (*onrata*), come succede a una bestia che crede di vedere ciò che non c’è (*falso veder*) e si adombra (*ombra*).",
+    "Perché tu ti liberi (*ti solve*) da questa paura (*tema*), ti spiegherò il motivo della mia venuta, e le parole che ho sentito nel primo momento (*punto*) in cui ho provato dolore per te.",
+    "Questa donna chiamò Lucia per farle una richiesta (*in suo dimando*) e le disse: – Il tuo devoto (*fedele*) ha bisogno di te adesso, e io te lo affido –.",
+    "Disse: – Beatrice, vera lode (*loda*) di Dio, perché non soccorri colui che ti amò tanto, e che per te si staccò dalla massa della gente comune (*volgare schiera*)?",
+    "«Oh, pietosa colei che mi ha soccorso! E generoso (*cortese*) tu, che hai ubbidito subito (*tosto*) alle parole vere che ti ha rivolto (*porse*)!»"
+   ]
   },
   {
    "id": "c02.106",
@@ -1921,7 +2002,14 @@
      "ch’i’ cominciai come persona franca:"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "… mi preparavo ad affrontare la dura prova del cammino e della compassione, che la memoria racconterà senza sbagliare.",
+    "Cominciai: «Poeta che mi fai da guida, valuta se le mie forze sono sufficienti, prima di affidarmi a un’impresa così difficile».",
+    "Tu racconti che il padre di Silvio, Enea, quando era ancora vivo, andò nel mondo eterno, e ci andò con il suo corpo.",
+    "Perciò, se decido di venire senza rifletterci, temo che la mia venuta sia un azzardo. Tu sei saggio, e capisci meglio di come io mi spiego.",
+    "Come i fiorellini, piegati e chiusi dal gelo della notte, quando il sole li illumina si raddrizzano tutti aperti sul loro stelo …",
+    "… così feci io con le mie forze stanche, e mi corse al cuore un coraggio così buono che cominciai a parlare come una persona libera dalla paura …"
+   ]
   },
   {
    "id": "c02.107",
@@ -1954,7 +2042,15 @@
      "Enea è nominato come padre di Silvio, perché qui conta la sua discendenza, da cui nascerà Roma"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "La parte sta per il tutto, o il tutto per la parte. Vale anche per il singolare al posto del plurale.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento."
+   ]
   },
   {
    "id": "c02.108",
@@ -1975,7 +2071,7 @@
     "vv. 109-114",
     "vv. 118-120"
    ],
-   "s": ""
+   "s": "La richiesta scende dal cielo un gradino alla volta. Maria, Lucia e Beatrice agiscono per amore, e Virgilio porta l’aiuto fino alla selva."
   },
   {
    "id": "c02.109",
@@ -1996,7 +2092,7 @@
     "vv. 52-114",
     "vv. 127-132"
    ],
-   "s": ""
+   "s": "Dante parte con coraggio, si ferma per la paura di non essere all’altezza e riparte quando sa che in cielo qualcuno lo ha a cuore."
   },
   {
    "id": "c02.110",
@@ -2019,7 +2115,14 @@
     "v. 97",
     "v. 100"
    ],
-   "s": ""
+   "sp": [
+    "Il primo che scese da vivo fra i morti.",
+    "Il secondo viaggiatore, salito fino al cielo.",
+    "La donna amata da Dante, scesa dal cielo per aiutarlo.",
+    "La donna del cielo da cui parte il soccorso.",
+    "La santa della vista, «nimica di ciascun crudele». «Questa chiese Lucia in suo dimando».",
+    "La donna biblica seduta accanto a Beatrice."
+   ]
   },
   {
    "id": "c02.111",
@@ -2042,7 +2145,14 @@
     "vv. 103-104",
     "v. 121"
    ],
-   "s": ""
+   "sp": [
+    "Cominciai: «Poeta che mi fai da guida, valuta se le mie forze sono sufficienti, prima di affidarmi a un’impresa così difficile».",
+    "Ma io, perché dovrei venirci? E chi me lo permette? Io non sono Enea, io non sono Paolo; né io né altri mi crediamo degno di questo.",
+    "«Se ho capito bene le tue parole», rispose l’anima di quel grande, «la viltà ha avuto la meglio sul tuo animo …»",
+    "Io che ti mando sono Beatrice; vengo dal luogo dove desidero tornare; mi ha mossa l’amore, che mi fa parlare.",
+    "Disse: – Beatrice, vera lode di Dio, perché non soccorri colui che ti amò tanto, e che per te si staccò dalla massa della gente comune?",
+    "Dunque, che cos’hai? Perché, perché resti fermo? Perché ospiti nel cuore tanta viltà? Perché non hai coraggio e sicurezza …"
+   ]
   },
   {
    "id": "c02.112",
@@ -2062,7 +2172,7 @@
     "v. 34"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «concede» e «crede». Il secondo finisce con «sono» e prepara la rima della terzina dopo, «m’abbandono». Ma io, perché dovrei venirci? E chi me lo permette? Io non sono Enea, io non sono Paolo; né io né altri mi crediamo degno di questo. Perciò, se decido di venire senza rifletterci, temo che la mia venuta sia un azzardo. Tu sei saggio, e capisci meglio di come io mi spiego."
   },
   {
    "id": "c02.113",
@@ -2086,7 +2196,7 @@
     "v. 15"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «guidi» e «fidi». Il secondo finisce con «possente» e prepara la rima della terzina dopo, «parente» e «sensibilmente». Cominciai: «Poeta che mi fai da guida, valuta se le mie forze sono sufficienti, prima di affidarmi a un’impresa così difficile. Tu racconti che il padre di Silvio, Enea, quando era ancora vivo, andò nel mondo eterno, e ci andò con il suo corpo»."
   },
   {
    "id": "c02.114",
@@ -2288,7 +2398,7 @@
     "com’ io, dopo cotai parole fatte,"
    ],
    "a": 109,
-   "s": "«ratte», v. 109."
+   "s": "«Ratte» (v. 109) è la parola di Dante per «veloci». Al mondo nessuno è mai stato così veloce nel cercare un vantaggio o nello scappare da un pericolo quanto lo fui io, dopo aver sentito queste parole …"
   },
   {
    "id": "c02.130",
@@ -2301,7 +2411,7 @@
     "ch’i’ cominciai come persona _franca:_"
    ],
    "a": 130,
-   "s": "«franca», v. 132."
+   "s": "«Franca» (v. 132) è la parola di Dante per «libera, sicura». … così feci io con le mie forze stanche, e mi corse al cuore un coraggio così buono che cominciai a parlare come una persona libera dalla paura …"
   },
   {
    "id": "c02.131",
@@ -2314,7 +2424,7 @@
     "perché ardire e franchezza non hai,"
    ],
    "a": 121,
-   "s": "«allette», v. 122."
+   "s": "«Allette» (v. 122) è la parola di Dante per «accogli». Dunque, che cos’hai? Perché, perché resti fermo? Perché ospiti nel cuore tanta viltà? Perché non hai coraggio e sicurezza …"
   },
   {
    "id": "c02.132",
@@ -2327,7 +2437,7 @@
     "sì che duro giudicio là sù _frange._"
    ],
    "a": 94,
-   "s": "«frange», v. 96."
+   "s": "«Frange» (v. 96) è la parola di Dante per «spezza». In cielo c’è una donna nobile che si addolora per l’ostacolo contro cui ti mando, tanto da spezzare lassù la severa sentenza di Dio."
   },
   {
    "id": "c02.133",
@@ -2340,7 +2450,7 @@
     "sì che dal cominciar tutto si _tolle,_"
    ],
    "a": 37,
-   "s": "«tolle», v. 39."
+   "s": "«Tolle» (v. 39) è la parola di Dante per «si allontana». E come chi non vuole più ciò che voleva, e per nuovi pensieri cambia proposito, tanto da rinunciare del tutto a ciò che stava cominciando …"
   },
   {
    "id": "c02.134",
@@ -2353,7 +2463,7 @@
     "su la fiumana ove ’l mar non ha vanto? –."
    ],
    "a": 106,
-   "s": "«pieta», v. 106."
+   "s": "«Pieta» (v. 106) è la parola di Dante per «dolore, angoscia». Non senti l’angoscia del suo pianto? Non vedi la morte che gli fa guerra sul fiume in piena, là dove nemmeno il mare riesce a vincerlo? –."
   },
   {
    "id": "c02.135",
@@ -2403,7 +2513,17 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "La ripetizione scandisce l’insicurezza di Dante. Due modelli immensi, e lui si sente niente.",
+    "Le domande di Lucia incalzano Beatrice, prima il pianto da ascoltare, poi la morte da vedere.",
+    "Quattro «perché» in tre versi. Virgilio martella finché Dante non ha più scuse.",
+    "Dante è come chi cambia idea prima ancora di cominciare. Il paragone è preso dalla vita di tutti.",
+    "Un animale si spaventa per un’ombra che ha visto male. La paura di Dante ha lo stesso valore.",
+    "I fiori chiusi dal gelo si riaprono al sole. Così il coraggio torna in Dante dopo le parole di Virgilio.",
+    "Tutti gli animali si riposano, Dante da solo si prepara alla fatica. Il contrasto fa sentire la sua solitudine.",
+    "La grandezza d’animo di Virgilio sta accanto alla viltà di Dante, e la fa risaltare.",
+    "Il vantaggio e il danno stanno ai due lati del verso. Sono i motivi per cui di solito ci si affretta."
+   ]
   },
   {
    "id": "c02.136",
@@ -2436,13 +2556,19 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 10. Cominciai: «Poeta che mi fai da guida, valuta se le mie forze sono sufficienti, prima di affidarmi a un’impresa così difficile».",
+    "V. 32. Ma io, perché dovrei venirci? E chi me lo permette? Io non sono Enea, io non sono Paolo; né io né altri mi crediamo degno di questo.",
+    "V. 139. Ora va’, perché abbiamo tutti e due un’unica volontà: tu sei la mia guida, il mio signore, il mio maestro. Così gli dissi; e quando si mosse …",
+    "V. 45. «Se ho capito bene le tue parole», rispose l’anima di quel grande, «la viltà ha avuto la meglio sul tuo animo …»",
+    "V. 121. Dunque, che cos’hai? Perché, perché resti fermo? Perché ospiti nel cuore tanta viltà? Perché non hai coraggio e sicurezza …"
+   ]
   },
   {
    "id": "c02.137",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "02-017",
    "z": [
     [
@@ -2467,13 +2593,13 @@
      45
     ]
    ],
-   "s": "Scende la sera, prima della partenza, vv. 1-3."
+   "s": "Scende la sera, prima della partenza, vv. 1-3. Il giorno stava finendo, e l’aria scura della sera liberava dalle loro fatiche tutti gli esseri viventi della terra; io, da solo …"
   },
   {
    "id": "c02.138",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "02-021",
    "z": [
     [
@@ -2498,7 +2624,7 @@
      72
     ]
    ],
-   "s": "Beatrice chiede aiuto a Virgilio, vv. 70-72."
+   "s": "Beatrice chiede aiuto a Virgilio, vv. 70-72. Io che ti mando sono Beatrice; vengo dal luogo dove desidero tornare; mi ha mossa l’amore, che mi fa parlare."
   },
   {
    "id": "c02.139",
@@ -2530,7 +2656,7 @@
      88
     ]
    ],
-   "s": "Virgilio la ascolta nel Limbo, vv. 52-57."
+   "s": "Virgilio la ascolta nel Limbo, vv. 52-57. Ero fra le anime del Limbo, e mi chiamò una donna così beata e bella che la pregai di darmi un ordine. Aveva occhi più splendenti delle stelle, e cominciò a parlarmi dolce e pacata, con voce d’angelo, nel suo modo di parlare …"
   },
   {
    "id": "c02.141",
@@ -2546,7 +2672,7 @@
      77
     ]
    ],
-   "s": "«Lo giorno se n’andava», v. 1."
+   "s": "«Lo giorno se n’andava», v. 1. Il giorno stava finendo, e l’aria scura della sera liberava dalle loro fatiche tutti gli esseri viventi della terra; io, da solo …"
   },
   {
    "id": "c02.142",
@@ -2571,7 +2697,12 @@
      "La bufera trascina i lussuriosi"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto I, vv. 88-91. Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie.",
+    "Il giorno stava finendo, e l’aria scura della sera liberava dalle loro fatiche tutti gli esseri viventi della terra; io, da solo …",
+    "Io che ti mando sono Beatrice; vengo dal luogo dove desidero tornare; mi ha mossa l’amore, che mi fa parlare.",
+    "Canto V, vv. 31-33. La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli."
+   ]
   },
   {
    "id": "c02.143",
@@ -2600,7 +2731,13 @@
      "Canto V"
     ]
    ],
-   "s": "Canto I, virgilio soccorre Dante davanti alla lupa. Canto II, scende la sera, prima della partenza. Canto III, la porta dell’Inferno. Canto IV, le anime del Limbo, che vivono nel desiderio. Canto V, la bufera trascina i lussuriosi."
+   "sp": [
+    "Virgilio soccorre Dante davanti alla lupa, vv. 88-91.",
+    "Scende la sera, prima della partenza, vv. 1-3.",
+    "La porta dell’Inferno, vv. 7-9.",
+    "Le anime del Limbo, che vivono nel desiderio, vv. 40-42.",
+    "La bufera trascina i lussuriosi, vv. 31-33."
+   ]
   },
   {
    "id": "c02.144",
@@ -2634,7 +2771,13 @@
      "canto V"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie.",
+    "Il giorno stava finendo, e l’aria scura della sera liberava dalle loro fatiche tutti gli esseri viventi della terra; io, da solo …",
+    "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "Per questa mancanza, e per nessun’altra colpa, siamo perduti, e il nostro castigo è soltanto questo, vivere nel desiderio senza speranza.",
+    "La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli."
+   ]
   }
  ],
  "pers": [

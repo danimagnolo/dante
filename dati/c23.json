@@ -974,7 +974,8 @@
    "a": [
     "il piombo",
     "piombo"
-   ]
+   ],
+   "s": "Le cappe «di fuor dorate son, sì ch’elli abbaglia; / ma dentro tutte piombo» (vv. 64-65). L’oro è l’apparenza, il piombo la realtà. È il contrappasso dell’ipocrisia."
   },
   {
    "id": "c23.20",
@@ -986,7 +987,8 @@
     "caifas",
     "Caifas",
     "Caifàs"
-   ]
+   ],
+   "s": "Dante vede «un, crucifisso in terra con tre pali» (v. 111). Caifa consigliò di far morire Gesù con la scusa del bene del popolo. Gli altri ipocriti gli passano sopra."
   },
   {
    "id": "c23.21",
@@ -996,7 +998,8 @@
    "a": [
     "Bologna",
     "bologna"
-   ]
+   ],
+   "s": "«Frati godenti fummo, e bolognesi» (v. 103). Furono chiamati a governare Firenze insieme nel 1266, uno guelfo e uno ghibellino, per portare la pace, e favorirono una parte sola."
   },
   {
    "id": "c23.22",
@@ -1020,7 +1023,8 @@
     "vv. 73-108",
     "vv. 109-126",
     "vv. 127-148"
-   ]
+   ],
+   "s": "Dante pensa che i diavoli beffati li inseguiranno, e ha ragione. Virgilio lo prende in braccio come una madre che scappa dall’incendio con il figlio, e scivola con lui nella sesta bolgia, dove i Malebranche non possono entrare. Qui gli ipocriti camminano piano, sotto cappe dorate fuori e piombo dentro. Due frati bolognesi, Catalano e Loderingo, parlano con Dante. Per terra è crocifisso Caifas, che consigliò la morte di Cristo, e tutti gli passano sopra. Virgilio scopre che Malacoda gli ha mentito sul ponte, e se ne va irritato."
   },
   {
    "id": "c23.23",
@@ -1067,7 +1071,8 @@
     "dipartirci",
     "piante",
     "movi"
-   ]
+   ],
+   "s": "*Parafrasi.* La mia guida mi afferrò di colpo, come la madre svegliata dal rumore, che vede le fiamme accese accanto a sé, e prende il figlio e scappa senza fermarsi: pensa a lui più che a sé stessa, e così si mette addosso soltanto una camicia; e dall’orlo dell’argine di pietra si lasciò scivolare sulla schiena giù per la roccia in pendenza, che chiude uno dei lati dell’altra bolgia."
   },
   {
    "id": "c23.24",
@@ -1114,7 +1119,8 @@
     "terragno",
     "quinta",
     "feri"
-   ]
+   ],
+   "s": "*Parafrasi.* La guida rimase un poco a testa bassa; poi disse: «Ci raccontava male la faccenda quello che di là aggancia i peccatori». E il frate: «A Bologna ho sentito parlare un tempo di molti vizi del diavolo, e fra gli altri che è un bugiardo e il padre della menzogna». Allora la guida si incamminò a grandi passi, con il viso un po’ alterato dalla rabbia; e io mi allontanai da quei caricati di piombo …"
   },
   {
    "id": "c23.25",
@@ -1161,7 +1167,8 @@
     "voce",
     "caccia",
     "tali"
-   ]
+   ],
+   "s": "*Parafrasi.* Poi rivolse al frate queste parole: «Se vi è permesso, non vi dispiaccia dirci se a destra c’è qualche passaggio da cui noi due possiamo uscire, senza obbligare qualcuno degli angeli neri a venire a toglierci da questo fondo». Rispose allora: «Più vicino di quanto speri c’è un ponte di roccia che parte dalla grande cerchia e scavalca tutti i valloni crudeli …»"
   },
   {
    "id": "c23.26",
@@ -1204,7 +1211,13 @@
     "sembiante"
    ],
    "a": 136,
-   "b": 144
+   "b": 144,
+   "vd": [
+    23,
+    136,
+    144
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c23.27",
@@ -1247,7 +1260,13 @@
     "feri"
    ],
    "a": 25,
-   "b": 33
+   "b": 33,
+   "vd": [
+    23,
+    25,
+    33
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c23.28",
@@ -1272,7 +1291,14 @@
      "E il frate: «A Bologna ho sentito parlare un tempo di molti vizi del diavolo, e fra gli altri che è un bugiardo e il padre della menzogna»."
     ]
    ],
-   "s": "I versi sono 43-45, 61-63, 70-72, 142-144."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… e dall’orlo (*collo*) dell’argine di pietra si lasciò scivolare (*si diede*) sulla schiena (*supin*) giù per la roccia in pendenza, che chiude (*tura*) uno dei lati dell’altra bolgia.",
+    "Avevano cappe con i cappucci calati (*bassi*) davanti agli occhi, tagliate sul modello (*de la taglia*) di quelle che a Cluny (*Clugnì*) si fanno per i monaci.",
+    "… ma quella gente, stanca per il peso, andava così piano che a ogni passo (*muover d’anca*) ci trovavamo accanto a compagni nuovi.",
+    "E il frate: «A Bologna ho sentito parlare un tempo di molti vizi del diavolo, e fra gli altri che è un bugiardo e il padre della menzogna»."
+   ]
   },
   {
    "id": "c23.29",
@@ -1293,7 +1319,15 @@
     "vv. 25-27",
     "vv. 28-30"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «crudeli». La terzina dopo riprende la rima con «peli» e «celi».",
+    "Il verso centrale finisce con «intento». La terzina dopo riprende la rima con «pavento» e «sento».",
+    "Il verso centrale finisce con «dietro». La terzina dopo riprende la rima con «vetro» e «’mpetro».",
+    "Il verso centrale finisce con «trarrei». La terzina dopo riprende la rima con «miei» e «fei».",
+    "Riprende con «miei» e «fei» la rima lasciata dal verso centrale della terzina prima, «trarrei»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c23.30",
@@ -1361,6 +1395,13 @@
      "Io cominciai: _«O frati,_ i vostri mali...»; (v. 109)",
      "Apostrofe"
     ]
+   ],
+   "sp": [
+    "L’immagine riprende il verbo di Dante. I due pensieri si rispecchiano anche nelle parole.",
+    "I due frati sono bilance che cigolano sotto pesi troppo grandi.",
+    "Colui che uncina i peccatori è Malacoda. Virgilio non vuole nemmeno nominarlo.",
+    "Il frate finge di ricordare una cosa sentita per caso, e intanto dice a Virgilio che lo sapevano tutti.",
+    "«O frati» comincia con forza, e Dante non finirà mai la frase."
    ]
   },
   {
@@ -1376,7 +1417,7 @@
    ],
    "a": 0,
    "im": "23-219",
-   "s": "Canto XXIII, vv. 52-54."
+   "s": "Canto XXIII, vv. 52-54. I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …"
   },
   {
    "id": "c23.35",
@@ -1391,13 +1432,13 @@
    ],
    "a": 3,
    "im": "23-223",
-   "s": "Canto XXIII, vv. 58-63."
+   "s": "Canto XXIII, vv. 58-63. Laggiù trovammo della gente dipinta che girava a passi lentissimi, piangendo, con l’aria stanca e sconfitta."
   },
   {
    "id": "c23.36",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "23-225",
    "z": [
     [
@@ -1422,7 +1463,7 @@
      74
     ]
    ],
-   "s": "Caifas crocifisso a terra, vv. 109-111."
+   "s": "Caifas crocifisso a terra, vv. 109-111. «O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
   },
   {
    "id": "c23.37",
@@ -1438,7 +1479,7 @@
      91
     ]
    ],
-   "s": "Caifas. Caifas crocifisso a terra, vv. 109-111."
+   "s": "Caifas. Caifas crocifisso a terra, vv. 109-111. «O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
   },
   {
    "id": "c23.38",
@@ -1458,6 +1499,11 @@
      "23-225",
      "Caifas crocifisso a terra"
     ]
+   ],
+   "sp": [
+    "I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …",
+    "Laggiù trovammo della gente dipinta che girava a passi lentissimi, piangendo, con l’aria stanca e sconfitta.",
+    "«O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
    ]
   },
   {
@@ -1487,7 +1533,13 @@
      "I diavoli che arrivano un momento troppo tardi"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Riconosce la parlata toscana e corre verso Dante, per quanto il piombo glielo permette. Spiega chi è Caifa, indica la strada e prende in giro Virgilio.",
+    "Cammina accanto a Catalano e non parla mai.",
+    "Sta nudo in mezzo alla strada, fissato a terra da tre pali. Tutti gli ipocriti, con il loro peso, gli camminano sopra.",
+    "Prende Dante in braccio e scivola sulla schiena giù per la roccia. Poi scopre di essere stato ingannato da Malacoda e se ne va a grandi passi, arrabbiato.",
+    "Compaiono sull’orlo con le ali aperte, proprio quando i due sono già in fondo."
+   ]
   },
   {
    "id": "c23.102",
@@ -1524,7 +1576,15 @@
      "Virgilio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Già sentivo tutti i peli rizzarsi per la paura, e stavo attento a quello che succedeva alle spalle, quando dissi: «Maestro, se non nascondi subito te e me, ho paura dei Malebranche. Ce li abbiamo già dietro; me li immagino così bene che già li sento».",
+    "E lui: «Se fossi uno specchio, non prenderei la tua immagine di fuori più in fretta di quanto ricevo quella di dentro».",
+    "E uno, che aveva riconosciuto la parlata toscana, gridò dietro di noi: «Frenate i piedi, voi che correte così nell’aria scura!»",
+    "E io a loro: «Sono nato e cresciuto nella grande città sul bel fiume Arno, e sono qui con il corpo che ho sempre avuto».",
+    "Fummo frati gaudenti, di Bologna: io mi chiamavo Catalano e questo Loderingo, e la tua città ci prese insieme …",
+    "«O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali.",
+    "La guida rimase un poco a testa bassa; poi disse: «Ci raccontava male la faccenda quello che di là aggancia i peccatori»."
+   ]
   },
   {
    "id": "c23.103",
@@ -1561,7 +1621,15 @@
      "orme"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«lo mio pensier per la presente rissa». Il mio pensiero, per la rissa a cui avevo assistito, era andato alla favola di Esopo che parla della rana e del topo …",
+    "«te e me tostamente, i’ ho pavento». … subito te e me, ho paura dei Malebranche. Ce li abbiamo già dietro; me li immagino così bene che già li sento.",
+    "«come ’l maestro mio per quel vivagno». … come il mio maestro lungo quella parete, portandomi sopra il suo petto come un figlio, e non come un compagno.",
+    "«E l’un rispuose a me: ‘Le cappe rance’». E uno mi rispose: «Le cappe dorate sono di un piombo così spesso che noi sotto cigoliamo, come fanno le bilance sotto i pesi».",
+    "«ma tardavali ’l carco e la via stretta». Mi fermai, e ne vidi due che mostravano nel viso una gran fretta di essere con me; ma il carico e la strada stretta li rallentavano.",
+    "«vanno scoperti de la grave stola?». «Questo sembra vivo, da come muove la gola; e se sono morti, per quale privilegio vanno in giro senza la pesante cappa?».",
+    "«dietro a le poste de le care piante». … dietro le impronte dei suoi cari piedi."
+   ]
   },
   {
    "id": "c23.104",
@@ -1590,7 +1658,15 @@
      "mi disse: «Quell’inchiodato che guardi suggerì ai Farisei che conveniva mandare al supplizio un uomo solo per il bene del popolo."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E lui: «Se fossi uno specchio (*piombato vetro*), non prenderei la tua immagine di fuori più in fretta di quanto ricevo (*’mpetro*) quella di dentro».",
+    "«Questo sembra vivo, da come muove (*a l’atto*) la gola; e se sono morti, per quale privilegio vanno in giro senza la pesante cappa (*grave stola*)?».",
+    "Poi mi dissero: «O Toscano, che sei arrivato nella compagnia (*collegio*) dei tristi ipocriti, non disprezzarci (*non avere in dispregio*), e di’ chi sei».",
+    "«O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio (*a l’occhio mi corse*) uno crocifisso a terra con tre pali.",
+    "… mi disse: «Quell’inchiodato (*confitto*) che guardi suggerì (*consigliò*) ai Farisei che conveniva mandare al supplizio un uomo solo per il bene del popolo»."
+   ]
   },
   {
    "id": "c23.105",
@@ -1619,7 +1695,15 @@
      "da cui noi due possiamo uscire, senza obbligare qualcuno degli angeli neri a venire a toglierci da questo fondo»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Pensavo così: ‘Per colpa nostra (*per noi*) questi sono stati presi in giro con un danno e una beffa tali che, credo, devono essere molto seccati (*che lor nòi*).",
+    "… subito (*tostamente*) te e me, ho paura (*pavento*) dei Malebranche. Ce li abbiamo già dietro; me li immagino così bene che già li sento.",
+    "Mi fermai (*Ristetti*), e ne vidi due che mostravano nel viso una gran fretta di essere con me; ma il carico e la strada stretta li rallentavano (*tardavali*).",
+    "Vidi allora Virgilio stupirsi (*maravigliar*) davanti a quello che stava steso in croce, in modo così umiliante (*tanto vilmente*), nell’eterno esilio.",
+    "… da cui noi due possiamo uscire, senza obbligare qualcuno degli angeli neri a venire a toglierci (*dipartirci*) da questo fondo."
+   ]
   },
   {
    "id": "c23.106",
@@ -1652,7 +1736,14 @@
      "ch’elli è bugiardo e padre di menzogna»."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "La mia guida mi afferrò di colpo, come la madre svegliata dal rumore, che vede le fiamme accese accanto a sé …",
+    "… e prende il figlio e scappa senza fermarsi: pensa a lui più che a sé stessa, e così si mette addosso soltanto una camicia …",
+    "… e dall’orlo dell’argine di pietra si lasciò scivolare sulla schiena giù per la roccia in pendenza, che chiude uno dei lati dell’altra bolgia.",
+    "L’acqua non corse mai così in fretta in un canale, per far girare la ruota di un mulino di terra, quando è più vicina alle pale …",
+    "E il frate: «A Bologna ho sentito parlare un tempo di molti vizi del diavolo, e fra gli altri che è un bugiardo e il padre della menzogna».",
+    "E il frate: «A Bologna ho sentito parlare un tempo di molti vizi del diavolo, e fra gli altri che è un bugiardo e il padre della menzogna»."
+   ]
   },
   {
    "id": "c23.107",
@@ -1685,7 +1776,15 @@
      "Il frate finge di ricordare una cosa sentita per caso, e intanto dice a Virgilio che lo sapevano tutti"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "Chi parla si ferma, o tace una parte, e lascia capire il resto.",
+    "La parte sta per il tutto, o il tutto per la parte. Vale anche per il singolare al posto del plurale.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta."
+   ]
   },
   {
    "id": "c23.108",
@@ -1708,7 +1807,7 @@
     "vv. 109-111",
     "vv. 133-141"
    ],
-   "s": ""
+   "s": "Dante pensa che i diavoli beffati li inseguiranno, e ha ragione. Virgilio lo prende in braccio come una madre che scappa dall’incendio con il figlio, e scivola con lui nella sesta bolgia, dove i Malebranche non possono entrare. Qui gli ipocriti camminano piano, sotto cappe dorate fuori e piombo dentro. Due frati bolognesi, Catalano e Loderingo, parlano con Dante. Per terra è crocifisso Caifas, che consigliò la morte di Cristo, e tutti gli passano sopra. Virgilio scopre che Malacoda gli ha mentito sul ponte, e se ne va irritato."
   },
   {
    "id": "c23.109",
@@ -1729,7 +1828,7 @@
     "vv. 19-20",
     "vv. 21-24"
    ],
-   "s": ""
+   "s": "Dante ragiona, e il ragionamento gli mette paura. La favola del topo e della rana gli fa capire che chi inganna può finire a sua volta preso."
   },
   {
    "id": "c23.110",
@@ -1748,7 +1847,12 @@
     "v. 82",
     "v. 109"
    ],
-   "s": ""
+   "sp": [
+    "I diavoli che arrivano un momento troppo tardi.",
+    "La guida che salva Dante come una madre.",
+    "Il frate gaudente guelfo di Bologna.",
+    "Il sommo sacerdote inchiodato a terra."
+   ]
   },
   {
    "id": "c23.111",
@@ -1771,7 +1875,14 @@
     "v. 103",
     "v. 109"
    ],
-   "s": ""
+   "sp": [
+    "Già sentivo tutti i peli rizzarsi per la paura, e stavo attento a quello che succedeva alle spalle, quando dissi: «Maestro, se non nascondi subito te e me, ho paura dei Malebranche. Ce li abbiamo già dietro; me li immagino così bene che già li sento».",
+    "E lui: «Se fossi uno specchio, non prenderei la tua immagine di fuori più in fretta di quanto ricevo quella di dentro».",
+    "E uno, che aveva riconosciuto la parlata toscana, gridò dietro di noi: «Frenate i piedi, voi che correte così nell’aria scura!»",
+    "E io a loro: «Sono nato e cresciuto nella grande città sul bel fiume Arno, e sono qui con il corpo che ho sempre avuto».",
+    "Fummo frati gaudenti, di Bologna: io mi chiamavo Catalano e questo Loderingo, e la tua città ci prese insieme …",
+    "«O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
+   ]
   },
   {
    "id": "c23.112",
@@ -1791,7 +1902,7 @@
     "v. 40"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «prese» e «accese». Il secondo finisce con «desta» e prepara la rima della terzina dopo, «s’arresta». La mia guida mi afferrò di colpo, come la madre svegliata dal rumore, che vede le fiamme accese accanto a sé, e prende il figlio e scappa senza fermarsi: pensa a lui più che a sé stessa, e così si mette addosso soltanto una camicia …"
   },
   {
    "id": "c23.113",
@@ -1815,7 +1926,7 @@
     "v. 132"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «voce» e «foce». Il secondo finisce con «dirci» e prepara la rima della terzina dopo, «uscirci» e «dipartirci». Poi rivolse al frate queste parole: «Se vi è permesso, non vi dispiaccia dirci se a destra c’è qualche passaggio da cui noi due possiamo uscire, senza obbligare qualcuno degli angeli neri a venire a toglierci da questo fondo»."
   },
   {
    "id": "c23.114",
@@ -2038,7 +2149,7 @@
     "dov’el parlò de la rana e del topo;"
    ],
    "a": 4,
-   "s": "«rissa», v. 5."
+   "s": "«Rissa» (v. 5) è la parola di Dante per «lite». Il mio pensiero, per la rissa a cui avevo assistito, era andato alla favola di Esopo che parla della rana e del topo …"
   },
   {
    "id": "c23.132",
@@ -2051,7 +2162,7 @@
     "io li ’magino sì, che già li sento»."
    ],
    "a": 22,
-   "s": "«pavento», v. 22."
+   "s": "«Pavento» (v. 22) è la parola di Dante per «paura». … subito te e me, ho paura dei Malebranche. Ce li abbiamo già dietro; me li immagino così bene che già li sento."
   },
   {
    "id": "c23.133",
@@ -2064,7 +2175,7 @@
     "come suo figlio, non come compagno."
    ],
    "a": 49,
-   "s": "«vivagno», v. 49."
+   "s": "«Vivagno» (v. 49) è la parola di Dante per «orlo, argine». … come il mio maestro lungo quella parete, portandomi sopra il suo petto come un figlio, e non come un compagno."
   },
   {
    "id": "c23.134",
@@ -2077,7 +2188,7 @@
     "fan così cigolar le lor bilance."
    ],
    "a": 100,
-   "s": "«rance», v. 100."
+   "s": "«Rance» (v. 100) è la parola di Dante per «color arancio, dorate». E uno mi rispose: «Le cappe dorate sono di un piombo così spesso che noi sotto cigoliamo, come fanno le bilance sotto i pesi»."
   },
   {
    "id": "c23.135",
@@ -2090,7 +2201,7 @@
     "ma tardavali ’l _carco_ e la via stretta."
    ],
    "a": 82,
-   "s": "«carco», v. 84."
+   "s": "«Carco» (v. 84) è la parola di Dante per «peso». Mi fermai, e ne vidi due che mostravano nel viso una gran fretta di essere con me; ma il carico e la strada stretta li rallentavano."
   },
   {
    "id": "c23.136",
@@ -2103,7 +2214,7 @@
     "vanno scoperti de la grave _stola?»._"
    ],
    "a": 88,
-   "s": "«stola», v. 90."
+   "s": "«Stola» (v. 90) è la parola di Dante per «veste lunga». «Questo sembra vivo, da come muove la gola; e se sono morti, per quale privilegio vanno in giro senza la pesante cappa?»."
   },
   {
    "id": "c23.137",
@@ -2153,7 +2264,17 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Virgilio è uno specchio, vetro con il piombo dietro. Riflette i pensieri di Dante prima ancora del suo viso.",
+    "Il dolore scende a gocce, distillato, sulle guance degli ipocriti.",
+    "I due frati sono bilance che cigolano sotto pesi troppo grandi.",
+    "Uno davanti e uno dietro, in silenzio, come i francescani per strada. Il passo cambia dopo due canti di chiasso.",
+    "Una madre svegliata dal fuoco prende il figlio e scappa mezza nuda. Virgilio non era mai stato così tenero.",
+    "L’acqua che corre verso la ruota del mulino. La fuga ha la velocità di una cosa quotidiana.",
+    "La grande città sul bel fiume d’Arno è Firenze. In due aggettivi c’è tutta la nostalgia.",
+    "Gli angeli neri sono i diavoli. Il nome ricorda che cosa erano.",
+    "Colui che uncina i peccatori è Malacoda. Virgilio non vuole nemmeno nominarlo."
+   ]
   },
   {
    "id": "c23.138",
@@ -2195,13 +2316,21 @@
      2
     ]
    ],
-   "s": ""
+   "sp": [
+    "Vv. 21-22. Già sentivo tutti i peli rizzarsi per la paura, e stavo attento a quello che succedeva alle spalle, quando dissi: «Maestro, se non nascondi subito te e me, ho paura dei Malebranche. Ce li abbiamo già dietro; me li immagino così bene che già li sento».",
+    "Vv. 94-95. E io a loro: «Sono nato e cresciuto nella grande città sul bel fiume Arno, e sono qui con il corpo che ho sempre avuto».",
+    "V. 109. «O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali.",
+    "V. 25. E lui: «Se fossi uno specchio, non prenderei la tua immagine di fuori più in fretta di quanto ricevo quella di dentro».",
+    "Vv. 140-141. La guida rimase un poco a testa bassa; poi disse: «Ci raccontava male la faccenda quello che di là aggancia i peccatori».",
+    "Vv. 77-78. E uno, che aveva riconosciuto la parlata toscana, gridò dietro di noi: «Frenate i piedi, voi che correte così nell’aria scura!»",
+    "V. 103. Fummo frati gaudenti, di Bologna: io mi chiamavo Catalano e questo Loderingo, e la tua città ci prese insieme …"
+   ]
   },
   {
    "id": "c23.139",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "23-219",
    "z": [
     [
@@ -2226,13 +2355,13 @@
      80
     ]
    ],
-   "s": "I Malebranche arrivano sull’orlo, troppo tardi, vv. 52-54."
+   "s": "I Malebranche arrivano sull’orlo, troppo tardi, vv. 52-54. I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …"
   },
   {
    "id": "c23.140",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "23-223",
    "z": [
     [
@@ -2257,7 +2386,7 @@
      86
     ]
    ],
-   "s": "Gli ipocriti sotto le cappe dorate, vv. 58-63.",
+   "s": "Gli ipocriti sotto le cappe dorate, vv. 58-63. Laggiù trovammo della gente dipinta che girava a passi lentissimi, piangendo, con l’aria stanca e sconfitta. Avevano cappe con i cappucci calati davanti agli occhi, tagliate sul modello di quelle che a Cluny si fanno per i monaci.",
    "p": [
     [
      61.0,
@@ -2277,7 +2406,7 @@
    "id": "c23.141",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "23-225",
    "z": [
     [
@@ -2302,7 +2431,7 @@
      68
     ]
    ],
-   "s": "Caifas crocifisso a terra, vv. 109-111."
+   "s": "Caifas crocifisso a terra, vv. 109-111. «O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
   },
   {
    "id": "c23.142",
@@ -2318,7 +2447,7 @@
      91
     ]
    ],
-   "s": "«Crucifisso in terra con tre pali», v. 111."
+   "s": "«Crucifisso in terra con tre pali», v. 111. «O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
   },
   {
    "id": "c23.143",
@@ -2340,7 +2469,7 @@
      53
     ]
    ],
-   "s": "Dorate fuori, pesanti dentro, vv. 64-66."
+   "s": "Dorate fuori, pesanti dentro, vv. 64-66. Fuori sono dorate, tanto da abbagliare; ma dentro sono tutte di piombo, e così pesanti che quelle che faceva indossare Federico, al confronto, erano di paglia."
   },
   {
    "id": "c23.144",
@@ -2356,7 +2485,7 @@
      46
     ]
    ],
-   "s": "Arrivano sull’orlo e non possono andare oltre, vv. 52-57."
+   "s": "Arrivano sull’orlo e non possono andare oltre, vv. 52-57. I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere, perché la Provvidenza, che li ha voluti come servitori della quinta fossa, toglie a tutti il potere di andarsene da lì."
   },
   {
    "id": "c23.145",
@@ -2371,7 +2500,7 @@
     "I ladri fra i serpenti"
    ],
    "a": 0,
-   "s": "Caifas crocifisso a terra, vv. 109-111."
+   "s": "Canto XXIII, vv. 109-111. «O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
   },
   {
    "id": "c23.146",
@@ -2400,7 +2529,13 @@
      "Canto XXV"
     ]
    ],
-   "s": "Canto XXI, i Malebranche spingono sotto un barattiere. Canto XXII, la zuffa fra i due diavoli. Canto XXIII, i Malebranche arrivano sull’orlo, troppo tardi. Canto XXIV, i ladri fra i serpenti. Canto XXV, agnello si fonde con il serpente."
+   "sp": [
+    "I Malebranche spingono sotto un barattiere, vv. 52-54.",
+    "La zuffa fra i due diavoli, vv. 136-141.",
+    "I Malebranche arrivano sull’orlo, troppo tardi, vv. 52-54.",
+    "I ladri fra i serpenti, vv. 91-96.",
+    "Agnello si fonde con il serpente, vv. 67-69."
+   ]
   },
   {
    "id": "c23.147",
@@ -2434,7 +2569,13 @@
      "canto XXV"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto».",
+    "… e quando il barattiere fu sparito, girò subito gli artigli contro il suo compagno, e si avvinghiò a lui sopra il fosso.",
+    "I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …",
+    "In questa massa crudele e tristissima correvano persone nude e terrorizzate, senza speranza di un buco dove nascondersi o di una pietra che rende invisibili …",
+    "Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno»."
+   ]
   },
   {
    "id": "c23.148",
@@ -2455,7 +2596,11 @@
      "«Io cominciai: «O frati, i vostri mali»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "I Malebranche arrivano sull’orlo, troppo tardi. I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …",
+    "Gli ipocriti sotto le cappe dorate. Laggiù trovammo della gente dipinta che girava a passi lentissimi, piangendo, con l’aria stanca e sconfitta.",
+    "Caifas crocifisso a terra. «O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
+   ]
   },
   {
    "id": "c23.149",
@@ -2479,7 +2624,11 @@
      "vv. 109-111"
     ]
    ],
-   "s": ""
+   "sp": [
+    "I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …",
+    "Laggiù trovammo della gente dipinta che girava a passi lentissimi, piangendo, con l’aria stanca e sconfitta.",
+    "«O frati, i vostri mali...», cominciai, ma mi fermai lì, perché mi saltò all’occhio uno crocifisso a terra con tre pali."
+   ]
   }
  ],
  "pers": [

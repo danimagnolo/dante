@@ -860,7 +860,7 @@
    "l": 1,
    "q": "Mastro Adamo può camminare per tutta la bolgia.",
    "a": 0,
-   "s": "È così gonfio che non riesce a muoversi (vv. 82-84)."
+   "s": "È così gonfio che non riesce a muoversi (vv. 82-84). Se fossi ancora leggero quel tanto che basta a spostarmi di un’oncia in cento anni, mi sarei già messo in cammino …"
   },
   {
    "id": "c30.15",
@@ -868,7 +868,7 @@
    "l": 1,
    "q": "Il fiorino autentico era d’oro puro, a ventiquattro carati.",
    "a": 1,
-   "s": "Adamo ne coniò di falsi, «ch’avevan tre carati di mondiglia» (v. 90)."
+   "s": "Adamo ne coniò di falsi, «ch’avevan tre carati di mondiglia» (v. 90). È colpa loro se sto in una compagnia come questa: mi convinsero a coniare i fiorini che avevano tre carati di metallo senza valore."
   },
   {
    "id": "c30.16",
@@ -913,7 +913,7 @@
    "l": 1,
    "q": "Quanti carati di metallo vile c’erano nei fiorini di mastro Adamo?",
    "a": 3,
-   "s": "«Tre carati di mondiglia» (v. 90)."
+   "s": "«Tre carati di mondiglia» (v. 90). È colpa loro se sto in una compagnia come questa: mi convinsero a coniare i fiorini che avevano tre carati di metallo senza valore."
   },
   {
    "id": "c30.19",
@@ -924,7 +924,8 @@
     "fiorini",
     "fiorino",
     "il fiorino"
-   ]
+   ],
+   "s": "I conti Guidi «m’indussero a batter li fiorini / ch’avevan tre carati di mondiglia» (vv. 89-90). Il fiorino era d’oro puro, ventiquattro carati, e valeva in tutta Europa. Falsificarlo colpiva la città intera."
   },
   {
    "id": "c30.20",
@@ -934,7 +935,8 @@
    "a": [
     "Sinone",
     "sinone"
-   ]
+   ],
+   "s": "«L’altr’è ’l falso Sinon greco di Troia» (v. 98). Nell’*Eneide* si finge un disertore e fa entrare il cavallo nelle mura. È punito con la febbre, fra i falsatori di parola."
   },
   {
    "id": "c30.21",
@@ -944,7 +946,8 @@
    "a": [
     "il Casentino",
     "casentino"
-   ]
+   ],
+   "s": "Maestro Adamo ricorda «li ruscelletti che d’i verdi colli / del Casentin discendon giuso in Arno» (vv. 64-65). Ha sempre sete, e l’immagine dell’acqua lo tormenta più della malattia."
   },
   {
    "id": "c30.22",
@@ -964,7 +967,8 @@
     "vv. 46-90",
     "vv. 91-129",
     "vv. 130-148"
-   ]
+   ],
+   "s": "Nella decima bolgia corrono come maiali infuriati due falsari di persona, Gianni Schicchi e Mirra. Mastro Adamo, un falsario di fiorini, è immobile, gonfio per l’idropisia e assetato, e ricorda i ruscelli freschi del Casentino. Accanto a lui il greco Sinone, che ingannò i Troiani, brucia di febbre. I due si insultano e si colpiscono. Dante li ascolta incantato, e Virgilio si arrabbia. Lui si vergogna tanto che il maestro lo perdona subito, e gli dice che voler sentire queste cose è un basso desiderio."
   },
   {
    "id": "c30.23",
@@ -1011,7 +1015,8 @@
     "fallo",
     "miglia",
     "stato"
-   ]
+   ],
+   "s": "*Parafrasi.* «O voi che siete senza nessuna pena, e non so il perché, nel mondo infelice», ci disse, «guardate e fate attenzione alla miseria di maestro Adamo: da vivo ebbi molto di quello che volevo, e adesso, povero me!, desidero una gocciolina d’acqua. I ruscelletti che dai verdi colli del Casentino scendono giù in Arno, rendendo freschi e morbidi i loro letti …»"
   },
   {
    "id": "c30.24",
@@ -1058,7 +1063,8 @@
     "gramo",
     "Narcisso",
     "tolto"
-   ]
+   ],
+   "s": "*Parafrasi.* Io ero tutto intento ad ascoltarli, quando il maestro mi disse: «Continua pure a guardare, che manca poco e litigo con te!». Quando sentii che mi parlava con rabbia, mi girai verso di lui con una vergogna tale che ancora adesso mi gira nella memoria. Come chi sogna la propria disgrazia, e sognando desidera che sia un sogno, così che vuole ciò che è già come se non lo fosse …"
   },
   {
    "id": "c30.25",
@@ -1105,7 +1111,8 @@
     "disgrava",
     "legate",
     "squarcia"
-   ]
+   ],
+   "s": "*Parafrasi.* Ma né a Tebe né a Troia si videro mai furie così crudeli contro qualcuno, pronte a ferire bestie, e tanto più esseri umani, quanto quelle che vidi in due ombre pallide e nude, che correvano mordendo come fa il maiale quando lo si libera dal porcile. Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro."
   },
   {
    "id": "c30.26",
@@ -1152,7 +1159,8 @@
     "volto",
     "scusava",
     "arrabbiate"
-   ]
+   ],
+   "s": "*Parafrasi.* «Oh», gli dissi, «possa l’altro non piantarti i denti addosso: non ti pesi dirmi chi è, prima che se ne vada da qui». E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito. Arrivò a peccare con lui prendendo con l’inganno l’aspetto di un’altra, così come quello che se ne va laggiù ebbe il coraggio …»"
   },
   {
    "id": "c30.27",
@@ -1195,7 +1203,13 @@
     "aguta"
    ],
    "a": 88,
-   "b": 96
+   "b": 96,
+   "vd": [
+    30,
+    88,
+    96
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c30.28",
@@ -1238,7 +1252,13 @@
     "venne"
    ],
    "a": 64,
-   "b": 72
+   "b": 72,
+   "vd": [
+    30,
+    64,
+    72
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c30.29",
@@ -1263,7 +1283,14 @@
      "Tu hai la febbre che brucia e la testa che ti fa male, e per leccare lo specchio di Narciso, l’acqua, non avresti bisogno di molti inviti»."
     ]
    ],
-   "s": "I versi sono 37-39, 40-42, 106-108, 127-129."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante (*amica*) di suo padre, fuori da ogni amore lecito (*dritto*)».",
+    "Arrivò (*venne*) a peccare con lui prendendo con l’inganno l’aspetto (*forma*) di un’altra, così come quello che se ne va laggiù ebbe il coraggio (*sostenne*) …",
+    "… dicendogli: «Anche se non posso muovermi (*mi sia tolto lo muover*), per le membra che mi pesano, per un lavoro del genere (*a tal mestiere*) il braccio ce l’ho sciolto».",
+    "… tu hai la febbre che brucia (*arsura*) e la testa che ti fa male, e per leccare lo specchio di Narciso, l’acqua, non avresti bisogno di molti inviti."
+   ]
   },
   {
    "id": "c30.30",
@@ -1284,7 +1311,15 @@
     "vv. 91-93",
     "vv. 94-96"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «un’oncia». La terzina dopo riprende la rima con «sconcia» e «ha».",
+    "Il verso centrale finisce con «miglia». La terzina dopo riprende la rima con «famiglia» e «mondiglia».",
+    "Il verso centrale finisce con «fiorini». La terzina dopo riprende la rima con «tapini» e «confini».",
+    "Il verso centrale finisce con «verno». La terzina dopo riprende la rima con «dierno» e «sempiterno».",
+    "Riprende con «dierno» e «sempiterno» la rima lasciata dal verso centrale della terzina prima, «verno»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c30.31",
@@ -1348,6 +1383,13 @@
      "_la leonessa e ’ leoncini_ al varco»; (v. 8)",
      "Metafora"
     ]
+   ],
+   "sp": [
+    "Voleva scusarsi e si stava già scusando, con il silenzio e con il viso rosso.",
+    "Il braccio che davanti al rogo era lento, davanti alla moneta falsa era velocissimo.",
+    "Lo specchio di Narciso è l’acqua. L’insulto più raffinato arriva nel mezzo della rissa.",
+    "Due centimetri in un secolo. L’odio di maestro Adamo si misura così.",
+    "Atamante, impazzito, vede una leonessa al posto della moglie e due leoncini al posto dei figli."
    ]
   },
   {
@@ -1363,7 +1405,7 @@
    ],
    "a": 3,
    "im": "30-281",
-   "s": "Canto XXX, vv. 28-30."
+   "s": "Canto XXX, vv. 28-30. Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro."
   },
   {
    "id": "c30.36",
@@ -1378,7 +1420,7 @@
    ],
    "a": 2,
    "im": "30-283",
-   "s": "Canto XXX, vv. 37-39."
+   "s": "Canto XXX, vv. 37-39. E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito»."
   },
   {
    "id": "c30.37",
@@ -1478,7 +1520,20 @@
       "v"
      ]
     ]
-   }
+   },
+   "sp": [
+    "Virgilio gli chiede un passaggio, e Anteo li lascia con leggerezza «al fondo che divora / Lucifero con Giuda» (vv. 142-143). È l’unico gigante libero dalle catene, perché non combatté contro gli dèi.",
+    "«Così s’osserva in me lo contrapasso» (v. 142). È l’ultimo verso del canto e l’unico punto della *Commedia* in cui compare la parola. Viene dal latino, e significa subire in cambio.",
+    "Dante chiede «Or fu già mai / gente sì vana come la sanese?» (vv. 121-122). Capocchio rincara con esempi di senesi che sprecarono patrimoni in cene e mode.",
+    "«Questi è Nembrotto» (v. 77). Nella tradizione cristiana ordinò la torre di Babele, e da lì nacque la confusione delle lingue. Per questo parla senza farsi capire e non capisce nessuno.",
+    "I conti Guidi «m’indussero a batter li fiorini / ch’avevan tre carati di mondiglia» (vv. 89-90). Il fiorino era d’oro puro, ventiquattro carati, e valeva in tutta Europa. Falsificarlo colpiva la città intera.",
+    "Dante sente «sonare un alto corno» (v. 12), più forte di quello di Orlando a Roncisvalle. Virgilio dice a Nembrot di sfogarsi con lo strumento, dato che le sue parole non hanno senso.",
+    "«I’ son Bertram dal Bornio» (v. 134). Fu un trovatore e un signore del Périgord. Mise il figlio contro il re Enrico II, e porta la testa staccata dal corpo come lui staccò il figlio dal padre.",
+    "«L’altr’è ’l falso Sinon greco di Troia» (v. 98). Nell’*Eneide* si finge un disertore e fa entrare il cavallo nelle mura. È punito con la febbre, fra i falsatori di parola.",
+    "Capocchio dice «falsai li metalli con l’alchìmia» (v. 137). Nel Medioevo esisteva un’alchimia lecita, vicina alla chimica. Qui è punito chi la usava per truffare.",
+    "Maestro Adamo ricorda «li ruscelletti che d’i verdi colli / del Casentin discendon giuso in Arno» (vv. 64-65). Ha sempre sete, e l’immagine dell’acqua lo tormenta più della malattia.",
+    "«Capo ha cosa fatta» (v. 107), cioè quello che è fatto è fatto. Con queste parole Mosca spinse a uccidere Buondelmonte nel 1216, e da lì si facevano cominciare le lotte fra guelfi e ghibellini."
+   ]
   },
   {
    "id": "c30.101",
@@ -1511,7 +1566,14 @@
      "Il maestro che si arrabbia perché Dante si diverte"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Ha il ventre enorme e il viso scarno, tanto da sembrare un liuto. Non può muoversi, e sogna i ruscelli del Casentino.",
+    "Corre e morde come un maiale uscito dal porcile. Addenta Capocchio sulla nuca e lo trascina a terra.",
+    "È l’altra ombra rabbiosa. Griffolino la chiama «scellerata».",
+    "Giace accanto ad Adamo e fuma di febbre, «come man bagnate ’l verno». Gli dà un pugno sulla pancia, e comincia il litigio.",
+    "È la compagna di febbre di Sinone. Adamo la indica con mezzo verso.",
+    "Vede Dante incantato dal litigio e lo richiama con durezza. Poi lo perdona, perché la vergogna è più grande dell’errore."
+   ]
   },
   {
    "id": "c30.102",
@@ -1548,7 +1610,15 @@
      "Virgilio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… gridò: «Tendiamo le reti, così che io prenda la leonessa e i leoncini al passaggio»; e poi allungò gli artigli senza pietà …",
+    "E l’Aretino, che era rimasto lì a tremare, mi disse: «Quel demonio è Gianni Schicchi, e va in giro, rabbioso, a conciare gli altri in quel modo».",
+    "… alla miseria di maestro Adamo: da vivo ebbi molto di quello che volevo, e adesso, povero me!, desidero una gocciolina d’acqua.",
+    "E io a lui: «Chi sono i due poveretti che fumano come mani bagnate d’inverno, stesi vicini vicini al tuo lato destro?».",
+    "«Se io ho detto il falso, tu hai falsificato le monete», disse Sinone; «e io sono qui per una colpa sola, tu per più colpe di qualsiasi altro demonio!».",
+    "«Ricordati del cavallo, spergiuro», rispose quello con la pancia gonfia; «e ti faccia soffrire che tutto il mondo lo sappia!».",
+    "… volere ascoltare queste cose è un desiderio volgare."
+   ]
   },
   {
    "id": "c30.103",
@@ -1589,7 +1659,16 @@
      "sete, febbre"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Atamante divenne tanto insano». Atamante diventò così pazzo che, vedendo la moglie camminare con un figlio in braccio per parte …",
+    "«per guadagnar la donna de la torma». … per guadagnarsi la regina della mandria, di fingersi Buoso Donati, facendo testamento e dandogli valore legale.",
+    "«Io vidi un, fatto a guisa di lëuto». Ne vidi uno fatto come un liuto: bastava che all’altezza dell’inguine gli avessero tagliato via le gambe.",
+    "«sempre mi stanno innanzi, e non indarno». … mi stanno sempre davanti agli occhi, e non per niente, perché la loro immagine mi asciuga molto più della malattia che mi scava il viso.",
+    "«ch’avevan tre carati di mondiglia». È colpa loro se sto in una compagnia come questa: mi convinsero a coniare i fiorini che avevano tre carati di metallo senza valore.",
+    "«rispuose, ‘quando piovvi in questo greppo’». «Li trovai qui, e da allora non si sono girati», rispose, «quando caddi in questo burrone, e non credo che lo faranno mai per l’eternità».",
+    "«per febbre aguta gittan tanto leppo». Una è la bugiarda che accusò Giuseppe; l’altro è il bugiardo Sinone, il greco di Troia: hanno una febbre così alta che mandano questa puzza di bruciato.",
+    "«tu hai l’arsura e ’l capo che ti duole». … tu hai la febbre che brucia e la testa che ti fa male, e per leccare lo specchio di Narciso, l’acqua, non avresti bisogno di molti inviti."
+   ]
   },
   {
    "id": "c30.104",
@@ -1618,7 +1697,15 @@
      "così diventai io: non riuscivo a parlare e volevo scusarmi, e intanto mi scusavo davvero, e non credevo di farlo."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Una raggiunse (*giunse*) Capocchio, e lo azzannò (*l’assannò*) alla nuca (*nodo del collo*), così che, trascinandolo, gli fece grattare la pancia sul fondo duro (*sodo*).",
+    "E quando i due rabbiosi, su cui avevo tenuto gli occhi, furono passati, li girai a guardare gli altri sventurati (*mal nati*).",
+    "… alla miseria di maestro Adamo: da vivo ebbi molto (*assai*) di quello che volevo, e adesso, povero me (*lasso*)!, desidero (*bramo*) una gocciolina d’acqua.",
+    "Quando sentii che mi parlava con rabbia, mi girai verso di lui con una vergogna tale che ancora adesso mi gira nella memoria.",
+    "… così diventai io: non riuscivo a parlare e volevo scusarmi, e intanto mi scusavo davvero (*tuttavia*), e non credevo di farlo."
+   ]
   },
   {
    "id": "c30.105",
@@ -1647,7 +1734,15 @@
      "«Ricordati del cavallo, spergiuro», rispose quello con la pancia gonfia; «e ti faccia soffrire che tutto il mondo lo sappia!»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Ne vidi uno fatto come (*a guisa di*) un liuto (*lëuto*): bastava che all’altezza dell’inguine (*anguinaia*) gli avessero tagliato via le gambe (*l’altro che l’uomo ha forcuto*).",
+    "… mi stanno sempre davanti agli occhi, e non per niente (*non indarno*), perché la loro immagine mi asciuga molto più (*vie più*) della malattia che mi scava (*mi discarno*) il viso.",
+    "È colpa loro (*per lor*) se sto in una compagnia (*famiglia*) come questa: mi convinsero (*m’indussero*) a coniare (*batter*) i fiorini che avevano tre carati di metallo senza valore (*mondiglia*).",
+    "E uno di loro, forse offeso (*si recò a noia*) di essere nominato in modo così poco onorevole (*oscuro*), gli diede un pugno sulla pancia dura (*epa croia*).",
+    "«Ricordati del cavallo, spergiuro», rispose quello con la pancia gonfia (*infiata*); «e ti faccia soffrire (*sieti reo*) che tutto il mondo lo sappia (*sallo*)!»."
+   ]
   },
   {
    "id": "c30.106",
@@ -1680,7 +1775,14 @@
      "che disïava scusarmi, e scusava"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro.",
+    "E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito».",
+    "… alla miseria di maestro Adamo: da vivo ebbi molto di quello che volevo, e adesso, povero me!, desidero una gocciolina d’acqua.",
+    "Io ero tutto intento ad ascoltarli, quando il maestro mi disse: «Continua pure a guardare, che manca poco e litigo con te!».",
+    "Quando sentii che mi parlava con rabbia, mi girai verso di lui con una vergogna tale che ancora adesso mi gira nella memoria.",
+    "… così diventai io: non riuscivo a parlare e volevo scusarmi, e intanto mi scusavo davvero, e non credevo di farlo."
+   ]
   },
   {
    "id": "c30.107",
@@ -1713,7 +1815,15 @@
      "Atamante, impazzito, vede una leonessa al posto della moglie e due leoncini al posto dei figli"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "La stessa parola torna a breve distanza in una forma diversa, per esempio con un altro tempo del verbo o un altro numero.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Una parola torna più volte, in qualunque punto della frase.",
+    "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come»."
+   ]
   },
   {
    "id": "c30.108",
@@ -1736,7 +1846,7 @@
     "vv. 106-129",
     "vv. 130-132"
    ],
-   "s": ""
+   "s": "Nella decima bolgia corrono come maiali infuriati due falsari di persona, Gianni Schicchi e Mirra. Mastro Adamo, un falsario di fiorini, è immobile, gonfio per l’idropisia e assetato, e ricorda i ruscelli freschi del Casentino. Accanto a lui il greco Sinone, che ingannò i Troiani, brucia di febbre. I due si insultano e si colpiscono. Dante li ascolta incantato, e Virgilio si arrabbia. Lui si vergogna tanto che il maestro lo perdona subito, e gli dice che voler sentire queste cose è un basso desiderio."
   },
   {
    "id": "c30.109",
@@ -1757,7 +1867,7 @@
     "vv. 56-63",
     "vv. 76-85"
    ],
-   "s": ""
+   "s": "Adamo dà la colpa ai conti che lo hanno spinto a falsificare. Darebbe l’acqua che sogna pur di vederli puniti accanto a lui."
   },
   {
    "id": "c30.110",
@@ -1780,7 +1890,14 @@
     "v. 97",
     "v. 130"
    ],
-   "s": ""
+   "sp": [
+    "L’imitatore che si finse un morto per fare testamento.",
+    "La figlia che si finse un’altra per amore del padre.",
+    "Il falsario di fiorini, gonfio e assetato.",
+    "Il greco che convinse i Troiani ad accettare il cavallo.",
+    "La donna che accusò ingiustamente Giuseppe.",
+    "Il maestro che si arrabbia perché Dante si diverte."
+   ]
   },
   {
    "id": "c30.111",
@@ -1803,7 +1920,14 @@
     "v. 115",
     "v. 118"
    ],
-   "s": ""
+   "sp": [
+    "… gridò: «Tendiamo le reti, così che io prenda la leonessa e i leoncini al passaggio»; e poi allungò gli artigli senza pietà …",
+    "E l’Aretino, che era rimasto lì a tremare, mi disse: «Quel demonio è Gianni Schicchi, e va in giro, rabbioso, a conciare gli altri in quel modo».",
+    "… alla miseria di maestro Adamo: da vivo ebbi molto di quello che volevo, e adesso, povero me!, desidero una gocciolina d’acqua.",
+    "E io a lui: «Chi sono i due poveretti che fumano come mani bagnate d’inverno, stesi vicini vicini al tuo lato destro?».",
+    "«Se io ho detto il falso, tu hai falsificato le monete», disse Sinone; «e io sono qui per una colpa sola, tu per più colpe di qualsiasi altro demonio!».",
+    "«Ricordati del cavallo, spergiuro», rispose quello con la pancia gonfia; «e ti faccia soffrire che tutto il mondo lo sappia!»."
+   ]
   },
   {
    "id": "c30.112",
@@ -1823,7 +1947,7 @@
     "v. 61"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «siete» e «attendete». Il secondo finisce con «gramo» e prepara la rima della terzina dopo, «Adamo». «O voi che siete senza nessuna pena, e non so il perché, nel mondo infelice», ci disse, «guardate e fate attenzione alla miseria di maestro Adamo: da vivo ebbi molto di quello che volevo, e adesso, povero me!, desidero una gocciolina d’acqua»."
   },
   {
    "id": "c30.113",
@@ -1847,7 +1971,7 @@
     "v. 39"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «ficchi» e «spicchi». Il secondo finisce con «fatica» e prepara la rima della terzina dopo, «antica» e «amica». «Oh», gli dissi, «possa l’altro non piantarti i denti addosso: non ti pesi dirmi chi è, prima che se ne vada da qui». E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito»."
   },
   {
    "id": "c30.114",
@@ -2034,7 +2158,7 @@
     "andar carcata da ciascuna mano,"
    ],
    "a": 4,
-   "s": "«insano», v. 4."
+   "s": "«Insano» (v. 4) è la parola di Dante per «pazzo». Atamante diventò così pazzo che, vedendo la moglie camminare con un figlio in braccio per parte …"
   },
   {
    "id": "c30.129",
@@ -2047,7 +2171,7 @@
     "testando e dando al testamento norma»."
    ],
    "a": 43,
-   "s": "«torma», v. 43."
+   "s": "«Torma» (v. 43) è la parola di Dante per «mandria». … per guadagnarsi la regina della mandria, di fingersi Buoso Donati, facendo testamento e dandogli valore legale."
   },
   {
    "id": "c30.130",
@@ -2060,7 +2184,7 @@
     "tronca da l’altro che l’uomo ha forcuto."
    ],
    "a": 49,
-   "s": "«lëuto», v. 49."
+   "s": "«Lëuto» (v. 49) è la parola di Dante per «liuto». Ne vidi uno fatto come un liuto: bastava che all’altezza dell’inguine gli avessero tagliato via le gambe."
   },
   {
    "id": "c30.131",
@@ -2073,7 +2197,7 @@
     "che ’l male ond’io nel volto mi discarno."
    ],
    "a": 67,
-   "s": "«indarno», v. 67."
+   "s": "«Indarno» (v. 67) è la parola di Dante per «invano». … mi stanno sempre davanti agli occhi, e non per niente, perché la loro immagine mi asciuga molto più della malattia che mi scava il viso."
   },
   {
    "id": "c30.132",
@@ -2086,7 +2210,7 @@
     "ch’avevan tre carati di _mondiglia»._"
    ],
    "a": 88,
-   "s": "«mondiglia», v. 90."
+   "s": "«Mondiglia» (v. 90) è la parola di Dante per «metallo senza valore». È colpa loro se sto in una compagnia come questa: mi convinsero a coniare i fiorini che avevano tre carati di metallo senza valore."
   },
   {
    "id": "c30.133",
@@ -2099,7 +2223,7 @@
     "e non credo che dieno in sempiterno."
    ],
    "a": 94,
-   "s": "«greppo», v. 95."
+   "s": "«Greppo» (v. 95) è la parola di Dante per «fossa». «Li trovai qui, e da allora non si sono girati», rispose, «quando caddi in questo burrone, e non credo che lo faranno mai per l’eternità»."
   },
   {
    "id": "c30.134",
@@ -2145,13 +2269,22 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Ecuba abbaia come un cane. Il dolore le ha tolto la parola umana.",
+    "Due ombre corrono e mordono come maiali appena usciti dal porcile.",
+    "Il ventre gonfio e il collo sottile disegnano un liuto. Un corpo malato diventa uno strumento.",
+    "Atamante, impazzito, vede una leonessa al posto della moglie e due leoncini al posto dei figli.",
+    "La donna della mandria è la mula più bella. Il testamento falso valeva una bestia.",
+    "Il ventre è una siepe che copre la vista ad Adamo.",
+    "La lega con l’immagine del Battista è il fiorino. Adamo ha falsificato anche un santo.",
+    "Lo specchio di Narciso è l’acqua. L’insulto più raffinato arriva nel mezzo della rissa."
+   ]
   },
   {
    "id": "c30.135",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "30-281",
    "z": [
     [
@@ -2176,7 +2309,7 @@
      40
     ]
    ],
-   "s": "Gianni Schicchi addenta Capocchio, vv. 28-30.",
+   "s": "Gianni Schicchi addenta Capocchio, vv. 28-30. Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro.",
    "p": [
     [
      32.8,
@@ -2196,7 +2329,7 @@
    "id": "c30.136",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "30-283",
    "z": [
     [
@@ -2221,7 +2354,7 @@
      78
     ]
    ],
-   "s": "Mirra, vv. 37-39."
+   "s": "Mirra, vv. 37-39. E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito»."
   },
   {
    "id": "c30.137",
@@ -2253,7 +2386,7 @@
      83
     ]
    ],
-   "s": "Si nasconde il viso, vv. 37-41."
+   "s": "Si nasconde il viso, vv. 37-41. E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito. Arrivò a peccare con lui prendendo con l’inganno l’aspetto di un’altra, così come quello che se ne va laggiù ebbe il coraggio …»"
   },
   {
    "id": "c30.139",
@@ -2294,7 +2427,12 @@
      "Gaddo cade ai piedi del padre"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XXVIII, vv. 118-123. Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge …",
+    "Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro.",
+    "E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito».",
+    "Canto XXXIII, vv. 67-69. Quando arrivammo al quarto giorno, Gaddo mi si gettò disteso ai piedi, dicendo: ’Padre mio, perché non mi aiuti?’."
+   ]
   },
   {
    "id": "c30.141",
@@ -2323,7 +2461,13 @@
      "Canto XXXIII"
     ]
    ],
-   "s": "Canto XXVIII, bertran de Born con la testa in mano. Canto XXIX, dante guarda indietro, cercando un parente. Canto XXX, gianni Schicchi addenta Capocchio. Canto XXXI, anteo posa i due viaggiatori sul fondo. Canto XXXIII, gaddo cade ai piedi del padre."
+   "sp": [
+    "Bertran de Born con la testa in mano, vv. 118-123.",
+    "Dante guarda indietro, cercando un parente, vv. 1-6.",
+    "Gianni Schicchi addenta Capocchio, vv. 28-30.",
+    "Anteo posa i due viaggiatori sul fondo, vv. 142-145.",
+    "Gaddo cade ai piedi del padre, vv. 67-69."
+   ]
   },
   {
    "id": "c30.142",
@@ -2357,7 +2501,13 @@
      "canto XXXIII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge …",
+    "Le tante persone e le terribili ferite avevano ubriacato i miei occhi, a tal punto che avevano voglia di fermarsi a piangere.",
+    "Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro.",
+    "Ma ci posò con leggerezza sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo …",
+    "Quando arrivammo al quarto giorno, Gaddo mi si gettò disteso ai piedi, dicendo: ’Padre mio, perché non mi aiuti?’."
+   ]
   }
  ],
  "pers": [

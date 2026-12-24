@@ -1188,7 +1188,7 @@
    "l": 1,
    "q": "Quante ali ha Lucifero?",
    "a": 6,
-   "s": "Sotto ogni faccia ne escono due (v. 46), quindi sei in tutto."
+   "s": "Sotto ogni faccia ne escono due (v. 46), quindi sei in tutto. Sotto ciascuna uscivano due grandi ali, della misura adatta a un uccello così grande: vele di mare tanto larghe non ne vidi mai."
   },
   {
    "id": "c34.23",
@@ -1200,7 +1200,8 @@
     "lucifero",
     "Dite",
     "Belzebù"
-   ]
+   ],
+   "s": "«Lo ’mperador del doloroso regno» (v. 28). Il canto lo chiama anche Dite, Belzebù e Lucifero. Era l’angelo più bello, e adesso è un corpo immenso piantato nel ghiaccio."
   },
   {
    "id": "c34.24",
@@ -1211,7 +1212,8 @@
     "Giuda",
     "giuda",
     "Giuda Iscariota"
-   ]
+   ],
+   "s": "«Quell’anima là sù c’ha maggior pena … è Giuda Scarïotto» (vv. 61-62). Sta con la testa dentro la bocca centrale di Lucifero e con le gambe fuori, e il mostro gli graffia la schiena."
   },
   {
    "id": "c34.25",
@@ -1222,7 +1224,8 @@
     "stelle",
     "stelle",
     "le stelle"
-   ]
+   ],
+   "s": "«E quindi uscimmo a riveder le stelle» (v. 139). Anche il *Purgatorio* e il *Paradiso* finiscono con la stessa parola. Dante lega così le tre cantiche e indica la direzione del viaggio."
   },
   {
    "id": "c34.26",
@@ -1252,7 +1255,8 @@
     "vv. 100-120",
     "vv. 121-126",
     "vv. 127-139"
-   ]
+   ],
+   "s": "Nella nebbia gelata appare qualcosa che somiglia a un mulino a vento. È Lucifero, piantato nel ghiaccio, enorme, con tre facce e sei ali di pipistrello che fanno il vento e gelano Cocito. In ogni bocca mastica un traditore, Giuda, Bruto e Cassio. Virgilio, con Dante aggrappato al collo, scende lungo il pelo del mostro, e a metà si capovolge, perché hanno superato il centro della Terra. Per un passaggio nascosto i due risalgono dall’altra parte, «e quindi uscimmo a riveder le stelle»."
   },
   {
    "id": "c34.27",
@@ -1296,7 +1300,8 @@
     "spalla",
     "lasso",
     "aggelava"
-   ]
+   ],
+   "s": "*Parafrasi.* Come diventai allora gelato e senza voce, non chiederlo, lettore: non lo scrivo, perché ogni parola sarebbe poca. Non morii e non rimasi vivo: pensa ormai da solo, se hai un briciolo d’ingegno, come diventai, privo della vita e della morte."
   },
   {
    "id": "c34.28",
@@ -1341,7 +1346,8 @@
     "vede",
     "riede",
     "croste"
-   ]
+   ],
+   "s": "*Parafrasi.* La guida e io entrammo in quella strada nascosta per ritornare nel mondo luminoso; e senza preoccuparci di nessun riposo, salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta. E di lì uscimmo a rivedere le stelle."
   },
   {
    "id": "c34.29",
@@ -1385,7 +1391,8 @@
     "zanche",
     "nulla",
     "cielo"
-   ]
+   ],
+   "s": "*Parafrasi.* Come, quando soffia una nebbia fitta, o quando sul nostro emisfero scende la notte, appare da lontano un mulino fatto girare dal vento, così mi sembrò allora di vedere una costruzione di quel genere; poi, per il vento, mi strinsi dietro alla mia guida, perché lì non c’era altro riparo."
   },
   {
    "id": "c34.30",
@@ -1429,7 +1436,8 @@
     "pecca",
     "sporse",
     "divella"
-   ]
+   ],
+   "s": "*Parafrasi.* Quando fummo andati avanti tanto che al mio maestro sembrò giusto mostrarmi la creatura che un tempo fu così bella, si tolse da davanti a me, mi fermò e disse: «Questo è Dite, e questo è il luogo in cui bisogna che ti armi di coraggio»."
   },
   {
    "id": "c34.31",
@@ -1472,7 +1480,13 @@
     "aggrappossi"
    ],
    "a": 61,
-   "b": 69
+   "b": 69,
+   "vd": [
+    34,
+    61,
+    69
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c34.32",
@@ -1515,7 +1529,13 @@
     "poste"
    ],
    "a": 127,
-   "b": 135
+   "b": 135,
+   "vd": [
+    34,
+    127,
+    135
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c34.33",
@@ -1540,7 +1560,14 @@
      "Laggiù c’è un posto, lontano da Belzebù quanto è lunga la caverna, che si riconosce non con gli occhi, ma dal suono"
     ]
    ],
-   "s": "I versi sono 22-24, 40-42, 64-66, 127-129."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Come diventai allora gelato e senza voce (*fioco*), non chiederlo, lettore: non lo scrivo, perché ogni parola (*parlar*) sarebbe poca.",
+    "… le altre erano due, che si univano (*s’aggiugnieno*) a questa sopra la metà di ciascuna spalla, e si congiungevano nel punto della cresta …",
+    "Degli altri due, che hanno la testa di sotto, quello che pende dal muso (*ceffo*) nero è Bruto: guarda come si contorce (*si storce*), e non dice una parola (*non fa motto*)! …",
+    "Laggiù c’è un posto, lontano (*remoto*) da Belzebù quanto è lunga la caverna (*tomba*), che si riconosce non con gli occhi, ma dal suono …"
+   ]
   },
   {
    "id": "c34.34",
@@ -1561,7 +1588,15 @@
     "vv. 106-108",
     "vv. 109-111"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «burella». La terzina dopo riprende la rima con «divella» e «favella».",
+    "Il verso centrale finisce con «dritto». La terzina dopo riprende la rima con «fitto» e «tragitto».",
+    "Il verso centrale finisce con «poc’ora». La terzina dopo riprende la rima con «ancora» e «fóra».",
+    "Il verso centrale finisce con «presi». La terzina dopo riprende la rima con «scesi» e «pesi».",
+    "Riprende con «scesi» e «pesi» la rima lasciata dal verso centrale della terzina prima, «presi»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c34.35",
@@ -1628,6 +1663,13 @@
      "al pel del _vermo reo che ’l mondo fóra._ (v. 108)",
      "Metafora"
     ]
+   ],
+   "sp": [
+    "I dannati si vedono sotto il ghiaccio come fili di paglia dentro il vetro. Nessuno di loro parla più.",
+    "Un imperatore, sì, ma del dolore. Il titolo suona solenne e vuoto.",
+    "Dante chiama in causa il lettore nel momento in cui dichiara che le parole non bastano.",
+    "Le ali di Lucifero superano ogni vela vista sul mare; anche la proporzione dei vv. 30-33 è un’iperbole, che lascia al lettore il calcolo.",
+    "È un verme che ha bucato il mondo, come una mela. Tutta la grandezza è sparita."
    ]
   },
   {
@@ -1643,7 +1685,7 @@
    ],
    "a": 0,
    "im": "34-323",
-   "s": "Canto XXXIV, vv. 28-33."
+   "s": "Canto XXXIV, vv. 28-33. L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …"
   },
   {
    "id": "c34.40",
@@ -1658,13 +1700,13 @@
    ],
    "a": 1,
    "im": "34-329",
-   "s": "Canto XXXIV, vv. 133-135."
+   "s": "Canto XXXIV, vv. 133-135. La guida e io entrammo in quella strada nascosta per ritornare nel mondo luminoso; e senza preoccuparci di nessun riposo …"
   },
   {
    "id": "c34.41",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "34-323",
    "z": [
     [
@@ -1689,7 +1731,7 @@
      34
     ]
    ],
-   "s": "Lucifero confitto nel ghiaccio, vv. 28-33."
+   "s": "Lucifero confitto nel ghiaccio, vv. 28-33. L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante che i giganti alle sue braccia: vedi ormai quanto deve essere grande l’intero, se è proporzionato a una parte così fatta."
   },
   {
    "id": "c34.42",
@@ -1705,7 +1747,7 @@
      55
     ]
    ],
-   "s": "Lucifero. Lucifero confitto nel ghiaccio, vv. 28-33."
+   "s": "Lucifero. Lucifero confitto nel ghiaccio, vv. 28-33. L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante che i giganti alle sue braccia: vedi ormai quanto deve essere grande l’intero, se è proporzionato a una parte così fatta."
   },
   {
    "id": "c34.43",
@@ -1725,6 +1767,11 @@
      "34-331",
      "L’uscita, sotto le stelle"
     ]
+   ],
+   "sp": [
+    "L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …",
+    "La guida e io entrammo in quella strada nascosta per ritornare nel mondo luminoso; e senza preoccuparci di nessun riposo …",
+    "… salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta."
    ]
   },
   {
@@ -1825,7 +1872,20 @@
       "v"
      ]
     ]
-   }
+   },
+   "sp": [
+    "Dante sente «sonare un alto corno» (v. 12), più forte di quello di Orlando a Roncisvalle. Virgilio dice a Nembrot di sfogarsi con lo strumento, dato che le sue parole non hanno senso.",
+    "Bocca chiede «Or tu chi se’ che vai per l’Antenora» (v. 88). Il nome viene da Antenore, che nelle leggende medievali aprì Troia ai Greci.",
+    "«Lo ’mperador del doloroso regno» (v. 28). Il canto lo chiama anche Dite, Belzebù e Lucifero. Era l’angelo più bello, e adesso è un corpo immenso piantato nel ghiaccio.",
+    "«Questi è Nembrotto» (v. 77). Nella tradizione cristiana ordinò la torre di Babele, e da lì nacque la confusione delle lingue. Per questo parla senza farsi capire e non capisce nessuno.",
+    "«E quindi uscimmo a riveder le stelle» (v. 139). Anche il *Purgatorio* e il *Paradiso* finiscono con la stessa parola. Dante lega così le tre cantiche e indica la direzione del viaggio.",
+    "«Quell’anima là sù c’ha maggior pena … è Giuda Scarïotto» (vv. 61-62). Sta con la testa dentro la bocca centrale di Lucifero e con le gambe fuori, e il mostro gli graffia la schiena.",
+    "Un vicino lo tradisce, «Che hai tu, Bocca?» (v. 106). A Montaperti, nel 1260, tagliò la mano a chi portava la bandiera della cavalleria fiorentina, e i guelfi si dispersero.",
+    "Virgilio gli chiede un passaggio, e Anteo li lascia con leggerezza «al fondo che divora / Lucifero con Giuda» (vv. 142-143). È l’unico gigante libero dalle catene, perché non combatté contro gli dèi.",
+    "«Un lago che per gelo / avea di vetro e non d’acqua sembiante» (vv. 23-24). Il nome Cocito era già stato dato nel canto XIV. Lo tengono ghiacciato le ali di Lucifero.",
+    "Frate Alberigo la nomina al v. 124, «Cotal vantaggio ha questa Tolomea». Qui stanno i traditori degli ospiti. L’anima ci cade prima della morte, e un diavolo prende il posto nel corpo.",
+    "«E questi è l’arcivescovo Ruggieri» (v. 14). Attirò Ugolino a Pisa e lo fece chiudere nella torre con i figli e i nipoti. Anche lui è un traditore, e la sua pena è essere morso."
+   ]
   },
   {
    "id": "c34.101",
@@ -1854,7 +1914,13 @@
      "La guida che usa Lucifero come una scala"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Esce dal ghiaccio dal petto in su. Ha tre facce, sei ali da pipistrello, sei occhi che piangono. Con ogni bocca mastica un peccatore, e il vento delle sue ali gela tutto il lago.",
+    "Ha la testa dentro la bocca di Lucifero e scalcia fuori con le gambe. La schiena è scorticata dagli artigli.",
+    "Pende dalla bocca nera, con la testa in basso. «Vedi come si storce, e non fa motto!».",
+    "Virgilio lo indica come «membruto», cioè robusto.",
+    "Con Dante attaccato al collo si aggrappa al pelo del mostro, scende, a metà si capovolge e risale. Poi cammina per ore verso la luce."
+   ]
   },
   {
    "id": "c34.102",
@@ -1887,7 +1953,14 @@
      "Virgilio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Le insegne del re dell’Inferno avanzano verso di noi; perciò guarda davanti a te», disse il mio maestro, «se riesci a distinguerlo».",
+    "… si tolse da davanti a me, mi fermò e disse: «Questo è Dite, e questo è il luogo in cui bisogna che ti armi di coraggio».",
+    "«Quell’anima lassù che ha la pena più grande», disse il maestro, «è Giuda Iscariota, che ha la testa dentro e fuori agita le gambe».",
+    "«Tieniti bene, perché con scale come queste», disse il maestro, ansimando come un uomo sfinito, «bisogna andarsene da tanto male».",
+    "… dov’è il ghiaccio? E questo qui com’è piantato così sottosopra? E come ha fatto il sole, in così poco tempo, a passare dalla sera al mattino?",
+    "E lui a me: «Immagini di essere ancora di là dal centro, dove mi afferrai al pelo del verme malvagio che buca il mondo»."
+   ]
   },
   {
    "id": "c34.103",
@@ -1928,7 +2001,16 @@
      "passaggio sotterraneo"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«o quando l’emisperio nostro annotta». Come, quando soffia una nebbia fitta, o quando sul nostro emisfero scende la notte, appare da lontano un mulino fatto girare dal vento …",
+    "«e trasparien come festuca in vetro». Ero ormai, e con paura lo metto in versi, là dove le ombre erano tutte coperte, e si vedevano in trasparenza come una pagliuzza nel vetro.",
+    "«e contra ’l suo fattore alzò le ciglia». Se fu tanto bello quanto adesso è brutto, e alzò gli occhi superbi contro il suo creatore, è ben giusto che da lui venga ogni male.",
+    "«Non avean penne, ma di vispistrello». Non avevano penne, ma erano fatte come quelle del pipistrello; e le sbatteva, così che da lui partivano tre venti …",
+    "«un peccatore, a guisa di maciulla». In ogni bocca stritolava con i denti un peccatore, come fa una gramola, così che ne faceva soffrire tre insieme.",
+    "«e l’altro è Cassio, che par sì membruto». … e l’altro è Cassio, che sembra così robusto. Ma la notte ritorna, e ormai dobbiamo partire, perché abbiamo visto tutto.",
+    "«volse la testa ov’elli avea le zanche». … girò la testa dove lui aveva le gambe, e si afferrò al pelo come uno che sale, tanto che credevo di tornare ancora in Inferno.",
+    "«là ’v’eravam, ma natural burella». Non era la sala di un palazzo quella in cui stavamo, ma una galleria naturale, con il suolo malmesso e poca luce."
+   ]
   },
   {
    "id": "c34.104",
@@ -1957,7 +2039,15 @@
      "e venne al nostro emisfero; e forse per fuggire da lui quella che appare di qua lasciò il vuoto di questo luogo, e corse verso l’alto»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… che i giganti alle sue braccia: vedi ormai quanto deve essere grande l’intero, se è proporzionato (*si confaccia*) a una parte così fatta.",
+    "«Quell’anima lassù che ha la pena più grande», disse il maestro, «è Giuda Iscariota (*Scarïotto*), che ha la testa dentro e fuori agita (*mena*) le gambe».",
+    "… e l’altro è Cassio, che sembra così robusto (*membruto*). Ma la notte ritorna (*risurge*), e ormai dobbiamo partire, perché abbiamo visto tutto.",
+    "«Tieniti bene, perché con scale come queste», disse il maestro, ansimando come un uomo sfinito (*lasso*), «bisogna andarsene (*dipartir*) da tanto male».",
+    "… e venne al nostro emisfero; e forse per fuggire da lui quella che appare (*appar*) di qua lasciò il vuoto di questo luogo (*loco vòto*), e corse verso l’alto (*sù ricorse*)."
+   ]
   },
   {
    "id": "c34.105",
@@ -1986,7 +2076,15 @@
      "di un ruscelletto, che lì scende attraverso una roccia, nel buco che la sua corrente ha consumato, a spirale e poco ripido."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… e la destra sembrava fra bianca e gialla; la sinistra, a vederla, era del colore di quelli che vengono dal paese in cui il Nilo scende a valle (*s’avvalla*).",
+    "… girò la testa dove lui aveva le gambe (*zanche*), e si afferrò (*aggrappossi*) al pelo come uno che sale, tanto che credevo di tornare ancora (*anche*) in Inferno.",
+    "Poi uscì fuori dal buco (*fóro*) di una roccia, e mi mise a sedere sull’orlo; dopo (*appresso*) mosse verso di me il suo passo prudente (*accorto*).",
+    "Sei stato di là per tutto il tempo in cui sono sceso; quando mi girai, superasti il punto verso cui da ogni parte sono attirati (*si traggon*) i pesi.",
+    "… di un ruscelletto, che lì scende attraverso una roccia (*sasso*), nel buco che la sua corrente ha consumato (*ha roso*), a spirale (*avvolge*) e poco ripido."
+   ]
   },
   {
    "id": "c34.106",
@@ -2019,7 +2117,14 @@
      "tanto ch’i’ vidi de le cose belle"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Come, quando soffia una nebbia fitta, o quando sul nostro emisfero scende la notte, appare da lontano un mulino fatto girare dal vento …",
+    "… si tolse da davanti a me, mi fermò e disse: «Questo è Dite, e questo è il luogo in cui bisogna che ti armi di coraggio».",
+    "Come diventai allora gelato e senza voce, non chiederlo, lettore: non lo scrivo, perché ogni parola sarebbe poca.",
+    "Come diventai allora gelato e senza voce, non chiederlo, lettore: non lo scrivo, perché ogni parola sarebbe poca.",
+    "Non morii e non rimasi vivo: pensa ormai da solo, se hai un briciolo d’ingegno, come diventai, privo della vita e della morte.",
+    "… salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta."
+   ]
   },
   {
    "id": "c34.107",
@@ -2052,7 +2157,15 @@
      "Bello allora, brutto adesso"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole di suono quasi uguale e di significato diverso stanno vicine.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Un paragone esplicito fra due cose che hanno qualcosa in comune.",
+    "La stessa parola, o lo stesso gruppo di parole, torna all’inizio di più versi o di più frasi.",
+    "Due idee opposte stanno una vicino all’altra, in parole o in frasi diverse."
+   ]
   },
   {
    "id": "c34.108",
@@ -2075,7 +2188,7 @@
     "vv. 127-132",
     "v. 139"
    ],
-   "s": ""
+   "s": "Virgilio scende lungo il corpo di Lucifero fino al centro della Terra. Oltre quel punto tutto si rovescia, e la strada comincia a salire."
   },
   {
    "id": "c34.109",
@@ -2096,7 +2209,7 @@
     "vv. 46-52",
     "vv. 55-60"
    ],
-   "s": ""
+   "s": "La figura si precisa a mano a mano che Dante si avvicina. Prima una sagoma nella nebbia, poi le misure, i volti, le ali che gelano il lago, le bocche."
   },
   {
    "id": "c34.110",
@@ -2117,7 +2230,13 @@
     "v. 67",
     "v. 70"
    ],
-   "s": ""
+   "sp": [
+    "L’angelo ribelle confitto al centro della Terra.",
+    "Il traditore di Gesù, nella bocca centrale.",
+    "L’uccisore di Cesare, che si torce in silenzio.",
+    "Il compagno di Bruto nella congiura. «e l’altro è Cassio, che par sì membruto».",
+    "La guida che usa Lucifero come una scala."
+   ]
   },
   {
    "id": "c34.111",
@@ -2140,7 +2259,14 @@
     "vv. 103-104",
     "vv. 106-107"
    ],
-   "s": ""
+   "sp": [
+    "«Le insegne del re dell’Inferno avanzano verso di noi; perciò guarda davanti a te», disse il mio maestro, «se riesci a distinguerlo».",
+    "… si tolse da davanti a me, mi fermò e disse: «Questo è Dite, e questo è il luogo in cui bisogna che ti armi di coraggio».",
+    "«Quell’anima lassù che ha la pena più grande», disse il maestro, «è Giuda Iscariota, che ha la testa dentro e fuori agita le gambe».",
+    "«Tieniti bene, perché con scale come queste», disse il maestro, ansimando come un uomo sfinito, «bisogna andarsene da tanto male».",
+    "… dov’è il ghiaccio? E questo qui com’è piantato così sottosopra? E come ha fatto il sole, in così poco tempo, a passare dalla sera al mattino?",
+    "E lui a me: «Immagini di essere ancora di là dal centro, dove mi afferrai al pelo del verme malvagio che buca il mondo»."
+   ]
   },
   {
    "id": "c34.112",
@@ -2160,7 +2286,7 @@
     "v. 25"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «fioco» e «poco». Il secondo finisce con «scrivo» e prepara la rima della terzina dopo, «vivo». Come diventai allora gelato e senza voce, non chiederlo, lettore: non lo scrivo, perché ogni parola sarebbe poca. Non morii e non rimasi vivo: pensa ormai da solo, se hai un briciolo d’ingegno, come diventai, privo della vita e della morte."
   },
   {
    "id": "c34.113",
@@ -2184,7 +2310,7 @@
     "v. 21"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «avante» e «sembiante». Il secondo finisce con «mostrarmi» e prepara la rima della terzina dopo, «restarmi» e «t’armi». Quando fummo andati avanti tanto che al mio maestro sembrò giusto mostrarmi la creatura che un tempo fu così bella, si tolse da davanti a me, mi fermò e disse: «Questo è Dite, e questo è il luogo in cui bisogna che ti armi di coraggio»."
   },
   {
    "id": "c34.114",
@@ -2363,7 +2489,7 @@
     "par di lungi un molin che ’l vento gira,"
    ],
    "a": 4,
-   "s": "«annotta», v. 5."
+   "s": "«Annotta» (v. 5) è la parola di Dante per «si fa notte». Come, quando soffia una nebbia fitta, o quando sul nostro emisfero scende la notte, appare da lontano un mulino fatto girare dal vento …"
   },
   {
    "id": "c34.128",
@@ -2376,7 +2502,7 @@
     "e trasparien come _festuca_ in vetro."
    ],
    "a": 10,
-   "s": "«festuca», v. 12."
+   "s": "«Festuca» (v. 12) è la parola di Dante per «filo di paglia». Ero ormai, e con paura lo metto in versi, là dove le ombre erano tutte coperte, e si vedevano in trasparenza come una pagliuzza nel vetro."
   },
   {
    "id": "c34.129",
@@ -2389,7 +2515,7 @@
     "ben dee da lui procedere ogne lutto."
    ],
    "a": 34,
-   "s": "«ciglia», v. 35."
+   "s": "«Ciglia» (v. 35) è la parola di Dante per «sopracciglia, sguardo». Se fu tanto bello quanto adesso è brutto, e alzò gli occhi superbi contro il suo creatore, è ben giusto che da lui venga ogni male."
   },
   {
    "id": "c34.130",
@@ -2402,7 +2528,7 @@
     "sì che tre venti si movean da ello:"
    ],
    "a": 49,
-   "s": "«vispistrello», v. 49."
+   "s": "«Vispistrello» (v. 49) è la parola di Dante per «pipistrello». Non avevano penne, ma erano fatte come quelle del pipistrello; e le sbatteva, così che da lui partivano tre venti …"
   },
   {
    "id": "c34.131",
@@ -2415,7 +2541,7 @@
     "sì che tre ne facea così dolenti."
    ],
    "a": 55,
-   "s": "«maciulla», v. 56."
+   "s": "«Maciulla» (v. 56) è la parola di Dante per «strumento che schiaccia il lino». In ogni bocca stritolava con i denti un peccatore, come fa una gramola, così che ne faceva soffrire tre insieme."
   },
   {
    "id": "c34.132",
@@ -2428,7 +2554,7 @@
     "è da partir, ché tutto avem veduto»."
    ],
    "a": 67,
-   "s": "«membruto», v. 67."
+   "s": "«Membruto» (v. 67) è la parola di Dante per «robusto». … e l’altro è Cassio, che sembra così robusto. Ma la notte ritorna, e ormai dobbiamo partire, perché abbiamo visto tutto."
   },
   {
    "id": "c34.133",
@@ -2474,13 +2600,22 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Lucifero, nella nebbia, sembra un mulino a vento. Il mostro più atteso appare come una macchina.",
+    "I dannati si vedono sotto il ghiaccio come fili di paglia dentro il vetro. Nessuno di loro parla più.",
+    "Le mascelle lavorano come una gramola, lo strumento che schiaccia il lino. Il re del male è un attrezzo.",
+    "Né morto né vivo. Dante non trova la parola, e la chiede a chi legge.",
+    "Bello allora, brutto adesso. La caduta è scritta nel suo aspetto.",
+    "Mattina di qua, sera di là. I due emisferi hanno ore opposte.",
+    "Alzò le ciglia contro chi l’aveva creato. La ribellione comincia da uno sguardo.",
+    "È un verme che ha bucato il mondo, come una mela. Tutta la grandezza è sparita."
+   ]
   },
   {
    "id": "c34.134",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "34-323",
    "z": [
     [
@@ -2512,7 +2647,7 @@
      94
     ]
    ],
-   "s": "Lucifero confitto nel ghiaccio, vv. 28-33.",
+   "s": "Lucifero confitto nel ghiaccio, vv. 28-33. L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante che i giganti alle sue braccia: vedi ormai quanto deve essere grande l’intero, se è proporzionato a una parte così fatta.",
    "p": [
     [
      42.8,
@@ -2536,7 +2671,7 @@
    "id": "c34.135",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "34-329",
    "z": [
     [
@@ -2561,7 +2696,7 @@
      56
     ]
    ],
-   "s": "Il cammino nascosto verso la luce, vv. 133-135.",
+   "s": "Il cammino nascosto verso la luce, vv. 133-135. La guida e io entrammo in quella strada nascosta per ritornare nel mondo luminoso; e senza preoccuparci di nessun riposo …",
    "p": [
     [
      67.3,
@@ -2581,7 +2716,7 @@
    "id": "c34.136",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "34-331",
    "z": [
     [
@@ -2606,7 +2741,7 @@
      24
     ]
    ],
-   "s": "L’uscita, sotto le stelle, vv. 136-139.",
+   "s": "L’uscita, sotto le stelle, vv. 136-139. … salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta. E di lì uscimmo a rivedere le stelle.",
    "p": [
     [
      57.8,
@@ -2636,7 +2771,7 @@
      57
     ]
    ],
-   "s": "«Da mezzo ’l petto uscia fuor de la ghiaccia», v. 29."
+   "s": "«Da mezzo ’l petto uscia fuor de la ghiaccia», v. 29. L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …"
   },
   {
    "id": "c34.138",
@@ -2652,7 +2787,7 @@
      26
     ]
    ],
-   "s": "«E quindi uscimmo a riveder le stelle», v. 139."
+   "s": "«E quindi uscimmo a riveder le stelle», v. 139. E di lì uscimmo a rivedere le stelle."
   },
   {
    "id": "c34.139",
@@ -2668,7 +2803,7 @@
      58
     ]
    ],
-   "s": "«Per un pertugio tondo», v. 138."
+   "s": "«Per un pertugio tondo», v. 138. … salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta."
   },
   {
    "id": "c34.140",
@@ -2683,7 +2818,7 @@
     "Nembrot e il suo corno"
    ],
    "a": 0,
-   "s": "L’uscita, sotto le stelle, vv. 136-139."
+   "s": "Canto XXXIV, vv. 136-139. … salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta."
   },
   {
    "id": "c34.141",
@@ -2708,7 +2843,12 @@
      "Canto XXXIV"
     ]
    ],
-   "s": "Canto XXXI, nembrot e il suo corno. Canto XXXII, ugolino morde la testa di Ruggieri. Canto XXXIII, gaddo cade ai piedi del padre. Canto XXXIV, lucifero confitto nel ghiaccio."
+   "sp": [
+    "Nembrot e il suo corno, vv. 70-75.",
+    "Ugolino morde la testa di Ruggieri, vv. 124-129.",
+    "Gaddo cade ai piedi del padre, vv. 67-69.",
+    "Lucifero confitto nel ghiaccio, vv. 28-33."
+   ]
   },
   {
    "id": "c34.142",
@@ -2737,7 +2877,12 @@
      "canto XXXIV"
     ]
    ],
-   "s": ""
+   "sp": [
+    "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "Ci eravamo già allontanati da lui, quando vidi due dannati congelati in una stessa buca, così che la testa di uno faceva da cappello all’altra …",
+    "Quando arrivammo al quarto giorno, Gaddo mi si gettò disteso ai piedi, dicendo: ’Padre mio, perché non mi aiuti?’.",
+    "L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …"
+   ]
   },
   {
    "id": "c34.143",
@@ -2758,7 +2903,11 @@
      "«salimmo sù, el primo e io secondo»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Lucifero confitto nel ghiaccio. L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …",
+    "Il cammino nascosto verso la luce. La guida e io entrammo in quella strada nascosta per ritornare nel mondo luminoso; e senza preoccuparci di nessun riposo …",
+    "L’uscita, sotto le stelle. … salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta."
+   ]
   },
   {
    "id": "c34.144",
@@ -2782,7 +2931,11 @@
      "vv. 136-139"
     ]
    ],
-   "s": ""
+   "sp": [
+    "L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …",
+    "La guida e io entrammo in quella strada nascosta per ritornare nel mondo luminoso; e senza preoccuparci di nessun riposo …",
+    "… salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta."
+   ]
   }
  ],
  "pers": [

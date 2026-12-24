@@ -810,7 +810,7 @@
     "Se qualcuno a Urbino prega ancora per la sua anima"
    ],
    "a": 1,
-   "s": "«Dimmi se Romagnuoli han pace o guerra» (v. 28)."
+   "s": "«Dimmi se Romagnuoli han pace o guerra» (v. 28). … dimmi se i Romagnoli sono in pace o in guerra; perché io ero dei monti che stanno fra Urbino e la cima da cui nasce il Tevere."
   },
   {
    "id": "c27.4",
@@ -952,7 +952,7 @@
    "l": 1,
    "q": "Guido si era fatto frate francescano.",
    "a": 1,
-   "s": "«Io fui uom d’arme, e poi fui cordigliero» (v. 67)."
+   "s": "«Io fui uom d’arme, e poi fui cordigliero» (v. 67). Fui un uomo d’armi, e poi fui un francescano, credendo di riparare, con quel cordone, alle mie colpe; e di sicuro la mia speranza si sarebbe avverata tutta …"
   },
   {
    "id": "c27.15",
@@ -997,7 +997,7 @@
      0
     ]
    ],
-   "s": "Le sue opere «non furon leonine, ma di volpe» (v. 75)."
+   "s": "Le sue opere «non furon leonine, ma di volpe» (v. 75). Finché fui nella forma di ossa e di carne che mi diede mia madre, le mie azioni non furono da leone, ma da volpe."
   },
   {
    "id": "c27.18",
@@ -1015,7 +1015,8 @@
    "a": [
     "la volpe",
     "volpe"
-   ]
+   ],
+   "s": "«L’opere mie / non furon leonine, ma di volpe» (vv. 74-75). Il leone vince con la forza, la volpe con l’astuzia. Due secoli dopo Machiavelli userà gli stessi due animali."
   },
   {
    "id": "c27.20",
@@ -1026,7 +1027,8 @@
     "Bonifacio VIII",
     "bonifacio",
     "Bonifazio"
-   ]
+   ],
+   "s": "Guido lo chiama «lo principe d’i novi Farisei» (v. 85). Il papa voleva sapere come prendere Palestrina, la fortezza dei Colonna, e gli promise l’assoluzione prima del peccato."
   },
   {
    "id": "c27.21",
@@ -1036,7 +1038,8 @@
    "a": [
     "la Romagna",
     "romagna"
-   ]
+   ],
+   "s": "«Dimmi se Romagnuoli han pace o guerra» (v. 28). Guido era di Montefeltro e aveva combattuto a lungo in quella terra. Dante risponde passando in rassegna le città, una per terzina."
   },
   {
    "id": "c27.22",
@@ -1058,7 +1061,8 @@
     "vv. 85-111",
     "vv. 112-129",
     "vv. 130-136"
-   ]
+   ],
+   "s": "Un’altra fiamma muggisce prima di riuscire a parlare. È Guido da Montefeltro, condottiero ghibellino soprannominato la volpe, che chiede notizie della Romagna. Dante gli descrive una terra senza pace, dominata da signori indicati con gli stemmi. Guido, credendo di parlare con un morto, racconta la sua storia. Da vecchio si era fatto francescano. Papa Bonifacio VIII gli chiese come vincere i Colonna, promettendogli l’assoluzione prima del peccato, e lui suggerì di promettere e non mantenere. Alla sua morte un diavolo ha battuto san Francesco con la logica."
   },
   {
    "id": "c27.23",
@@ -1105,7 +1109,8 @@
     "intenda",
     "lasciai",
     "volpe"
-   ]
+   ],
+   "s": "*Parafrasi.* «Se credessi di rispondere a una persona destinata a tornare prima o poi nel mondo, questa fiamma resterebbe immobile; ma siccome da questo fondo nessuno è mai tornato vivo, se è vero quello che sento, ti rispondo senza paura di perdere l’onore. Fui un uomo d’armi, e poi fui un francescano, credendo di riparare, con quel cordone, alle mie colpe; e di sicuro la mia speranza si sarebbe avverata tutta …»"
   },
   {
    "id": "c27.24",
@@ -1152,7 +1157,8 @@
     "vïaggio",
     "morse",
     "linguaggio"
-   ]
+   ],
+   "s": "*Parafrasi.* Poi, quando fui morto, venne a prendermi Francesco; ma uno dei cherubini neri gli disse: ‘Non portarlo via; non farmi un torto. Deve venirsene giù fra i miei servi, perché diede il consiglio ingannatore, e da allora gli sto attaccato ai capelli; assolvere chi non si pente, infatti, è impossibile, e non ci si può pentire di una cosa e volerla nello stesso momento, perché la contraddizione lo vieta’."
   },
   {
    "id": "c27.25",
@@ -1199,7 +1205,8 @@
     "sacri",
     "sarte",
     "governo"
-   ]
+   ],
+   "s": "*Parafrasi.* Ero ancora attento, chinato in giù, quando la mia guida mi toccò il fianco, dicendo: «Parla tu: questo è italiano». La risposta l’avevo già pronta, e non persi tempo: «Anima che stai nascosta laggiù, i tiranni della tua Romagna hanno, e hanno sempre avuto, la guerra nel cuore; quando sono partito, però, non ce n’era nessuna dichiarata»."
   },
   {
    "id": "c27.26",
@@ -1246,7 +1253,8 @@
     "lasciai",
     "mondo",
     "guizzo"
-   ]
+   ],
+   "s": "*Parafrasi.* Poi parlò di nuovo: ‘Il tuo cuore non abbia timore; ti assolvo fin da ora, e tu insegnami il modo di buttare a terra Palestrina. Io posso chiudere e aprire il cielo, come sai; per questo sono due le chiavi a cui chi venne prima di me non tenne abbastanza’. Allora gli argomenti pesanti mi spinsero al punto in cui tacere mi sembrò peggio, e dissi: ‘Padre, visto che mi lavi …"
   },
   {
    "id": "c27.27",
@@ -1289,7 +1297,13 @@
     "sen gia"
    ],
    "a": 46,
-   "b": 54
+   "b": 54,
+   "vd": [
+    27,
+    46,
+    54
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c27.28",
@@ -1328,7 +1342,13 @@
     "licenza"
    ],
    "a": 112,
-   "b": 120
+   "b": 120,
+   "vd": [
+    27,
+    112,
+    120
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c27.29",
@@ -1353,7 +1373,14 @@
      "Mi portò da Minosse; e quello arrotolò otto volte la coda intorno alla schiena dura; e dopo essersela morsa per la gran rabbia"
     ]
    ],
-   "s": "I versi sono 7-9, 31-33, 67-69, 124-126."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Come il toro siciliano (*bue cicilian*), che muggì la prima volta (*prima*) con il pianto, e fu giusto (*dritto*), di colui che lo aveva modellato (*temperato*) con la sua lima …",
+    "Ero ancora attento, chinato in giù (*in giuso*), quando la mia guida mi toccò il fianco (*mi tentò di costa*), dicendo: «Parla tu: questo è italiano».",
+    "Fui un uomo d’armi, e poi fui un francescano (*cordigliero*), credendo di riparare (*fare ammenda*), con quel cordone, alle mie colpe; e di sicuro la mia speranza si sarebbe avverata tutta (*venìa intero*) …",
+    "Mi portò da Minosse; e quello arrotolò (*attorse*) otto volte la coda intorno alla schiena (*dosso*) dura; e dopo essersela morsa per la gran rabbia …"
+   ]
   },
   {
    "id": "c27.30",
@@ -1374,7 +1401,15 @@
     "vv. 25-27",
     "vv. 28-30"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «guizzo». La terzina dopo riprende la rima con «drizzo» e «t’adizzo’».",
+    "Il verso centrale finisce con «lombardo». La terzina dopo riprende la rima con «tardo» e «ardo».",
+    "Il verso centrale finisce con «meco». La terzina dopo riprende la rima con «cieco» e «reco».",
+    "Il verso centrale finisce con «terra». La terzina dopo riprende la rima con «guerra» e «diserra».",
+    "Riprende con «guerra» e «diserra» la rima lasciata dal verso centrale della terzina prima, «terra»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c27.31",
@@ -1439,6 +1474,13 @@
      "quando mi prese dicendomi: _‘Forse_ / _tu non pensavi ch’io löico fossi!’._ (v. 122)",
      "Ironia"
     ]
+   ],
+   "sp": [
+    "La vecchiaia è un porto, e il buon marinaio abbassa le vele prima di entrarci.",
+    "Le parole cercano una via d’uscita dal fuoco, come il grido dal metallo.",
+    "Saraceni, Giudei. L’elenco di chi il papa non combatte prepara la rivelazione, i suoi nemici sono cristiani.",
+    "Un papa chiamato principe dei Farisei. È l’accusa di ipocrisia più dura possibile.",
+    "Il diavolo si finge dispiaciuto di avere colto Guido di sorpresa."
    ]
   },
   {
@@ -1467,6 +1509,13 @@
      "«si paga il fio» (v. 135)",
      "la fossa in cui si sconta la colpa"
     ]
+   ],
+   "sp": [
+    "Oggi si cita per chi ottiene le cose con l’astuzia.",
+    "Oggi «ammainare le vele» vuol dire rinunciare a un’impresa o andare in pensione.",
+    "Oggi si cita contro chi promette molto e mantiene poco.",
+    "Oggi si cita davanti a due affermazioni che non possono stare insieme.",
+    "Oggi «pagare il fio» vuol dire subire le conseguenze di quello che si è fatto."
    ]
   },
   {
@@ -1500,7 +1549,14 @@
      "Le famiglie che governano le città, indicate dagli stemmi"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Parla da una fiamma, convinto che nessuno tornerà a raccontare la sua storia. Racconta come il papa lo convinse a dargli un cattivo consiglio, promettendo di assolverlo in anticipo.",
+    "Guido lo chiama «lo principe d’i novi Farisei». Ha la febbre dell’orgoglio, e chiama un frate perché lo guarisca con un inganno.",
+    "Si presenta alla morte di Guido e spiega perché l’anima tocca a lui. Poi lo prende con una battuta sulla logica.",
+    "Arriva quando Guido muore, e deve tornare indietro da solo.",
+    "Serve a spiegare come la voce di Guido esca dalla fiamma, confusa e dolorosa.",
+    "Dante risponde a Guido con una carta politica fatta di animali, un’aquila, due mastini, un leoncello."
+   ]
   },
   {
    "id": "c27.102",
@@ -1537,7 +1593,15 @@
      "Il diavolo"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… dimmi se i Romagnoli sono in pace o in guerra; perché io ero dei monti che stanno fra Urbino e la cima da cui nasce il Tevere.",
+    "Ero ancora attento, chinato in giù, quando la mia guida mi toccò il fianco, dicendo: «Parla tu: questo è italiano».",
+    "… i tiranni della tua Romagna hanno, e hanno sempre avuto, la guerra nel cuore; quando sono partito, però, non ce n’era nessuna dichiarata.",
+    "Poi parlò di nuovo: ‘Il tuo cuore non abbia timore; ti assolvo fin da ora, e tu insegnami il modo di buttare a terra Palestrina.",
+    "… da quel peccato in cui ora devo cadere, promettere molto e mantenere poco ti farà trionfare sul tuo alto seggio’.",
+    "… assolvere chi non si pente, infatti, è impossibile, e non ci si può pentire di una cosa e volerla nello stesso momento, perché la contraddizione lo vieta’.",
+    "Ah, povero me! Come mi svegliai di colpo, quando mi afferrò dicendomi: ‘Forse non pensavi che io fossi un logico!’."
+   ]
   },
   {
    "id": "c27.103",
@@ -1578,7 +1642,16 @@
      "capelli"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«così, per non aver via né forame». … così, all’inizio, non trovando nel fuoco né una strada né un buco, le parole dolorose si trasformavano nella lingua della fiamma.",
+    "«la voce e che parlavi mo lombardo». … sentimmo dire: «O tu, a cui indirizzo la voce, e che poco fa parlavi lombardo, dicendo ‘Adesso va’ pure, non ti stuzzico più’ …»",
+    "«Come ’l bue cicilian che mugghiò prima». Come il toro siciliano, che muggì la prima volta con il pianto, e fu giusto, di colui che lo aveva modellato con la sua lima …",
+    "«sì che Cervia ricuopre co’ suoi vanni». Ravenna sta come sta da molti anni: l’aquila dei da Polenta se la cova, tanto che con le sue ali copre anche Cervia.",
+    "«Io fui uom d’arme, e poi fui cordigliero». Fui un uomo d’armi, e poi fui un francescano, credendo di riparare, con quel cordone, alle mie colpe; e di sicuro la mia speranza si sarebbe avverata tutta …",
+    "«calar le vele e raccoglier le sarte». Quando mi vidi giunto in quella parte della mia vita in cui ciascuno dovrebbe calare le vele e arrotolare le corde …",
+    "«guardò in sé, né in me quel capestro». … non tenne conto, in sé, né della carica suprema né degli ordini sacri, e in me di quel cordone che una volta faceva dimagrire chi lo portava.",
+    "«dal quale in qua stato li sono a’ crini». Deve venirsene giù fra i miei servi, perché diede il consiglio ingannatore, e da allora gli sto attaccato ai capelli …"
+   ]
   },
   {
    "id": "c27.104",
@@ -1607,7 +1680,15 @@
      "disse: ‘Questo è uno dei colpevoli del fuoco che ruba alla vista’; così sono perduto dove mi vedi, e vestito in questo modo cammino e mi dispero»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "La città (*terra*) che un tempo sostenne il lungo assedio (*lunga prova*) e fece dei Francesi (*Franceschi*) un mucchio insanguinato si ritrova sotto gli artigli verdi (*branche verdi*).",
+    "Le città del Lamone e del Santerno le comanda (*conduce*) il leoncino dal nido bianco, che cambia partito (*muta parte*) fra l’estate e l’inverno (*verno*).",
+    "Poi, quando fui morto, venne a prendermi Francesco; ma uno dei cherubini neri gli disse: ‘Non portarlo via; non farmi un torto.",
+    "Ah, povero me (*Oh me dolente*)! Come mi svegliai di colpo (*mi riscossi*), quando mi afferrò dicendomi: ‘Forse non pensavi che io fossi un logico (*löico*)!’.",
+    "… disse: ‘Questo è uno dei colpevoli del fuoco che ruba alla vista (*foco furo*)’; così sono perduto dove mi vedi, e vestito in questo modo cammino e mi dispero (*mi rancuro*)."
+   ]
   },
   {
    "id": "c27.105",
@@ -1636,7 +1717,15 @@
      "da quel peccato in cui ora devo cadere, promettere molto e mantenere poco ti farà trionfare sul tuo alto seggio’."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Ravenna sta come sta da molti anni: l’aquila (*aguglia*) dei da Polenta se la cova, tanto che con le sue ali (*vanni*) copre anche Cervia.",
+    "… se non fosse stato per il gran prete, che gli venga un male (*a cui mal prenda*)!, il quale mi rimise nei peccati di prima; e voglio che tu sappia da me il come e il perché (*quare*).",
+    "Le furbizie (*accorgimenti*) e le vie nascoste (*coperte*) le conobbi tutte, e ne usai (*menai*) l’arte così bene che la mia fama (*suono*) arrivò in capo al mondo.",
+    "Io posso chiudere e aprire (*serrare e diserrare*) il cielo, come sai; per questo sono due le chiavi a cui chi venne prima di me non tenne abbastanza (*non ebbe care*)’.",
+    "… da quel peccato in cui ora devo cadere (*cader deggio*), promettere molto (*lunga promessa*) e mantenere poco (*attender corto*) ti farà trionfare sul tuo alto seggio’."
+   ]
   },
   {
    "id": "c27.106",
@@ -1669,7 +1758,14 @@
      "dal quale in qua stato li sono a’ crini;"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "… i tiranni della tua Romagna hanno, e hanno sempre avuto, la guerra nel cuore; quando sono partito, però, non ce n’era nessuna dichiarata.",
+    "… i tiranni della tua Romagna hanno, e hanno sempre avuto, la guerra nel cuore; quando sono partito, però, non ce n’era nessuna dichiarata.",
+    "Fui un uomo d’armi, e poi fui un francescano, credendo di riparare, con quel cordone, alle mie colpe; e di sicuro la mia speranza si sarebbe avverata tutta …",
+    "… se non fosse stato per il gran prete, che gli venga un male!, il quale mi rimise nei peccati di prima; e voglio che tu sappia da me il come e il perché.",
+    "Io posso chiudere e aprire il cielo, come sai; per questo sono due le chiavi a cui chi venne prima di me non tenne abbastanza’.",
+    "Deve venirsene giù fra i miei servi, perché diede il consiglio ingannatore, e da allora gli sto attaccato ai capelli …"
+   ]
   },
   {
    "id": "c27.107",
@@ -1702,7 +1798,15 @@
      "La fiamma parla come il toro di bronzo muggiva, con la voce di chi soffre dentro"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Si afferma una cosa negando il suo contrario, come «non è sciocco» per dire «è intelligente».",
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Due coppie di parole si rispondono in ordine incrociato, secondo lo schema A B B A.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Un paragone esplicito fra due cose che hanno qualcosa in comune."
+   ]
   },
   {
    "id": "c27.108",
@@ -1725,7 +1829,7 @@
     "vv. 106-111",
     "vv. 112-123"
    ],
-   "s": ""
+   "s": "Guido si pente dei suoi inganni e ci ricade per obbedire al papa. Il diavolo gli spiega che nessuno può pentirsi di un peccato e volerlo nello stesso momento."
   },
   {
    "id": "c27.109",
@@ -1746,7 +1850,7 @@
     "vv. 49-51",
     "vv. 52-54"
    ],
-   "s": ""
+   "s": "Le città sono indicate con gli stemmi delle famiglie che le governano. Per Dante la Romagna è sempre in guerra nel cuore dei suoi tiranni."
   },
   {
    "id": "c27.110",
@@ -1767,7 +1871,13 @@
     "v. 70",
     "v. 112"
    ],
-   "s": ""
+   "sp": [
+    "Il toro di bronzo che muggiva con la voce dei condannati. «Come ’l bue cicilian che mugghiò prima».",
+    "Il condottiero diventato frate e ingannato da un papa.",
+    "Le famiglie che governano le città, indicate dagli stemmi.",
+    "Il «gran prete» che chiede un consiglio fraudolento.",
+    "Il «nero cherubino» che vince san Francesco con un ragionamento."
+   ]
   },
   {
    "id": "c27.111",
@@ -1790,7 +1900,14 @@
     "v. 110",
     "v. 118"
    ],
-   "s": ""
+   "sp": [
+    "… dimmi se i Romagnoli sono in pace o in guerra; perché io ero dei monti che stanno fra Urbino e la cima da cui nasce il Tevere.",
+    "Ero ancora attento, chinato in giù, quando la mia guida mi toccò il fianco, dicendo: «Parla tu: questo è italiano».",
+    "… i tiranni della tua Romagna hanno, e hanno sempre avuto, la guerra nel cuore; quando sono partito, però, non ce n’era nessuna dichiarata.",
+    "Poi parlò di nuovo: ‘Il tuo cuore non abbia timore; ti assolvo fin da ora, e tu insegnami il modo di buttare a terra Palestrina.",
+    "… da quel peccato in cui ora devo cadere, promettere molto e mantenere poco ti farà trionfare sul tuo alto seggio’.",
+    "… assolvere chi non si pente, infatti, è impossibile, e non ci si può pentire di una cosa e volerla nello stesso momento, perché la contraddizione lo vieta’."
+   ]
   },
   {
    "id": "c27.112",
@@ -1810,7 +1927,7 @@
     "v. 64"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «fosse» e «scosse». Il secondo finisce con «mondo» e prepara la rima della terzina dopo, «fondo». «Se credessi di rispondere a una persona destinata a tornare prima o poi nel mondo, questa fiamma resterebbe immobile; ma siccome da questo fondo nessuno è mai tornato vivo, se è vero quello che sento, ti rispondo senza paura di perdere l’onore»."
   },
   {
    "id": "c27.113",
@@ -1834,7 +1951,7 @@
     "v. 105"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «sospetti» e «getti». Il secondo finisce con «fare» e prepara la rima della terzina dopo, «diserrare» e «care’». Poi parlò di nuovo: ‘Il tuo cuore non abbia timore; ti assolvo fin da ora, e tu insegnami il modo di buttare a terra Palestrina. Io posso chiudere e aprire il cielo, come sai; per questo sono due le chiavi a cui chi venne prima di me non tenne abbastanza’."
   },
   {
    "id": "c27.114",
@@ -2035,7 +2152,7 @@
     "si convertïan le parole grame."
    ],
    "a": 13,
-   "s": "«forame», v. 13."
+   "s": "«Forame» (v. 13) è la parola di Dante per «buco, apertura». … così, all’inizio, non trovando nel fuoco né una strada né un buco, le parole dolorose si trasformavano nella lingua della fiamma."
   },
   {
    "id": "c27.130",
@@ -2048,7 +2165,7 @@
     "dicendo ‘Istra ten va, più non t’adizzo’,"
    ],
    "a": 19,
-   "s": "«mo», v. 20."
+   "s": "«Mo» (v. 20) è la parola di Dante per «adesso». … sentimmo dire: «O tu, a cui indirizzo la voce, e che poco fa parlavi lombardo, dicendo ‘Adesso va’ pure, non ti stuzzico più’ …»"
   },
   {
    "id": "c27.131",
@@ -2061,7 +2178,7 @@
     "che l’avea temperato con sua lima,"
    ],
    "a": 7,
-   "s": "«mugghiò», v. 7."
+   "s": "«Mugghiò» (v. 7) è la parola di Dante per «muggì». Come il toro siciliano, che muggì la prima volta con il pianto, e fu giusto, di colui che lo aveva modellato con la sua lima …"
   },
   {
    "id": "c27.132",
@@ -2074,7 +2191,7 @@
     "sì che Cervia ricuopre co’ suoi _vanni._"
    ],
    "a": 40,
-   "s": "«vanni», v. 42."
+   "s": "«Vanni» (v. 42) è la parola di Dante per «ali». Ravenna sta come sta da molti anni: l’aquila dei da Polenta se la cova, tanto che con le sue ali copre anche Cervia."
   },
   {
    "id": "c27.133",
@@ -2087,7 +2204,7 @@
     "e certo il creder mio venìa intero,"
    ],
    "a": 67,
-   "s": "«cordigliero», v. 67."
+   "s": "«Cordigliero» (v. 67) è la parola di Dante per «frate francescano». Fui un uomo d’armi, e poi fui un francescano, credendo di riparare, con quel cordone, alle mie colpe; e di sicuro la mia speranza si sarebbe avverata tutta …"
   },
   {
    "id": "c27.134",
@@ -2100,7 +2217,7 @@
     "calar le vele e raccoglier le _sarte,_"
    ],
    "a": 79,
-   "s": "«sarte», v. 81."
+   "s": "«Sarte» (v. 81) è la parola di Dante per «corde delle vele». Quando mi vidi giunto in quella parte della mia vita in cui ciascuno dovrebbe calare le vele e arrotolare le corde …"
   },
   {
    "id": "c27.135",
@@ -2150,7 +2267,17 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "La fiamma parla come il toro di bronzo muggiva, con la voce di chi soffre dentro.",
+    "Le parole cercano una via d’uscita dal fuoco, come il grido dal metallo.",
+    "Costantino chiese aiuto a papa Silvestro per la lebbra. Qui le parti sono rovesciate.",
+    "I due mastini sono Malatesta padre e figlio. Mordono dove hanno sempre morso.",
+    "La vecchiaia è un porto, e il buon marinaio abbassa le vele prima di entrarci.",
+    "La superbia è una febbre. La medicina che il papa cerca è un altro peccato.",
+    "Il leone è la forza, la volpe l’astuzia. Guido ha scelto la seconda.",
+    "Promettere molto, mantenere poco. In mezzo verso c’è tutto il consiglio fraudolento.",
+    "Pentirsi e volere non possono stare insieme. Il diavolo lo dimostra come un professore."
+   ]
   },
   {
    "id": "c27.136",
@@ -2179,7 +2306,12 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 28. … dimmi se i Romagnoli sono in pace o in guerra; perché io ero dei monti che stanno fra Urbino e la cima da cui nasce il Tevere.",
+    "V. 110. … da quel peccato in cui ora devo cadere, promettere molto e mantenere poco ti farà trionfare sul tuo alto seggio’.",
+    "V. 118. … assolvere chi non si pente, infatti, è impossibile, e non ci si può pentire di una cosa e volerla nello stesso momento, perché la contraddizione lo vieta’.",
+    "Vv. 122-123. Ah, povero me! Come mi svegliai di colpo, quando mi afferrò dicendomi: ‘Forse non pensavi che io fossi un logico!’."
+   ]
   },
   {
    "id": "c27.137",
@@ -2273,7 +2405,7 @@
      47
     ]
    ],
-   "s": "È Forlì, sotto gli Ordelaffi, vv. 43-45."
+   "s": "È Forlì, sotto gli Ordelaffi, vv. 43-45. La città che un tempo sostenne il lungo assedio e fece dei Francesi un mucchio insanguinato si ritrova sotto gli artigli verdi."
   },
   {
    "id": "c27.139",
@@ -2314,7 +2446,12 @@
      "Gianni Schicchi addenta Capocchio"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XXIV, vv. 91-96. In questa massa crudele e tristissima correvano persone nude e terrorizzate, senza speranza di un buco dove nascondersi o di una pietra che rende invisibili …",
+    "Canto XXV, vv. 67-69. Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno».",
+    "Canto XXVIII, vv. 73-75. … ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò.",
+    "Canto XXX, vv. 28-30. Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro."
+   ]
   },
   {
    "id": "c27.141",
@@ -2343,7 +2480,13 @@
      "Canto XXX"
     ]
    ],
-   "s": "Canto XXIV, i ladri fra i serpenti. Canto XXV, agnello si fonde con il serpente. Canto XXVIII, pier da Medicina parla a Dante. Canto XXIX, i falsari si grattano le croste. Canto XXX, gianni Schicchi addenta Capocchio."
+   "sp": [
+    "I ladri fra i serpenti, vv. 91-96.",
+    "Agnello si fonde con il serpente, vv. 67-69.",
+    "Pier da Medicina parla a Dante, vv. 73-75.",
+    "I falsari si grattano le croste, vv. 82-84.",
+    "Gianni Schicchi addenta Capocchio, vv. 28-30."
+   ]
   },
   {
    "id": "c27.142",
@@ -2377,7 +2520,13 @@
      "canto XXX"
     ]
    ],
-   "s": ""
+   "sp": [
+    "In questa massa crudele e tristissima correvano persone nude e terrorizzate, senza speranza di un buco dove nascondersi o di una pietra che rende invisibili …",
+    "Gli altri due lo guardavano, e tutti e due gridavano: «Ahimè, Agnolo, come cambi! Guarda che ormai non sei né due né uno».",
+    "… ricordati di Pier da Medicina, se mai torni a vedere la dolce pianura che da Vercelli scende fino a Marcabò.",
+    "… e le unghie tiravano giù la scabbia come un coltello le squame della scardola, o di un altro pesce che le abbia più larghe.",
+    "Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro."
+   ]
   }
  ],
  "pers": [

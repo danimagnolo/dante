@@ -1140,7 +1140,7 @@
    "l": 1,
    "q": "Nel racconto è Paolo a parlare, mentre Francesca piange.",
    "a": 0,
-   "s": "Parla Francesca, e «l’altro piangëa» (v. 140)."
+   "s": "Parla Francesca, e «l’altro piangëa» (v. 140). Mentre uno dei due spiriti diceva questo, l’altro piangeva; tanto che per la pietà persi i sensi, come se morissi."
   },
   {
    "id": "c05.17",
@@ -1199,7 +1199,8 @@
    "a": [
     "Minosse",
     "minosse"
-   ]
+   ],
+   "s": "Minosse era un re di Creta famoso per la giustizia. Dante lo trasforma in un mostro che «cignesi con la coda tante volte / quantunque gradi vuol che giù sia messa» (vv. 11-12)."
   },
   {
    "id": "c05.21",
@@ -1210,7 +1211,8 @@
     "Lancialotto",
     "lancillotto",
     "Lancelot"
-   ]
+   ],
+   "s": "Paolo e Francesca leggevano «di Lancialotto come amor lo strinse» (v. 128). Lancillotto è il cavaliere che si innamora di Ginevra, la moglie di re Artù, e la loro storia assomiglia a quella dei due lettori."
   },
   {
    "id": "c05.22",
@@ -1220,7 +1222,8 @@
    "a": [
     "la Caina",
     "caina"
-   ]
+   ],
+   "s": "«Caina attende chi a vita ci spense» (v. 107). Caina è la prima zona del nono cerchio, dove stanno i traditori dei parenti. Gianciotto ha ucciso la moglie e il fratello."
   },
   {
    "id": "c05.23",
@@ -1244,7 +1247,8 @@
     "vv. 100-108",
     "vv. 109-126",
     "vv. 127-142"
-   ]
+   ],
+   "s": "All’ingresso del secondo cerchio Minosse giudica le anime e avvolge la coda tante volte quanti sono i gradi che devono scendere. Nel buio soffia una bufera che non si ferma mai e trascina i lussuriosi. Virgilio indica donne e cavalieri antichi. Dante chiede di parlare con due anime che volano insieme, Paolo e Francesca, uccisi dal marito di lei. Francesca racconta come l’amore li ha presi, e come un libro letto in due li ha portati al primo bacio. Paolo piange, e Dante sviene."
   },
   {
    "id": "c05.24",
@@ -1291,7 +1295,8 @@
     "intrare",
     "tremante",
     "mena"
-   ]
+   ],
+   "s": "*Parafrasi.* L’amore, che in un cuore nobile si accende subito, prese costui per il bel corpo che mi fu tolto; e il modo mi ferisce ancora. L’amore, che a nessuno che sia amato risparmia di amare a sua volta, mi prese per la bellezza di lui così forte che, come vedi, ancora non mi lascia. L’amore ci portò a una sola morte. Caina aspetta chi ci tolse la vita. Queste furono le parole che ci giunsero da loro."
   },
   {
    "id": "c05.25",
@@ -1335,7 +1340,8 @@
     "giudizio",
     "Dido",
     "molte"
-   ]
+   ],
+   "s": "*Parafrasi.* E lei a me: «Nessun dolore è più grande che ricordarsi del tempo felice nella sventura; e questo lo sa il tuo maestro. Ma se hai tanto desiderio di conoscere la prima radice del nostro amore, parlerò come chi piange e parla insieme»."
   },
   {
    "id": "c05.26",
@@ -1379,7 +1385,8 @@
     "perdona",
     "udito",
     "affetto"
-   ]
+   ],
+   "s": "*Parafrasi.* Così scesi dal primo cerchio giù nel secondo, che racchiude meno spazio e tanto più dolore, che tormenta fino a far gemere. Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda."
   },
   {
    "id": "c05.27",
@@ -1426,7 +1433,8 @@
     "saranno",
     "combatteo",
     "briga"
-   ]
+   ],
+   "s": "*Parafrasi.* Voglio dire che quando l’anima sventurata gli arriva davanti, confessa tutto; e quell’esperto di peccati vede quale posto dell’Inferno fa per lei; quanti gradini vuole farle scendere, tanti giri fa con la coda intorno a sé. Davanti a lui ce ne sono sempre molte; vanno, a turno, ciascuna al giudizio: parlano, ascoltano, e poi sono buttate giù."
   },
   {
    "id": "c05.28",
@@ -1469,7 +1477,13 @@
     "altri"
    ],
    "a": 28,
-   "b": 36
+   "b": 36,
+   "vd": [
+    5,
+    28,
+    36
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c05.29",
@@ -1512,7 +1526,13 @@
     "lai"
    ],
    "a": 82,
-   "b": 90
+   "b": 90,
+   "vd": [
+    5,
+    82,
+    90
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c05.30",
@@ -1537,7 +1557,14 @@
      "Quando leggemmo che la bocca desiderata fu baciata da un amante così grande, costui, che non sarà mai separato da me"
     ]
    ],
-   "s": "I versi sono 28-30, 40-42, 124-126, 133-135."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Arrivai in un luogo dove ogni luce tace (*muto*), e che muggisce (*mugghia*) come fa il mare in tempesta, quando venti contrari lo combattono.",
+    "E come nella stagione fredda le ali portano gli storni, in uno stormo (*schiera*) largo e fitto (*piena*), così quel vento (*fiato*) porta gli spiriti malvagi …",
+    "Ma se hai tanto desiderio (*affetto*) di conoscere la prima radice del nostro amore, parlerò (*dirò*) come chi piange e parla insieme.",
+    "Quando leggemmo che la bocca desiderata (*disïato riso*) fu baciata da un amante così grande, costui, che non sarà mai (*fia*) separato da me …"
+   ]
   },
   {
    "id": "c05.31",
@@ -1558,7 +1585,15 @@
     "vv. 121-123",
     "vv. 124-126"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «disio». La terzina dopo riprende la rima con «io» e «pio».",
+    "Il verso centrale finisce con «martìri». La terzina dopo riprende la rima con «sospiri» e «disiri».",
+    "Il verso centrale finisce con «amore». La terzina dopo riprende la rima con «dolore» e «dottore».",
+    "Il verso centrale finisce con «felice». La terzina dopo riprende la rima con «radice» e «dice».",
+    "Riprende con «radice» e «dice» la rima lasciata dal verso centrale della terzina prima, «felice»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c05.32",
@@ -1627,6 +1662,13 @@
      "Di quel che _udire_ e che _parlar_ vi piace, / noi _udiremo e parleremo_ a voi, (v. 94)",
      "Poliptoto"
     ]
+   ],
+   "sp": [
+    "Il «riso», cioè il sorriso, sta al posto della bocca. È un modo delicato di dire il bacio.",
+    "Dante cade come un corpo senza vita. I suoni duri di «corpo morto» fanno sentire il tonfo.",
+    "Lo spazio diminuisce e il dolore cresce. Con due parole opposte Dante spiega la forma dell’Inferno, un imbuto in cui più si scende e più si soffre.",
+    "Francesca ricorda il sangue versato e tace il motivo. Si presenta prima di tutto come vittima.",
+    "Gli stessi verbi tornano all’infinito e poi al futuro. È la promessa di un dialogo alla pari."
    ]
   },
   {
@@ -1647,6 +1689,11 @@
      "«Galeotto fu ’l libro» (v. 137)",
      "il libro che fece da intermediario"
     ]
+   ],
+   "sp": [
+    "Oggi indica il momento sgradevole di un discorso o di un bilancio.",
+    "Oggi si cita come un proverbio sulla nostalgia.",
+    "Oggi «galeotto» è ciò che ha fatto incontrare due persone. Il galeotto carcerato ha un’altra origine, la parola «galea»."
    ]
   },
   {
@@ -1662,7 +1709,7 @@
    ],
    "a": 0,
    "im": "05-047",
-   "s": "Canto V, vv. 4-6."
+   "s": "Canto V, vv. 4-6. Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda."
   },
   {
    "id": "c05.38",
@@ -1677,13 +1724,13 @@
    ],
    "a": 2,
    "im": "05-051",
-   "s": "Canto V, vv. 31-33."
+   "s": "Canto V, vv. 31-33. La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli."
   },
   {
    "id": "c05.39",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "05-047",
    "z": [
     [
@@ -1715,7 +1762,7 @@
      84
     ]
    ],
-   "s": "Minosse giudica le anime, vv. 4-6."
+   "s": "Minosse giudica le anime, vv. 4-6. Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda."
   },
   {
    "id": "c05.40",
@@ -1731,7 +1778,7 @@
      53
     ]
    ],
-   "s": "La coda. Minosse giudica le anime, vv. 4-6."
+   "s": "La coda. Minosse giudica le anime, vv. 4-6. Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda."
   },
   {
    "id": "c05.41",
@@ -1763,6 +1810,14 @@
      "05-063",
      "Dante sviene per la pietà"
     ]
+   ],
+   "sp": [
+    "Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda.",
+    "La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli.",
+    "Cominciai: «Poeta, parlerei volentieri a quei due che vanno insieme, e che sul vento sembrano tanto leggeri».",
+    "L’amore ci portò a una sola morte. Caina aspetta chi ci tolse la vita. Queste furono le parole che ci giunsero da loro.",
+    "… mi baciò la bocca, tremando tutto. Un Galeotto fu il libro, e chi lo scrisse: quel giorno non leggemmo più avanti.",
+    "Mentre uno dei due spiriti diceva questo, l’altro piangeva; tanto che per la pietà persi i sensi, come se morissi."
    ]
   },
   {
@@ -1863,7 +1918,20 @@
       "v"
      ]
     ]
-   }
+   },
+   "sp": [
+    "«Caina attende chi a vita ci spense» (v. 107). Caina è la prima zona del nono cerchio, dove stanno i traditori dei parenti. Gianciotto ha ucciso la moglie e il fratello.",
+    "Omero arriva per primo, con la spada in mano, ed è «poeta sovrano» (v. 88). La spada ricorda le guerre dell’*Iliade*, che Dante conosceva solo per sentito dire, dato che leggeva il latino e non il greco.",
+    "Paolo e Francesca leggevano «di Lancialotto come amor lo strinse» (v. 128). Lancillotto è il cavaliere che si innamora di Ginevra, la moglie di re Artù, e la loro storia assomiglia a quella dei due lettori.",
+    "Il ruscello del quinto cerchio «in la palude va c’ha nome Stige» (v. 106). Gli iracondi si picchiano in superficie, e altri dannati sospirano sotto il fango.",
+    "Cerbero, «fiera crudele e diversa» (v. 13), latra con tre gole sopra i golosi e li graffia. Nel mito greco è il cane che custodisce gli Inferi.",
+    "Virgilio la presenta ai vv. 77-96 come una «general ministra e duce» (v. 78). La Fortuna sposta le ricchezze da un popolo all’altro per volontà di Dio, e gli uomini la insultano a torto.",
+    "Si presenta al v. 52, «Voi cittadini mi chiamaste Ciacco». È il primo fiorentino che Dante incontra nell’Inferno, e parla del futuro della città.",
+    "Aristotele siede in mezzo ai filosofi, che lo guardano e lo onorano (vv. 131-133). Dante non scrive il suo nome, perché per i lettori del Trecento bastava la perifrasi.",
+    "Dante lo vede «solo, in parte» (v. 129). Il sultano che riconquistò Gerusalemme nel 1187 era famoso anche fra i cristiani per la sua generosità, e Dante lo mette fra le anime nobili del Limbo.",
+    "Il grido apre il canto. Gli studiosi ne discutono ancora il senso, e l’effetto di minaccia arriva comunque. Virgilio risponde «Taci, maladetto lupo!» (v. 8), e Pluto cade a terra come una vela senza vento.",
+    "Minosse era un re di Creta famoso per la giustizia. Dante lo trasforma in un mostro che «cignesi con la coda tante volte / quantunque gradi vuol che giù sia messa» (vv. 11-12)."
+   ]
   },
   {
    "id": "c05.101",
@@ -1896,7 +1964,7 @@
      "Amò Isotta, la moglie dello zio"
     ]
    ],
-   "s": "Gli esempi di Virgilio stanno nei vv. 52-67, Minosse nei vv. 4-15."
+   "s": "Gli esempi di Virgilio stanno nei vv. 52-67, Minosse nei vv. 4-15. «La prima di quelle di cui vuoi sapere», mi disse allora, «fu imperatrice di popoli di molte lingue. Al vizio della lussuria si era data tanto che nella sua legge rese permesso tutto ciò che piaceva, per togliersi di dosso la vergogna in cui era caduta»."
   },
   {
    "id": "c05.102",
@@ -1933,7 +2001,16 @@
      "Francesca"
     ]
    ],
-   "s": "Paolo è presente e piange, ma non dice una parola."
+   "s": "Paolo è presente e piange, ma non dice una parola.",
+   "sp": [
+    "… «attento a come entri e a chi ti affidi; non ti inganni la larghezza dell’ingresso!». E la mia guida a lui: «Perché continui a gridare?»",
+    "Non impedire il suo viaggio, voluto dal destino: si vuole così là dove si può tutto quello che si vuole, e non chiedere altro.",
+    "Appena il vento li piegò verso di noi, alzai la voce: «O anime tormentate, venite a parlarci, se nessuno lo vieta!».",
+    "L’amore ci portò a una sola morte. Caina aspetta chi ci tolse la vita. Queste furono le parole che ci giunsero da loro.",
+    "Quando ebbi sentito quelle anime ferite, abbassai il viso, e lo tenni giù finché il poeta non mi disse: «A che cosa pensi?».",
+    "Ma dimmi: al tempo dei dolci sospiri, da quale segno e in che modo l’amore vi permise di conoscere i vostri desideri incerti?",
+    "Un giorno, per svago, leggevamo di come l’amore strinse Lancillotto; eravamo soli e senza nessun presentimento."
+   ]
   },
   {
    "id": "c05.103",
@@ -1999,7 +2076,16 @@
      "sofferenze"
     ]
    ],
-   "s": "Alcune di queste parole esistono ancora, con un altro significato. Oggi «talento» è una dote e «perso» viene da perdere."
+   "s": "Alcune di queste parole esistono ancora, con un altro significato. Oggi «talento» è una dote e «perso» viene da perdere.",
+   "sp": [
+    "«che la ragion sommettono al talento». Capii che a una pena fatta così sono condannati i peccatori della carne, che sottomettono la ragione al desiderio.",
+    "«E come i gru van cantando lor lai». E come le gru vanno cantando i loro versi lamentosi, e nell’aria formano una lunga fila, così vidi venire, trascinando gemiti …",
+    "«fu imperadrice di molte favelle». «La prima di quelle di cui vuoi sapere», mi disse allora, «fu imperatrice di popoli di molte lingue».",
+    "«L’altra è colei che s’ancise amorosa». L’altra è quella che per amore si uccise, e ruppe la fedeltà promessa alle ceneri di Sicheo; poi c’è la sensuale Cleopatra.",
+    "«che visitando vai per l’aere perso». «O essere vivente gentile e buono, che nell’aria scura vieni a trovare noi, che abbiamo macchiato il mondo di sangue …»",
+    "«Amor, ch’al cor gentil ratto s’apprende». L’amore, che in un cuore nobile si accende subito, prese costui per il bel corpo che mi fu tolto; e il modo mi ferisce ancora.",
+    "«e cominciai: ‘Francesca, i tuoi martìri’». Poi mi girai di nuovo verso di loro e parlai io, e cominciai: «Francesca, le tue pene mi rendono triste e compassionevole, fino a piangere»."
+   ]
   },
   {
    "id": "c05.105",
@@ -2032,7 +2118,15 @@
      "E caddi come corpo morto cade."
     ]
    ],
-   "s": "Sono i versi più citati del canto. Leggerli a coppie aiuta a ricordarli."
+   "s": "Sono i versi più citati del canto. Leggerli a coppie aiuta a ricordarli.",
+   "sp": [
+    "L’amore, che in un cuore nobile si accende subito, prese costui per il bel corpo che mi fu tolto; e il modo mi ferisce ancora.",
+    "L’amore, che a nessuno che sia amato risparmia di amare a sua volta, mi prese per la bellezza di lui così forte che, come vedi, ancora non mi lascia.",
+    "E lei a me: «Nessun dolore è più grande che ricordarsi del tempo felice nella sventura; e questo lo sa il tuo maestro».",
+    "Un giorno, per svago, leggevamo di come l’amore strinse Lancillotto; eravamo soli e senza nessun presentimento.",
+    "… mi baciò la bocca, tremando tutto. Un Galeotto fu il libro, e chi lo scrisse: quel giorno non leggemmo più avanti.",
+    "Mentre uno dei due spiriti diceva questo, l’altro piangeva; tanto che per la pietà persi i sensi, come se morissi. E caddi come cade un corpo morto."
+   ]
   },
   {
    "id": "c05.106",
@@ -2086,7 +2180,15 @@
      "Più volte quella lettura spinse i nostri occhi a incontrarsi, e ci fece impallidire il viso; ma fu un punto soltanto a vincerci."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Lì sta Minosse, spaventoso (*orribilmente*), e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge (*avvinghia*) la coda.",
+    "Capii che a una pena fatta così sono (*enno*) condannati i peccatori della carne, che sottomettono la ragione al desiderio (*talento*).",
+    "La città (*terra*) dove sono nata si trova (*Siede*) sulla costa (*marina*) dove il Po scende a trovare pace insieme ai suoi affluenti (*seguaci*).",
+    "Quando ebbi sentito quelle anime ferite (*offense*), abbassai (*china’*) il viso, e lo tenni giù finché il poeta non mi disse: «A che cosa pensi?».",
+    "Più volte (*Per più fïate*) quella lettura spinse i nostri occhi a incontrarsi, e ci fece impallidire (*scolorocci*) il viso; ma fu un punto soltanto (*solo*) a vincerci."
+   ]
   },
   {
    "id": "c05.108",
@@ -2119,7 +2221,15 @@
      "Minosse sembra una bestia che ringhia"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "La stessa parola, o lo stesso gruppo di parole, torna all’inizio di più versi o di più frasi.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Chi parla si ferma, o tace una parte, e lascia capire il resto.",
+    "Gli elementi di un elenco sono legati da molte congiunzioni, di solito «e».",
+    "Si uniscono parole che appartengono a sensi diversi, come «un colore caldo».",
+    "Gli stessi suoni tornano in parole vicine."
+   ]
   },
   {
    "id": "c05.109",
@@ -2148,7 +2258,13 @@
      "Canto XXXIII, l’inizio del racconto di Ugolino"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Virgilio ripete la stessa formula a due custodi, Caronte e Minosse.",
+    "Nel canto XI Virgilio spiega perché questi peccatori stanno fuori da Dite.",
+    "Guido racconta che Minosse si avvolse la coda otto volte e si morse per la rabbia.",
+    "Francesca annuncia la zona di Cocito dove finirà Gianciotto.",
+    "Ugolino usa parole quasi uguali, «parlare e lagrimar vedrai insieme» (v. 9)."
+   ]
   },
   {
    "id": "c05.110",
@@ -2236,7 +2352,7 @@
     "vv. 82-87",
     "v. 142"
    ],
-   "s": ""
+   "s": "I paragoni con gli uccelli seguono la storia. Gli storni sono la massa dei dannati, le gru la fila dei personaggi famosi, le colombe i due amanti."
   },
   {
    "id": "c05.114",
@@ -2261,7 +2377,7 @@
     "v. 111",
     "vv. 121-138"
    ],
-   "s": ""
+   "s": "Le voci passano dalla minaccia di Minosse alla lezione di Virgilio, e infine al racconto di Francesca. Paolo non dice una parola, piange."
   },
   {
    "id": "c05.115",
@@ -2306,7 +2422,7 @@
     "v. 33"
    ],
    "vs": 1,
-   "s": "Segui le rime. «Muto» e «combattuto» chiudono la stessa terzina, «tempesta» annuncia «resta»."
+   "s": "Fanno rima il primo e il terzo verso, «muto» e «combattuto». Il secondo finisce con «tempesta» e prepara la rima della terzina dopo, «resta» e «molesta». Arrivai in un luogo dove ogni luce tace, e che muggisce come fa il mare in tempesta, quando venti contrari lo combattono. La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli."
   },
   {
    "id": "c05.117",
@@ -2330,7 +2446,7 @@
     "v. 105"
    ],
    "vs": 1,
-   "s": "Ogni terzina comincia con «Amor». Le rime sono -ende e -ona, e «forte» prepara la terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «s’apprende» e «m’offende». Il secondo finisce con «persona» e prepara la rima della terzina dopo, «perdona» e «m’abbandona». L’amore, che in un cuore nobile si accende subito, prese costui per il bel corpo che mi fu tolto; e il modo mi ferisce ancora. L’amore, che a nessuno che sia amato risparmia di amare a sua volta, mi prese per la bellezza di lui così forte che, come vedi, ancora non mi lascia."
   },
   {
    "id": "c05.118",
@@ -2414,7 +2530,7 @@
     "la bocca mi basciò tutto tremante."
    ],
    "a": 133,
-   "s": "Lo chiama «questi». Poco prima aveva detto «costui» (vv. 101 e 104)."
+   "s": "Lo chiama «questi». Poco prima aveva detto «costui» (vv. 101 e 104). L’amore, che in un cuore nobile si accende subito, prese costui per il bel corpo che mi fu tolto; e il modo mi ferisce ancora."
   },
   {
    "id": "c05.124",
@@ -2517,7 +2633,7 @@
    "id": "c05.131",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "05-051",
    "z": [
     [
@@ -2548,7 +2664,7 @@
    "id": "c05.132",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "05-053",
    "z": [
     [
@@ -2579,7 +2695,7 @@
    "id": "c05.133",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "05-057",
    "z": [
     [
@@ -2604,13 +2720,13 @@
      46
     ]
    ],
-   "s": "Francesca si ferma davanti ai due poeti e racconta, vv. 106-108."
+   "s": "Francesca si ferma davanti ai due poeti e racconta, vv. 106-108. L’amore ci portò a una sola morte. Caina aspetta chi ci tolse la vita. Queste furono le parole che ci giunsero da loro."
   },
   {
    "id": "c05.134",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "05-061",
    "z": [
     [
@@ -2648,7 +2764,7 @@
    "id": "c05.135",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "05-063",
    "z": [
     [
@@ -2705,7 +2821,7 @@
      38
     ]
    ],
-   "s": "Guardano la bufera dall’alto della roccia, vv. 31-33."
+   "s": "Guardano la bufera dall’alto della roccia, vv. 31-33. La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli."
   },
   {
    "id": "c05.138",
@@ -2737,7 +2853,7 @@
      40
     ]
    ],
-   "s": "«Noi che tignemmo il mondo di sanguigno», dice Francesca al v. 90."
+   "s": "«Noi che tignemmo il mondo di sanguigno», dice Francesca al v. 90. «O essere vivente gentile e buono, che nell’aria scura vieni a trovare noi, che abbiamo macchiato il mondo di sangue …»"
   },
   {
    "id": "c05.140",
@@ -2753,7 +2869,7 @@
      69
     ]
    ],
-   "s": "Francesca parla anche per Paolo, vv. 88-107."
+   "s": "Francesca parla anche per Paolo, vv. 88-107. «O essere vivente gentile e buono, che nell’aria scura vieni a trovare noi, che abbiamo macchiato il mondo di sangue, se il re dell’universo ci fosse amico, lo pregheremmo per la tua pace, visto che hai compassione del nostro male contorto»."
   },
   {
    "id": "c05.141",
@@ -2769,7 +2885,7 @@
      73
     ]
    ],
-   "s": "È il romanzo di Lancillotto, vv. 127-138."
+   "s": "È il romanzo di Lancillotto, vv. 127-138. Un giorno, per svago, leggevamo di come l’amore strinse Lancillotto; eravamo soli e senza nessun presentimento. Più volte quella lettura spinse i nostri occhi a incontrarsi, e ci fece impallidire il viso; ma fu un punto soltanto a vincerci."
   },
   {
    "id": "c05.142",
@@ -2801,7 +2917,7 @@
      86
     ]
    ],
-   "s": "«E caddi come corpo morto cade», v. 142."
+   "s": "«E caddi come corpo morto cade», v. 142. E caddi come cade un corpo morto."
   },
   {
    "id": "c05.144",
@@ -2830,7 +2946,13 @@
      "«E caddi come corpo morto cade»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Minosse giudica le anime. Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda.",
+    "La bufera trascina i lussuriosi. La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli.",
+    "Paolo e Francesca volano insieme. Cominciai: «Poeta, parlerei volentieri a quei due che vanno insieme, e che sul vento sembrano tanto leggeri».",
+    "Il bacio e il libro di Lancillotto. … mi baciò la bocca, tremando tutto. Un Galeotto fu il libro, e chi lo scrisse: quel giorno non leggemmo più avanti.",
+    "Dante sviene per la pietà. Mentre uno dei due spiriti diceva questo, l’altro piangeva; tanto che per la pietà persi i sensi, come se morissi."
+   ]
   },
   {
    "id": "c05.145",
@@ -2855,7 +2977,7 @@
      "Virgilio soccorre Dante"
     ]
    ],
-   "s": ""
+   "s": "Doré sceglie quattro azioni diverse, il giudizio, il racconto, il bacio e il soccorso. Le ultime due stanno una dentro l’altra, perché Dante sviene ascoltando la storia del bacio."
   },
   {
    "id": "c05.146",
@@ -2909,7 +3031,7 @@
      "Lo svenimento"
     ]
    ],
-   "s": ""
+   "s": "Le cinque incisioni seguono il canto dal principio alla fine, dal giudizio di Minosse allo svenimento di Dante."
   },
   {
    "id": "c05.148",
@@ -2948,7 +3070,14 @@
      "vv. 139-142"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda.",
+    "La bufera dell’Inferno, che non si ferma mai, trascina gli spiriti con la sua violenza: li tormenta girandoli e sbattendoli.",
+    "Cominciai: «Poeta, parlerei volentieri a quei due che vanno insieme, e che sul vento sembrano tanto leggeri».",
+    "L’amore ci portò a una sola morte. Caina aspetta chi ci tolse la vita. Queste furono le parole che ci giunsero da loro.",
+    "… mi baciò la bocca, tremando tutto. Un Galeotto fu il libro, e chi lo scrisse: quel giorno non leggemmo più avanti.",
+    "Mentre uno dei due spiriti diceva questo, l’altro piangeva; tanto che per la pietà persi i sensi, come se morissi."
+   ]
   },
   {
    "id": "c05.149",
@@ -2982,7 +3111,13 @@
      "canto VI"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… così i cattivi figli di Adamo si buttano da quella riva uno alla volta, a un segno, come un uccello al suo richiamo.",
+    "Vidi così riunirsi la bella compagnia di quel maestro della poesia più alta, che vola sopra gli altri come un’aquila.",
+    "Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda.",
+    "Mentre uno dei due spiriti diceva questo, l’altro piangeva; tanto che per la pietà persi i sensi, come se morissi.",
+    "E lui a me: «La tua città, così piena d’invidia che ormai il sacco trabocca, mi ebbe con sé nella vita serena»."
+   ]
   },
   {
    "id": "c05.150",
@@ -2997,7 +3132,7 @@
     "Dante parla con Beatrice"
    ],
    "a": 0,
-   "s": "vv. 88-107, Francesca saluta Dante e racconta."
+   "s": "vv. 88-107, Francesca saluta Dante e racconta. «O essere vivente gentile e buono, che nell’aria scura vieni a trovare noi, che abbiamo macchiato il mondo di sangue, se il re dell’universo ci fosse amico, lo pregheremmo per la tua pace, visto che hai compassione del nostro male contorto»."
   },
   {
    "id": "c05.151",
@@ -3012,7 +3147,7 @@
     "Il bacio fra Tristano e Isotta"
    ],
    "a": 0,
-   "s": "vv. 133-138, la lettura si ferma alla pagina del bacio."
+   "s": "vv. 133-138, la lettura si ferma alla pagina del bacio. Quando leggemmo che la bocca desiderata fu baciata da un amante così grande, costui, che non sarà mai separato da me, mi baciò la bocca, tremando tutto. Un Galeotto fu il libro, e chi lo scrisse: quel giorno non leggemmo più avanti."
   },
   {
    "id": "c05.152",
@@ -3027,7 +3162,7 @@
     "Dante si nasconde dalla bufera"
    ],
    "a": 0,
-   "s": "v. 142, «E caddi come corpo morto cade»."
+   "s": "v. 142, «E caddi come corpo morto cade». E caddi come cade un corpo morto."
   },
   {
    "id": "c05.153",
@@ -3042,7 +3177,7 @@
     "Dante vede le tre Furie"
    ],
    "a": 0,
-   "s": "vv. 73-75, Dante chiede di parlare con loro."
+   "s": "vv. 73-75, Dante chiede di parlare con loro. Cominciai: «Poeta, parlerei volentieri a quei due che vanno insieme, e che sul vento sembrano tanto leggeri»."
   },
   {
    "id": "c05.154",
@@ -3142,7 +3277,17 @@
      2
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Chi son quelle / genti che l’aura nera sì gastiga?» (vv. 50-51).",
+    "«O anime affannate, / venite a noi parlar» (vv. 80-81).",
+    "«E caddi come corpo morto cade» (v. 142).",
+    "«Non impedir lo suo fatale andare» (v. 22).",
+    "Le nomina ai vv. 58-62, fra le donne antiche.",
+    "Lo chiede al v. 111, vedendo Dante a testa bassa.",
+    "Tre terzine cominciano con questa parola (vv. 100-108).",
+    "«Noi leggiavamo un giorno per diletto» (v. 127).",
+    "«Caina attende chi a vita ci spense» (v. 107)."
+   ]
   },
   {
    "id": "c05.156",
@@ -3192,7 +3337,18 @@
      2
     ]
    ],
-   "s": "Nella similitudine c’è la parola del paragone. La metafora la toglie. La perifrasi gira intorno a un nome."
+   "s": "Nella similitudine c’è la parola del paragone. La metafora la toglie. La perifrasi gira intorno a un nome.",
+   "sp": [
+    "Un paragone esplicito fra due cose che hanno qualcosa in comune.",
+    "Un paragone esplicito fra due cose che hanno qualcosa in comune.",
+    "Un paragone esplicito fra due cose che hanno qualcosa in comune.",
+    "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come».",
+    "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come».",
+    "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come».",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento."
+   ]
   }
  ],
  "pers": [

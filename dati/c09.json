@@ -1016,7 +1016,7 @@
    "l": 1,
    "q": "Virgilio non era mai stato prima nel basso Inferno.",
    "a": 0,
-   "s": "Ci era sceso per ordine della maga Eritone (vv. 22-24)."
+   "s": "Ci era sceso per ordine della maga Eritone (vv. 22-24). È vero che sono già stato quaggiù un’altra volta, costretto dagli scongiuri della feroce Eritone, che faceva tornare le ombre nei loro corpi."
   },
   {
    "id": "c09.14",
@@ -1077,7 +1077,7 @@
    "l": 1,
    "q": "Quante sono le Furie che appaiono sulla torre?",
    "a": 3,
-   "s": "«Tre furïe infernal di sangue tinte» (v. 38)."
+   "s": "«Tre furïe infernal di sangue tinte» (v. 38). … dove d’un tratto, in un istante, si erano alzate in piedi tre Furie dell’Inferno, sporche di sangue, con corpo e gesti di donna …"
   },
   {
    "id": "c09.19",
@@ -1089,7 +1089,8 @@
     "medusa",
     "Gorgone",
     "il Gorgone"
-   ]
+   ],
+   "s": "Le Furie la chiamano al v. 52, «Vegna Medusa». Virgilio fa voltare Dante e gli copre gli occhi con le mani, perché chi vede il volto della Gorgone resta pietra per sempre."
   },
   {
    "id": "c09.20",
@@ -1101,7 +1102,8 @@
     "verga",
     "una verghetta",
     "bacchetta"
-   ]
+   ],
+   "s": "«Venne a la porta e con una verghetta / l’aperse» (vv. 89-90). Al Messo basta un bastoncino, perché la forza viene da Dio. I diavoli che avevano fermato Virgilio spariscono."
   },
   {
    "id": "c09.21",
@@ -1111,7 +1113,8 @@
    "a": [
     "gli eretici",
     "eretici"
-   ]
+   ],
+   "s": "Virgilio lo spiega ai vv. 127-129, «Qui son li eresïarche / con lor seguaci». Le tombe sono roventi, e il fuoco ricorda la pena che il Medioevo dava agli eretici."
   },
   {
    "id": "c09.22",
@@ -1133,7 +1136,8 @@
     "vv. 64-90",
     "vv. 91-105",
     "vv. 106-133"
-   ]
+   ],
+   "s": "Davanti alle porte di Dite Virgilio nasconde a fatica la preoccupazione. Dante gli chiede se qualcuno del Limbo sia mai sceso fin laggiù, e lui risponde di avere già fatto quella strada. Sulla torre compaiono le tre Furie, che chiamano Medusa per trasformare Dante in pietra. Virgilio gli copre gli occhi. Arriva allora, con il rumore di una tempesta, un Messo del cielo, che apre la porta con un tocco di verga. Oltre le mura ci sono tombe infuocate e scoperchiate, dove stanno gli eretici."
   },
   {
    "id": "c09.23",
@@ -1180,7 +1184,8 @@
     "sparte",
     "sante",
     "lamenti"
-   ]
+   ],
+   "s": "*Parafrasi.* «Voltati e tieni gli occhi chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo di ritornare lassù». Così disse il maestro; e mi girò lui stesso, e non si accontentò delle mie mani, tanto che mi coprì gli occhi anche con le sue. O voi che avete la mente sana, osservate l’insegnamento nascosto dietro il velo di questi versi oscuri."
   },
   {
    "id": "c09.24",
@@ -1227,7 +1232,8 @@
     "eresïarche",
     "nuda",
     "Erine"
-   ]
+   ],
+   "s": "*Parafrasi.* «O cacciati dal cielo, gente disprezzata», cominciò sulla soglia paurosa, «da dove viene questa arroganza che ospitate dentro di voi? Perché vi ribellate a quella volontà il cui scopo non può mai essere interrotto, e che più di una volta vi ha aumentato il dolore? A che cosa serve sbattere la testa contro i decreti di Dio? Il vostro Cerbero, se ve lo ricordate bene, ne ha ancora il mento e la gola spellati»."
   },
   {
    "id": "c09.25",
@@ -1271,7 +1277,8 @@
     "Giuda",
     "meschine",
     "carche"
-   ]
+   ],
+   "s": "*Parafrasi.* Quel pallore che la paura mi fece uscire sul viso, quando vidi la mia guida tornare indietro, fece sparire più in fretta quello insolito che era comparso sul suo. Si fermò attento come chi tende l’orecchio, perché l’occhio non poteva portarlo lontano in quell’aria nera e in quella nebbia fitta."
   },
   {
    "id": "c09.26",
@@ -1318,7 +1325,8 @@
     "tinte",
     "canto",
     "lamenti"
-   ]
+   ],
+   "s": "*Parafrasi.* «Eppure dovremo vincere questa battaglia», cominciò, «se non... Si è offerto di aiutarci uno tanto grande! Oh, come mi sembra lunga l’attesa di chi deve arrivare!». Vidi bene come coprì l’inizio della frase con quello che disse dopo, parole diverse dalle prime; ma il suo discorso mi fece paura lo stesso, perché davo alla frase lasciata a metà un significato forse peggiore di quello che aveva."
   },
   {
    "id": "c09.27",
@@ -1361,7 +1369,13 @@
     "sanz’ira"
    ],
    "a": 112,
-   "b": 120
+   "b": 120,
+   "vd": [
+    9,
+    112,
+    120
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c09.28",
@@ -1404,7 +1418,13 @@
     "pelato"
    ],
    "a": 37,
-   "b": 45
+   "b": 45,
+   "vd": [
+    9,
+    37,
+    45
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c09.29",
@@ -1429,7 +1449,14 @@
      "Come ad Arles, dove il Rodano rallenta e si allarga, e come a Pola, vicino al golfo del Quarnaro, che chiude l’Italia e ne bagna i confini"
     ]
    ],
-   "s": "I versi sono 4-6, 22-24, 88-90, 112-114."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Si fermò attento come chi tende l’orecchio, perché l’occhio non poteva portarlo lontano (*a lunga*) in quell’aria nera e in quella nebbia fitta (*folta*).",
+    "È vero che sono già stato quaggiù un’altra volta (*altra fïata*), costretto dagli scongiuri (*congiurato*) della feroce (*cruda*) Eritone, che faceva tornare le ombre nei loro corpi (*a’ corpi sui*).",
+    "Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta (*verghetta*), senza trovare nessuna resistenza (*ritegno*).",
+    "Come ad Arles, dove il Rodano rallenta e si allarga (*stagna*), e come a Pola, vicino al golfo del Quarnaro, che chiude l’Italia e ne bagna i confini (*termini*) …"
+   ]
   },
   {
    "id": "c09.30",
@@ -1450,7 +1477,15 @@
     "vv. 70-72",
     "vv. 73-75"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «s’asconde». La terzina dopo riprende la rima con «onde» e «sponde».",
+    "Il verso centrale finisce con «spavento». La terzina dopo riprende la rima con «vento» e «rattento».",
+    "Il verso centrale finisce con «ardori». La terzina dopo riprende la rima con «fori» e «pastori».",
+    "Il verso centrale finisce con «superbo». La terzina dopo riprende la rima con «nerbo» e «acerbo».",
+    "Riprende con «nerbo» e «acerbo» la rima lasciata dal verso centrale della terzina prima, «superbo»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c09.31",
@@ -1515,6 +1550,13 @@
      "dinanzi polveroso _va superbo,_ (v. 71)",
      "Personificazione"
     ]
+   ],
+   "sp": [
+    "Dante ferma il racconto e invita chi legge a cercare un secondo significato.",
+    "È la volontà di Dio, che nessuno può fermare prima del suo scopo.",
+    "Il Messo ha la faccia di chi pensa ad altro. L’Inferno non lo riguarda.",
+    "«Impetüoso» arriva all’inizio del verso con la forza di una raffica.",
+    "Il vento avanza superbo, come un capitano alla testa di un esercito."
    ]
   },
   {
@@ -1530,7 +1572,7 @@
    ],
    "a": 1,
    "im": "09-097",
-   "s": "Canto IX, vv. 43-45."
+   "s": "Canto IX, vv. 43-45. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni»."
   },
   {
    "id": "c09.36",
@@ -1545,13 +1587,13 @@
    ],
    "a": 0,
    "im": "09-101",
-   "s": "Canto IX, vv. 88-90."
+   "s": "Canto IX, vv. 88-90. Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta, senza trovare nessuna resistenza."
   },
   {
    "id": "c09.37",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "09-097",
    "z": [
     [
@@ -1576,7 +1618,7 @@
      92
     ]
    ],
-   "s": "Le tre Furie sopra la torre, vv. 43-45."
+   "s": "Le tre Furie sopra la torre, vv. 43-45. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni»."
   },
   {
    "id": "c09.38",
@@ -1592,7 +1634,7 @@
      50
     ]
    ],
-   "s": "Le Furie. Le tre Furie sopra la torre, vv. 43-45."
+   "s": "Le Furie. Le tre Furie sopra la torre, vv. 43-45. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni»."
   },
   {
    "id": "c09.39",
@@ -1612,6 +1654,11 @@
      "09-105",
      "Le tombe infuocate degli eretici"
     ]
+   ],
+   "sp": [
+    "E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni».",
+    "Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta, senza trovare nessuna resistenza.",
+    "E lui a me: «Qui ci sono i capi delle eresie e i loro discepoli, setta per setta, e le tombe sono assai più affollate di quanto pensi»."
    ]
   },
   {
@@ -1712,7 +1759,20 @@
       "v"
      ]
     ]
-   }
+   },
+   "sp": [
+    "Dante ricorda a Farinata lo strazio «che fece l’Arbia colorata in rosso» (v. 86). L’Arbia scorre vicino a Montaperti, dove nel 1260 i ghibellini sconfissero i guelfi di Firenze.",
+    "Virgilio la nomina al v. 68, «la città c’ha nome Dite». Dentro le sue mura comincia il basso Inferno, con gli eretici, i violenti, i fraudolenti e i traditori.",
+    "Dante chiede perché l’usura offenda «la divina bontade» (vv. 95-96). Virgilio risponde che l’uomo deve vivere di natura e di lavoro, mentre l’usuraio fa nascere il denaro dal denaro.",
+    "Lussuriosi, golosi, avari, prodighi e iracondi hanno perso la misura. «Incontenenza / men Dio offende e men biasimo accatta» (vv. 83-84), e per questo le loro pene stanno fuori dalle mura.",
+    "«Venne a la porta e con una verghetta / l’aperse» (vv. 89-90). Al Messo basta un bastoncino, perché la forza viene da Dio. I diavoli che avevano fermato Virgilio spariscono.",
+    "Virgilio lo chiama due volte per nome, «Flegïàs, Flegïàs, tu gridi a vòto» (v. 19). Nel mito Flegias incendiò il tempio di Apollo per vendicare la figlia, e l’ira gli assegna questa palude.",
+    "Virgilio lo spiega ai vv. 127-129, «Qui son li eresïarche / con lor seguaci». Le tombe sono roventi, e il fuoco ricorda la pena che il Medioevo dava agli eretici.",
+    "Virgilio dice a Dante «la tua Etica» (v. 80), perché l’allievo l’ha studiata bene. Dall’*Etica Nicomachea* di Aristotele viene la divisione fra incontinenza, malizia e «matta / bestialitade» (vv. 82-83).",
+    "Le Furie la chiamano al v. 52, «Vegna Medusa». Virgilio fa voltare Dante e gli copre gli occhi con le mani, perché chi vede il volto della Gorgone resta pietra per sempre.",
+    "Farinata si alza «da la cintola in sù» (v. 33). Guidò i ghibellini fiorentini e vinse a Montaperti nel 1260. Sta fra gli epicurei, che negavano l’immortalità dell’anima.",
+    "Il padre chiede «mio figlio ov’è? e perché non è teco?» (v. 60). Guido Cavalcanti, poeta, era il primo amico di Dante. Nella primavera del 1300 è ancora vivo, e morirà in agosto."
+   ]
   },
   {
    "id": "c09.101",
@@ -1745,7 +1805,14 @@
      "L’eroe che scese negli inferi per rapire Proserpina"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Sono tre donne sporche di sangue, con serpenti al posto dei capelli e idre verdi intorno alla vita. Si graffiano il petto, gridano e chiamano Medusa.",
+    "Le Furie la chiamano per fermare Dante. Non compare mai. Virgilio fa voltare Dante e gli copre gli occhi con le mani.",
+    "Attraversa lo Stige a piedi asciutti e mette in fuga i dannati come rane. Apre la porta con un piccolo bastone, rimprovera i diavoli e se ne va senza guardare i due poeti.",
+    "Virgilio racconta di essere già stato in quei luoghi. Poco dopo la sua morte la maga Eritone lo mandò nel cerchio più basso a prendere un’anima.",
+    "Stanno sepolti in tombe roventi, con i coperchi sollevati, insieme ai seguaci della stessa setta. Si sentono solo i lamenti.",
+    "Le Furie si pentono di non averlo punito abbastanza. Se fosse rimasto lì, nessun altro vivo avrebbe osato scendere."
+   ]
   },
   {
    "id": "c09.102",
@@ -1782,7 +1849,15 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Eppure dovremo vincere questa battaglia», cominciò, «se non... Si è offerto di aiutarci uno tanto grande! Oh, come mi sembra lunga l’attesa di chi deve arrivare!».",
+    "«In questo fondo della triste cavità scende mai qualcuno del primo cerchio, dove l’unica pena è la speranza troncata?».",
+    "E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni».",
+    "«Arrivi Medusa, e lo faremo diventare di pietra», dicevano tutte insieme guardando giù; «abbiamo fatto male a non vendicarci dell’assalto di Teseo».",
+    "«Voltati e tieni gli occhi chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo di ritornare lassù».",
+    "«O cacciati dal cielo, gente disprezzata», cominciò sulla soglia paurosa, «da dove viene questa arroganza che ospitate dentro di voi?»",
+    "E io: «Maestro, che gente è questa che, sepolta dentro quelle tombe, fa sentire i suoi sospiri di dolore?»."
+   ]
   },
   {
    "id": "c09.103",
@@ -1823,7 +1898,16 @@
      "tombe"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Pur a noi converrà vincer la punga». «Eppure dovremo vincere questa battaglia», cominciò, «se non... Si è offerto di aiutarci uno tanto grande! Oh, come mi sembra lunga l’attesa di chi deve arrivare!».",
+    "«Quest’è Megera dal sinistro canto». Quella sul lato sinistro è Megera; quella che piange a destra è Aletto; Tesifone sta in mezzo; e detto questo non parlò più.",
+    "«serpentelli e ceraste avien per crine». … e con serpenti acquatici verdissimi stretti attorno alla vita; al posto dei capelli avevano piccole serpi e vipere cornute, che fasciavano le loro tempie spaventose.",
+    "«Vegna Medusa: sì ’l farem di smalto». «Arrivi Medusa, e lo faremo diventare di pietra», dicevano tutte insieme guardando giù; «abbiamo fatto male a non vendicarci dell’assalto di Teseo».",
+    "«nulla sarebbe di tornar mai suso». «Voltati e tieni gli occhi chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo di ritornare lassù».",
+    "«che fier la selva e sanz’alcun rattento». … simile a quello di un vento reso violento dal contrasto fra masse d’aria calda e fredda, che colpisce il bosco e, senza nulla che lo trattenga …",
+    "«ne porta ancor pelato il mento e ’l gozzo». A che cosa serve sbattere la testa contro i decreti di Dio? Il vostro Cerbero, se ve lo ricordate bene, ne ha ancora il mento e la gola spellati.",
+    "«ché tra li avelli fiamme erano sparte». … tra i sepolcri, infatti, erano sparse delle fiamme, che li arroventavano tutti a tal punto che nessun mestiere ha bisogno di ferro più caldo."
+   ]
   },
   {
    "id": "c09.104",
@@ -1852,7 +1936,15 @@
      "E io: «Maestro, che gente è questa che, sepolta dentro quelle tombe, fa sentire i suoi sospiri di dolore?»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Ciascuna si squarciava (*si fendea*) il petto con le unghie; si colpivano con le mani aperte (*a palme*) e gridavano così forte (*alto*) che per la paura (*sospetto*) mi strinsi al poeta.",
+    "Così disse il maestro; e mi girò lui stesso, e non si accontentò (*non si tenne*) delle mie mani, tanto che mi coprì gli occhi anche con le sue.",
+    "Perché vi ribellate (*recalcitrate*) a quella volontà (*voglia*) il cui scopo non può mai essere interrotto (*mozzo*), e che più di una volta vi ha aumentato il dolore (*cresciuta doglia*)?",
+    "… appena fui dentro girai lo sguardo tutt’intorno, e vidi da ogni lato (*ad ogne man*) una grande pianura (*campagna*), piena di dolore e di tormenti crudeli (*rio*).",
+    "E io: «Maestro, che gente è questa che, sepolta dentro quelle tombe (*arche*), fa sentire i suoi sospiri di dolore?»."
+   ]
   },
   {
    "id": "c09.105",
@@ -1881,7 +1973,15 @@
      "così vidi più di mille anime dannate fuggire davanti a uno che a passo d’uomo attraversava lo Stige senza bagnarsi i piedi."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Questa fu la mia domanda; e lui rispose: «Succede (*incontra*) di rado che uno di noi faccia la strada su cui cammino io».",
+    "«Arrivi Medusa, e lo faremo diventare di pietra (*smalto*)», dicevano tutte insieme guardando giù; «abbiamo fatto male a non vendicarci (*mal non vengiammo*) dell’assalto di Teseo».",
+    "«Voltati e tieni gli occhi (*lo viso*) chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo (*nulla sarebbe*) di ritornare lassù (*suso*)».",
+    "Mi liberò (*sciolse*) gli occhi e disse: «Adesso punta la forza della vista (*il nerbo del viso*) su quell’antica schiuma, là (*per indi*) dove il fumo è più pungente (*acerbo*)».",
+    "… così vidi più di mille anime dannate (*distrutte*) fuggire davanti a uno che a passo d’uomo (*al passo*) attraversava lo Stige senza bagnarsi i piedi (*piante*)."
+   ]
   },
   {
    "id": "c09.106",
@@ -1914,7 +2014,14 @@
      "«ond’esta oltracotanza in voi s’alletta?"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Si fermò attento come chi tende l’orecchio, perché l’occhio non poteva portarlo lontano in quell’aria nera e in quella nebbia fitta.",
+    "«Eppure dovremo vincere questa battaglia», cominciò, «se non... Si è offerto di aiutarci uno tanto grande! Oh, come mi sembra lunga l’attesa di chi deve arrivare!».",
+    "«Voltati e tieni gli occhi chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo di ritornare lassù».",
+    "O voi che avete la mente sana, osservate l’insegnamento nascosto dietro il velo di questi versi oscuri.",
+    "«O cacciati dal cielo, gente disprezzata», cominciò sulla soglia paurosa, «da dove viene questa arroganza che ospitate dentro di voi?»",
+    "«O cacciati dal cielo, gente disprezzata», cominciò sulla soglia paurosa, «da dove viene questa arroganza che ospitate dentro di voi?»"
+   ]
   },
   {
    "id": "c09.107",
@@ -1947,7 +2054,15 @@
      "«Impetüoso» arriva all’inizio del verso con la forza di una raffica"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Chi parla si ferma, o tace una parte, e lascia capire il resto.",
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Una scena o una figura che ha un senso letterale e, insieme, un secondo senso, morale o religioso.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite."
+   ]
   },
   {
    "id": "c09.108",
@@ -1970,7 +2085,7 @@
     "vv. 89-90",
     "vv. 106-120"
    ],
-   "s": ""
+   "s": "Davanti alle porte di Dite Virgilio nasconde a fatica la preoccupazione. Dante gli chiede se qualcuno del Limbo sia mai sceso fin laggiù, e lui risponde di avere già fatto quella strada. Sulla torre compaiono le tre Furie, che chiamano Medusa per trasformare Dante in pietra. Virgilio gli copre gli occhi. Arriva allora, con il rumore di una tempesta, un Messo del cielo, che apre la porta con un tocco di verga. Oltre le mura ci sono tombe infuocate e scoperchiate, dove stanno gli eretici."
   },
   {
    "id": "c09.109",
@@ -1991,7 +2106,7 @@
     "vv. 91-99",
     "vv. 100-103"
    ],
-   "s": ""
+   "s": "Il Messo fa tutto senza sforzo e ha la testa altrove. Il potere di Dio non ha bisogno di combattere, e i diavoli spariscono."
   },
   {
    "id": "c09.110",
@@ -2012,7 +2127,13 @@
     "v. 64",
     "v. 109"
    ],
-   "s": ""
+   "sp": [
+    "La maga che costrinse Virgilio a scendere fino in fondo.",
+    "Megera, Aletto e Tesifone, sulla torre di Dite.",
+    "La Gorgone che trasforma in pietra chi la guarda. «Vegna Medusa: sì ’l farem di smalto».",
+    "L’inviato che apre le porte con una verghetta.",
+    "Le anime chiuse nelle tombe infuocate."
+   ]
   },
   {
    "id": "c09.111",
@@ -2035,7 +2156,14 @@
     "v. 55",
     "v. 91"
    ],
-   "s": ""
+   "sp": [
+    "«Eppure dovremo vincere questa battaglia», cominciò, «se non... Si è offerto di aiutarci uno tanto grande! Oh, come mi sembra lunga l’attesa di chi deve arrivare!».",
+    "«In questo fondo della triste cavità scende mai qualcuno del primo cerchio, dove l’unica pena è la speranza troncata?».",
+    "E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni».",
+    "«Arrivi Medusa, e lo faremo diventare di pietra», dicevano tutte insieme guardando giù; «abbiamo fatto male a non vendicarci dell’assalto di Teseo».",
+    "«Voltati e tieni gli occhi chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo di ritornare lassù».",
+    "«O cacciati dal cielo, gente disprezzata», cominciò sulla soglia paurosa, «da dove viene questa arroganza che ospitate dentro di voi?»"
+   ]
   },
   {
    "id": "c09.112",
@@ -2055,7 +2183,7 @@
     "v. 58"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «chiuso» e «suso». Il secondo finisce con «vedessi» e prepara la rima della terzina dopo, «stessi». «Voltati e tieni gli occhi chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo di ritornare lassù». Così disse il maestro; e mi girò lui stesso, e non si accontentò delle mie mani, tanto che mi coprì gli occhi anche con le sue."
   },
   {
    "id": "c09.113",
@@ -2079,7 +2207,7 @@
     "v. 12"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «punga» e «giunga». Il secondo finisce con «s’offerse» e prepara la rima della terzina dopo, «ricoperse» e «diverse». «Eppure dovremo vincere questa battaglia», cominciò, «se non... Si è offerto di aiutarci uno tanto grande! Oh, come mi sembra lunga l’attesa di chi deve arrivare!». Vidi bene come coprì l’inizio della frase con quello che disse dopo, parole diverse dalle prime …"
   },
   {
    "id": "c09.114",
@@ -2278,7 +2406,7 @@
     "Oh quanto tarda a me ch’altri qui giunga!»."
    ],
    "a": 7,
-   "s": "«punga», v. 7."
+   "s": "«Punga» (v. 7) è la parola di Dante per «battaglia». «Eppure dovremo vincere questa battaglia», cominciò, «se non... Si è offerto di aiutarci uno tanto grande! Oh, come mi sembra lunga l’attesa di chi deve arrivare!»."
   },
   {
    "id": "c09.130",
@@ -2291,7 +2419,7 @@
     "Tesifón è nel mezzo»; e tacque a tanto."
    ],
    "a": 46,
-   "s": "«canto», v. 46."
+   "s": "«Canto» (v. 46) è la parola di Dante per «lato». Quella sul lato sinistro è Megera; quella che piange a destra è Aletto; Tesifone sta in mezzo; e detto questo non parlò più."
   },
   {
    "id": "c09.131",
@@ -2304,7 +2432,7 @@
     "onde le fiere tempie erano avvinte."
    ],
    "a": 40,
-   "s": "«crine», v. 41."
+   "s": "«Crine» (v. 41) è la parola di Dante per «capelli». … e con serpenti acquatici verdissimi stretti attorno alla vita; al posto dei capelli avevano piccole serpi e vipere cornute, che fasciavano le loro tempie spaventose."
   },
   {
    "id": "c09.132",
@@ -2317,7 +2445,7 @@
     "«mal non vengiammo in Tesëo l’assalto»."
    ],
    "a": 52,
-   "s": "«smalto», v. 52."
+   "s": "«Smalto» (v. 52) è la parola di Dante per «pietra dura». «Arrivi Medusa, e lo faremo diventare di pietra», dicevano tutte insieme guardando giù; «abbiamo fatto male a non vendicarci dell’assalto di Teseo»."
   },
   {
    "id": "c09.133",
@@ -2330,7 +2458,7 @@
     "nulla sarebbe di tornar mai _suso»._"
    ],
    "a": 55,
-   "s": "«suso», v. 57."
+   "s": "«Suso» (v. 57) è la parola di Dante per «su». «Voltati e tieni gli occhi chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo di ritornare lassù»."
   },
   {
    "id": "c09.134",
@@ -2343,7 +2471,7 @@
     "che fier la selva e sanz’alcun _rattento_"
    ],
    "a": 67,
-   "s": "«rattento», v. 69."
+   "s": "«Rattento» (v. 69) è la parola di Dante per «ostacolo». … simile a quello di un vento reso violento dal contrasto fra masse d’aria calda e fredda, che colpisce il bosco e, senza nulla che lo trattenga …"
   },
   {
    "id": "c09.135",
@@ -2393,7 +2521,17 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Virgilio tende l’orecchio, perché nel buio gli occhi non servono.",
+    "Un vento di tempesta che abbatte il bosco. Prima di vederlo, il Messo si sente arrivare.",
+    "Le rane spariscono nell’acqua davanti alla biscia. Le anime sono altrettanto spaventate e buffe.",
+    "L’Inferno è una conca, larga in alto e sempre più stretta.",
+    "Una speranza con le gambe spezzate. L’aggettivo si usa per chi non può più camminare.",
+    "Diventare di smalto vuol dire diventare pietra dura. È la minaccia delle Furie.",
+    "La domanda non aspetta risposta. È un rimprovero alla loro arroganza.",
+    "Il Messo mostra ai diavoli quanto sia inutile tirare calci contro il volere di Dio.",
+    "Non serve a niente, e i diavoli lo sanno. La domanda li umilia."
+   ]
   },
   {
    "id": "c09.136",
@@ -2426,13 +2564,19 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 7. «Eppure dovremo vincere questa battaglia», cominciò, «se non... Si è offerto di aiutarci uno tanto grande! Oh, come mi sembra lunga l’attesa di chi deve arrivare!».",
+    "V. 45. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni».",
+    "V. 55. «Voltati e tieni gli occhi chiusi, perché se la Gorgone appare e tu la vedi, non ci sarebbe più nessun modo di ritornare lassù».",
+    "Vv. 16-17. «In questo fondo della triste cavità scende mai qualcuno del primo cerchio, dove l’unica pena è la speranza troncata?».",
+    "V. 124. E io: «Maestro, che gente è questa che, sepolta dentro quelle tombe, fa sentire i suoi sospiri di dolore?»."
+   ]
   },
   {
    "id": "c09.137",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "09-097",
    "z": [
     [
@@ -2450,13 +2594,13 @@
      91
     ]
    ],
-   "s": "Le tre Furie sopra la torre, vv. 43-45."
+   "s": "Le tre Furie sopra la torre, vv. 43-45. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni»."
   },
   {
    "id": "c09.138",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "09-101",
    "z": [
     [
@@ -2488,13 +2632,13 @@
      80
     ]
    ],
-   "s": "Il Messo del cielo apre la porta di Dite, vv. 88-90."
+   "s": "Il Messo del cielo apre la porta di Dite, vv. 88-90. Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta, senza trovare nessuna resistenza."
   },
   {
    "id": "c09.139",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "09-105",
    "z": [
     [
@@ -2519,7 +2663,7 @@
      58
     ]
    ],
-   "s": "Le tombe infuocate degli eretici, vv. 127-129."
+   "s": "Le tombe infuocate degli eretici, vv. 127-129. E lui a me: «Qui ci sono i capi delle eresie e i loro discepoli, setta per setta, e le tombe sono assai più affollate di quanto pensi»."
   },
   {
    "id": "c09.140",
@@ -2535,7 +2679,7 @@
      63
     ]
    ],
-   "s": "Con una verghetta apre la porta, vv. 89-90."
+   "s": "Con una verghetta apre la porta, vv. 89-90. Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta, senza trovare nessuna resistenza."
   },
   {
    "id": "c09.141",
@@ -2551,7 +2695,7 @@
      52
     ]
    ],
-   "s": "«Guarda», mi disse, «le feroci Erine», v. 45."
+   "s": "«Guarda», mi disse, «le feroci Erine», v. 45. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni»."
   },
   {
    "id": "c09.142",
@@ -2579,7 +2723,7 @@
      91
     ]
    ],
-   "s": "I coperchi sono sollevati, v. 121."
+   "s": "I coperchi sono sollevati, v. 121. I loro coperchi erano tutti sollevati, e ne uscivano lamenti così strazianti che sembravano davvero di gente misera e torturata."
   },
   {
    "id": "c09.143",
@@ -2594,7 +2738,7 @@
     "Virgilio respinge Filippo Argenti"
    ],
    "a": 0,
-   "s": "Le tombe infuocate degli eretici, vv. 127-129."
+   "s": "Le tombe infuocate degli eretici, vv. 127-129. E lui a me: «Qui ci sono i capi delle eresie e i loro discepoli, setta per setta, e le tombe sono assai più affollate di quanto pensi»."
   },
   {
    "id": "c09.144",
@@ -2623,7 +2767,13 @@
      "Canto XII"
     ]
    ],
-   "s": "Canto VI, virgilio getta la terra nelle gole di Cerbero. Canto VIII, virgilio respinge Filippo Argenti. Canto IX, le tre Furie sopra la torre. Canto XI, la tomba di papa Anastasio, sull’orlo del burrone. Canto XII, i Centauri minacciano i due viaggiatori."
+   "sp": [
+    "Virgilio getta la terra nelle gole di Cerbero, vv. 25-27.",
+    "Virgilio respinge Filippo Argenti, vv. 40-42.",
+    "Le tre Furie sopra la torre, vv. 43-45.",
+    "La tomba di papa Anastasio, sull’orlo del burrone, vv. 4-9.",
+    "I Centauri minacciano i due viaggiatori, vv. 58-63."
+   ]
   },
   {
    "id": "c09.145",
@@ -2657,7 +2807,13 @@
      "canto XII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate.",
+    "Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni».",
+    "… e lì, per l’eccesso insopportabile della puzza che l’abisso profondo manda fuori, ci tirammo indietro, al riparo del coperchio …",
+    "Quando ci videro scendere, ciascuno si fermò, e dal gruppo si staccarono in tre con archi e frecce scelte prima …"
+   ]
   },
   {
    "id": "c09.146",
@@ -2678,7 +2834,11 @@
      "«E quelli a me: «Qui son li eresïarche»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Le tre Furie sopra la torre. E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni».",
+    "Il Messo del cielo apre la porta di Dite. Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta, senza trovare nessuna resistenza.",
+    "Le tombe infuocate degli eretici. E lui a me: «Qui ci sono i capi delle eresie e i loro discepoli, setta per setta, e le tombe sono assai più affollate di quanto pensi»."
+   ]
   },
   {
    "id": "c09.147",
@@ -2702,7 +2862,11 @@
      "vv. 127-129"
     ]
    ],
-   "s": ""
+   "sp": [
+    "E lui, che riconobbe bene le serve della regina dell’eterno pianto, mi disse: «Guarda le feroci Erinni».",
+    "Ah, quanto sdegno mi sembrava avere! Arrivò alla porta e la aprì con una bacchetta, senza trovare nessuna resistenza.",
+    "E lui a me: «Qui ci sono i capi delle eresie e i loro discepoli, setta per setta, e le tombe sono assai più affollate di quanto pensi»."
+   ]
   }
  ],
  "pers": [

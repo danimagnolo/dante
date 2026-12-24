@@ -926,7 +926,7 @@
    "l": 1,
    "q": "Gerione ha il volto di un uomo onesto.",
    "a": 1,
-   "s": "«La faccia sua era faccia d’uom giusto» (v. 10)."
+   "s": "«La faccia sua era faccia d’uom giusto» (v. 10). La faccia era quella di un uomo onesto, tanto era buona la pelle di fuori, e tutto il tronco era quello di un serpente …"
   },
   {
    "id": "c17.14",
@@ -950,7 +950,7 @@
    "l": 1,
    "q": "Gerione, dopo averli deposti, sparisce velocissimo.",
    "a": 1,
-   "s": "«Si dileguò come da corda cocca» (v. 136)."
+   "s": "«Si dileguò come da corda cocca» (v. 136). … sparì come la freccia dalla corda dell’arco."
   },
   {
    "id": "c17.17",
@@ -1001,7 +1001,8 @@
    "a": [
     "Gerione",
     "gerione"
-   ]
+   ],
+   "s": "Al v. 7 Dante lo chiama «quella sozza imagine di froda». Ha «faccia d’uom giusto» (v. 10), corpo di serpente e una coda velenosa, come l’inganno, che si presenta bene e colpisce alla fine."
   },
   {
    "id": "c17.20",
@@ -1013,7 +1014,8 @@
     "borsa",
     "tasca",
     "la borsa"
-   ]
+   ],
+   "s": "«Dal collo a ciascun pendea una tasca» (v. 55), e su ogni borsa c’è lo stemma della famiglia. Dante riconosce gli usurai dai simboli, perché i volti sono irriconoscibili."
   },
   {
    "id": "c17.21",
@@ -1023,7 +1025,8 @@
    "a": [
     "Icaro",
     "icaro"
-   ]
+   ],
+   "s": "Dante sale su Gerione e pensa a quando «Icaro misero le reni / sentì spennar per la scaldata cera» (vv. 109-110). Il padre gli gridava che la strada era sbagliata, e la paura è la stessa."
   },
   {
    "id": "c17.22",
@@ -1045,7 +1048,8 @@
     "vv. 79-99",
     "vv. 100-126",
     "vv. 127-136"
-   ]
+   ],
+   "s": "Sull’orlo del burrone si posa Gerione, che ha il volto di un uomo onesto, il corpo di un serpente e la coda di uno scorpione. È l’immagine della frode. Mentre Virgilio tratta con lui, Dante va da solo a vedere gli usurai, seduti sotto il fuoco con una borsa al collo su cui è dipinto lo stemma di famiglia. Poi i due salgono in groppa al mostro. Dante trema, e Virgilio si siede dietro per proteggerlo dalla coda. Gerione scende a larghi giri nel vuoto e li deposita nell’ottavo cerchio."
   },
   {
    "id": "c17.23",
@@ -1092,7 +1096,8 @@
     "omai",
     "pasca",
     "davanti"
-   ]
+   ],
+   "s": "*Parafrasi.* E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva. La faccia era quella di un uomo onesto, tanto era buona la pelle di fuori, e tutto il tronco era quello di un serpente; aveva due zampe pelose fino alle ascelle; la schiena, il petto e tutti e due i fianchi erano dipinti di nodi e di cerchietti."
   },
   {
    "id": "c17.24",
@@ -1139,7 +1144,8 @@
     "segno",
     "smorte",
     "stremo"
-   ]
+   ],
+   "s": "*Parafrasi.* Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto. Ormai sentivo a destra la cascata fare sotto di noi un fragore spaventoso, e allora sporsi la testa guardando in giù. Ebbi allora ancora più paura del salto, perché vidi fuochi e sentii pianti; e tremando mi strinsi tutto con le cosce."
   },
   {
    "id": "c17.25",
@@ -1186,7 +1192,8 @@
     "busto",
     "riprezzo",
     "tasca"
-   ]
+   ],
+   "s": "*Parafrasi.* E quando arrivo in mezzo a loro osservando, su una borsa gialla vidi dell’azzurro che aveva la figura e il portamento di un leone. Poi, mentre il carro del mio sguardo correva avanti, ne vidi un’altra, rossa come il sangue, che mostrava un’oca più bianca del burro. E uno, che aveva il sacchetto bianco con lo stemma di una scrofa azzurra e gravida, mi disse: «Che cosa fai tu in questa fossa?»"
   },
   {
    "id": "c17.26",
@@ -1233,7 +1240,8 @@
     "cani",
     "duolo",
     "fusto"
-   ]
+   ],
+   "s": "*Parafrasi.* Vattene subito; ma, visto che non sei ancora morto, sappi che Vitaliano, mio concittadino, siederà qui alla mia sinistra. Con questi Fiorentini io sono padovano: tante volte mi assordano gridando: ‘Venga il cavaliere supremo, che porterà la borsa con i tre caproni!’. Qui storse la bocca e tirò fuori la lingua, come il bue che si lecca il naso."
   },
   {
    "id": "c17.27",
@@ -1276,7 +1284,13 @@
     "le rote"
    ],
    "a": 13,
-   "b": 21
+   "b": 21,
+   "vd": [
+    17,
+    13,
+    21
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c17.28",
@@ -1319,7 +1333,13 @@
     "arrivò"
    ],
    "a": 85,
-   "b": 93
+   "b": 93,
+   "vd": [
+    17,
+    85,
+    93
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c17.29",
@@ -1344,7 +1364,14 @@
      "E disse: «Gerione, adesso parti: i giri siano larghi e la discesa dolce; pensa al carico insolito che porti»."
     ]
    ],
-   "s": "I versi sono 10-12, 31-33, 40-42, 97-99."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "La faccia era quella di un uomo onesto (*giusto*), tanto era buona (*benigna*) la pelle di fuori, e tutto il tronco (*fusto*) era quello di un serpente …",
+    "Scendemmo perciò sul lato destro (*destra mammella*), e facemmo dieci passi proprio sull’orlo (*stremo*), per scansare bene (*ben cessar*) la sabbia e la fiammella.",
+    "I tuoi discorsi laggiù siano brevi (*corti*); finché (*mentre che*) non torni, parlerò con questa, perché ci presti (*ne conceda*) le sue spalle robuste (*omeri forti*).",
+    "… e disse: «Gerione, adesso parti: i giri (*le rote*) siano larghi e la discesa dolce (*lo scender sia poco*); pensa al carico insolito (*nova soma*) che porti»."
+   ]
   },
   {
    "id": "c17.30",
@@ -1365,7 +1392,15 @@
     "vv. 88-90",
     "vv. 91-93"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «animale». La terzina dopo riprende la rima con «scale» e «male».",
+    "Il verso centrale finisce con «mezzo». La terzina dopo riprende la rima con «riprezzo» e «rezzo».",
+    "Il verso centrale finisce con «smorte». La terzina dopo riprende la rima con «porte» e «forte».",
+    "Il verso centrale finisce con «minacce». La terzina dopo riprende la rima con «spallacce» e «m’abbracce».",
+    "Riprende con «spallacce» e «m’abbracce» la rima lasciata dal verso centrale della terzina prima, «minacce»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c17.31",
@@ -1429,6 +1464,13 @@
      "_«Ecco la fiera_ con la coda aguzza, / che passa i monti e rompe i muri e l’armi! / _Ecco colei_ che tutto ’l mondo appuzza!». (v. 1)",
      "Anafora"
     ]
+   ],
+   "sp": [
+    "Gerione è come un falco che torna senza preda e scontenta il padrone.",
+    "Il falco parte agile e torna stanco, e la differenza fra i due momenti spiega il suo malumore.",
+    "L’occhio mangia la borsa. Il denaro nutre lo sguardo e lascia vuota la persona.",
+    "I marmi sono gli argini di pietra su cui i due hanno camminato.",
+    "Virgilio presenta il mostro come un banditore, e la parola ripetuta ci obbliga a voltarci."
    ]
   },
   {
@@ -1444,7 +1486,7 @@
    ],
    "a": 3,
    "im": "17-167",
-   "s": "Canto XVII, vv. 7-9."
+   "s": "Canto XVII, vv. 7-9. E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva."
   },
   {
    "id": "c17.36",
@@ -1459,13 +1501,13 @@
    ],
    "a": 2,
    "im": "17-171",
-   "s": "Canto XVII, vv. 115-117."
+   "s": "Canto XVII, vv. 115-117. Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto."
   },
   {
    "id": "c17.37",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "17-167",
    "z": [
     [
@@ -1490,7 +1532,7 @@
      65
     ]
    ],
-   "s": "Gerione si posa sull’orlo del burrone, vv. 7-9."
+   "s": "Gerione si posa sull’orlo del burrone, vv. 7-9. E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva."
   },
   {
    "id": "c17.38",
@@ -1506,7 +1548,7 @@
      99
     ]
    ],
-   "s": "La coda della frode. Gerione si posa sull’orlo del burrone, vv. 7-9."
+   "s": "La coda della frode. Gerione si posa sull’orlo del burrone, vv. 7-9. E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva."
   },
   {
    "id": "c17.101",
@@ -1535,7 +1577,13 @@
      "Il ragazzo con le ali di cera"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Ha la faccia di un uomo giusto, due zampe pelose, il corpo di serpente coperto di nodi e rotelle colorate, la coda con una punta da scorpione.",
+    "Stanno seduti sulla sabbia bollente, vicino al precipizio. Muovono le mani per scacciare il fuoco e la sabbia, come cani che si grattano d’estate.",
+    "È l’unico che parla. Dice a Dante di andarsene, annuncia l’arrivo di un vicino e poi si lecca il naso come un bue.",
+    "Dante lo ricorda per spiegare la propria paura in volo.",
+    "È il secondo paragone per la paura. Si accorse che la cera si scioglieva mentre il padre gridava."
+   ]
   },
   {
    "id": "c17.102",
@@ -1568,7 +1616,14 @@
      "Il padre di Icaro"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Ecco la belva dalla coda a punta, che attraversa le montagne e sfonda i muri e le armi! Ecco quella che ammorba tutto il mondo!».",
+    "I tuoi discorsi laggiù siano brevi; finché non torni, parlerò con questa, perché ci presti le sue spalle robuste.",
+    "E uno, che aveva il sacchetto bianco con lo stemma di una scrofa azzurra e gravida, mi disse: «Che cosa fai tu in questa fossa?»",
+    "Trovai la mia guida già montata sulla groppa di quell’animale feroce, e mi disse: «Adesso sii forte e coraggioso».",
+    "… e disse: «Gerione, adesso parti: i giri siano larghi e la discesa dolce; pensa al carico insolito che porti».",
+    "… né quella del povero Icaro, quando sentì la schiena perdere le penne per la cera sciolta, e il padre gli gridava: «Sbagli strada!» …"
+   ]
   },
   {
    "id": "c17.103",
@@ -1605,7 +1660,15 @@
      "carico"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Ecco la fiera con la coda aguzza». «Ecco la belva dalla coda a punta, che attraversa le montagne e sfonda i muri e le armi! Ecco quella che ammorba tutto il mondo!».",
+    "«e d’un serpente tutto l’altro fusto». La faccia era quella di un uomo onesto, tanto era buona la pelle di fuori, e tutto il tronco era quello di un serpente …",
+    "«Come talvolta stanno a riva i burchi». Come a volte le barche stanno a riva, metà nell’acqua e metà a terra, e come là, fra i Tedeschi ingordi …",
+    "«che ne conceda i suoi omeri forti». I tuoi discorsi laggiù siano brevi; finché non torni, parlerò con questa, perché ci presti le sue spalle robuste.",
+    "«mi disse, ‘va, e vedi la lor mena’». Qui il maestro mi disse: «Perché tu porti via una conoscenza completa di questo girone, va’, e guarda in che stato sono».",
+    "«Poi, procedendo di mio sguardo il curro». Poi, mentre il carro del mio sguardo correva avanti, ne vidi un’altra, rossa come il sangue, che mostrava un’oca più bianca del burro.",
+    "«pensa la nova soma che tu hai». … e disse: «Gerione, adesso parti: i giri siano larghi e la discesa dolce; pensa al carico insolito che porti»."
+   ]
   },
   {
    "id": "c17.104",
@@ -1634,7 +1697,15 @@
      "Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Così prese a parlarmi la mia guida; e le fece segno (*accennolle*) di venire a riva (*a proda*), vicino alla fine degli argini di pietra (*marmi*) su cui avevamo camminato.",
+    "E quella schifosa (*sozza*) immagine della frode si avvicinò e appoggiò a terra (*arrivò*) la testa e il torace (*busto*), ma non tirò la coda sulla riva.",
+    "Così, sempre lungo l’orlo estremo (*strema testa*) di quel settimo cerchio, andai tutto solo dove era seduta quella gente dolente (*mesta*).",
+    "… girò la coda là dov’era il petto, e tenendola distesa la mosse come un’anguilla, e tirò a sé l’aria (*aere*) con le zampe (*branche*).",
+    "Lei avanza nuotando piano piano (*lenta lenta*); gira (*rota*) e scende, ma non me ne accorgo se non per l’aria che mi soffia (*mi venta*) sul viso e da sotto."
+   ]
   },
   {
    "id": "c17.105",
@@ -1663,7 +1734,15 @@
      "così diventai io a quelle parole; ma mi spronò con le sue minacce la vergogna, che davanti a un buon padrone rende forte il servo."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… che a ciascuno pendeva dal collo una borsa (*tasca*) con un certo colore e un certo stemma (*segno*), e sembrava che il loro occhio se ne nutrisse (*quindi... si pasca*).",
+    "Vattene subito; ma, visto che (*perché*) non sei ancora morto, sappi che Vitaliano, mio concittadino (*’l mio vicin*), siederà qui alla mia sinistra (*dal mio sinistro fianco*).",
+    "E io, temendo che restare di più (*’l più star*) facesse arrabbiare (*crucciasse*) chi mi aveva raccomandato (*’mmonito*) di fermarmi poco, me ne tornai indietro da quelle anime sfinite (*lasse*).",
+    "Trovai la mia guida già montata sulla groppa di quell’animale feroce (*fiero*), e mi disse: «Adesso sii forte e coraggioso (*ardito*)».",
+    "… così diventai io a quelle parole (*parole porte*); ma mi spronò con le sue minacce la vergogna, che davanti a un buon padrone (*segnor*) rende forte il servo."
+   ]
   },
   {
    "id": "c17.106",
@@ -1696,7 +1775,14 @@
      "ond’io tremando tutto mi raccoscio."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "La faccia era quella di un uomo onesto, tanto era buona la pelle di fuori, e tutto il tronco era quello di un serpente …",
+    "Poi, mentre il carro del mio sguardo correva avanti, ne vidi un’altra, rossa come il sangue, che mostrava un’oca più bianca del burro.",
+    "E uno, che aveva il sacchetto bianco con lo stemma di una scrofa azzurra e gravida, mi disse: «Che cosa fai tu in questa fossa?»",
+    "Vattene subito; ma, visto che non sei ancora morto, sappi che Vitaliano, mio concittadino, siederà qui alla mia sinistra.",
+    "Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto.",
+    "Ebbi allora ancora più paura del salto, perché vidi fuochi e sentii pianti; e tremando mi strinsi tutto con le cosce."
+   ]
   },
   {
    "id": "c17.107",
@@ -1729,7 +1815,15 @@
      "Virgilio presenta il mostro come un banditore, e la parola ripetuta ci obbliga a voltarci"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Una scena o una figura che ha un senso letterale e, insieme, un secondo senso, morale o religioso.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Una parola torna più volte, in qualunque punto della frase.",
+    "La stessa parola, o lo stesso gruppo di parole, torna all’inizio di più versi o di più frasi."
+   ]
   },
   {
    "id": "c17.108",
@@ -1752,7 +1846,7 @@
     "vv. 115-117",
     "vv. 133-136"
    ],
-   "s": ""
+   "s": "Sull’orlo del burrone si posa Gerione, che ha il volto di un uomo onesto, il corpo di un serpente e la coda di uno scorpione. È l’immagine della frode. Mentre Virgilio tratta con lui, Dante va da solo a vedere gli usurai, seduti sotto il fuoco con una borsa al collo su cui è dipinto lo stemma di famiglia. Poi i due salgono in groppa al mostro. Dante trema, e Virgilio si siede dietro per proteggerlo dalla coda. Gerione scende a larghi giri nel vuoto e li deposita nell’ottavo cerchio."
   },
   {
    "id": "c17.109",
@@ -1773,7 +1867,7 @@
     "vv. 14-15",
     "vv. 25-27"
    ],
-   "s": ""
+   "s": "La descrizione segue il modo in cui funziona l’inganno. Prima si vede un viso onesto, poi i colori, e il veleno arriva alla fine, dalla coda."
   },
   {
    "id": "c17.110",
@@ -1794,7 +1888,13 @@
     "v. 106",
     "v. 109"
    ],
-   "s": ""
+   "sp": [
+    "L’«imagine di froda», volto onesto e corpo di serpente.",
+    "Le anime sedute con la borsa al collo.",
+    "Forse Reginaldo Scrovegni, che tira fuori la lingua.",
+    "Il ragazzo che perse il controllo del carro del Sole.",
+    "Il ragazzo con le ali di cera. «né quando Icaro misero le reni»."
+   ]
   },
   {
    "id": "c17.111",
@@ -1817,7 +1917,14 @@
     "v. 97",
     "v. 111"
    ],
-   "s": ""
+   "sp": [
+    "«Ecco la belva dalla coda a punta, che attraversa le montagne e sfonda i muri e le armi! Ecco quella che ammorba tutto il mondo!».",
+    "I tuoi discorsi laggiù siano brevi; finché non torni, parlerò con questa, perché ci presti le sue spalle robuste.",
+    "E uno, che aveva il sacchetto bianco con lo stemma di una scrofa azzurra e gravida, mi disse: «Che cosa fai tu in questa fossa?»",
+    "Trovai la mia guida già montata sulla groppa di quell’animale feroce, e mi disse: «Adesso sii forte e coraggioso».",
+    "… e disse: «Gerione, adesso parti: i giri siano larghi e la discesa dolce; pensa al carico insolito che porti».",
+    "… né quella del povero Icaro, quando sentì la schiena perdere le penne per la cera sciolta, e il padre gli gridava: «Sbagli strada!» …"
+   ]
   },
   {
    "id": "c17.112",
@@ -1837,7 +1944,7 @@
     "v. 10"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «froda» e «coda». Il secondo finisce con «busto» e prepara la rima della terzina dopo, «giusto». E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva. La faccia era quella di un uomo onesto, tanto era buona la pelle di fuori, e tutto il tronco era quello di un serpente …"
   },
   {
    "id": "c17.113",
@@ -1861,7 +1968,7 @@
     "v. 72"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «anco» e «fianco». Il secondo finisce con «Vitalïano» e prepara la rima della terzina dopo, «padoano» e «sovrano». Vattene subito; ma, visto che non sei ancora morto, sappi che Vitaliano, mio concittadino, siederà qui alla mia sinistra. Con questi Fiorentini io sono padovano: tante volte mi assordano gridando: ‘Venga il cavaliere supremo …"
   },
   {
    "id": "c17.114",
@@ -2054,7 +2161,7 @@
     "Ecco colei che tutto ’l mondo appuzza!»."
    ],
    "a": 1,
-   "s": "«aguzza», v. 1."
+   "s": "«Aguzza» (v. 1) è la parola di Dante per «appuntita». «Ecco la belva dalla coda a punta, che attraversa le montagne e sfonda i muri e le armi! Ecco quella che ammorba tutto il mondo!»."
   },
   {
    "id": "c17.129",
@@ -2067,7 +2174,7 @@
     "e d’un serpente tutto l’altro _fusto;_"
    ],
    "a": 10,
-   "s": "«fusto», v. 12."
+   "s": "«Fusto» (v. 12) è la parola di Dante per «corpo». La faccia era quella di un uomo onesto, tanto era buona la pelle di fuori, e tutto il tronco era quello di un serpente …"
   },
   {
    "id": "c17.130",
@@ -2080,7 +2187,7 @@
     "e come là tra li Tedeschi lurchi"
    ],
    "a": 19,
-   "s": "«burchi», v. 19."
+   "s": "«Burchi» (v. 19) è la parola di Dante per «barche». Come a volte le barche stanno a riva, metà nell’acqua e metà a terra, e come là, fra i Tedeschi ingordi …"
   },
   {
    "id": "c17.131",
@@ -2093,7 +2200,7 @@
     "che ne conceda i suoi _omeri_ forti»."
    ],
    "a": 40,
-   "s": "«omeri», v. 42."
+   "s": "«Omeri» (v. 42) è la parola di Dante per «spalle». I tuoi discorsi laggiù siano brevi; finché non torni, parlerò con questa, perché ci presti le sue spalle robuste."
   },
   {
    "id": "c17.132",
@@ -2106,7 +2213,7 @@
     "mi disse, «va, e vedi la lor _mena._"
    ],
    "a": 37,
-   "s": "«mena», v. 39."
+   "s": "«Mena» (v. 39) è la parola di Dante per «condizione». Qui il maestro mi disse: «Perché tu porti via una conoscenza completa di questo girone, va’, e guarda in che stato sono»."
   },
   {
    "id": "c17.133",
@@ -2119,7 +2226,7 @@
     "mostrando un’oca bianca più che burro."
    ],
    "a": 61,
-   "s": "«curro», v. 61."
+   "s": "«Curro» (v. 61) è la parola di Dante per «carro». Poi, mentre il carro del mio sguardo correva avanti, ne vidi un’altra, rossa come il sangue, che mostrava un’oca più bianca del burro."
   },
   {
    "id": "c17.134",
@@ -2169,13 +2276,23 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Come le barche tirate a metà sulla riva, Gerione sta con un piede di qua e uno di là.",
+    "Il castoro, secondo una credenza, pescava con la coda. Gerione aspetta la preda allo stesso modo.",
+    "Gli usurai si difendono dal fuoco come cani dalle pulci. Il paragone toglie loro ogni dignità.",
+    "L’occhio mangia la borsa. Il denaro nutre lo sguardo e lascia vuota la persona.",
+    "Lo sguardo è un carro che passa da una borsa all’altra.",
+    "Da qui in poi le scale saranno mostri e giganti. Virgilio prepara Dante con una battuta.",
+    "Virgilio lo dice apertamente. Il mostro è la frode, e ogni sua parte ha un significato.",
+    "Il volto di uomo onesto è ciò che la frode mostra, il corpo di serpente ciò che nasconde.",
+    "La coda è armata di veleno, e arriva quando la vittima si è già fidata."
+   ]
   },
   {
    "id": "c17.135",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "17-167",
    "z": [
     [
@@ -2200,13 +2317,13 @@
      98
     ]
    ],
-   "s": "Gerione si posa sull’orlo del burrone, vv. 7-9."
+   "s": "Gerione si posa sull’orlo del burrone, vv. 7-9. E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva."
   },
   {
    "id": "c17.136",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "17-171",
    "z": [
     [
@@ -2238,7 +2355,7 @@
      40
     ]
    ],
-   "s": "Il volo in groppa a Gerione, vv. 115-117.",
+   "s": "Il volo in groppa a Gerione, vv. 115-117. Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto.",
    "p": [
     [
      70.0,
@@ -2272,7 +2389,7 @@
      40
     ]
    ],
-   "s": "«Faccia d’uom giusto», v. 10."
+   "s": "«Faccia d’uom giusto», v. 10. La faccia era quella di un uomo onesto, tanto era buona la pelle di fuori, e tutto il tronco era quello di un serpente …"
   },
   {
    "id": "c17.138",
@@ -2288,7 +2405,7 @@
      100
     ]
    ],
-   "s": "Finisce con una punta velenosa, vv. 25-27."
+   "s": "Finisce con una punta velenosa, vv. 25-27. Tutta la coda guizzava nel vuoto, e torceva in alto la forcella velenosa che ne armava la punta, come negli scorpioni."
   },
   {
    "id": "c17.139",
@@ -2304,7 +2421,7 @@
      66
     ]
    ],
-   "s": "Sono sull’orlo di pietra, vv. 31-33."
+   "s": "Sono sull’orlo di pietra, vv. 31-33. Scendemmo perciò sul lato destro, e facemmo dieci passi proprio sull’orlo, per scansare bene la sabbia e la fiammella."
   },
   {
    "id": "c17.140",
@@ -2329,7 +2446,12 @@
      "Dante davanti al papa piantato a testa in giù"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XIV, vv. 28-30. Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento.",
+    "E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva.",
+    "Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto.",
+    "Canto XIX, vv. 46-51. «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola»."
+   ]
   },
   {
    "id": "c17.141",
@@ -2358,7 +2480,13 @@
      "Canto XIX"
     ]
    ],
-   "s": "Canto XIV, la pioggia di fuoco sul deserto di sabbia. Canto XV, dante riconosce Brunetto Latini. Canto XVII, gerione si posa sull’orlo del burrone. Canto XVIII, virgilio indica Taide. Canto XIX, dante davanti al papa piantato a testa in giù."
+   "sp": [
+    "La pioggia di fuoco sul deserto di sabbia, vv. 28-30.",
+    "Dante riconosce Brunetto Latini, vv. 28-30.",
+    "Gerione si posa sull’orlo del burrone, vv. 7-9.",
+    "Virgilio indica Taide, vv. 130-132.",
+    "Dante davanti al papa piantato a testa in giù, vv. 46-51."
+   ]
   },
   {
    "id": "c17.142",
@@ -2392,7 +2520,13 @@
      "canto XIX"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento.",
+    "… alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?».",
+    "E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva.",
+    "… di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi.",
+    "«Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola»."
+   ]
   }
  ],
  "pers": [

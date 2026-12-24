@@ -756,7 +756,7 @@
     "Le catene che tengono legato il gigante"
    ],
    "a": 3,
-   "s": "Sarebbe morto di paura «s’io non avessi viste le ritorte» (v. 111)."
+   "s": "Sarebbe morto di paura «s’io non avessi viste le ritorte» (v. 111). Allora più che mai ebbi paura di morire, e per morire lo spavento sarebbe bastato, se non avessi visto le catene."
   },
   {
    "id": "c31.10",
@@ -806,7 +806,7 @@
    "l": 1,
    "q": "Da lontano Dante scambia i giganti per torri.",
    "a": 1,
-   "s": "«Me parve veder molte alte torri» (v. 20)."
+   "s": "«Me parve veder molte alte torri» (v. 20). Avevo la testa girata da quella parte da poco, quando mi sembrò di vedere molte alte torri; e chiesi: «Maestro, di’, che città è questa?»."
   },
   {
    "id": "c31.14",
@@ -871,7 +871,7 @@
    "l": 1,
    "q": "Quanti giri di catena legano la parte visibile di Fialte?",
    "a": 5,
-   "s": "«Si ravvolgëa infino al giro quinto» (v. 90)."
+   "s": "«Si ravvolgëa infino al giro quinto» (v. 90). … con una catena, che lo teneva stretto dal collo in giù, e che sulla parte scoperta girava intorno a lui fino al quinto giro."
   },
   {
    "id": "c31.19",
@@ -881,7 +881,8 @@
    "a": [
     "Anteo",
     "anteo"
-   ]
+   ],
+   "s": "Virgilio gli chiede un passaggio, e Anteo li lascia con leggerezza «al fondo che divora / Lucifero con Giuda» (vv. 142-143). È l’unico gigante libero dalle catene, perché non combatté contro gli dèi."
   },
   {
    "id": "c31.20",
@@ -893,7 +894,8 @@
     "nembrot",
     "Nembròt",
     "Nimrod"
-   ]
+   ],
+   "s": "«Questi è Nembrotto» (v. 77). Nella tradizione cristiana ordinò la torre di Babele, e da lì nacque la confusione delle lingue. Per questo parla senza farsi capire e non capisce nessuno."
   },
   {
    "id": "c31.21",
@@ -903,7 +905,8 @@
    "a": [
     "il corno",
     "corno"
-   ]
+   ],
+   "s": "Dante sente «sonare un alto corno» (v. 12), più forte di quello di Orlando a Roncisvalle. Virgilio dice a Nembrot di sfogarsi con lo strumento, dato che le sue parole non hanno senso."
   },
   {
    "id": "c31.22",
@@ -923,7 +926,8 @@
     "vv. 46-81",
     "vv. 82-111",
     "vv. 112-145"
-   ]
+   ],
+   "s": "Fra la nebbia Dante sente un corno più forte di quello di Orlando e crede di vedere le torri di una città. Sono i giganti, piantati nel pozzo dall’ombelico in giù. Il primo è Nembrot, che volle la torre di Babele e parla una lingua che nessuno capisce. Il secondo è Fialte, che combatté contro gli dèi, legato con cinque giri di catena. Il terzo, Anteo, è libero e sa parlare. Virgilio lo lusinga, e lui prende i due nella mano e li posa sul fondo del pozzo, nel lago di Cocito."
   },
   {
    "id": "c31.23",
@@ -970,7 +974,8 @@
     "balestro",
     "tanto",
     "mente"
-   ]
+   ],
+   "s": "*Parafrasi.* Come quando la nebbia si scioglie, e lo sguardo riconosce pian piano ciò che nasconde il vapore che riempie l’aria, così, bucando con gli occhi quell’aria densa e scura, e avvicinandomi sempre di più all’orlo, l’errore se ne andava e mi cresceva la paura; perché, come Monteriggioni si incorona di torri sulla sua cinta rotonda, così sull’orlo che circonda il pozzo …"
   },
   {
    "id": "c31.24",
@@ -1017,7 +1022,8 @@
     "giorno",
     "avvinto",
     "lancia"
-   ]
+   ],
+   "s": "*Parafrasi.* E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione! Cercati al collo, anima confusa, e troverai la cinghia che lo tiene legato; e guardalo, ti attraversa il grande petto come una doga». Poi disse a me: «Si accusa da solo: questo è Nembrot, e per il suo pensiero malvagio nel mondo non si usa più una sola lingua»."
   },
   {
    "id": "c31.25",
@@ -1061,7 +1067,8 @@
     "congiungi",
     "allotta",
     "balestro"
-   ]
+   ],
+   "s": "*Parafrasi.* La stessa lingua prima mi ferì, tanto da colorarmi tutte e due le guance, e poi mi diede la medicina; lo stesso, a quanto sento dire, faceva di solito la lancia di Achille, e prima ancora di suo padre: un colpo che feriva e poi uno che guariva."
   },
   {
    "id": "c31.26",
@@ -1108,7 +1115,8 @@
     "quinto",
     "soccinto",
     "paura"
-   ]
+   ],
+   "s": "*Parafrasi.* Voltammo le spalle a quella valle infelice, su per l’argine che la circonda, attraversandolo senza dire niente. Lì era meno che notte e meno che giorno, così che la mia vista non andava molto avanti; ma sentii suonare un corno così forte che al confronto ogni tuono sarebbe stato debole; e i miei occhi, risalendo il suono in senso contrario, si puntarono tutti su un luogo solo."
   },
   {
    "id": "c31.27",
@@ -1151,7 +1159,13 @@
     "possa"
    ],
    "a": 91,
-   "b": 99
+   "b": 99,
+   "vd": [
+    31,
+    91,
+    99
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c31.28",
@@ -1194,7 +1208,13 @@
     "forando"
    ],
    "a": 106,
-   "b": 114
+   "b": 114,
+   "vd": [
+    31,
+    106,
+    114
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c31.29",
@@ -1219,7 +1239,14 @@
      "A quel punto andammo più avanti, e arrivammo da Anteo, che, senza contare la testa, usciva dalla roccia per più di sette metri."
     ]
    ],
-   "s": "I versi sono 13-15, 52-54, 91-93, 112-114."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… che al confronto ogni tuono sarebbe stato debole (*fioco*); e i miei occhi, risalendo il suono in senso contrario, si puntarono tutti su un luogo solo.",
+    "E se degli elefanti e delle balene non si pente, chi ci riflette con finezza (*sottilmente*) la giudica (*la ne tene*) per questo più giusta e più saggia (*discreta*) …",
+    "«Questo superbo volle mettere alla prova (*esser esperto*) la sua potenza contro il sommo Giove», disse la mia guida, «e ne ha questa ricompensa (*merto*)».",
+    "A quel punto (*allotta*) andammo più avanti, e arrivammo da Anteo, che, senza contare la testa, usciva dalla roccia (*grotta*) per più di sette metri (*ben cinque alle*)."
+   ]
   },
   {
    "id": "c31.30",
@@ -1240,7 +1267,15 @@
     "vv. 124-126",
     "vv. 127-129"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «reda». La terzina dopo riprende la rima con «preda» e «creda».",
+    "Il verso centrale finisce con «guerra». La terzina dopo riprende la rima con «terra» e «serra».",
+    "Il verso centrale finisce con «schifo». La terzina dopo riprende la rima con «Tifo» e «grifo».",
+    "Il verso centrale finisce con «brama». La terzina dopo riprende la rima con «fama» e «chiama».",
+    "Riprende con «fama» e «chiama» la rima lasciata dal verso centrale della terzina prima, «brama»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c31.31",
@@ -1304,6 +1339,13 @@
      "Una medesma _lingua_ pria _mi morse,_ (v. 1)",
      "Metafora"
     ]
+   ],
+   "sp": [
+    "Si rialza come un albero di nave. Il gesto è immenso e leggero.",
+    "Il corno avrebbe coperto un tuono. Prima di vedere i giganti se ne sente la voce.",
+    "Le urla di Nembrot vengono chiamate salmi, cioè preghiere cantate.",
+    "Meno buio della notte, meno chiaro del giorno. È una luce che non appartiene a nessuna ora.",
+    "La lingua di Virgilio ha morso Dante. È il rimprovero alla fine del canto XXX."
    ]
   },
   {
@@ -1319,7 +1361,7 @@
    ],
    "a": 0,
    "im": "31-291",
-   "s": "Canto XXXI, vv. 70-75."
+   "s": "Canto XXXI, vv. 70-75. E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»"
   },
   {
    "id": "c31.36",
@@ -1334,7 +1376,7 @@
    ],
    "a": 3,
    "im": "31-293",
-   "s": "Canto XXXI, vv. 86-90."
+   "s": "Canto XXXI, vv. 86-90. Chi fosse stato il maestro capace di legarlo non so dirlo, ma aveva un braccio legato davanti e il destro dietro …"
   },
   {
    "id": "c31.37",
@@ -1354,6 +1396,11 @@
      "31-297",
      "Anteo posa i due viaggiatori sul fondo"
     ]
+   ],
+   "sp": [
+    "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "Chi fosse stato il maestro capace di legarlo non so dirlo, ma aveva un braccio legato davanti e il destro dietro …",
+    "Ma ci posò con leggerezza sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo …"
    ]
   },
   {
@@ -1387,7 +1434,14 @@
      "Il paladino che suona il corno a Roncisvalle"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Ha il viso grande come la pigna di bronzo di San Pietro e un corno appeso al collo. Grida parole che non esistono in nessuna lingua.",
+    "Una catena lo avvolge cinque volte, con un braccio davanti e uno dietro. Quando sente parlare di Briareo si scuote come una torre in un terremoto.",
+    "È libero, parla e capisce. Virgilio lo lusinga ricordandogli le sue cacce ai leoni, e lui prende i due viaggiatori in mano e li depone sul ghiaccio.",
+    "Virgilio gli spiega che è lontano, legato, e fatto come gli altri, solo più feroce.",
+    "Serve a spiegare l’effetto delle parole di Virgilio, che prima feriscono e poi curano.",
+    "Il corno di Nembrot suona ancora più terribile del suo."
+   ]
   },
   {
    "id": "c31.102",
@@ -1420,7 +1474,14 @@
      "Virgilio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Avevo la testa girata da quella parte da poco, quando mi sembrò di vedere molte alte torri; e chiesi: «Maestro, di’, che città è questa?».",
+    "… sappi che non sono torri, ma giganti, e stanno tutti quanti nel pozzo, intorno alla parete, dall’ombelico in giù.",
+    "«Raphèl maì amècche zabì almi», cominciò a gridare la bocca feroce, a cui non si adattavano salmi più dolci.",
+    "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "E io a lui: «Se fosse possibile, vorrei che i miei occhi facessero esperienza dell’immenso Briareo».",
+    "Virgilio, quando si sentì afferrare, mi disse: «Vieni qua, che ti prendo»; poi fece in modo che lui e io fossimo un mucchio solo."
+   ]
   },
   {
    "id": "c31.103",
@@ -1461,7 +1522,16 @@
      "erede"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«e poi la medicina mi riporse». La stessa lingua prima mi ferì, tanto da colorarmi tutte e due le guance, e poi mi diede la medicina …",
+    "«ma io senti’ sonare un alto corno». Lì era meno che notte e meno che giorno, così che la mia vista non andava molto avanti; ma sentii suonare un corno così forte …",
+    "«Cércati al collo, e troverai la soga». Cercati al collo, anima confusa, e troverai la cinghia che lo tiene legato; e guardalo, ti attraversa il grande petto come una doga.",
+    "«e vedi lui che ’l gran petto ti doga». Cercati al collo, anima confusa, e troverai la cinghia che lo tiene legato; e guardalo, ti attraversa il grande petto come una doga.",
+    "«vòlti a sinistra; e al trar d’un balestro». Facemmo quindi un cammino più lungo, girando a sinistra; e alla distanza di un tiro di balestra trovammo l’altro, molto più feroce e più grande.",
+    "«trovammo l’altro assai più fero e maggio». Facemmo quindi un cammino più lungo, girando a sinistra; e alla distanza di un tiro di balestra trovammo l’altro, molto più feroce e più grande.",
+    "«e non v’era mestier più che la dotta». Allora più che mai ebbi paura di morire, e per morire lo spavento sarebbe bastato, se non avessi visto le catene.",
+    "«che fece Scipïon di gloria reda». «O tu che un tempo, nella valle fortunata che rese Scipione erede di gloria, quando Annibale con i suoi voltò le spalle …»"
+   ]
   },
   {
    "id": "c31.104",
@@ -1490,7 +1560,15 @@
      "così sembrò Anteo a me, che stavo attento a vederlo piegarsi, e fu un momento tale che avrei voluto andare per un’altra strada."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E lui a me: «Siccome corri (*trascorri*) con gli occhi nel buio da troppo lontano (*da la lungi*), succede che poi ti confondi (*abborri*) nell’immaginare».",
+    "… sappi che non sono torri, ma giganti, e stanno tutti quanti nel pozzo, intorno alla parete, dall’ombelico in giù.",
+    "Poi disse a me: «Si accusa da solo: questo è Nembrot, e per il suo pensiero malvagio (*mal coto*) nel mondo non si usa più una sola lingua».",
+    "Così disse il maestro; e quello stese in fretta le mani, di cui Ercole una volta sentì la grande stretta, e prese la mia guida.",
+    "… così sembrò Anteo a me, che stavo attento (*a bada*) a vederlo piegarsi, e fu un momento tale che avrei voluto andare per un’altra strada."
+   ]
   },
   {
    "id": "c31.105",
@@ -1519,7 +1597,15 @@
      "Virgilio, quando si sentì afferrare, mi disse: «Vieni qua, che ti prendo»; poi fece in modo che lui e io fossimo un mucchio solo."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Vedrai bene, quando sarai arrivato là (*là ti congiungi*), quanto i sensi si ingannano da lontano; perciò sprona (*pungi*) un po’ di più te stesso.",
+    "Di certo la natura, quando smise (*lasciò l’arte*) di fare animali del genere, fece molto bene, perché tolse a Marte simili soldati (*essecutori*).",
+    "Lasciamolo stare e non parliamo per niente (*a vòto*), perché per lui ogni lingua è come la sua per gli altri: non la conosce nessuno (*a nullo è noto*).",
+    "E lui rispose: «Qui vicino (*presso di qui*) vedrai Anteo, che parla ed è slegato (*disciolto*), e che ci poserà nel fondo di ogni male (*reo*)».",
+    "Virgilio, quando si sentì afferrare, mi disse: «Vieni qua (*Fatti qua*), che ti prendo»; poi fece in modo che lui e io fossimo un mucchio solo (*un fascio*)."
+   ]
   },
   {
    "id": "c31.106",
@@ -1552,7 +1638,14 @@
      "quand’ira o altra passïon ti tocca!"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "… lo stesso, a quanto sento dire, faceva di solito la lancia di Achille, e prima ancora di suo padre: un colpo che feriva e poi uno che guariva.",
+    "Voltammo le spalle a quella valle infelice, su per l’argine che la circonda, attraversandolo senza dire niente.",
+    "Lì era meno che notte e meno che giorno, così che la mia vista non andava molto avanti; ma sentii suonare un corno così forte …",
+    "Come quando la nebbia si scioglie, e lo sguardo riconosce pian piano ciò che nasconde il vapore che riempie l’aria …",
+    "… perché, come Monteriggioni si incorona di torri sulla sua cinta rotonda, così sull’orlo che circonda il pozzo …",
+    "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»"
+   ]
   },
   {
    "id": "c31.107",
@@ -1585,7 +1678,15 @@
      "La nebbia si alza e le cose prendono forma"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come».",
+    "Due idee opposte stanno una vicino all’altra, in parole o in frasi diverse.",
+    "Un’esagerazione voluta, che ingrandisce o rimpicciolisce una cosa per farla sentire di più.",
+    "Un paragone esplicito fra due cose che hanno qualcosa in comune."
+   ]
   },
   {
    "id": "c31.108",
@@ -1608,7 +1709,7 @@
     "vv. 115-129",
     "vv. 142-145"
    ],
-   "s": ""
+   "s": "Fra la nebbia Dante sente un corno più forte di quello di Orlando e crede di vedere le torri di una città. Sono i giganti, piantati nel pozzo dall’ombelico in giù. Il primo è Nembrot, che volle la torre di Babele e parla una lingua che nessuno capisce. Il secondo è Fialte, che combatté contro gli dèi, legato con cinque giri di catena. Il terzo, Anteo, è libero e sa parlare. Virgilio lo lusinga, e lui prende i due nella mano e li posa sul fondo del pozzo, nel lago di Cocito."
   },
   {
    "id": "c31.109",
@@ -1627,7 +1728,12 @@
     "vv. 97-105",
     "vv. 112-145"
    ],
-   "s": ""
+   "sp": [
+    "«E io scorgeva già d’alcun la faccia».",
+    "«Facemmo adunque più lungo vïaggio».",
+    "«E io a lui: ‘S’esser puote, io vorrei’».",
+    "«Noi procedemmo più avante allotta»."
+   ]
   },
   {
    "id": "c31.110",
@@ -1650,7 +1756,14 @@
     "v. 97",
     "v. 100"
    ],
-   "s": ""
+   "sp": [
+    "L’eroe con la lancia che ferisce e guarisce.",
+    "Il paladino che suona il corno a Roncisvalle.",
+    "Il gigante della torre di Babele, che nessuno capisce.",
+    "Il gigante che voleva scalare il cielo, incatenato.",
+    "Il gigante che Dante vorrebbe vedere.",
+    "Il gigante senza catene che posa i poeti sul fondo. «Ond’ ei rispuose: ‘Tu vedrai Anteo’»."
+   ]
   },
   {
    "id": "c31.111",
@@ -1673,7 +1786,14 @@
     "vv. 98-99",
     "v. 134"
    ],
-   "s": ""
+   "sp": [
+    "Avevo la testa girata da quella parte da poco, quando mi sembrò di vedere molte alte torri; e chiesi: «Maestro, di’, che città è questa?».",
+    "… sappi che non sono torri, ma giganti, e stanno tutti quanti nel pozzo, intorno alla parete, dall’ombelico in giù.",
+    "«Raphèl maì amècche zabì almi», cominciò a gridare la bocca feroce, a cui non si adattavano salmi più dolci.",
+    "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "E io a lui: «Se fosse possibile, vorrei che i miei occhi facessero esperienza dell’immenso Briareo».",
+    "Virgilio, quando si sentì afferrare, mi disse: «Vieni qua, che ti prendo»; poi fece in modo che lui e io fossimo un mucchio solo."
+   ]
   },
   {
    "id": "c31.112",
@@ -1693,7 +1813,7 @@
     "v. 37"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «dissipa» e «stipa». Il secondo finisce con «raffigura» e prepara la rima della terzina dopo, «scura». Come quando la nebbia si scioglie, e lo sguardo riconosce pian piano ciò che nasconde il vapore che riempie l’aria, così, bucando con gli occhi quell’aria densa e scura, e avvicinandomi sempre di più all’orlo, l’errore se ne andava e mi cresceva la paura …"
   },
   {
    "id": "c31.113",
@@ -1717,7 +1837,7 @@
     "v. 12"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «vallone» e «sermone». Il secondo finisce con «dintorno» e prepara la rima della terzina dopo, «giorno» e «corno». Voltammo le spalle a quella valle infelice, su per l’argine che la circonda, attraversandolo senza dire niente. Lì era meno che notte e meno che giorno, così che la mia vista non andava molto avanti; ma sentii suonare un corno così forte …"
   },
   {
    "id": "c31.114",
@@ -1854,7 +1974,7 @@
     "e poi la medicina mi _riporse;_"
    ],
    "a": 1,
-   "s": "«riporse», v. 3."
+   "s": "«Riporse» (v. 3) è la parola di Dante per «diede di nuovo». La stessa lingua prima mi ferì, tanto da colorarmi tutte e due le guance, e poi mi diede la medicina …"
   },
   {
    "id": "c31.125",
@@ -1867,7 +1987,7 @@
     "ma io senti’ sonare un alto _corno,_"
    ],
    "a": 10,
-   "s": "«corno», v. 12."
+   "s": "«Corno» (v. 12) è la parola di Dante per «strumento a fiato». Lì era meno che notte e meno che giorno, così che la mia vista non andava molto avanti; ma sentii suonare un corno così forte …"
   },
   {
    "id": "c31.126",
@@ -1880,7 +2000,7 @@
     "e vedi lui che ’l gran petto ti doga»."
    ],
    "a": 73,
-   "s": "«soga», v. 73."
+   "s": "«Soga» (v. 73) è la parola di Dante per «corda, cinghia». Cercati al collo, anima confusa, e troverai la cinghia che lo tiene legato; e guardalo, ti attraversa il grande petto come una doga."
   },
   {
    "id": "c31.127",
@@ -1893,7 +2013,7 @@
     "e vedi lui che ’l gran petto ti _doga»._"
    ],
    "a": 73,
-   "s": "«doga», v. 75."
+   "s": "«Doga» (v. 75) è la parola di Dante per «segna come una striscia». Cercati al collo, anima confusa, e troverai la cinghia che lo tiene legato; e guardalo, ti attraversa il grande petto come una doga."
   },
   {
    "id": "c31.128",
@@ -1906,7 +2026,7 @@
     "trovammo l’altro assai più fero e maggio."
    ],
    "a": 82,
-   "s": "«balestro», v. 83."
+   "s": "«Balestro» (v. 83) è la parola di Dante per «balestra». Facemmo quindi un cammino più lungo, girando a sinistra; e alla distanza di un tiro di balestra trovammo l’altro, molto più feroce e più grande."
   },
   {
    "id": "c31.129",
@@ -1919,7 +2039,7 @@
     "trovammo l’altro assai più fero e _maggio._"
    ],
    "a": 82,
-   "s": "«maggio», v. 84."
+   "s": "«Maggio» (v. 84) è la parola di Dante per «più grande». Facemmo quindi un cammino più lungo, girando a sinistra; e alla distanza di un tiro di balestra trovammo l’altro, molto più feroce e più grande."
   },
   {
    "id": "c31.130",
@@ -1965,7 +2085,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "La nebbia si alza e le cose prendono forma. Così le torri diventano giganti.",
+    "Le mura di Monteriggioni, con le loro torri, si vedono ancora. I giganti spuntano dal pozzo allo stesso modo.",
+    "La pigna di bronzo, che oggi si trova in un cortile dei Musei Vaticani, misura quasi quattro metri. Il viso di Nembrot è grande così.",
+    "La lingua di Virgilio ha morso Dante. È il rimprovero alla fine del canto XXX.",
+    "La stessa lingua ha dato la medicina. Le parole possono fare male e curare.",
+    "I giganti fanno da torri. Dante inventa quasi un verbo per loro.",
+    "Meno buio della notte, meno chiaro del giorno. È una luce che non appartiene a nessuna ora.",
+    "L’errore scappa e la paura cresce. I due movimenti contrari stanno in un verso."
+   ]
   },
   {
    "id": "c31.131",
@@ -1998,13 +2127,19 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 21. Avevo la testa girata da quella parte da poco, quando mi sembrò di vedere molte alte torri; e chiesi: «Maestro, di’, che città è questa?».",
+    "Vv. 98-99. E io a lui: «Se fosse possibile, vorrei che i miei occhi facessero esperienza dell’immenso Briareo».",
+    "V. 31. … sappi che non sono torri, ma giganti, e stanno tutti quanti nel pozzo, intorno alla parete, dall’ombelico in giù.",
+    "Vv. 70-71. E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "V. 134. Virgilio, quando si sentì afferrare, mi disse: «Vieni qua, che ti prendo»; poi fece in modo che lui e io fossimo un mucchio solo."
+   ]
   },
   {
    "id": "c31.132",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "31-291",
    "z": [
     [
@@ -2029,13 +2164,13 @@
      68
     ]
    ],
-   "s": "Nembrot e il suo corno, vv. 70-75."
+   "s": "Nembrot e il suo corno, vv. 70-75. E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione! Cercati al collo, anima confusa, e troverai la cinghia che lo tiene legato; e guardalo, ti attraversa il grande petto come una doga»."
   },
   {
    "id": "c31.133",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "31-293",
    "z": [
     [
@@ -2060,13 +2195,13 @@
      92
     ]
    ],
-   "s": "Fialte incatenato, vv. 86-90."
+   "s": "Fialte incatenato, vv. 86-90. Chi fosse stato il maestro capace di legarlo non so dirlo, ma aveva un braccio legato davanti e il destro dietro con una catena, che lo teneva stretto dal collo in giù, e che sulla parte scoperta girava intorno a lui fino al quinto giro."
   },
   {
    "id": "c31.134",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "31-297",
    "z": [
     [
@@ -2091,7 +2226,7 @@
      98
     ]
    ],
-   "s": "Anteo posa i due viaggiatori sul fondo, vv. 142-145."
+   "s": "Anteo posa i due viaggiatori sul fondo, vv. 142-145. Ma ci posò con leggerezza sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo, e si rialzò come l’albero di una nave."
   },
   {
    "id": "c31.135",
@@ -2107,7 +2242,7 @@
      75
     ]
    ],
-   "s": "Lo avvolge cinque volte, vv. 86-90."
+   "s": "Lo avvolge cinque volte, vv. 86-90. Chi fosse stato il maestro capace di legarlo non so dirlo, ma aveva un braccio legato davanti e il destro dietro con una catena, che lo teneva stretto dal collo in giù, e che sulla parte scoperta girava intorno a lui fino al quinto giro."
   },
   {
    "id": "c31.136",
@@ -2123,7 +2258,7 @@
      32
     ]
    ],
-   "s": "«Tienti col corno, e con quel ti disfoga», v. 71."
+   "s": "«Tienti col corno, e con quel ti disfoga», v. 71. E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»"
   },
   {
    "id": "c31.137",
@@ -2139,7 +2274,7 @@
      98
     ]
    ],
-   "s": "«Ma lievemente al fondo … ci sposò», vv. 142-143."
+   "s": "«Ma lievemente al fondo … ci sposò», vv. 142-143. Ma ci posò con leggerezza sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo …"
   },
   {
    "id": "c31.138",
@@ -2154,7 +2289,7 @@
     "Gianni Schicchi addenta Capocchio"
    ],
    "a": 0,
-   "s": "Anteo posa i due viaggiatori sul fondo, vv. 142-145."
+   "s": "Anteo posa i due viaggiatori sul fondo, vv. 142-145. Ma ci posò con leggerezza sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo, e si rialzò come l’albero di una nave."
   },
   {
    "id": "c31.139",
@@ -2183,7 +2318,13 @@
      "Canto XXXIV"
     ]
    ],
-   "s": "Canto XXVIII, bertran de Born con la testa in mano. Canto XXX, gianni Schicchi addenta Capocchio. Canto XXXI, nembrot e il suo corno. Canto XXXIII, ugolino nella torre, con i figli. Canto XXXIV, lucifero confitto nel ghiaccio."
+   "sp": [
+    "Bertran de Born con la testa in mano, vv. 118-123.",
+    "Gianni Schicchi addenta Capocchio, vv. 28-30.",
+    "Nembrot e il suo corno, vv. 70-75.",
+    "Ugolino nella torre, con i figli, vv. 64-66.",
+    "Lucifero confitto nel ghiaccio, vv. 28-33."
+   ]
   },
   {
    "id": "c31.140",
@@ -2217,7 +2358,13 @@
      "canto XXXIV"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Vidi di sicuro, e mi sembra di vederlo ancora, un busto senza testa camminare come camminavano gli altri di quel triste gregge …",
+    "Una raggiunse Capocchio, e lo azzannò alla nuca, così che, trascinandolo, gli fece grattare la pancia sul fondo duro.",
+    "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "Allora mi calmai per non renderli più tristi; quel giorno e l’altro restammo tutti muti; ahi terra dura, perché non ti sei aperta?",
+    "L’imperatore del regno del dolore usciva fuori dal ghiaccio da metà petto in su; e mi avvicino di più io a un gigante …"
+   ]
   },
   {
    "id": "c31.141",
@@ -2238,7 +2385,11 @@
      "«Ma lievemente al fondo che divora»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Nembrot e il suo corno. E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "Fialte incatenato. Chi fosse stato il maestro capace di legarlo non so dirlo, ma aveva un braccio legato davanti e il destro dietro …",
+    "Anteo posa i due viaggiatori sul fondo. Ma ci posò con leggerezza sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo …"
+   ]
   },
   {
    "id": "c31.142",
@@ -2262,7 +2413,11 @@
      "vv. 142-145"
     ]
    ],
-   "s": ""
+   "sp": [
+    "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "Chi fosse stato il maestro capace di legarlo non so dirlo, ma aveva un braccio legato davanti e il destro dietro …",
+    "Ma ci posò con leggerezza sul fondo che divora Lucifero con Giuda; e, chinato così, non rimase a lungo …"
+   ]
   }
  ],
  "pers": [

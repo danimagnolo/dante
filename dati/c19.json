@@ -949,7 +949,7 @@
    "l": 1,
    "q": "Niccolò III scambia Dante per Bonifacio VIII.",
    "a": 1,
-   "s": "«Se’ tu già costì ritto, Bonifazio?» (v. 53)."
+   "s": "«Se’ tu già costì ritto, Bonifazio?» (v. 53). E lui gridò: «Sei già lì in piedi, sei già lì in piedi, Bonifacio? Lo scritto, dove leggo il futuro, mi ha mentito di parecchi anni»."
   },
   {
    "id": "c19.14",
@@ -1010,7 +1010,7 @@
    "l": 1,
    "q": "In quale bolgia sono puniti i simoniaci?",
    "a": 3,
-   "s": "«Però che ne la terza bolgia state» (v. 6)."
+   "s": "«Però che ne la terza bolgia state» (v. 6). … mettete in vendita per oro e per argento, ora è giusto che la tromba suoni per voi, perché state nella terza bolgia."
   },
   {
    "id": "c19.19",
@@ -1021,7 +1021,8 @@
     "Simon mago",
     "simone",
     "Simone mago"
-   ]
+   ],
+   "s": "Il canto si apre con «O Simon mago, o miseri seguaci» (v. 1). Negli *Atti degli Apostoli* Simone offre denaro a Pietro per avere il potere di dare lo Spirito Santo. Da lui viene la parola «simonia»."
   },
   {
    "id": "c19.20",
@@ -1031,7 +1032,8 @@
    "a": [
     "Costantino",
     "costantino"
-   ]
+   ],
+   "s": "«Ahi, Costantin, di quanto mal fu matre» (v. 115). Si credeva che Costantino avesse donato Roma al papa. Nel Quattrocento Lorenzo Valla dimostrò che il documento era falso."
   },
   {
    "id": "c19.21",
@@ -1042,7 +1044,8 @@
     "Bonifacio VIII",
     "bonifacio",
     "Bonifazio"
-   ]
+   ],
+   "s": "Niccolò III scambia Dante per lui, «se’ tu già costì ritto, Bonifazio?» (v. 53). Bonifacio morirà nel 1303, e nel 1300 del viaggio è ancora vivo. Dante gli riserva il posto in anticipo."
   },
   {
    "id": "c19.22",
@@ -1066,7 +1069,8 @@
     "vv. 67-87",
     "vv. 88-117",
     "vv. 118-133"
-   ]
+   ],
+   "s": "Nella terza bolgia la pietra è piena di fori rotondi, da cui spuntano gambe che si agitano, con le piante dei piedi in fiamme. Sono i simoniaci, che hanno venduto le cose sacre. Virgilio porta Dante in braccio fino al fondo. Una voce chiede «Se’ tu già costì ritto, Bonifazio?». È papa Niccolò III, che crede sia arrivato in anticipo Bonifacio VIII. Dante risponde con un’invettiva contro i papi avidi e contro la donazione di Costantino, e Virgilio lo ascolta contento."
   },
   {
    "id": "c19.23",
@@ -1113,7 +1117,8 @@
     "risposto",
     "molle",
     "opra"
-   ]
+   ],
+   "s": "*Parafrasi.* «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola». Stavo come il frate che confessa l’assassino traditore, che, quando è già infilato nella buca, lo chiama ancora perché la morte aspetti. E lui gridò: «Sei già lì in piedi, sei già lì in piedi, Bonifacio? Lo scritto, dove leggo il futuro, mi ha mentito di parecchi anni»."
   },
   {
    "id": "c19.24",
@@ -1160,7 +1165,8 @@
     "piomba",
     "credi",
     "tosto"
-   ]
+   ],
+   "s": "*Parafrasi.* E se non fosse che ancora me lo proibisce il rispetto per le somme chiavi che hai tenuto nella vita felice, userei parole ancora più pesanti; perché la vostra avidità rende triste il mondo, calpesta i buoni e solleva i malvagi. A voi pastori pensò l’Evangelista, quando vide quella che siede sopra le acque prostituirsi con i re …"
   },
   {
    "id": "c19.25",
@@ -1207,7 +1213,8 @@
     "molle",
     "gravi",
     "stanca"
-   ]
+   ],
+   "s": "*Parafrasi.* Oh Simon mago, oh sciagurati suoi seguaci, che le cose di Dio, destinate a essere spose della bontà, voi, avidi, mettete in vendita per oro e per argento, ora è giusto che la tromba suoni per voi, perché state nella terza bolgia. Eravamo già sopra la tomba successiva, saliti su quella parte del ponte che cade a piombo proprio sul centro del fosso."
   },
   {
    "id": "c19.26",
@@ -1254,7 +1261,8 @@
     "pianto",
     "fitto",
     "patre"
-   ]
+   ],
+   "s": "*Parafrasi.* Vidi che sulle pareti e sul fondo la pietra grigia era piena di buchi, tutti della stessa larghezza, e ciascuno era rotondo. Non mi sembravano meno larghi né più grandi di quelli che nel mio bel San Giovanni sono fatti come posto per chi battezza; uno di questi, non sono ancora molti anni, lo ruppi io per uno che ci stava affogando: e questa sia la prova che toglie a tutti il dubbio."
   },
   {
    "id": "c19.27",
@@ -1297,7 +1305,13 @@
     "arte"
    ],
    "a": 16,
-   "b": 24
+   "b": 24,
+   "vd": [
+    19,
+    16,
+    24
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c19.28",
@@ -1340,7 +1354,13 @@
     "argomento"
    ],
    "a": 121,
-   "b": 129
+   "b": 129,
+   "vd": [
+    19,
+    121,
+    129
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c19.29",
@@ -1365,7 +1385,14 @@
      "Qui posò dolcemente il carico, con dolcezza per via dello scoglio malridotto e ripido, che sarebbe un passaggio faticoso anche per le capre."
     ]
    ],
-   "s": "I versi sono 1-3, 13-15, 28-30, 130-132."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Oh Simon mago, oh sciagurati suoi seguaci, che le cose di Dio, destinate a essere spose (*spose*) della bontà, voi, avidi (*rapaci*) …",
+    "Vidi che sulle pareti (*coste*) e sul fondo la pietra grigia (*livida*) era piena di buchi (*fóri*), tutti della stessa larghezza (*d’un largo tutti*), e ciascuno era rotondo.",
+    "Come nelle cose unte la fiamma di solito (*suole*) scorre soltanto (*pur*) sulla superficie esterna (*strema buccia*), così succedeva lì dai calcagni alle punte.",
+    "Qui posò dolcemente (*soavemente*) il carico, con dolcezza per via (*per*) dello scoglio malridotto (*sconcio*) e ripido (*erto*), che sarebbe un passaggio faticoso (*duro varco*) anche per le capre."
+   ]
   },
   {
    "id": "c19.30",
@@ -1386,7 +1413,15 @@
     "vv. 58-60",
     "vv. 61-63"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «fitto». La terzina dopo riprende la rima con «ritto» e «scritto».",
+    "Il verso centrale finisce con «Bonifazio». La terzina dopo riprende la rima con «sazio» e «strazio».",
+    "Il verso centrale finisce con «’nganno». La terzina dopo riprende la rima con «stanno» e «sanno».",
+    "Il verso centrale finisce con «risposto». La terzina dopo riprende la rima con «tosto» e «imposto».",
+    "Riprende con «tosto» e «imposto» la rima lasciata dal verso centrale della terzina prima, «risposto»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c19.31",
@@ -1451,6 +1486,13 @@
      "al loco che perdé _l’anima ria._ (v. 96)",
      "Perifrasi"
     ]
+   ],
+   "sp": [
+    "I fori somigliano a quelli del battistero di Firenze. Un luogo caro finisce dentro l’Inferno.",
+    "Dante ammira la giustizia di Dio, che ha trovato una pena così precisa.",
+    "La donna dell’Apocalisse, seduta sulle acque e legata ai re, rappresenta la Chiesa corrotta dal potere.",
+    "Gli idolatri adorano un dio, i simoniaci cento, cioè ogni moneta. La domanda è un’accusa.",
+    "L’anima malvagia è Giuda, il cui posto passò a Mattia senza che nessuno pagasse."
    ]
   },
   {
@@ -1471,6 +1513,11 @@
      "«così sottosopra» (v. 80)",
      "la posizione del papa capovolto"
     ]
+   ],
+   "sp": [
+    "Oggi diciamo «cantarle a qualcuno», cioè rimproverarlo con franchezza.",
+    "Oggi si cita contro chi mette il guadagno davanti a tutto, soprattutto se ha un ruolo pubblico.",
+    "Oggi si dice «sottosopra» di una cosa rovesciata o in disordine."
    ]
   },
   {
@@ -1486,13 +1533,13 @@
    ],
    "a": 2,
    "im": "19-187",
-   "s": "Canto XIX, vv. 46-51."
+   "s": "Canto XIX, vv. 46-51. «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola»."
   },
   {
    "id": "c19.37",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "19-187",
    "z": [
     [
@@ -1517,7 +1564,7 @@
      80
     ]
    ],
-   "s": "Dante davanti al papa piantato a testa in giù, vv. 46-51."
+   "s": "Dante davanti al papa piantato a testa in giù, vv. 46-51. «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola». Stavo come il frate che confessa l’assassino traditore, che, quando è già infilato nella buca, lo chiama ancora perché la morte aspetti."
   },
   {
    "id": "c19.38",
@@ -1566,7 +1613,14 @@
      "La guida che porta Dante in braccio"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Si vedono solo i piedi in fiamme. Sente una voce e crede che sia arrivato il suo successore, con qualche anno di anticipo.",
+    "Nel 1300 è vivo e regna. Con un equivoco Dante riesce a dichiararlo già condannato.",
+    "Arriverà dopo Bonifacio e sarà peggiore di lui.",
+    "Il canto si apre con il suo nome, gridato. Da lui viene la parola simonia.",
+    "Dante gli si rivolge direttamente. Non lo critica per la conversione, ma per il regalo che rese ricco il primo papa.",
+    "Scende con Dante fino al fondo della bolgia, ascolta contento il suo discorso e lo riporta su stringendolo al petto."
+   ]
   },
   {
    "id": "c19.102",
@@ -1599,7 +1653,14 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Maestro, chi è quello che si dispera, e scalcia più degli altri suoi compagni», dissi, «e che una fiamma più rossa consuma?».",
+    "E lui gridò: «Sei già lì in piedi, sei già lì in piedi, Bonifacio? Lo scritto, dove leggo il futuro, mi ha mentito di parecchi anni».",
+    "Allora Virgilio disse: «Digli subito: ‘Non sono lui, non sono chi pensi’»; e io risposi come mi era stato ordinato.",
+    "Se sapere chi sono ti sta così a cuore che per questo sei sceso lungo la parete, sappi che indossai il grande manto …",
+    "Non so se qui fui troppo temerario, perché gli risposi proprio con questo tono: «Ah, adesso dimmi: quanto tesoro volle Nostro Signore da san Pietro, prima di mettergli le chiavi in mano? Di sicuro non chiese altro che ‘Vienimi dietro’».",
+    "Vi siete fatti un dio d’oro e d’argento; e che differenza c’è fra voi e chi adora gli idoli, se non che loro ne pregano uno e voi cento?"
+   ]
   },
   {
    "id": "c19.103",
@@ -1636,7 +1697,15 @@
      "piante dei piedi"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«piena la pietra livida di fóri». Vidi che sulle pareti e sul fondo la pietra grigia era piena di buchi, tutti della stessa larghezza, e ciascuno era rotondo.",
+    "«diss’io, ‘e cui più roggia fiamma succia?’». «Maestro, chi è quello che si dispera, e scalcia più degli altri suoi compagni», dissi, «e che una fiamma più rossa consuma?».",
+    "«di quel che si piangeva con la zanca». E il buon maestro non mi staccò ancora dal suo fianco, finché non mi portò al buco di quello che piangeva così con le gambe.",
+    "«anima trista come pal commessa». «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola».",
+    "«ché dopo lui verrà di più laida opra». … perché dopo di lui verrà, da occidente, un pastore senza legge, dalle azioni più sporche, tale che è giusto che copra lui e me.",
+    "«non la tua conversion, ma quella dote». Ah, Costantino, di quanto male fu madre, non la tua conversione, ma quel dono che prese da te il primo papa ricco!",
+    "«forte spingava con ambo le piote». E mentre gli cantavo questa musica, fosse la rabbia o la coscienza a morderlo, tirava calci forti con tutti e due i piedi."
+   ]
   },
   {
    "id": "c19.104",
@@ -1665,7 +1734,15 @@
      "Credo proprio che alla mia guida piacesse, perché con una faccia molto contenta ascoltò sempre il suono delle parole vere che pronunciavo."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Eravamo già sopra la tomba successiva (*seguente tomba*), saliti su quella parte del ponte (*scoglio*) che cade a piombo (*piomba*) proprio sul centro del fosso.",
+    "Allora Virgilio disse: «Digli subito (*tosto*): ‘Non sono lui, non sono chi pensi’»; e io risposi come mi era stato ordinato (*imposto*).",
+    "… userei parole ancora più pesanti (*gravi*); perché la vostra avidità (*avarizia*) rende triste il mondo, calpesta i buoni e solleva i malvagi (*pravi*).",
+    "… quella che nacque con sette teste, e dalle dieci corna ebbe forza (*argomento*), finché la virtù piacque al suo sposo (*marito*).",
+    "Credo proprio che alla mia guida piacesse, perché con una faccia (*labbia*) molto contenta ascoltò sempre (*sempre attese*) il suono delle parole vere che pronunciavo (*espresse*)."
+   ]
   },
   {
    "id": "c19.105",
@@ -1694,7 +1771,15 @@
      "E non si stancò di tenermi stretto a sé, finché non mi ebbe portato in cima all’arco che fa da passaggio dal quarto al quinto argine."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Fuori dalla bocca di ciascuno uscivano (*soperchiava*) i piedi di un peccatore e le gambe fino alla coscia (*grosso*), e il resto stava dentro.",
+    "«Chiunque tu sia, che tieni sotto la parte di sopra (*’l di sù*), anima infelice (*trista*) piantata (*commessa*) come un palo», cominciai a dire, «se puoi, di’ una parola (*fa motto*)».",
+    "Diventai come quelli che restano lì, quasi presi in giro (*quasi scornati*), perché non capiscono ciò che è stato loro risposto, e non sanno che cosa ribattere.",
+    "Perciò resta lì (*ti sta*), perché sei punito bene; e fa’ buona guardia (*guarda ben*) al denaro rubato (*mal tolta moneta*) che ti rese coraggioso (*ardito*) contro Carlo.",
+    "E non si stancò di tenermi stretto a sé (*a sé distretto*), finché (*sì*) non mi ebbe portato in cima (*colmo*) all’arco che fa da passaggio (*tragetto*) dal quarto al quinto argine."
+   ]
   },
   {
    "id": "c19.106",
@@ -1727,7 +1812,14 @@
      "fin che virtute al suo marito piacque."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Oh Simon mago, oh sciagurati suoi seguaci, che le cose di Dio, destinate a essere spose della bontà, voi, avidi …",
+    "Vidi che sulle pareti e sul fondo la pietra grigia era piena di buchi, tutti della stessa larghezza, e ciascuno era rotondo.",
+    "… uno di questi, non sono ancora molti anni, lo ruppi io per uno che ci stava affogando: e questa sia la prova che toglie a tutti il dubbio.",
+    "E lui gridò: «Sei già lì in piedi, sei già lì in piedi, Bonifacio? Lo scritto, dove leggo il futuro, mi ha mentito di parecchi anni».",
+    "… userei parole ancora più pesanti; perché la vostra avidità rende triste il mondo, calpesta i buoni e solleva i malvagi.",
+    "… quella che nacque con sette teste, e dalle dieci corna ebbe forza, finché la virtù piacque al suo sposo."
+   ]
   },
   {
    "id": "c19.107",
@@ -1760,7 +1852,15 @@
      "La donna dell’Apocalisse, seduta sulle acque e legata ai re, rappresenta la Chiesa corrotta dal potere"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Una parola torna più volte, in qualunque punto della frase.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Una scena o una figura che ha un senso letterale e, insieme, un secondo senso, morale o religioso."
+   ]
   },
   {
    "id": "c19.108",
@@ -1783,7 +1883,7 @@
     "vv. 90-117",
     "vv. 124-132"
    ],
-   "s": ""
+   "s": "Nella terza bolgia la pietra è piena di fori rotondi, da cui spuntano gambe che si agitano, con le piante dei piedi in fiamme. Sono i simoniaci, che hanno venduto le cose sacre. Virgilio porta Dante in braccio fino al fondo. Una voce chiede «Se’ tu già costì ritto, Bonifazio?». È papa Niccolò III, che crede sia arrivato in anticipo Bonifacio VIII. Dante risponde con un’invettiva contro i papi avidi e contro la donazione di Costantino, e Virgilio lo ascolta contento."
   },
   {
    "id": "c19.109",
@@ -1800,7 +1900,7 @@
     "vv. 76-78",
     "vv. 82-87"
    ],
-   "s": ""
+   "s": "Ogni papa spinge più in basso quello di prima. Niccolò aspetta Bonifacio, e dopo di lui verrà Clemente V, che portò la sede del papato in Francia."
   },
   {
    "id": "c19.110",
@@ -1823,7 +1923,14 @@
     "v. 79",
     "v. 115"
    ],
-   "s": ""
+   "sp": [
+    "L’uomo che voleva comprare lo Spirito Santo. «O Simon mago, o miseri seguaci».",
+    "Il papa piantato a testa in giù, che scambia Dante per Bonifacio.",
+    "La guida che porta Dante in braccio.",
+    "Il papa atteso all’Inferno prima ancora di morire.",
+    "Il «pastor sanza legge» che verrà da occidente.",
+    "L’autore, secondo la leggenda, della prima donazione alla Chiesa. «Ahi, Costantin, di quanto mal fu matre»."
+   ]
   },
   {
    "id": "c19.111",
@@ -1846,7 +1953,14 @@
     "vv. 90-91",
     "v. 112"
    ],
-   "s": ""
+   "sp": [
+    "«Maestro, chi è quello che si dispera, e scalcia più degli altri suoi compagni», dissi, «e che una fiamma più rossa consuma?».",
+    "E lui gridò: «Sei già lì in piedi, sei già lì in piedi, Bonifacio? Lo scritto, dove leggo il futuro, mi ha mentito di parecchi anni».",
+    "Allora Virgilio disse: «Digli subito: ‘Non sono lui, non sono chi pensi’»; e io risposi come mi era stato ordinato.",
+    "Se sapere chi sono ti sta così a cuore che per questo sei sceso lungo la parete, sappi che indossai il grande manto …",
+    "Non so se qui fui troppo temerario, perché gli risposi proprio con questo tono: «Ah, adesso dimmi: quanto tesoro volle Nostro Signore da san Pietro, prima di mettergli le chiavi in mano? Di sicuro non chiese altro che ‘Vienimi dietro’».",
+    "Vi siete fatti un dio d’oro e d’argento; e che differenza c’è fra voi e chi adora gli idoli, se non che loro ne pregano uno e voi cento?"
+   ]
   },
   {
    "id": "c19.112",
@@ -1866,7 +1980,7 @@
     "v. 49"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «sotto» e «motto». Il secondo finisce con «commessa» e prepara la rima della terzina dopo, «confessa». «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola». Stavo come il frate che confessa l’assassino traditore, che, quando è già infilato nella buca, lo chiama ancora perché la morte aspetti."
   },
   {
    "id": "c19.113",
@@ -1890,7 +2004,7 @@
     "v. 18"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «fondo» e «tondo». Il secondo finisce con «fóri» e prepara la rima della terzina dopo, «maggiori» e «battezzatori». Vidi che sulle pareti e sul fondo la pietra grigia era piena di buchi, tutti della stessa larghezza, e ciascuno era rotondo. Non mi sembravano meno larghi né più grandi di quelli che nel mio bel San Giovanni sono fatti come posto per chi battezza …"
   },
   {
    "id": "c19.114",
@@ -2106,7 +2220,7 @@
     "d’un largo tutti e ciascun era tondo."
    ],
    "a": 13,
-   "s": "«fóri», v. 14."
+   "s": "«Fóri» (v. 14) è la parola di Dante per «buchi». Vidi che sulle pareti e sul fondo la pietra grigia era piena di buchi, tutti della stessa larghezza, e ciascuno era rotondo."
   },
   {
    "id": "c19.131",
@@ -2119,7 +2233,7 @@
     "diss’io, «e cui più _roggia_ fiamma succia?»."
    ],
    "a": 31,
-   "s": "«roggia», v. 33."
+   "s": "«Roggia» (v. 33) è la parola di Dante per «rossa». «Maestro, chi è quello che si dispera, e scalcia più degli altri suoi compagni», dissi, «e che una fiamma più rossa consuma?»."
   },
   {
    "id": "c19.132",
@@ -2132,7 +2246,7 @@
     "di quel che si piangeva con la _zanca._"
    ],
    "a": 43,
-   "s": "«zanca», v. 45."
+   "s": "«Zanca» (v. 45) è la parola di Dante per «gamba». E il buon maestro non mi staccò ancora dal suo fianco, finché non mi portò al buco di quello che piangeva così con le gambe."
   },
   {
    "id": "c19.133",
@@ -2145,7 +2259,7 @@
     "comincia’io a dir, «se puoi, fa motto»."
    ],
    "a": 46,
-   "s": "«pal», v. 47."
+   "s": "«Pal» (v. 47) è la parola di Dante per «palo». «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola»."
   },
   {
    "id": "c19.134",
@@ -2158,7 +2272,7 @@
     "tal che convien che lui e me ricuopra."
    ],
    "a": 82,
-   "s": "«laida», v. 82."
+   "s": "«Laida» (v. 82) è la parola di Dante per «brutta, sporca». … perché dopo di lui verrà, da occidente, un pastore senza legge, dalle azioni più sporche, tale che è giusto che copra lui e me."
   },
   {
    "id": "c19.135",
@@ -2171,7 +2285,7 @@
     "che da te prese il primo ricco patre!»."
    ],
    "a": 115,
-   "s": "«dote», v. 116."
+   "s": "«Dote» (v. 116) è la parola di Dante per «dono, beni». Ah, Costantino, di quanto male fu madre, non la tua conversione, ma quel dono che prese da te il primo papa ricco!"
   },
   {
    "id": "c19.136",
@@ -2221,7 +2335,17 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "I fori somigliano a quelli del battistero di Firenze. Un luogo caro finisce dentro l’Inferno.",
+    "La fiamma scivola sui piedi come su una cosa unta. È un’immagine da cucina, o da candela.",
+    "Un papa è piantato in terra come un palo. Di lui resta un oggetto.",
+    "Le cose di Dio sono spose, e chi le vende le tradisce per denaro.",
+    "La bella donna è la Chiesa, presa con l’inganno e poi maltrattata.",
+    "L’orsa e gli orsatti sono la famiglia Orsini. La borsa contiene prima il denaro, poi il papa stesso.",
+    "Sopra e sotto si sono scambiati, come nella vita di questo papa le cose di Dio e quelle del mondo.",
+    "Sulla Terra i soldi, qui lui. La borsa è la stessa.",
+    "I buoni sotto i piedi, i malvagi in alto. L’avarizia ha rovesciato il mondo, come questi papi."
+   ]
   },
   {
    "id": "c19.137",
@@ -2254,13 +2378,19 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 31. «Maestro, chi è quello che si dispera, e scalcia più degli altri suoi compagni», dissi, «e che una fiamma più rossa consuma?».",
+    "Vv. 90-91. Non so se qui fui troppo temerario, perché gli risposi proprio con questo tono: «Ah, adesso dimmi: quanto tesoro volle Nostro Signore da san Pietro, prima di mettergli le chiavi in mano? Di sicuro non chiese altro che ‘Vienimi dietro’».",
+    "V. 112. Vi siete fatti un dio d’oro e d’argento; e che differenza c’è fra voi e chi adora gli idoli, se non che loro ne pregano uno e voi cento?",
+    "V. 53. E lui gridò: «Sei già lì in piedi, sei già lì in piedi, Bonifacio? Lo scritto, dove leggo il futuro, mi ha mentito di parecchi anni».",
+    "V. 69. Se sapere chi sono ti sta così a cuore che per questo sei sceso lungo la parete, sappi che indossai il grande manto …"
+   ]
   },
   {
    "id": "c19.138",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "19-187",
    "z": [
     [
@@ -2285,7 +2415,7 @@
      94
     ]
    ],
-   "s": "Dante davanti al papa piantato a testa in giù, vv. 46-51."
+   "s": "Dante davanti al papa piantato a testa in giù, vv. 46-51. «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola». Stavo come il frate che confessa l’assassino traditore, che, quando è già infilato nella buca, lo chiama ancora perché la morte aspetti."
   },
   {
    "id": "c19.139",
@@ -2319,7 +2449,7 @@
      95
     ]
    ],
-   "s": "«Le piante erano a tutti accese intrambe», v. 25."
+   "s": "«Le piante erano a tutti accese intrambe», v. 25. A tutti erano in fiamme tutte e due le piante dei piedi; e per questo le giunture guizzavano così forte che avrebbero spezzato legacci e funi."
   },
   {
    "id": "c19.140",
@@ -2335,7 +2465,7 @@
      84
     ]
    ],
-   "s": "Parla con il papa «come ’l frate che confessa», v. 49."
+   "s": "Parla con il papa «come ’l frate che confessa», v. 49. Stavo come il frate che confessa l’assassino traditore, che, quando è già infilato nella buca, lo chiama ancora perché la morte aspetti."
   },
   {
    "id": "c19.141",
@@ -2351,7 +2481,7 @@
      86
     ]
    ],
-   "s": "Ha portato Dante fino al fondo della bolgia, vv. 43-45."
+   "s": "Ha portato Dante fino al fondo della bolgia, vv. 43-45. E il buon maestro non mi staccò ancora dal suo fianco, finché non mi portò al buco di quello che piangeva così con le gambe."
   },
   {
    "id": "c19.142",
@@ -2376,7 +2506,12 @@
      "La zuffa fra i due diavoli"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XVII, vv. 7-9. E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva.",
+    "Canto XVIII, vv. 34-39. Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà.",
+    "«Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola».",
+    "Canto XXII, vv. 136-141. … e quando il barattiere fu sparito, girò subito gli artigli contro il suo compagno, e si avvinghiò a lui sopra il fosso."
+   ]
   },
   {
    "id": "c19.143",
@@ -2405,7 +2540,13 @@
      "Canto XXII"
     ]
    ],
-   "s": "Canto XVII, gerione si posa sull’orlo del burrone. Canto XVIII, i diavoli frustano ruffiani e seduttori. Canto XIX, dante davanti al papa piantato a testa in giù. Canto XXI, i Malebranche spingono sotto un barattiere. Canto XXII, la zuffa fra i due diavoli."
+   "sp": [
+    "Gerione si posa sull’orlo del burrone, vv. 7-9.",
+    "I diavoli frustano ruffiani e seduttori, vv. 34-39.",
+    "Dante davanti al papa piantato a testa in giù, vv. 46-51.",
+    "I Malebranche spingono sotto un barattiere, vv. 52-54.",
+    "La zuffa fra i due diavoli, vv. 136-141."
+   ]
   },
   {
    "id": "c19.144",
@@ -2439,7 +2580,13 @@
      "canto XXII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva.",
+    "Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà.",
+    "«Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola».",
+    "Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto».",
+    "… e quando il barattiere fu sparito, girò subito gli artigli contro il suo compagno, e si avvinghiò a lui sopra il fosso."
+   ]
   }
  ],
  "pers": [

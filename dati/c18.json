@@ -874,7 +874,7 @@
    "l": 1,
    "q": "Venedico Caccianemico prova a nascondere il viso.",
    "a": 1,
-   "s": "«E quel frustato celar si credette / bassando ’l viso» (vv. 46-47)."
+   "s": "«E quel frustato celar si credette / bassando ’l viso» (vv. 46-47). E quel frustato credette di nascondersi abbassando il viso; ma gli servì a poco, perché dissi: «Tu che getti l’occhio a terra …»"
   },
   {
    "id": "c18.14",
@@ -898,7 +898,7 @@
    "l": 1,
    "q": "Gli adulatori sono immersi nello sterco.",
    "a": 1,
-   "s": "Dante vede «gente attuffata in uno sterco» (v. 113)."
+   "s": "Dante vede «gente attuffata in uno sterco» (v. 113). Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini."
   },
   {
    "id": "c18.17",
@@ -939,7 +939,7 @@
    "l": 1,
    "q": "Quante sono le bolge?",
    "a": 10,
-   "s": "«Distinto in dieci valli» (v. 9) è il fondo dell’ottavo cerchio."
+   "s": "«Distinto in dieci valli» (v. 9) è il fondo dell’ottavo cerchio. Lo spazio che rimane fra il pozzo e il piede dell’alta parete dura è quindi rotondo, e ha il fondo diviso in dieci valli."
   },
   {
    "id": "c18.19",
@@ -949,7 +949,8 @@
    "a": [
     "Malebolge",
     "malebolge"
-   ]
+   ],
+   "s": "Il canto comincia con «Luogo è in inferno detto Malebolge» (v. 1). La parola unisce «male» e «bolge», cioè borse, sacche. Sono dieci fossati di pietra uno dentro l’altro."
   },
   {
    "id": "c18.20",
@@ -959,7 +960,8 @@
    "a": [
     "Giasone",
     "giasone"
-   ]
+   ],
+   "s": "Virgilio lo indica al v. 86, «Quelli è Iasón». Conquistò il vello d’oro, sedusse Isifile a Lemno e la abbandonò incinta. Fece lo stesso con Medea."
   },
   {
    "id": "c18.21",
@@ -970,7 +972,8 @@
     "Taide",
     "taide",
     "Thais"
-   ]
+   ],
+   "s": "«Taïde è, la puttana che rispuose / al drudo suo» (vv. 133-134). È un personaggio dell’*Eunuco* di Terenzio, e Dante la punisce per una risposta esagerata e falsa."
   },
   {
    "id": "c18.22",
@@ -992,7 +995,8 @@
     "vv. 67-99",
     "vv. 100-126",
     "vv. 127-136"
-   ]
+   ],
+   "s": "Malebolge è un grande cerchio di pietra color del ferro, con dieci fossati concentrici collegati da ponti. Nel primo camminano in due file opposte ruffiani e seduttori, frustati da diavoli con le corna. Dante riconosce Venedico Caccianemico, un bolognese che vendette la sorella a un marchese. Virgilio gli indica Giasone, l’eroe degli Argonauti, che mantiene un aspetto da re. Nel secondo fossato gli adulatori sono immersi nello sterco, e fra loro ci sono Alessio Interminelli di Lucca e Taide."
   },
   {
    "id": "c18.23",
@@ -1039,7 +1043,8 @@
     "divenimmo",
     "dienno",
     "volto"
-   ]
+   ],
+   "s": "*Parafrasi.* E lui a me: «Lo dico malvolentieri; ma mi costringe il tuo parlare chiaro, che mi fa ricordare il mondo di una volta. Fui io a portare la Ghisolabella a fare la voglia del marchese, comunque venga raccontata la sporca storia. E non sono l’unico bolognese che piange qui; anzi, questo posto ne è così pieno che oggi non ci sono altrettante lingue che abbiano imparato …»"
   },
   {
    "id": "c18.24",
@@ -1086,7 +1091,8 @@
     "apprese",
     "pieta",
     "pieno"
-   ]
+   ],
+   "s": "*Parafrasi.* Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini. E mentre con l’occhio cerco laggiù, ne vidi uno con la testa così lorda di merda che non si capiva se fosse laico o prete. Quello mi sgridò: «Perché sei così ingordo di guardare me più degli altri sporchi?». E io a lui: «Perché, se ricordo bene …»"
   },
   {
    "id": "c18.25",
@@ -1133,7 +1139,8 @@
     "basta",
     "scossi",
     "tutti"
-   ]
+   ],
+   "s": "*Parafrasi.* Mentre camminavo, i miei occhi ne incontrarono uno; e dissi subito: «Costui l’ho già visto, non ne sono digiuno». Per questo fermai i piedi per capire chi era; e la dolce guida si fermò con me, e mi lasciò tornare un poco indietro. E quel frustato credette di nascondersi abbassando il viso; ma gli servì a poco, perché dissi: «Tu che getti l’occhio a terra …»"
   },
   {
    "id": "c18.26",
@@ -1180,7 +1187,8 @@
     "figura",
     "tondo",
     "ordigno"
-   ]
+   ],
+   "s": "*Parafrasi.* Subito dopo la guida mi disse: «Cerca di spingere lo sguardo un po’ più avanti, così che i tuoi occhi arrivino bene alla faccia di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi. È Taide, la prostituta, che al suo amante, quando le chiese ‘Ho grandi meriti presso di te?’, rispose: ‘Anzi, straordinari!’»."
   },
   {
    "id": "c18.27",
@@ -1223,7 +1231,13 @@
     "grazie"
    ],
    "a": 82,
-   "b": 90
+   "b": 90,
+   "vd": [
+    18,
+    82,
+    90
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c18.28",
@@ -1266,7 +1280,13 @@
     "brutti"
    ],
    "a": 79,
-   "b": 87
+   "b": 87,
+   "vd": [
+    18,
+    79,
+    87
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c18.29",
@@ -1291,7 +1311,14 @@
      "Con lui se ne va chi inganna in questo modo; e questo ti basti sapere della prima valle e di quelli che azzanna»."
     ]
    ],
-   "s": "I versi sono 31-33, 46-48, 49-51, 97-99."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… da un lato hanno tutti la faccia (*fronte*) verso il castello e vanno a San Pietro, dall’altra sponda vanno verso il monte.",
+    "E quel frustato credette di nascondersi (*celar*) abbassando il viso; ma gli servì a poco, perché dissi: «Tu che getti l’occhio a terra …»",
+    "… se i tratti (*le fazion*) che porti non sono falsi, tu sei Venedico Caccianemico. Ma che cosa ti porta a castighi così brucianti (*pungenti salse*)?",
+    "Con lui se ne va chi inganna in questo modo (*da tal parte*); e questo ti basti sapere della prima valle e di quelli che azzanna (*assanna*)."
+   ]
   },
   {
    "id": "c18.30",
@@ -1312,7 +1339,15 @@
     "vv. 31-33",
     "vv. 34-36"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «frustatori». La terzina dopo riprende la rima con «peccatori» e «maggiori».",
+    "Il verso centrale finisce con «volto». La terzina dopo riprende la rima con «molto» e «colto».",
+    "Il verso centrale finisce con «ponte». La terzina dopo riprende la rima con «fronte» e «monte».",
+    "Il verso centrale finisce con «Pietro». La terzina dopo riprende la rima con «tetro» e «retro».",
+    "Riprende con «tetro» e «retro» la rima lasciata dal verso centrale della terzina prima, «Pietro»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c18.31",
@@ -1379,6 +1414,13 @@
      "_come i Roman_ per l’essercito molto, / _l’anno del giubileo,_ su per lo ponte / hanno a passar la gente modo colto, (v. 28)",
      "Similitudine"
     ]
+   ],
+   "sp": [
+    "Dante conosce già quella faccia, e lo dice come se parlasse di cibo.",
+    "L’occhio sta per lo sguardo e per tutta la persona, che cerca di sparire guardando in basso.",
+    "«Nova», «novo», «novi». Si ricomincia, e il numero delle pene cresce.",
+    "Il «gordo» resta in fondo al verso. Lo sguardo di Dante è preso per ingordigia.",
+    "I pellegrini del Giubileo del 1300 sul ponte di Castel Sant’Angelo. La folla santa serve a descrivere quella dannata."
    ]
   },
   {
@@ -1394,7 +1436,7 @@
    ],
    "a": 1,
    "im": "18-177",
-   "s": "Canto XVIII, vv. 34-39."
+   "s": "Canto XVIII, vv. 34-39. Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà."
   },
   {
    "id": "c18.36",
@@ -1409,7 +1451,7 @@
    ],
    "a": 3,
    "im": "18-181",
-   "s": "Canto XVIII, vv. 112-117."
+   "s": "Canto XVIII, vv. 112-117. Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini."
   },
   {
    "id": "c18.37",
@@ -1429,6 +1471,11 @@
      "18-183",
      "Virgilio indica Taide"
     ]
+   ],
+   "sp": [
+    "Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà.",
+    "Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini.",
+    "… di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi."
    ]
   },
   {
@@ -1529,7 +1576,20 @@
       "v"
      ]
     ]
-   }
+   },
+   "sp": [
+    "Dante sale su Gerione e pensa a quando «Icaro misero le reni / sentì spennar per la scaldata cera» (vv. 109-110). Il padre gli gridava che la strada era sbagliata, e la paura è la stessa.",
+    "Si presenta al v. 44, «Iacopo Rusticucci fui». È un politico fiorentino del Duecento. Dante aveva già chiesto di lui a Ciacco, nel canto VI.",
+    "Il canto comincia con «Luogo è in inferno detto Malebolge» (v. 1). La parola unisce «male» e «bolge», cioè borse, sacche. Sono dieci fossati di pietra uno dentro l’altro.",
+    "Niccolò III scambia Dante per lui, «se’ tu già costì ritto, Bonifazio?» (v. 53). Bonifacio morirà nel 1303, e nel 1300 del viaggio è ancora vivo. Dante gli riserva il posto in anticipo.",
+    "Dante giura «per le note / di questa comedìa» (vv. 127-128). L’aggettivo «divina» arriva dopo, con Boccaccio, e nelle edizioni a stampa dal 1555.",
+    "Al v. 7 Dante lo chiama «quella sozza imagine di froda». Ha «faccia d’uom giusto» (v. 10), corpo di serpente e una coda velenosa, come l’inganno, che si presenta bene e colpisce alla fine.",
+    "Il canto si apre con «O Simon mago, o miseri seguaci» (v. 1). Negli *Atti degli Apostoli* Simone offre denaro a Pietro per avere il potere di dare lo Spirito Santo. Da lui viene la parola «simonia».",
+    "«Ahi, Costantin, di quanto mal fu matre» (v. 115). Si credeva che Costantino avesse donato Roma al papa. Nel Quattrocento Lorenzo Valla dimostrò che il documento era falso.",
+    "«Dal collo a ciascun pendea una tasca» (v. 55), e su ogni borsa c’è lo stemma della famiglia. Dante riconosce gli usurai dai simboli, perché i volti sono irriconoscibili.",
+    "Virgilio lo indica al v. 86, «Quelli è Iasón». Conquistò il vello d’oro, sedusse Isifile a Lemno e la abbandonò incinta. Fece lo stesso con Medea.",
+    "«Io avea una corda intorno cinta» (v. 106). Virgilio la butta nel burrone per chiamare Gerione. Dante dice di aver pensato, un tempo, di prendere con quella corda la lonza."
+   ]
   },
   {
    "id": "c18.101",
@@ -1558,7 +1618,13 @@
      "Il personaggio di una commedia latina, punito per una risposta falsa"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Stanno sulla roccia, hanno le corna e colpiscono i dannati da dietro con grandi fruste. Uno di loro interrompe Venedico e lo insulta.",
+    "Abbassa il viso per non farsi riconoscere. Dante lo chiama con nome e cognome, e lui confessa di aver convinto la sorella Ghisolabella a cedere al marchese d’Este.",
+    "Cammina nella fila opposta, alto, senza una lacrima. Conserva un aspetto da re.",
+    "Ha la testa così sporca che non si capisce se sia un prete o un laico. Dante lo riconosce lo stesso, e lui si batte la fronte.",
+    "Si graffia e continua ad alzarsi e a sedersi. La sua colpa sta in una sola battuta, una lode esagerata al suo amante."
+   ]
   },
   {
    "id": "c18.102",
@@ -1595,7 +1661,15 @@
      "Taide"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Mentre camminavo, i miei occhi ne incontrarono uno; e dissi subito: «Costui l’ho già visto, non ne sono digiuno».",
+    "E lui a me: «Lo dico malvolentieri; ma mi costringe il tuo parlare chiaro, che mi fa ricordare il mondo di una volta».",
+    "Mentre parlava così, un demonio lo colpì con la frusta gridando: «Muoviti, ruffiano! Da queste parti non trovi donne con cui fare soldi».",
+    "E il buon maestro, senza che lo chiedessi, mi disse: «Guarda quel grande che viene, e che per il dolore non sembra versare una lacrima …»",
+    "Quello mi sgridò: «Perché sei così ingordo di guardare me più degli altri sporchi?». E io a lui: «Perché, se ricordo bene …»",
+    "E lui allora, battendosi la zucca: «Quaggiù mi hanno sommerso le adulazioni, di cui non ebbi mai la lingua stufa».",
+    "È Taide, la prostituta, che al suo amante, quando le chiese ‘Ho grandi meriti presso di te?’, rispose: ‘Anzi, straordinari!’."
+   ]
   },
   {
    "id": "c18.103",
@@ -1632,7 +1706,15 @@
      "amante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«tutto di pietra di color ferrigno». C’è nell’Inferno un luogo di nome Malebolge, interamente di pietra e del colore del ferro, come la parete rotonda che gli gira intorno.",
+    "«Quel cinghio che rimane adunque è tondo». Lo spazio che rimane fra il pozzo e il piede dell’alta parete dura è quindi rotondo, e ha il fondo diviso in dieci valli.",
+    "«vidi demon cornuti con gran ferze». Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà.",
+    "«de la sua scurïada, e disse: ‘Via’». Mentre parlava così, un demonio lo colpì con la frusta gridando: «Muoviti, ruffiano! Da queste parti non trovi donne con cui fare soldi».",
+    "«Già eravam là ’ve lo stretto calle». Eravamo già là dove lo stretto passaggio si incrocia con il secondo argine, e ne fa la spalla di un altro arco.",
+    "«Ed elli allor, battendosi la zucca». E lui allora, battendosi la zucca: «Quaggiù mi hanno sommerso le adulazioni, di cui non ebbi mai la lingua stufa».",
+    "«al drudo suo quando disse ‘Ho io grazie». È Taide, la prostituta, che al suo amante, quando le chiese ‘Ho grandi meriti presso di te?’, rispose: ‘Anzi, straordinari!’."
+   ]
   },
   {
    "id": "c18.104",
@@ -1661,7 +1743,15 @@
      "È Taide, la prostituta, che al suo amante, quando le chiese ‘Ho grandi meriti presso di te?’, rispose: ‘Anzi, straordinari!’."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Proprio in mezzo (*Nel dritto mezzo*) a quel campo malvagio (*maligno*) si apre nel vuoto (*vaneggia*) un pozzo molto largo e profondo, di cui dirò a suo tempo (*suo loco*) com’è fatto (*l’ordigno*).",
+    "Raggiunsi di nuovo (*mi raggiunsi*) la mia scorta; poi, dopo pochi passi, arrivammo (*divenimmo*) là dove un ponte di pietra usciva dalla parete.",
+    "Da lì (*Quindi*) sentimmo gente che mugola (*si nicchia*) nell’altra bolgia, e che soffia (*scuffa*) con il muso, e si picchia da sola con le mani aperte (*palme*).",
+    "… di quella donnaccia (*fante*) lurida (*sozza*) e spettinata (*scapigliata*), che laggiù si graffia con le unghie merdose, e un momento si accovaccia (*s’accoscia*), un momento sta in piedi.",
+    "È Taide, la prostituta (*puttana*), che al suo amante (*drudo*), quando le chiese ‘Ho grandi meriti (*grazie*) presso (*apo*) di te?’, rispose: ‘Anzi, straordinari (*maravigliose*)!’."
+   ]
   },
   {
    "id": "c18.105",
@@ -1690,7 +1780,15 @@
      "Passò per l’isola di Lemno dopo che le donne, audaci e spietate, avevano messo a morte tutti i loro maschi."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "C’è nell’Inferno un luogo di nome Malebolge, interamente di pietra e del colore del ferro (*color ferrigno*), come la parete rotonda (*cerchia*) che gli gira intorno (*dintorno il volge*).",
+    "In questo luogo ci trovammo, scossi giù (*scossi*) dalla schiena di Gerione; e il poeta andò verso sinistra, e io gli camminai dietro (*dietro mi mossi*).",
+    "Per questo fermai (*affissi*) i piedi per capire chi era (*figurarlo*); e la dolce guida si fermò con me (*meco si ristette*), e mi lasciò (*assentio*) tornare un poco indietro (*in dietro gissi*).",
+    "Dal vecchio ponte guardavamo la fila (*traccia*) che veniva verso di noi dall’altro lato (*banda*), e che la frusta caccia avanti (*scaccia*) allo stesso modo.",
+    "Passò per l’isola di Lemno dopo che le donne, audaci (*ardite*) e spietate, avevano messo a morte (*a morte dienno*) tutti i loro maschi."
+   ]
   },
   {
    "id": "c18.106",
@@ -1723,7 +1821,14 @@
      "«Qua giù m’hanno sommerso le lusinghe"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "E quel frustato credette di nascondersi abbassando il viso; ma gli servì a poco, perché dissi: «Tu che getti l’occhio a terra …»",
+    "E lui a me: «Lo dico malvolentieri; ma mi costringe il tuo parlare chiaro, che mi fa ricordare il mondo di una volta».",
+    "… a dire ‘sipa’ fra la Savena e il Reno; e se ne vuoi una prova, richiamati alla mente il nostro animo avaro.",
+    "Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini.",
+    "… ti ho già visto con i capelli asciutti, e sei Alessio Interminei di Lucca: perciò ti osservo più di tutti gli altri.",
+    "E lui allora, battendosi la zucca: «Quaggiù mi hanno sommerso le adulazioni, di cui non ebbi mai la lingua stufa»."
+   ]
   },
   {
    "id": "c18.107",
@@ -1756,7 +1861,15 @@
      "La roccia di Malebolge è grigia come il ferro, e la parete che la circonda è uguale"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "La stessa parola torna a breve distanza in una forma diversa, per esempio con un altro tempo del verbo o un altro numero.",
+    "La parte sta per il tutto, o il tutto per la parte. Vale anche per il singolare al posto del plurale.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Un paragone esplicito fra due cose che hanno qualcosa in comune."
+   ]
   },
   {
    "id": "c18.108",
@@ -1779,7 +1892,7 @@
     "vv. 112-114",
     "vv. 127-135"
    ],
-   "s": ""
+   "s": "Malebolge è un grande cerchio di pietra color del ferro, con dieci fossati concentrici collegati da ponti. Nel primo camminano in due file opposte ruffiani e seduttori, frustati da diavoli con le corna. Dante riconosce Venedico Caccianemico, un bolognese che vendette la sorella a un marchese. Virgilio gli indica Giasone, l’eroe degli Argonauti, che mantiene un aspetto da re. Nel secondo fossato gli adulatori sono immersi nello sterco, e fra loro ci sono Alessio Interminelli di Lucca e Taide."
   },
   {
    "id": "c18.109",
@@ -1798,7 +1911,12 @@
     "vv. 115-126",
     "vv. 133-135"
    ],
-   "s": ""
+   "sp": [
+    "«Mentr’io andava, li occhi miei in uno».",
+    "«E ’l buon maestro, sanza mia dimanda».",
+    "«E mentre ch’io là giù con l’occhio cerco».",
+    "«Taïde è, la puttana che rispuose»."
+   ]
   },
   {
    "id": "c18.110",
@@ -1819,7 +1937,13 @@
     "v. 115",
     "v. 127"
    ],
-   "s": ""
+   "sp": [
+    "I guardiani cornuti della prima bolgia.",
+    "Il bolognese che vendette la sorella.",
+    "L’eroe del Vello d’oro, seduttore di Isifile e Medea.",
+    "L’adulatore di Lucca immerso nello sterco.",
+    "Il personaggio di una commedia latina, punito per una risposta falsa."
+   ]
   },
   {
    "id": "c18.111",
@@ -1842,7 +1966,14 @@
     "vv. 118-119",
     "vv. 125-126"
    ],
-   "s": ""
+   "sp": [
+    "Mentre camminavo, i miei occhi ne incontrarono uno; e dissi subito: «Costui l’ho già visto, non ne sono digiuno».",
+    "E lui a me: «Lo dico malvolentieri; ma mi costringe il tuo parlare chiaro, che mi fa ricordare il mondo di una volta».",
+    "Mentre parlava così, un demonio lo colpì con la frusta gridando: «Muoviti, ruffiano! Da queste parti non trovi donne con cui fare soldi».",
+    "E il buon maestro, senza che lo chiedessi, mi disse: «Guarda quel grande che viene, e che per il dolore non sembra versare una lacrima …»",
+    "Quello mi sgridò: «Perché sei così ingordo di guardare me più degli altri sporchi?». E io a lui: «Perché, se ricordo bene …»",
+    "E lui allora, battendosi la zucca: «Quaggiù mi hanno sommerso le adulazioni, di cui non ebbi mai la lingua stufa»."
+   ]
   },
   {
    "id": "c18.112",
@@ -1862,7 +1993,7 @@
     "v. 55"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «dico» e «antico». Il secondo finisce con «favella» e prepara la rima della terzina dopo, «Ghisolabella». E lui a me: «Lo dico malvolentieri; ma mi costringe il tuo parlare chiaro, che mi fa ricordare il mondo di una volta. Fui io a portare la Ghisolabella a fare la voglia del marchese, comunque venga raccontata la sporca storia»."
   },
   {
    "id": "c18.113",
@@ -1886,7 +2017,7 @@
     "v. 132"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «pinghe» e «attinghe». Il secondo finisce con «avante» e prepara la rima della terzina dopo, «fante» e «stante». Subito dopo la guida mi disse: «Cerca di spingere lo sguardo un po’ più avanti, così che i tuoi occhi arrivino bene alla faccia di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi»."
   },
   {
    "id": "c18.114",
@@ -2091,7 +2222,7 @@
     "come la cerchia che dintorno il volge."
    ],
    "a": 1,
-   "s": "«ferrigno», v. 2."
+   "s": "«Ferrigno» (v. 2) è la parola di Dante per «color del ferro». C’è nell’Inferno un luogo di nome Malebolge, interamente di pietra e del colore del ferro, come la parete rotonda che gli gira intorno."
   },
   {
    "id": "c18.130",
@@ -2104,7 +2235,7 @@
     "e ha distinto in dieci valli il fondo."
    ],
    "a": 7,
-   "s": "«cinghio», v. 7."
+   "s": "«Cinghio» (v. 7) è la parola di Dante per «cerchio, fascia». Lo spazio che rimane fra il pozzo e il piede dell’alta parete dura è quindi rotondo, e ha il fondo diviso in dieci valli."
   },
   {
    "id": "c18.131",
@@ -2117,7 +2248,7 @@
     "che li battien crudelmente di retro."
    ],
    "a": 34,
-   "s": "«ferze», v. 35."
+   "s": "«Ferze» (v. 35) è la parola di Dante per «fruste». Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà."
   },
   {
    "id": "c18.132",
@@ -2130,7 +2261,7 @@
     "ruffian! qui non son femmine da conio»."
    ],
    "a": 64,
-   "s": "«scurïada», v. 65."
+   "s": "«Scurïada» (v. 65) è la parola di Dante per «frusta di cuoio». Mentre parlava così, un demonio lo colpì con la frusta gridando: «Muoviti, ruffiano! Da queste parti non trovi donne con cui fare soldi»."
   },
   {
    "id": "c18.133",
@@ -2143,7 +2274,7 @@
     "e fa di quello ad un altr’arco spalle."
    ],
    "a": 100,
-   "s": "«calle», v. 100."
+   "s": "«Calle» (v. 100) è la parola di Dante per «sentiero». Eravamo già là dove lo stretto passaggio si incrocia con il secondo argine, e ne fa la spalla di un altro arco."
   },
   {
    "id": "c18.134",
@@ -2156,7 +2287,7 @@
     "ond’io non ebbi mai la lingua stucca»."
    ],
    "a": 124,
-   "s": "«zucca», v. 124."
+   "s": "«Zucca» (v. 124) è la parola di Dante per «testa». E lui allora, battendosi la zucca: «Quaggiù mi hanno sommerso le adulazioni, di cui non ebbi mai la lingua stufa»."
   },
   {
    "id": "c18.135",
@@ -2202,13 +2333,22 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Dante conosce già quella faccia, e lo dice come se parlasse di cibo.",
+    "«Salse» allude forse a una fossa vicino a Bologna dove si gettavano i corpi dei condannati. Il condimento è il castigo.",
+    "La bolgia afferra i dannati con le zanne, come una bestia.",
+    "La roccia di Malebolge è grigia come il ferro, e la parete che la circonda è uguale.",
+    "I fossati intorno a un castello aiutano a immaginare le dieci fosse. Malebolge è una fortezza rovesciata.",
+    "I pellegrini del Giubileo del 1300 sul ponte di Castel Sant’Angelo. La folla santa serve a descrivere quella dannata.",
+    "Lo sterco cancella le differenze fra le persone, anche quella fra chierici e laici.",
+    "Su e giù senza pace. Il corpo di Taide non trova una posizione."
+   ]
   },
   {
    "id": "c18.136",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "18-177",
    "z": [
     [
@@ -2233,13 +2373,13 @@
      28
     ]
    ],
-   "s": "I diavoli frustano ruffiani e seduttori, vv. 34-39."
+   "s": "I diavoli frustano ruffiani e seduttori, vv. 34-39. Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà. Ah, come facevano alzare loro i talloni fin dai primi colpi! Ormai nessuno aspettava i secondi né i terzi."
   },
   {
    "id": "c18.137",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "18-181",
    "z": [
     [
@@ -2264,13 +2404,13 @@
      66
     ]
    ],
-   "s": "La fossa degli adulatori, vv. 112-117."
+   "s": "La fossa degli adulatori, vv. 112-117. Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini. E mentre con l’occhio cerco laggiù, ne vidi uno con la testa così lorda di merda che non si capiva se fosse laico o prete."
   },
   {
    "id": "c18.138",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "18-183",
    "z": [
     [
@@ -2295,7 +2435,7 @@
      61
     ]
    ],
-   "s": "Virgilio indica Taide, vv. 130-132."
+   "s": "Virgilio indica Taide, vv. 130-132. … di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi."
   },
   {
    "id": "c18.139",
@@ -2311,7 +2451,7 @@
      100
     ]
    ],
-   "s": "Vv. 130-132, Virgilio la indica a Dante."
+   "s": "Vv. 130-132, Virgilio la indica a Dante. … di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi."
   },
   {
    "id": "c18.140",
@@ -2339,7 +2479,7 @@
      66
     ]
    ],
-   "s": "«Demon cornuti con gran ferze», v. 35."
+   "s": "«Demon cornuti con gran ferze», v. 35. Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà."
   },
   {
    "id": "c18.141",
@@ -2355,7 +2495,7 @@
      33
     ]
    ],
-   "s": "Guardano dall’alto del ponte, vv. 109-112."
+   "s": "Guardano dall’alto del ponte, vv. 109-112. Il fondo è così infossato che nessun posto basta per vederlo, se non si sale sulla schiena dell’arco, dove il ponte sta più in alto. Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini."
   },
   {
    "id": "c18.142",
@@ -2370,7 +2510,7 @@
     "I Malebranche spingono sotto un barattiere"
    ],
    "a": 0,
-   "s": "Virgilio indica Taide, vv. 130-132."
+   "s": "Canto XVIII, vv. 130-132. … di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi."
   },
   {
    "id": "c18.143",
@@ -2399,7 +2539,13 @@
      "Canto XXI"
     ]
    ],
-   "s": "Canto XV, dante riconosce Brunetto Latini. Canto XVII, il volo in groppa a Gerione. Canto XVIII, i diavoli frustano ruffiani e seduttori. Canto XIX, dante davanti al papa piantato a testa in giù. Canto XXI, i Malebranche spingono sotto un barattiere."
+   "sp": [
+    "Dante riconosce Brunetto Latini, vv. 28-30.",
+    "Il volo in groppa a Gerione, vv. 115-117.",
+    "I diavoli frustano ruffiani e seduttori, vv. 34-39.",
+    "Dante davanti al papa piantato a testa in giù, vv. 46-51.",
+    "I Malebranche spingono sotto un barattiere, vv. 52-54."
+   ]
   },
   {
    "id": "c18.144",
@@ -2433,7 +2579,13 @@
      "canto XXI"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?».",
+    "Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto.",
+    "Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà.",
+    "«Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola».",
+    "Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto»."
+   ]
   },
   {
    "id": "c18.145",
@@ -2454,7 +2606,11 @@
      "«di quella sozza e scapigliata fante»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "I diavoli frustano ruffiani e seduttori. Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà.",
+    "La fossa degli adulatori. Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini.",
+    "Virgilio indica Taide. … di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi."
+   ]
   },
   {
    "id": "c18.146",
@@ -2478,7 +2634,11 @@
      "vv. 130-132"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà.",
+    "Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini.",
+    "… di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi."
+   ]
   }
  ],
  "pers": [

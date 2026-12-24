@@ -1171,7 +1171,7 @@
    "l": 1,
    "q": "Le torri di Dite sono rosse per il fuoco eterno che le scalda.",
    "a": 1,
-   "s": "Lo spiega Virgilio ai vv. 73-75."
+   "s": "Lo spiega Virgilio ai vv. 73-75. … dal fuoco. E lui mi disse: «Le fa apparire rosse il fuoco eterno che le arroventa da dentro, come vedi in questo basso Inferno»."
   },
   {
    "id": "c08.17",
@@ -1218,7 +1218,8 @@
    "a": [
     "Flegiàs",
     "flegias"
-   ]
+   ],
+   "s": "Virgilio lo chiama due volte per nome, «Flegïàs, Flegïàs, tu gridi a vòto» (v. 19). Nel mito Flegias incendiò il tempio di Apollo per vendicare la figlia, e l’ira gli assegna questa palude."
   },
   {
    "id": "c08.20",
@@ -1228,7 +1229,8 @@
    "a": [
     "Dite",
     "dite"
-   ]
+   ],
+   "s": "Virgilio la nomina al v. 68, «la città c’ha nome Dite». Dentro le sue mura comincia il basso Inferno, con gli eretici, i violenti, i fraudolenti e i traditori."
   },
   {
    "id": "c08.21",
@@ -1238,7 +1240,8 @@
    "a": [
     "Filippo",
     "filippo"
-   ]
+   ],
+   "s": "Gli altri dannati gridano «A Filippo Argenti!» (v. 61). Era un cavaliere fiorentino della famiglia degli Adimari, noto per la superbia e per gli scatti d’ira."
   },
   {
    "id": "c08.22",
@@ -1264,7 +1267,8 @@
     "vv. 82-102",
     "vv. 103-117",
     "vv. 118-130"
-   ]
+   ],
+   "s": "Flegiàs traghetta Dante e Virgilio attraverso lo Stige. Dal fango esce Filippo Argenti, un fiorentino arrogante, e fra lui e Dante scoppia un litigio. Virgilio lo respinge e abbraccia il suo allievo, e poco dopo gli altri dannati si avventano su Filippo. I due arrivano davanti alla città di Dite, rossa di fuoco. Più di mille diavoli impediscono il passaggio. Virgilio va a parlare con loro e si vede chiudere la porta in faccia. Dante ha paura, e Virgilio lo rassicura, perché sta arrivando qualcuno."
   },
   {
    "id": "c08.23",
@@ -1311,7 +1315,8 @@
     "onde",
     "cani",
     "brutto"
-   ]
+   ],
+   "s": "*Parafrasi.* Poi mi mise le braccia attorno al collo, mi baciò sul viso e disse: «Anima che sai sdegnarti, benedetta la donna che ti portò in grembo! Quello, da vivo, era un uomo pieno d’orgoglio; di buono non c’è niente che abbellisca il suo ricordo, e per questo la sua ombra è qui furiosa. Quanti lassù si credono grandi re, e qui staranno come maiali nella melma, lasciando di sé un disprezzo orribile!»."
   },
   {
    "id": "c08.24",
@@ -1358,7 +1363,8 @@
     "rimango",
     "ricorse",
     "rimase"
-   ]
+   ],
+   "s": "*Parafrasi.* Quei nostri nemici sbatterono le porte in faccia al mio signore, che rimase fuori e tornò verso di me a passi lenti. Teneva gli occhi bassi e le ciglia senza più traccia di sicurezza, e diceva fra i sospiri: «Guarda chi mi ha vietato le case del dolore!». E a me disse: «Anche se mi arrabbio, tu non spaventarti, perché vincerò la prova, chiunque là dentro si dia da fare per impedirlo»."
   },
   {
    "id": "c08.25",
@@ -1402,7 +1408,8 @@
     "porte",
     "ascolta",
     "rimase"
-   ]
+   ],
+   "s": "*Parafrasi.* Riprendo il racconto e dico che, molto prima di arrivare ai piedi dell’alta torre, i nostri occhi salirono fino alla sua cima per via di due piccole fiamme che vedemmo accendere lassù, e di un’altra che rispondeva al segnale da così lontano che l’occhio la coglieva a fatica."
   },
   {
    "id": "c08.26",
@@ -1446,7 +1453,8 @@
     "dispregi",
     "genti",
     "sette"
-   ]
+   ],
+   "s": "*Parafrasi.* Allora mi girai verso quel mare di ogni sapienza e chiesi: «Che cosa dice questo fuoco? E che cosa risponde quell’altro? E chi li ha accesi?». E lui a me: «Sulle onde sporche puoi già intravedere quello che stiamo aspettando, se i vapori del pantano non te lo coprono»."
   },
   {
    "id": "c08.27",
@@ -1489,7 +1497,13 @@
     "tòrre"
    ],
    "a": 46,
-   "b": 54
+   "b": 54,
+   "vd": [
+    8,
+    46,
+    54
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c08.28",
@@ -1528,7 +1542,13 @@
     "piovuti"
    ],
    "a": 37,
-   "b": 45
+   "b": 45,
+   "vd": [
+    8,
+    37,
+    45
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c08.29",
@@ -1553,7 +1573,14 @@
      "Quei nostri nemici sbatterono le porte in faccia al mio signore, che rimase fuori e tornò verso di me a passi lenti."
     ]
    ],
-   "s": "I versi sono 37-39, 64-66, 73-75, 115-117."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E io a lui: «Resta, spirito maledetto, con il tuo pianto e il tuo lutto; perché ti riconosco, anche se sei tutto imbrattato (*lordo*)».",
+    "Lì lo lasciammo, e di lui non dico altro (*più non ne narro*); ma un suono di pianto (*duolo*) mi arrivò alle orecchie, e per questo spalanco (*sbarro*) gli occhi, attento (*intento*), davanti a me.",
+    "… dal fuoco. E lui mi disse: «Le fa apparire rosse il fuoco eterno che le arroventa da dentro (*l’affoca*), come vedi in questo basso Inferno».",
+    "Quei nostri nemici (*avversari*) sbatterono le porte in faccia al mio signore, che rimase fuori e tornò verso di me a passi lenti (*rari*)."
+   ]
   },
   {
    "id": "c08.30",
@@ -1574,7 +1601,15 @@
     "vv. 49-51",
     "vv. 52-54"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «sospinse». La terzina dopo riprende la rima con «cinse» e «s’incinse».",
+    "Il verso centrale finisce con «sdegnosa». La terzina dopo riprende la rima con «orgogliosa» e «furïosa».",
+    "Il verso centrale finisce con «fregi». La terzina dopo riprende la rima con «regi» e «dispregi».",
+    "Il verso centrale finisce con «brago». La terzina dopo riprende la rima con «vago» e «lago».",
+    "Riprende con «vago» e «lago» la rima lasciata dal verso centrale della terzina prima, «brago»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c08.31",
@@ -1639,6 +1674,13 @@
      "dissi: «Questo che dice? e _che risponde_ / _quell’altro foco?_ e chi son quei che ’l fenno?». (v. 8)",
      "Enjambement"
     ]
+   ],
+   "sp": [
+    "Dante riprende il verbo di Filippo e glielo rimanda contro.",
+    "Flegiàs è come chi scopre di essere stato ingannato e deve tenersi la rabbia.",
+    "Il botta e risposta è rapido, come in un litigio per strada.",
+    "Le porte chiuse in faccia a Virgilio mostrano che la ragione da sola non basta contro il male.",
+    "La domanda corre oltre il verso, come lo sguardo che passa da una fiamma all’altra."
    ]
   },
   {
@@ -1654,7 +1696,7 @@
    ],
    "a": 1,
    "im": "08-087",
-   "s": "Canto VIII, vv. 28-30."
+   "s": "Canto VIII, vv. 28-30. Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri."
   },
   {
    "id": "c08.36",
@@ -1669,13 +1711,13 @@
    ],
    "a": 2,
    "im": "08-089",
-   "s": "Canto VIII, vv. 40-42."
+   "s": "Canto VIII, vv. 40-42. Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!»."
   },
   {
    "id": "c08.37",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "08-089",
    "z": [
     [
@@ -1700,7 +1742,7 @@
      70
     ]
    ],
-   "s": "Virgilio respinge Filippo Argenti, vv. 40-42."
+   "s": "Virgilio respinge Filippo Argenti, vv. 40-42. Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!»."
   },
   {
    "id": "c08.38",
@@ -1716,13 +1758,13 @@
      71
     ]
    ],
-   "s": "Filippo Argenti. Virgilio respinge Filippo Argenti, vv. 40-42."
+   "s": "Filippo Argenti. Virgilio respinge Filippo Argenti, vv. 40-42. Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!»."
   },
   {
    "id": "c08.39",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "08-093",
    "z": [
     [
@@ -1754,7 +1796,7 @@
      85
     ]
    ],
-   "s": "Virgilio va a trattare con i diavoli di Dite, vv. 112-114."
+   "s": "Virgilio va a trattare con i diavoli di Dite, vv. 112-114. Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
   },
   {
    "id": "c08.40",
@@ -1770,7 +1812,7 @@
      67
     ]
    ],
-   "s": "Virgilio. Virgilio va a trattare con i diavoli di Dite, vv. 112-114."
+   "s": "Virgilio. Virgilio va a trattare con i diavoli di Dite, vv. 112-114. Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
   },
   {
    "id": "c08.41",
@@ -1790,6 +1832,11 @@
      "08-093",
      "Virgilio va a trattare con i diavoli di Dite"
     ]
+   ],
+   "sp": [
+    "Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri.",
+    "Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
    ]
   },
   {
@@ -1815,7 +1862,12 @@
      "La guida che per la prima volta viene respinta"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Attraversa la palude veloce come una freccia, convinto di aver catturato un’anima. Quando scopre l’errore si rode dalla rabbia, poi porta i due poeti sull’altra riva.",
+    "Si alza davanti alla barca coperto di fango e chiede a Dante chi sia. Quando capisce di essere stato riconosciuto cerca di afferrare la barca.",
+    "Sono più di mille, stanno sulle porte della città e protestano contro il vivo che vuole entrare. Accettano di parlare con Virgilio, poi gli chiudono le porte in faccia.",
+    "Abbraccia Dante, lo loda, lo difende. Poi tratta con i diavoli, fallisce e torna indietro a passi lenti, con gli occhi bassi."
+   ]
   },
   {
    "id": "c08.102",
@@ -1852,7 +1904,15 @@
      "Virgilio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… che in quel momento vidi avvicinarsi a noi sull’acqua, guidata da un solo barcaiolo, che gridava: «Sei arrivata, finalmente, anima malvagia!».",
+    "Mentre correvamo su quel canale fermo, mi si mise davanti uno tutto infangato, e disse: «Chi sei tu, che arrivi prima della tua ora?».",
+    "E io a lui: «Se vengo, non mi fermo; ma tu chi sei, che ti sei ridotto così sporco?». Rispose: «Lo vedi, sono uno che piange».",
+    "E io a lui: «Se vengo, non mi fermo; ma tu chi sei, che ti sei ridotto così sporco?». Rispose: «Lo vedi, sono uno che piange».",
+    "Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "Sulle porte vidi più di mille diavoli caduti dal cielo, che dicevano con rabbia: «Chi è questo che, senza essere morto, va in giro per il regno dei morti?». E il mio saggio maestro fece segno di voler parlare con loro in disparte.",
+    "E quel signore che mi aveva portato fin lì mi disse: «Non avere paura, perché nessuno può toglierci questo passaggio: ce l’ha dato uno così grande»."
+   ]
   },
   {
    "id": "c08.103",
@@ -1889,7 +1949,15 @@
      "serratura"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Corda non pinse mai da sé saetta». Nessuna corda d’arco lanciò mai una freccia che volasse nell’aria veloce quanto la piccola barca …",
+    "«che gridava: ‘Or se’ giunta, anima fella!’». … che in quel momento vidi avvicinarsi a noi sull’acqua, guidata da un solo barcaiolo, che gridava: «Sei arrivata, finalmente, anima malvagia!».",
+    "«Mentre noi corravam la morta gora». Mentre correvamo su quel canale fermo, mi si mise davanti uno tutto infangato, e disse: «Chi sei tu, che arrivi prima della tua ora?».",
+    "«che qui staranno come porci in brago». Quanti lassù si credono grandi re, e qui staranno come maiali nella melma, lasciando di sé un disprezzo orribile!",
+    "«là entro certe ne la valle cerno». E io: «Maestro, vedo già con chiarezza, là nella valle, le sue torri simili a moschee, rosse come se fossero uscite …»",
+    "«ma ei non stette là con essi guari». Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara.",
+    "«la qual sanza serrame ancor si trova». Questa loro arroganza non è una novità: l’hanno già usata davanti a una porta meno nascosta, che da allora si trova senza serratura."
+   ]
   },
   {
    "id": "c08.104",
@@ -1918,7 +1986,15 @@
      "Rifaccia da solo la sua strada da pazzo: ci provi, se ne è capace; perché tu, che gli hai fatto da guida in un paese così buio, resterai qui»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Come chi viene a sapere che gli è stato fatto un grande inganno e se ne affligge (*se ne rammarca*), così diventò Flegiàs, con la rabbia trattenuta dentro (*accolta*).",
+    "Virgilio scese per primo nella barca, e dopo di lui ci salii anch’io; e la barca sembrò avere un carico solo quando ci fui dentro io.",
+    "Poco dopo vidi la gente del fango fare di lui un tale strazio che ancora oggi ne lodo e ne ringrazio Dio.",
+    "Arrivammo infine (*pur*) dentro i fossati profondi (*alte fosse*) che proteggono (*vallan*) quella città senza conforto (*sconsolata*): le mura mi sembravano di ferro.",
+    "Rifaccia da solo la sua strada da pazzo (*folle*): ci provi, se ne è capace; perché tu, che gli hai fatto da guida (*scorta*) in un paese così buio, resterai qui."
+   ]
   },
   {
    "id": "c08.105",
@@ -1947,7 +2023,15 @@
      "E quel signore che mi aveva portato fin lì mi disse: «Non avere paura, perché nessuno può toglierci questo passaggio: ce l’ha dato uno così grande."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "E io a lui: «Se vengo, non mi fermo (*non rimango*); ma tu chi sei, che ti sei ridotto così sporco (*brutto*)?». Rispose: «Lo vedi, sono uno che piange».",
+    "Quello, da vivo, era un uomo pieno d’orgoglio (*orgogliosa*); di buono non c’è niente che abbellisca (*fregi*) il suo ricordo, e per questo la sua ombra è qui furiosa.",
+    "Quanti lassù si credono grandi re, e qui staranno come maiali nella melma (*brago*), lasciando di sé un disprezzo (*dispregi*) orribile!",
+    "E io: «Maestro, avrei una gran voglia (*molto sarei vago*) di vederlo affondare (*attuffare*) in questa brodaglia (*broda*), prima di uscire dal lago».",
+    "E quel signore che mi aveva portato fin lì mi disse: «Non avere paura, perché nessuno può toglierci (*tòrre*) questo passaggio: ce l’ha dato uno così grande (*da tal*)»."
+   ]
   },
   {
    "id": "c08.106",
@@ -1980,7 +2064,14 @@
      "di sé lasciando orribili dispregi!»."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Riprendo il racconto e dico che, molto prima di arrivare ai piedi dell’alta torre, i nostri occhi salirono fino alla sua cima …",
+    "Riprendo il racconto e dico che, molto prima di arrivare ai piedi dell’alta torre, i nostri occhi salirono fino alla sua cima …",
+    "E lui a me: «Sulle onde sporche puoi già intravedere quello che stiamo aspettando, se i vapori del pantano non te lo coprono».",
+    "Poi mi mise le braccia attorno al collo, mi baciò sul viso e disse: «Anima che sai sdegnarti, benedetta la donna che ti portò in grembo!»",
+    "Poi mi mise le braccia attorno al collo, mi baciò sul viso e disse: «Anima che sai sdegnarti, benedetta la donna che ti portò in grembo!»",
+    "Quanti lassù si credono grandi re, e qui staranno come maiali nella melma, lasciando di sé un disprezzo orribile!"
+   ]
   },
   {
    "id": "c08.107",
@@ -2013,7 +2104,15 @@
      "Virgilio chiama Dante anima sdegnosa, ed è un complimento"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "Si afferma una cosa negando il suo contrario, come «non è sciocco» per dire «è intelligente».",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso."
+   ]
   },
   {
    "id": "c08.108",
@@ -2036,7 +2135,7 @@
     "vv. 70-73",
     "vv. 115-117"
    ],
-   "s": ""
+   "s": "Flegiàs traghetta Dante e Virgilio attraverso lo Stige. Dal fango esce Filippo Argenti, un fiorentino arrogante, e fra lui e Dante scoppia un litigio. Virgilio lo respinge e abbraccia il suo allievo, e poco dopo gli altri dannati si avventano su Filippo. I due arrivano davanti alla città di Dite, rossa di fuoco. Più di mille diavoli impediscono il passaggio. Virgilio va a parlare con loro e si vede chiudere la porta in faccia. Dante ha paura, e Virgilio lo rassicura, perché sta arrivando qualcuno."
   },
   {
    "id": "c08.109",
@@ -2057,7 +2156,7 @@
     "vv. 41-42",
     "vv. 58-63"
    ],
-   "s": ""
+   "s": "Dante risponde alla rabbia con la rabbia, e Virgilio lo abbraccia per questo. Gli altri iracondi finiscono il lavoro, e Filippo si morde da solo."
   },
   {
    "id": "c08.110",
@@ -2076,7 +2175,12 @@
     "v. 43",
     "v. 82"
    ],
-   "s": ""
+   "sp": [
+    "Il barcaiolo iroso della palude Stigia.",
+    "Il fiorentino violento che esce dal fango.",
+    "La guida che per la prima volta viene respinta.",
+    "Gli angeli ribelli che chiudono le porte."
+   ]
   },
   {
    "id": "c08.111",
@@ -2099,7 +2203,14 @@
     "v. 42",
     "vv. 84-85"
    ],
-   "s": ""
+   "sp": [
+    "… che in quel momento vidi avvicinarsi a noi sull’acqua, guidata da un solo barcaiolo, che gridava: «Sei arrivata, finalmente, anima malvagia!».",
+    "Mentre correvamo su quel canale fermo, mi si mise davanti uno tutto infangato, e disse: «Chi sei tu, che arrivi prima della tua ora?».",
+    "E io a lui: «Se vengo, non mi fermo; ma tu chi sei, che ti sei ridotto così sporco?». Rispose: «Lo vedi, sono uno che piange».",
+    "E io a lui: «Se vengo, non mi fermo; ma tu chi sei, che ti sei ridotto così sporco?». Rispose: «Lo vedi, sono uno che piange».",
+    "Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "Sulle porte vidi più di mille diavoli caduti dal cielo, che dicevano con rabbia: «Chi è questo che, senza essere morto, va in giro per il regno dei morti?». E il mio saggio maestro fece segno di voler parlare con loro in disparte."
+   ]
   },
   {
    "id": "c08.112",
@@ -2119,7 +2230,7 @@
     "v. 46"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «cinse» e «s’incinse». Il secondo finisce con «sdegnosa» e prepara la rima della terzina dopo, «orgogliosa». Poi mi mise le braccia attorno al collo, mi baciò sul viso e disse: «Anima che sai sdegnarti, benedetta la donna che ti portò in grembo! Quello, da vivo, era un uomo pieno d’orgoglio; di buono non c’è niente che abbellisca il suo ricordo, e per questo la sua ombra è qui furiosa»."
   },
   {
    "id": "c08.113",
@@ -2143,7 +2254,7 @@
     "v. 12"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «senno» e «fenno». Il secondo finisce con «risponde» e prepara la rima della terzina dopo, «onde» e «nasconde». Allora mi girai verso quel mare di ogni sapienza e chiesi: «Che cosa dice questo fuoco? E che cosa risponde quell’altro? E chi li ha accesi?». E lui a me: «Sulle onde sporche puoi già intravedere quello che stiamo aspettando, se i vapori del pantano non te lo coprono»."
   },
   {
    "id": "c08.114",
@@ -2384,7 +2495,7 @@
     "com’io vidi una nave piccioletta"
    ],
    "a": 13,
-   "s": "«saetta», v. 13."
+   "s": "«Saetta» (v. 13) è la parola di Dante per «freccia». Nessuna corda d’arco lanciò mai una freccia che volasse nell’aria veloce quanto la piccola barca …"
   },
   {
    "id": "c08.133",
@@ -2397,7 +2508,7 @@
     "che gridava: «Or se’ giunta, anima _fella!»._"
    ],
    "a": 16,
-   "s": "«fella», v. 18."
+   "s": "«Fella» (v. 18) è la parola di Dante per «malvagia». … che in quel momento vidi avvicinarsi a noi sull’acqua, guidata da un solo barcaiolo, che gridava: «Sei arrivata, finalmente, anima malvagia!»."
   },
   {
    "id": "c08.134",
@@ -2410,7 +2521,7 @@
     "e disse: «Chi se’ tu che vieni anzi ora?»."
    ],
    "a": 31,
-   "s": "«gora», v. 31."
+   "s": "«Gora» (v. 31) è la parola di Dante per «acqua ferma». Mentre correvamo su quel canale fermo, mi si mise davanti uno tutto infangato, e disse: «Chi sei tu, che arrivi prima della tua ora?»."
   },
   {
    "id": "c08.135",
@@ -2423,7 +2534,7 @@
     "di sé lasciando orribili dispregi!»."
    ],
    "a": 49,
-   "s": "«brago», v. 50."
+   "s": "«Brago» (v. 50) è la parola di Dante per «fango». Quanti lassù si credono grandi re, e qui staranno come maiali nella melma, lasciando di sé un disprezzo orribile!"
   },
   {
    "id": "c08.136",
@@ -2436,7 +2547,7 @@
     "vermiglie come se di foco uscite"
    ],
    "a": 70,
-   "s": "«cerno», v. 71."
+   "s": "«Cerno» (v. 71) è la parola di Dante per «vedo, distinguo». E io: «Maestro, vedo già con chiarezza, là nella valle, le sue torri simili a moschee, rosse come se fossero uscite …»"
   },
   {
    "id": "c08.137",
@@ -2449,7 +2560,7 @@
     "che ciascun dentro a pruova si ricorse."
    ],
    "a": 112,
-   "s": "«guari», v. 113."
+   "s": "«Guari» (v. 113) è la parola di Dante per «molto». Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
   },
   {
    "id": "c08.138",
@@ -2499,7 +2610,17 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "La prua taglia l’acqua come una sega, perché con Dante a bordo la barca è più pesante.",
+    "I dannati sono cani, e Virgilio li tratta da cani.",
+    "Sono piovuti giù, come acqua o come sassi. Resta l’immagine di una caduta enorme.",
+    "La barca vola sull’acqua come una freccia appena scoccata.",
+    "Flegiàs è come chi scopre di essere stato ingannato e deve tenersi la rabbia.",
+    "Il paragone è brutale. Chi si crede grande affonderà come un maiale nella melma.",
+    "I re di oggi saranno porci domani. Il potere finisce nel fango.",
+    "Il sì e il no stanno vicini, nello stesso verso, e nessuno dei due vince.",
+    "Virgilio era uscito fiducioso, e le porte si chiudono contro di lui."
+   ]
   },
   {
    "id": "c08.139",
@@ -2528,13 +2649,18 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 33. Mentre correvamo su quel canale fermo, mi si mise davanti uno tutto infangato, e disse: «Chi sei tu, che arrivi prima della tua ora?».",
+    "V. 36. E io a lui: «Se vengo, non mi fermo; ma tu chi sei, che ti sei ridotto così sporco?». Rispose: «Lo vedi, sono uno che piange».",
+    "V. 42. Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "Vv. 104-105. E quel signore che mi aveva portato fin lì mi disse: «Non avere paura, perché nessuno può toglierci questo passaggio: ce l’ha dato uno così grande»."
+   ]
   },
   {
    "id": "c08.140",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "08-087",
    "z": [
     [
@@ -2559,13 +2685,13 @@
      34
     ]
    ],
-   "s": "La barca di Flegiàs attraversa lo Stige, vv. 28-30."
+   "s": "La barca di Flegiàs attraversa lo Stige, vv. 28-30. Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri."
   },
   {
    "id": "c08.141",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "08-089",
    "z": [
     [
@@ -2597,7 +2723,7 @@
      71
     ]
    ],
-   "s": "Virgilio respinge Filippo Argenti, vv. 40-42.",
+   "s": "Virgilio respinge Filippo Argenti, vv. 40-42. Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
    "p": [
     [
      59.0,
@@ -2621,7 +2747,7 @@
    "id": "c08.142",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "08-093",
    "z": [
     [
@@ -2653,7 +2779,7 @@
      54
     ]
    ],
-   "s": "Virgilio va a trattare con i diavoli di Dite, vv. 112-114."
+   "s": "Virgilio va a trattare con i diavoli di Dite, vv. 112-114. Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
   },
   {
    "id": "c08.143",
@@ -2669,7 +2795,7 @@
      73
     ]
    ],
-   "s": "Virgilio lo respinge, vv. 40-42."
+   "s": "Virgilio lo respinge, vv. 40-42. Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!»."
   },
   {
    "id": "c08.144",
@@ -2685,7 +2811,7 @@
      72
     ]
    ],
-   "s": "Scende a parlare con i diavoli, v. 112."
+   "s": "Scende a parlare con i diavoli, v. 112. Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
   },
   {
    "id": "c08.145",
@@ -2717,7 +2843,7 @@
      32
     ]
    ],
-   "s": "«Le mura mi parean che ferro fosse», v. 78."
+   "s": "«Le mura mi parean che ferro fosse», v. 78. Arrivammo infine dentro i fossati profondi che proteggono quella città senza conforto: le mura mi sembravano di ferro."
   },
   {
    "id": "c08.147",
@@ -2732,7 +2858,7 @@
     "Il bacio e il libro di Lancillotto"
    ],
    "a": 0,
-   "s": "Virgilio va a trattare con i diavoli di Dite, vv. 112-114."
+   "s": "Virgilio va a trattare con i diavoli di Dite, vv. 112-114. Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
   },
   {
    "id": "c08.148",
@@ -2761,7 +2887,13 @@
      "Canto X"
     ]
    ],
-   "s": "Canto V, il bacio e il libro di Lancillotto. Canto VII, avari e prodighi spingono i massi. Canto VIII, la barca di Flegiàs attraversa lo Stige. Canto IX, le tombe infuocate degli eretici. Canto X, farinata si alza dalla tomba."
+   "sp": [
+    "Il bacio e il libro di Lancillotto, vv. 136-138.",
+    "Avari e prodighi spingono i massi, vv. 25-27.",
+    "La barca di Flegiàs attraversa lo Stige, vv. 28-30.",
+    "Le tombe infuocate degli eretici, vv. 127-129.",
+    "Farinata si alza dalla tomba, vv. 32-36."
+   ]
   },
   {
    "id": "c08.149",
@@ -2795,7 +2927,13 @@
      "canto X"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… mi baciò la bocca, tremando tutto. Un Galeotto fu il libro, e chi lo scrisse: quel giorno non leggemmo più avanti.",
+    "Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto.",
+    "Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri.",
+    "E lui a me: «Qui ci sono i capi delle eresie e i loro discepoli, setta per setta, e le tombe sono assai più affollate di quanto pensi».",
+    "E lui mi disse: «Girati! Che cosa fai? Guarda là Farinata, che si è alzato in piedi: lo vedrai tutto, dalla cintura in su»."
+   ]
   },
   {
    "id": "c08.150",
@@ -2816,7 +2954,11 @@
      "«Udir non potti quello ch’a lor porse»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "La barca di Flegiàs attraversa lo Stige. Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri.",
+    "Virgilio respinge Filippo Argenti. Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "Virgilio va a trattare con i diavoli di Dite. Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
+   ]
   },
   {
    "id": "c08.151",
@@ -2840,7 +2982,11 @@
      "vv. 112-114"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri.",
+    "Allora allungò verso la barca tutte e due le mani; ma il maestro, che se n’era accorto, lo respinse dicendo: «Via di qua, con gli altri cani!».",
+    "Non riuscii a sentire che cosa propose loro; ma non rimase a lungo con quelli, perché tutti corsero dentro facendo a gara."
+   ]
   }
  ],
  "pers": [

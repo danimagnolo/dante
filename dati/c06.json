@@ -1166,7 +1166,7 @@
    "l": 1,
    "q": "Quante gole ha Cerbero?",
    "a": 3,
-   "s": "«Con tre gole caninamente latra» (v. 14)."
+   "s": "«Con tre gole caninamente latra» (v. 14). Cerbero, bestia crudele e mostruosa, abbaia con tre gole, come un cane, sopra la gente immersa lì sotto."
   },
   {
    "id": "c06.25",
@@ -1176,7 +1176,8 @@
    "a": [
     "Cerbero",
     "cerbero"
-   ]
+   ],
+   "s": "Cerbero, «fiera crudele e diversa» (v. 13), latra con tre gole sopra i golosi e li graffia. Nel mito greco è il cane che custodisce gli Inferi."
   },
   {
    "id": "c06.26",
@@ -1186,7 +1187,8 @@
    "a": [
     "Ciacco",
     "ciacco"
-   ]
+   ],
+   "s": "Si presenta al v. 52, «Voi cittadini mi chiamaste Ciacco». È il primo fiorentino che Dante incontra nell’Inferno, e parla del futuro della città."
   },
   {
    "id": "c06.27",
@@ -1196,7 +1198,8 @@
    "a": [
     "Pluto",
     "pluto"
-   ]
+   ],
+   "s": "Il canto si chiude al v. 115, «quivi trovammo Pluto, il gran nemico». È il custode degli avari e dei prodighi, e Dante lo chiama così perché l’avidità rovina il mondo."
   },
   {
    "id": "c06.28",
@@ -1218,7 +1221,8 @@
     "vv. 58-75",
     "vv. 76-93",
     "vv. 94-115"
-   ]
+   ],
+   "s": "Dante si risveglia nel terzo cerchio, sotto una pioggia fredda e sporca che non smette mai. I golosi stanno distesi nel fango, e Cerbero, il cane a tre teste, li assorda, li graffia e li squarta. Virgilio lo calma gettandogli terra nelle bocche. Un’ombra si alza a sedere. È Ciacco, un fiorentino che predice a Dante gli scontri fra Bianchi e Neri e ne indica le cause, la superbia, l’invidia e l’avarizia. Poi ricade con la faccia nel fango, dove resterà fino al Giudizio."
   },
   {
    "id": "c06.29",
@@ -1262,7 +1266,8 @@
     "mente",
     "diversa",
     "piaggia"
-   ]
+   ],
+   "s": "*Parafrasi.* Sono nel terzo cerchio, quello della pioggia eterna, maledetta, fredda e pesante, che non cambia mai né il ritmo né la materia. Grandine grossa, acqua sporca e neve si rovesciano nell’aria buia; la terra che le riceve puzza."
   },
   {
    "id": "c06.30",
@@ -1306,7 +1311,8 @@
     "davante",
     "piante",
     "tormenti"
-   ]
+   ],
+   "s": "*Parafrasi.* E lui a me: «La tua città, così piena d’invidia che ormai il sacco trabocca, mi ebbe con sé nella vita serena. Voi concittadini mi chiamaste Ciacco: per il peccato rovinoso della gola, come vedi, mi sfinisco sotto la pioggia»."
   },
   {
    "id": "c06.31",
@@ -1350,7 +1356,8 @@
     "fermo",
     "piaggia",
     "sacco"
-   ]
+   ],
+   "s": "*Parafrasi.* Quando la mente, che si era chiusa davanti alla pena dei due cognati, tornò a funzionare, dopo che il dolore mi aveva stordito, mi vedo intorno nuovi tormenti e nuove anime tormentate, dovunque io mi muova, mi giri o guardi."
   },
   {
    "id": "c06.32",
@@ -1394,7 +1401,8 @@
     "assalita",
     "Mosca",
     "cocenti"
-   ]
+   ],
+   "s": "*Parafrasi.* Cerbero, bestia crudele e mostruosa, abbaia con tre gole, come un cane, sopra la gente immersa lì sotto. Ha gli occhi rossi, la barba unta e nera, il ventre largo e le mani con gli artigli; graffia gli spiriti, li scuoia e li squarta."
   },
   {
    "id": "c06.33",
@@ -1415,7 +1423,15 @@
     "vv. 67-69",
     "vv. 70-72"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «’nvita». La terzina dopo riprende la rima con «partita» e «assalita».",
+    "Il verso centrale finisce con «cagione». La terzina dopo riprende la rima con «tencione» e «offensione».",
+    "Il verso centrale finisce con «selvaggia». La terzina dopo riprende la rima con «caggia» e «piaggia».",
+    "Il verso centrale finisce con «sormonti». La terzina dopo riprende la rima con «fronti» e «n’aonti».",
+    "Riprende con «fronti» e «n’aonti» la rima lasciata dal verso centrale della terzina prima, «sormonti»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c06.34",
@@ -1480,6 +1496,13 @@
      "Io sono al terzo cerchio, de la _piova_ / _etterna,_ maladetta, fredda e greve; (v. 7)",
      "Enjambement"
     ]
+   ],
+   "sp": [
+    "Piacere e dolore crescono insieme, quando una creatura diventa più perfetta.",
+    "Bastano tre scintille, e i cuori prendono fuoco.",
+    "«Tormenti» e «tormentati» hanno la stessa radice. La pena e chi la subisce diventano una cosa sola.",
+    "Firenze è chiamata per la sua ferita, la divisione in due partiti.",
+    "«Etterna» arriva staccata, all’inizio del verso, e la pioggia non finisce più."
    ]
   },
   {
@@ -1508,6 +1531,13 @@
      "podesta (v. 96)",
      "potere, giudice"
     ]
+   ],
+   "sp": [
+    "Oggi «tristezza» e «triste» descrivono solo uno stato d’animo.",
+    "Oggi indica uno stato d’animo, un’ansia che opprime.",
+    "Oggi vuol dire dispiaciuto.",
+    "La parola è uscita dall’uso. Dal verbo «piaggiare» resta «piaggeria», l’adulazione servile.",
+    "Un parente della parola è «podestà», il magistrato dei comuni medievali."
    ]
   },
   {
@@ -1523,7 +1553,7 @@
    ],
    "a": 1,
    "im": "06-067",
-   "s": "Canto VI, vv. 25-27."
+   "s": "Canto VI, vv. 25-27. E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate."
   },
   {
    "id": "c06.40",
@@ -1538,13 +1568,13 @@
    ],
    "a": 1,
    "im": "06-069",
-   "s": "Canto VI, vv. 49-51."
+   "s": "Canto VI, vv. 49-51. E lui a me: «La tua città, così piena d’invidia che ormai il sacco trabocca, mi ebbe con sé nella vita serena»."
   },
   {
    "id": "c06.41",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "06-067",
    "z": [
     [
@@ -1569,7 +1599,7 @@
      92
     ]
    ],
-   "s": "Virgilio getta la terra nelle gole di Cerbero, vv. 25-27."
+   "s": "Virgilio getta la terra nelle gole di Cerbero, vv. 25-27. E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate."
   },
   {
    "id": "c06.42",
@@ -1585,7 +1615,7 @@
      92
     ]
    ],
-   "s": "Cerbero. Virgilio getta la terra nelle gole di Cerbero, vv. 25-27."
+   "s": "Cerbero. Virgilio getta la terra nelle gole di Cerbero, vv. 25-27. E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate."
   },
   {
    "id": "c06.101",
@@ -1614,7 +1644,13 @@
      "Il «gran nemico» che aspetta alla fine del canto"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Ha gli occhi rossi, la barba unta, il ventre largo e le mani con gli artigli. Graffia i dannati, li scuoia e li fa a pezzi, e abbaia così forte che vorrebbero essere sordi.",
+    "Si alza a sedere quando vede passare Dante e gli chiede se lo riconosce. È il primo fiorentino incontrato nell’Inferno, e il primo a parlare di politica.",
+    "Ciacco non ne fa il nome. Dice che la parte vincente si servirà della forza di uno che per il momento «piaggia», cioè si tiene in equilibrio fra le due.",
+    "Dante chiede di Farinata, Tegghiaio Aldobrandi, Iacopo Rusticucci, Arrigo e Mosca dei Lamberti, che si erano impegnati per il bene della città.",
+    "Compare soltanto nell’ultimo verso, sulla soglia del cerchio seguente."
+   ]
   },
   {
    "id": "c06.102",
@@ -1651,7 +1687,15 @@
      "Virgilio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Tu che sei condotto per questo inferno», mi disse, «riconoscimi, se puoi: tu sei nato prima che io morissi».",
+    "Ma dimmi chi sei, tu che sei messo in un luogo così doloroso e in una pena tale che, se un’altra è più grande, nessuna fa più ribrezzo.",
+    "Voi concittadini mi chiamaste Ciacco: per il peccato rovinoso della gola, come vedi, mi sfinisco sotto la pioggia.",
+    "Io gli risposi: «Ciacco, il tuo dolore mi pesa tanto che mi spinge a piangere; ma dimmi, se lo sai, che fine faranno …»",
+    "I giusti sono due, e nessuno li ascolta; superbia, invidia e avarizia sono le tre scintille che hanno incendiato i cuori.",
+    "E la guida mi disse: «Non si risveglierà più prima che suoni la tromba dell’angelo, quando verrà il giudice nemico …»",
+    "E lui a me: «Torna alla tua filosofia, che insegna che quanto più una cosa è perfetta, tanto più sente il bene, e allo stesso modo il dolore»."
+   ]
   },
   {
    "id": "c06.103",
@@ -1688,7 +1732,15 @@
      "potenza, autorità"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«pute la terra, che questo riceve». Grandine grossa, acqua sporca e neve si rovesciano nell’aria buia; la terra che le riceve puzza.",
+    "«Li occhi ha vermigli, la barba unta e atra». Ha gli occhi rossi, la barba unta e nera, il ventre largo e le mani con gli artigli; graffia gli spiriti, li scuoia e li squarta.",
+    "«la gittò dentro a le bramose canne». E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate.",
+    "«Noi passavam su per l’ombre che adona». Noi camminavamo sulle ombre schiacciate dalla pioggia pesante, e mettevamo i piedi sulla loro apparenza vuota, che sembra un corpo.",
+    "«fuor d’una ch’a seder si levò, ratto». Erano tutte stese a terra, tranne una, che si alzò a sedere appena ci vide passare davanti.",
+    "«E quelli a me: ‘Dopo lunga tencione’». E lui a me: «Dopo una lunga lite arriveranno al sangue, e il partito venuto dalla campagna caccerà l’altro con molti danni».",
+    "«quando verrà la nimica podesta». E la guida mi disse: «Non si risveglierà più prima che suoni la tromba dell’angelo, quando verrà il giudice nemico …»"
+   ]
   },
   {
    "id": "c06.104",
@@ -1717,7 +1769,15 @@
      "E lui a me: «Torna alla tua filosofia, che insegna che quanto più una cosa è perfetta, tanto più sente il bene, e allo stesso modo il dolore."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Cerbero, bestia crudele e mostruosa (*diversa*), abbaia con tre gole, come un cane (*caninamente*), sopra la gente immersa (*sommersa*) lì sotto.",
+    "La pioggia li fa urlare come cani; usano un fianco per riparare (*fanno … schermo*) l’altro, e si girano di continuo, quei peccatori infelici (*miseri profani*).",
+    "… così si fecero le facce sporche (*lorde*) del demonio Cerbero, che stordisce (*’ntrona*) le anime tanto che vorrebbero essere sorde.",
+    "Per molto tempo terrà la testa alta (*alte … le fronti*), schiacciando l’altro sotto pesi duri, anche se (*come che*) quello ne piange e se ne sdegna (*n’aonti*).",
+    "E lui a me: «Torna alla tua filosofia (*scïenza*), che insegna che quanto più una cosa è perfetta, tanto più sente il bene, e allo stesso modo il dolore (*doglienza*)»."
+   ]
   },
   {
    "id": "c06.105",
@@ -1746,7 +1806,15 @@
      "Anche se questa gente maledetta non arriverà mai alla vera perfezione, dopo il giudizio aspetta di essere più completa di adesso»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Poi è destino che questo cada entro tre anni (*infra tre soli*), e che l’altro vinca (*sormonti*) con l’aiuto di uno che per ora si tiene in equilibrio (*testé piaggia*).",
+    "… dimmi dove sono, e fa’ che io li ritrovi (*conosca*); ho un gran desiderio di sapere se il cielo li addolcisce (*addolcia*) o l’inferno li avvelena (*attosca*).",
+    "E lui: «Sono fra le anime più nere; colpe diverse li trascinano (*grava*) verso il fondo: se scendi abbastanza, là potrai vederli».",
+    "… e io dissi: «Maestro, questi (*esti*) tormenti cresceranno dopo la grande sentenza, oppure saranno (*fier*) più piccoli, o bruceranno come adesso (*sì cocenti*)?».",
+    "Anche se (*Tutto che*) questa gente maledetta non arriverà mai alla vera perfezione, dopo il giudizio (*di là*) aspetta di essere più completa di adesso (*di qua*)."
+   ]
   },
   {
    "id": "c06.106",
@@ -1779,7 +1847,14 @@
      "come tu vedi, a la pioggia mi fiacco."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "… mi vedo intorno nuovi tormenti e nuove anime tormentate, dovunque io mi muova, mi giri o guardi.",
+    "… mi vedo intorno nuovi tormenti e nuove anime tormentate, dovunque io mi muova, mi giri o guardi.",
+    "Cerbero, bestia crudele e mostruosa, abbaia con tre gole, come un cane, sopra la gente immersa lì sotto.",
+    "Cerbero, bestia crudele e mostruosa, abbaia con tre gole, come un cane, sopra la gente immersa lì sotto.",
+    "Ha gli occhi rossi, la barba unta e nera, il ventre largo e le mani con gli artigli; graffia gli spiriti, li scuoia e li squarta.",
+    "Voi concittadini mi chiamaste Ciacco: per il peccato rovinoso della gola, come vedi, mi sfinisco sotto la pioggia."
+   ]
   },
   {
    "id": "c06.107",
@@ -1812,7 +1887,15 @@
      "«Etterna» arriva staccata, all’inizio del verso, e la pioggia non finisce più"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "La parte sta per il tutto, o il tutto per la parte. Vale anche per il singolare al posto del plurale.",
+    "Due parole di suono quasi uguale e di significato diverso stanno vicine.",
+    "Due parole legate fra loro stanno in ordine rovesciato rispetto all’uso comune.",
+    "Una parola torna più volte, in qualunque punto della frase.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite."
+   ]
   },
   {
    "id": "c06.108",
@@ -1835,7 +1918,7 @@
     "vv. 91-93",
     "v. 115"
    ],
-   "s": ""
+   "s": "Dante si risveglia nel terzo cerchio, sotto una pioggia fredda e sporca che non smette mai. I golosi stanno distesi nel fango, e Cerbero, il cane a tre teste, li assorda, li graffia e li squarta. Virgilio lo calma gettandogli terra nelle bocche. Un’ombra si alza a sedere. È Ciacco, un fiorentino che predice a Dante gli scontri fra Bianchi e Neri e ne indica le cause, la superbia, l’invidia e l’avarizia. Poi ricade con la faccia nel fango, dove resterà fino al Giudizio."
   },
   {
    "id": "c06.109",
@@ -1856,7 +1939,7 @@
     "vv. 68-69",
     "vv. 70-72"
    ],
-   "s": ""
+   "s": "Ciacco parla nell’aprile del 1300 e annuncia fatti dei due anni seguenti. Dante scrive quando tutto è già successo, e lui stesso è fra i Bianchi cacciati."
   },
   {
    "id": "c06.110",
@@ -1877,7 +1960,13 @@
     "v. 77",
     "v. 114"
    ],
-   "s": ""
+   "sp": [
+    "Il cane a tre teste che tormenta i golosi. «Cerbero, fiera crudele e diversa».",
+    "Il goloso fiorentino che predice le sventure della città.",
+    "Il papa indicato con le parole «tal che testé piaggia».",
+    "Gli uomini politici che Dante spera di trovare in cielo.",
+    "Il «gran nemico» che aspetta alla fine del canto."
+   ]
   },
   {
    "id": "c06.111",
@@ -1900,7 +1989,14 @@
     "v. 73",
     "vv. 94-95"
    ],
-   "s": ""
+   "sp": [
+    "«Tu che sei condotto per questo inferno», mi disse, «riconoscimi, se puoi: tu sei nato prima che io morissi».",
+    "Ma dimmi chi sei, tu che sei messo in un luogo così doloroso e in una pena tale che, se un’altra è più grande, nessuna fa più ribrezzo.",
+    "Voi concittadini mi chiamaste Ciacco: per il peccato rovinoso della gola, come vedi, mi sfinisco sotto la pioggia.",
+    "Io gli risposi: «Ciacco, il tuo dolore mi pesa tanto che mi spinge a piangere; ma dimmi, se lo sai, che fine faranno …»",
+    "I giusti sono due, e nessuno li ascolta; superbia, invidia e avarizia sono le tre scintille che hanno incendiato i cuori.",
+    "E la guida mi disse: «Non si risveglierà più prima che suoni la tromba dell’angelo, quando verrà il giudice nemico …»"
+   ]
   },
   {
    "id": "c06.112",
@@ -1920,7 +2016,7 @@
     "v. 10"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «piova» e «nova». Il secondo finisce con «greve» e prepara la rima della terzina dopo, «neve». Sono nel terzo cerchio, quello della pioggia eterna, maledetta, fredda e pesante, che non cambia mai né il ritmo né la materia. Grandine grossa, acqua sporca e neve si rovesciano nell’aria buia; la terra che le riceve puzza."
   },
   {
    "id": "c06.113",
@@ -1944,7 +2040,7 @@
     "v. 18"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «diversa» e «sommersa». Il secondo finisce con «latra» e prepara la rima della terzina dopo, «atra» e «isquatra». Cerbero, bestia crudele e mostruosa, abbaia con tre gole, come un cane, sopra la gente immersa lì sotto. Ha gli occhi rossi, la barba unta e nera, il ventre largo e le mani con gli artigli; graffia gli spiriti, li scuoia e li squarta."
   },
   {
    "id": "c06.114",
@@ -2184,7 +2280,7 @@
     "_pute_ la terra, che questo riceve."
    ],
    "a": 10,
-   "s": "«pute», v. 12."
+   "s": "«Pute» (v. 12) è la parola di Dante per «puzza». Grandine grossa, acqua sporca e neve si rovesciano nell’aria buia; la terra che le riceve puzza."
   },
   {
    "id": "c06.133",
@@ -2197,7 +2293,7 @@
     "graffia li spirti ed iscoia ed isquatra."
    ],
    "a": 16,
-   "s": "«atra», v. 16."
+   "s": "«Atra» (v. 16) è la parola di Dante per «nera, sporca». Ha gli occhi rossi, la barba unta e nera, il ventre largo e le mani con gli artigli; graffia gli spiriti, li scuoia e li squarta."
   },
   {
    "id": "c06.134",
@@ -2210,7 +2306,7 @@
     "la gittò dentro a le bramose _canne._"
    ],
    "a": 25,
-   "s": "«canne», v. 27."
+   "s": "«Canne» (v. 27) è la parola di Dante per «gole». E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate."
   },
   {
    "id": "c06.135",
@@ -2223,7 +2319,7 @@
     "sovra lor vanità che par persona."
    ],
    "a": 34,
-   "s": "«adona», v. 34."
+   "s": "«Adona» (v. 34) è la parola di Dante per «schiaccia». Noi camminavamo sulle ombre schiacciate dalla pioggia pesante, e mettevamo i piedi sulla loro apparenza vuota, che sembra un corpo."
   },
   {
    "id": "c06.136",
@@ -2236,7 +2332,7 @@
     "ch’ella ci vide passarsi davante."
    ],
    "a": 37,
-   "s": "«ratto», v. 38."
+   "s": "«Ratto» (v. 38) è la parola di Dante per «subito». Erano tutte stese a terra, tranne una, che si alzò a sedere appena ci vide passare davanti."
   },
   {
    "id": "c06.137",
@@ -2249,7 +2345,7 @@
     "caccerà l’altra con molta offensione."
    ],
    "a": 64,
-   "s": "«tencione», v. 64."
+   "s": "«Tencione» (v. 64) è la parola di Dante per «lite, conflitto». E lui a me: «Dopo una lunga lite arriveranno al sangue, e il partito venuto dalla campagna caccerà l’altro con molti danni»."
   },
   {
    "id": "c06.138",
@@ -2295,7 +2391,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Il mostro del mito diventa un verme. Lucifero avrà lo stesso nome.",
+    "L’invidia riempie Firenze come grano in un sacco che non la contiene più.",
+    "Bastano tre scintille, e i cuori prendono fuoco.",
+    "Il cielo addolcisce, l’Inferno avvelena. Il verso è diviso in due metà uguali.",
+    "Lo sguardo passa da dritto a storto. Ciacco sta perdendo di nuovo la coscienza.",
+    "Piacere e dolore crescono insieme, quando una creatura diventa più perfetta.",
+    "«Novi» ripetuto dice che si ricomincia da capo. Cerchio nuovo, pena nuova.",
+    "Ciacco chiude il discorso due volte, e tace per sempre."
+   ]
   },
   {
    "id": "c06.139",
@@ -2337,13 +2442,21 @@
      2
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 41. «Tu che sei condotto per questo inferno», mi disse, «riconoscimi, se puoi: tu sei nato prima che io morissi».",
+    "V. 52. Voi concittadini mi chiamaste Ciacco: per il peccato rovinoso della gola, come vedi, mi sfinisco sotto la pioggia.",
+    "V. 73. I giusti sono due, e nessuno li ascolta; superbia, invidia e avarizia sono le tre scintille che hanno incendiato i cuori.",
+    "V. 46. Ma dimmi chi sei, tu che sei messo in un luogo così doloroso e in una pena tale che, se un’altra è più grande, nessuna fa più ribrezzo.",
+    "Vv. 58-59. Io gli risposi: «Ciacco, il tuo dolore mi pesa tanto che mi spinge a piangere; ma dimmi, se lo sai, che fine faranno …»",
+    "Vv. 94-95. E la guida mi disse: «Non si risveglierà più prima che suoni la tromba dell’angelo, quando verrà il giudice nemico …»",
+    "V. 106. E lui a me: «Torna alla tua filosofia, che insegna che quanto più una cosa è perfetta, tanto più sente il bene, e allo stesso modo il dolore»."
+   ]
   },
   {
    "id": "c06.140",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "06-067",
    "z": [
     [
@@ -2368,13 +2481,13 @@
      72
     ]
    ],
-   "s": "Virgilio getta la terra nelle gole di Cerbero, vv. 25-27."
+   "s": "Virgilio getta la terra nelle gole di Cerbero, vv. 25-27. E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate."
   },
   {
    "id": "c06.141",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "06-069",
    "z": [
     [
@@ -2399,7 +2512,7 @@
      96
     ]
    ],
-   "s": "Ciacco parla di Firenze, vv. 49-51."
+   "s": "Ciacco parla di Firenze, vv. 49-51. E lui a me: «La tua città, così piena d’invidia che ormai il sacco trabocca, mi ebbe con sé nella vita serena»."
   },
   {
    "id": "c06.142",
@@ -2415,7 +2528,7 @@
      91
     ]
    ],
-   "s": "Le tre teste si gettano sulla terra lanciata da Virgilio, vv. 25-27."
+   "s": "Le tre teste si gettano sulla terra lanciata da Virgilio, vv. 25-27. E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate."
   },
   {
    "id": "c06.143",
@@ -2431,7 +2544,7 @@
      63
     ]
    ],
-   "s": "È l’unico che si alza a sedere, v. 38."
+   "s": "È l’unico che si alza a sedere, v. 38. Erano tutte stese a terra, tranne una, che si alzò a sedere appena ci vide passare davanti."
   },
   {
    "id": "c06.144",
@@ -2447,7 +2560,7 @@
      83
     ]
    ],
-   "s": "«Con piene le pugna / la gittò dentro a le bramose canne», vv. 26-27."
+   "s": "«Con piene le pugna / la gittò dentro a le bramose canne», vv. 26-27. E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate."
   },
   {
    "id": "c06.145",
@@ -2472,7 +2585,12 @@
      "Avari e prodighi spingono i massi"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto V, vv. 4-6. Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda.",
+    "E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate.",
+    "E lui a me: «La tua città, così piena d’invidia che ormai il sacco trabocca, mi ebbe con sé nella vita serena».",
+    "Canto VII, vv. 25-27. Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto."
+   ]
   },
   {
    "id": "c06.146",
@@ -2501,7 +2619,13 @@
      "Canto VII"
     ]
    ],
-   "s": "Canto III, la porta dell’Inferno. Canto IV, la bella scola dei poeti antichi. Canto V, minosse giudica le anime. Canto VI, virgilio getta la terra nelle gole di Cerbero. Canto VII, avari e prodighi spingono i massi."
+   "sp": [
+    "La porta dell’Inferno, vv. 7-9.",
+    "La bella scola dei poeti antichi, vv. 94-96.",
+    "Minosse giudica le anime, vv. 4-6.",
+    "Virgilio getta la terra nelle gole di Cerbero, vv. 25-27.",
+    "Avari e prodighi spingono i massi, vv. 25-27."
+   ]
   },
   {
    "id": "c06.147",
@@ -2535,7 +2659,13 @@
      "canto VII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Prima di me non fu creato niente che non fosse eterno, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+    "Vidi così riunirsi la bella compagnia di quel maestro della poesia più alta, che vola sopra gli altri come un’aquila.",
+    "Lì sta Minosse, spaventoso, e ringhia: all’entrata esamina le colpe; giudica e spedisce secondo il numero di volte in cui si avvolge la coda.",
+    "E la mia guida aprì le mani, prese la terra e a pugni pieni la gettò in quelle gole affamate.",
+    "Vidi qui persone più numerose che altrove, che da una parte e dall’altra, con grandi urla, facevano rotolare pesi a forza di petto."
+   ]
   }
  ],
  "ter": [

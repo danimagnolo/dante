@@ -728,7 +728,7 @@
     "A Beatrice e a santa Lucia, che lo proteggono"
    ],
    "a": 0,
-   "s": "«Quelle donne [...] ch’aiutaro Anfïone a chiuder Tebe» (vv. 10-11)."
+   "s": "«Quelle donne [...] ch’aiutaro Anfïone a chiuder Tebe» (vv. 10-11). Ma diano un aiuto ai miei versi quelle donne che aiutarono Anfione a chiudere Tebe con le mura, così che le parole non siano diverse dai fatti."
   },
   {
    "id": "c32.3",
@@ -756,7 +756,7 @@
     "Coperto di neve fresca, in cui si affonda fino al ginocchio"
    ],
    "a": 2,
-   "s": "«Avea di vetro e non d’acqua sembiante» (v. 24)."
+   "s": "«Avea di vetro e non d’acqua sembiante» (v. 24). Allora mi girai: davanti a me, e anche sotto i piedi, c’era un lago, che per il gelo sembrava di vetro e non d’acqua."
   },
   {
    "id": "c32.5",
@@ -951,7 +951,8 @@
    "a": [
     "Cocito",
     "cocito"
-   ]
+   ],
+   "s": "«Un lago che per gelo / avea di vetro e non d’acqua sembiante» (vv. 23-24). Il nome Cocito era già stato dato nel canto XIV. Lo tengono ghiacciato le ali di Lucifero."
   },
   {
    "id": "c32.20",
@@ -961,7 +962,8 @@
    "a": [
     "Bocca degli Abati",
     "bocca"
-   ]
+   ],
+   "s": "Un vicino lo tradisce, «Che hai tu, Bocca?» (v. 106). A Montaperti, nel 1260, tagliò la mano a chi portava la bandiera della cavalleria fiorentina, e i guelfi si dispersero."
   },
   {
    "id": "c32.21",
@@ -971,7 +973,8 @@
    "a": [
     "l'Antenora",
     "antenora"
-   ]
+   ],
+   "s": "Bocca chiede «Or tu chi se’ che vai per l’Antenora» (v. 88). Il nome viene da Antenore, che nelle leggende medievali aprì Troia ai Greci."
   },
   {
    "id": "c32.22",
@@ -993,7 +996,8 @@
     "vv. 70-111",
     "vv. 112-123",
     "vv. 124-139"
-   ]
+   ],
+   "s": "Per descrivere il fondo dell’universo servirebbero rime aspre, e Dante chiede aiuto alle Muse. I traditori sono confitti in un lago ghiacciato, che sembra vetro. Nella Caina, dove stanno i traditori dei parenti, due fratelli hanno le lacrime gelate e si danno testate come montoni. Nell’Antenora, fra i traditori della patria, Dante colpisce con il piede una testa. È Bocca degli Abati, che tradì a Montaperti, e il poeta gli strappa i capelli per farlo parlare. Poi vede due dannati nella stessa buca, e uno morde la nuca dell’altro."
   },
   {
    "id": "c32.23",
@@ -1040,7 +1044,8 @@
     "rauna",
     "ancora",
     "universo"
-   ]
+   ],
+   "s": "*Parafrasi.* Allora mi girai: davanti a me, e anche sotto i piedi, c’era un lago, che per il gelo sembrava di vetro e non d’acqua. Né il Danubio in Austria, né il Don laggiù sotto il cielo freddo, coprono d’inverno la loro corrente con un velo così spesso come quello che c’era lì; se ci fosse caduto sopra il monte Tambura, o la Pania, non avrebbe fatto cric nemmeno sul bordo."
   },
   {
    "id": "c32.24",
@@ -1087,7 +1092,8 @@
     "disdegno",
     "gelo",
     "moleste"
-   ]
+   ],
+   "s": "*Parafrasi.* Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello». E lui a me: «Anche se mi strappi i capelli, non ti dirò chi sono, e non te lo mostrerò, nemmeno se mi cadi mille volte sulla testa». Avevo già i suoi capelli attorcigliati nella mano, e gliene avevo strappata più di una ciocca, mentre lui abbaiava con gli occhi abbassati …"
   },
   {
    "id": "c32.25",
@@ -1134,7 +1140,8 @@
     "manduca",
     "Pietrapana",
     "Osterlicchi"
-   ]
+   ],
+   "s": "*Parafrasi.* Quando mi fui guardato un po’ intorno, abbassai gli occhi ai miei piedi, e vidi due così stretti che avevano i capelli mescolati insieme. «Ditemi, voi che vi stringete così petto contro petto», dissi, «chi siete?». E quelli piegarono il collo; e quando ebbero alzato il viso verso di me, i loro occhi, che prima erano bagnati soltanto dentro, gocciolarono giù sulle labbra, e il gelo strinse le lacrime fra gli occhi e li richiuse."
   },
   {
    "id": "c32.26",
@@ -1181,7 +1188,8 @@
     "Caina",
     "pose",
     "secca"
-   ]
+   ],
+   "s": "*Parafrasi.* «Vattene», rispose, «e racconta quello che vuoi; ma, se esci da qua dentro, non tacere di quello che ha avuto adesso la lingua così pronta. Qui piange i soldi dei Francesi: ‘Ho visto’, potrai dire, ‘quello da Duera, là dove i peccatori stanno al fresco’. Se ti chiedessero ‘E chi altro c’era?’, hai di fianco quello dei Beccheria, a cui Firenze tagliò la gola»."
   },
   {
    "id": "c32.27",
@@ -1224,7 +1232,13 @@
     "spigolar"
    ],
    "a": 82,
-   "b": 90
+   "b": 90,
+   "vd": [
+    32,
+    82,
+    90
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c32.28",
@@ -1267,7 +1281,13 @@
     "calchi"
    ],
    "a": 70,
-   "b": 78
+   "b": 78,
+   "vd": [
+    32,
+    70,
+    78
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c32.29",
@@ -1292,7 +1312,14 @@
      "«Ormai», dissi, «non voglio più che parli, traditore malvagio; a tua vergogna porterò di te notizie vere»."
     ]
    ],
-   "s": "I versi sono 19-21, 64-66, 70-72, 109-111."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… sentii dirmi (*dicere udi’mi*): «Attento a come cammini (*passi*): va’ in modo da non pestare (*calchi*) con i piedi le teste dei poveri fratelli infelici (*lassi*)».",
+    "… con la testa, così che non vedo più in là, e che si chiamò Sassolo Mascheroni; se sei toscano, ormai sai bene chi fu.",
+    "Poi vidi mille visi fatti lividi (*cagnazzi*) dal freddo; per questo mi vengono i brividi (*riprezzo*), e mi verranno sempre, davanti agli stagni (*guazzi*) gelati.",
+    "«Ormai», dissi, «non voglio più che parli (*favelle*), traditore malvagio; a tua vergogna (*onta*) porterò di te notizie vere»."
+   ]
   },
   {
    "id": "c32.30",
@@ -1313,7 +1340,15 @@
     "vv. 79-81",
     "vv. 82-84"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «riprezzo». La terzina dopo riprende la rima con «mezzo» e «rezzo».",
+    "Il verso centrale finisce con «rauna». La terzina dopo riprende la rima con «fortuna» e «una».",
+    "Il verso centrale finisce con «teste». La terzina dopo riprende la rima con «peste» e «moleste».",
+    "Il verso centrale finisce con «vendetta». La terzina dopo riprende la rima con «m’aspetta» e «fretta».",
+    "Riprende con «m’aspetta» e «fretta» la rima lasciata dal verso centrale della terzina prima, «vendetta»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c32.31",
@@ -1377,6 +1412,13 @@
      "e _come_ ’l pan per fame si manduca, (v. 127)",
      "Similitudine"
     ]
+   ],
+   "sp": [
+    "Dante parla al dannato che morde e gli chiede il perché, promettendo in cambio di raccontarlo.",
+    "Bocca abbaia. Il traditore ha perso anche la voce umana.",
+    "Tre spiegazioni per un calcio, e Dante non ne sceglie nessuna.",
+    "Il metallo sta per le monete, e le monete per il tradimento.",
+    "Il pane e la fame spiegano un morso mostruoso. Nel canto dopo si capirà quanto siano parole precise."
    ]
   },
   {
@@ -1392,7 +1434,7 @@
    ],
    "a": 2,
    "im": "32-301",
-   "s": "Canto XXXII, vv. 19-24."
+   "s": "Canto XXXII, vv. 19-24. … sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici»."
   },
   {
    "id": "c32.36",
@@ -1407,13 +1449,13 @@
    ],
    "a": 2,
    "im": "32-305",
-   "s": "Canto XXXII, vv. 97-99."
+   "s": "Canto XXXII, vv. 97-99. Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello»."
   },
   {
    "id": "c32.37",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "32-305",
    "z": [
     [
@@ -1438,7 +1480,7 @@
      74
     ]
    ],
-   "s": "Dante afferra Bocca degli Abati per i capelli, vv. 97-99."
+   "s": "Dante afferra Bocca degli Abati per i capelli, vv. 97-99. Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello»."
   },
   {
    "id": "c32.38",
@@ -1474,6 +1516,11 @@
      "32-309",
      "Ugolino morde la testa di Ruggieri"
     ]
+   ],
+   "sp": [
+    "… sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici».",
+    "Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello».",
+    "Ci eravamo già allontanati da lui, quando vidi due dannati congelati in una stessa buca, così che la testa di uno faceva da cappello all’altra …"
    ]
   },
   {
@@ -1511,7 +1558,15 @@
      "I due nemici del mito che spiegano il morso"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Dante gli dà un calcio in faccia, forse per caso, e lui grida il nome di Montaperti. Rifiuta di presentarsi. Lo tradisce un altro dannato, chiamandolo.",
+    "Due dannati sono nella stessa buca di ghiaccio, uno sopra l’altro. Quello di sopra affonda i denti nella nuca di quello di sotto.",
+    "Hanno i capelli mescolati, e quando alzano il viso le lacrime si gelano e li saldano insieme. Allora si prendono a testate.",
+    "Ha perso le orecchie per il gelo. Presenta tutti, e solo alla fine se stesso.",
+    "Chiama Bocca per nome, e Bocca si vendica subito facendo il suo.",
+    "È nominato in un elenco, accanto a personaggi della storia recente.",
+    "Tideo, ferito a morte, addentò la testa del nemico."
+   ]
   },
   {
    "id": "c32.102",
@@ -1548,7 +1603,15 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici».",
+    "E uno, che per il gelo aveva perso tutte e due le orecchie, sempre con il viso in giù, disse: «Perché ti specchi tanto in noi?»",
+    "Piangendo mi sgridò: «Perché mi pesti? Se non vieni ad aumentare la vendetta di Montaperti, perché mi dai fastidio?».",
+    "«Vivo sono io, e può farti comodo», fu la mia risposta, «se cerchi la fama, che metta il tuo nome fra gli altri che ho annotato».",
+    "E lui a me: «È il contrario che desidero. Vattene da qui e non darmi più noia, perché in questo avvallamento non sai come lusingarmi!».",
+    "… quando un altro gridò: «Che cos’hai, Bocca? Non ti basta suonare con le mascelle, se non abbai? Che diavolo ti prende?».",
+    "«Ormai», dissi, «non voglio più che parli, traditore malvagio; a tua vergogna porterò di te notizie vere»."
+   ]
   },
   {
    "id": "c32.103",
@@ -1589,7 +1652,16 @@
      "mangia"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«S’ïo avessi le rime aspre e chiocce». Se avessi dei versi duri e rauchi, come ci vorrebbero per il triste buco su cui poggiano tutte le altre rocce …",
+    "«io premerei di mio concetto il suco». … spremerei il succo del mio pensiero più a fondo; ma poiché non ne ho, mi metto a raccontare non senza paura …",
+    "«ché non è impresa da pigliare a gabbo». … descrivere il fondo di tutto l’universo, infatti, non è un’impresa da prendere per scherzo, né una cosa per una lingua che dice mamma e babbo.",
+    "«di verno la Danoia in Osterlicchi». Né il Danubio in Austria, né il Don laggiù sotto il cielo freddo, coprono d’inverno la loro corrente con un velo così spesso …",
+    "«mei foste state qui pecore o zebe!». Oh gente creata per il male più di ogni altra, che stai nel luogo di cui è difficile parlare, era meglio che qui nel mondo foste state pecore o capre!",
+    "«e io tremava ne l’etterno rezzo». E mentre andavamo verso il centro, dove si raccoglie ogni peso, e io tremavo in quel gelo eterno …",
+    "«Allor lo presi per la cuticagna». Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello».",
+    "«e come ’l pan per fame si manduca». … e come si mangia il pane quando si ha fame, così quello di sopra piantò i denti nell’altro, nel punto in cui il cervello si unisce alla nuca …"
+   ]
   },
   {
    "id": "c32.104",
@@ -1618,7 +1690,15 @@
      "Credo che Gianni dei Soldanieri sia più in là, con Gano e Tebaldello, che aprì le porte di Faenza mentre tutti dormivano»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "La guida si fermò (*stette*), e io dissi a quello, che continuava a bestemmiare con rabbia (*duramente*): «Chi sei, tu che sgridi (*rampogni*) così gli altri?».",
+    "E lui a me: «È il contrario che desidero (*ho io brama*). Vattene da qui (*Lèvati quinci*) e non darmi più noia (*lagna*), perché in questo avvallamento (*lama*) non sai come lusingarmi!».",
+    "… quando un altro gridò: «Che cos’hai, Bocca? Non ti basta suonare con le mascelle (*sonar con le mascelle*), se non abbai? Che diavolo ti prende (*ti tocca*)?».",
+    "Se ti chiedessero ‘E chi altro c’era?’, hai di fianco (*dallato*) quello dei Beccheria, a cui Firenze tagliò (*segò*) la gola (*gorgiera*).",
+    "Credo che Gianni dei Soldanieri sia più in là, con Gano (*Ganellone*) e Tebaldello, che aprì le porte di Faenza mentre tutti dormivano."
+   ]
   },
   {
    "id": "c32.105",
@@ -1647,7 +1727,15 @@
      "Qui piange i soldi dei Francesi: ‘Ho visto’, potrai dire, ‘quello da Duera, là dove i peccatori stanno al fresco’."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Quando mi fui guardato un po’ intorno, abbassai gli occhi ai miei piedi, e vidi due così stretti che avevano i capelli (*’l pel del capo*) mescolati insieme.",
+    "… i loro occhi, che prima erano bagnati (*molli*) soltanto dentro, gocciolarono (*gocciar*) giù sulle labbra, e il gelo strinse le lacrime fra gli occhi e li richiuse (*riserrolli*).",
+    "E io: «Maestro mio, adesso aspettami qui, perché voglio togliermi (*esca*) un dubbio su costui; poi mi metterai tutta la fretta che vuoi (*quantunque vorrai*)».",
+    "«Vattene», rispose, «e racconta (*conta*) quello che vuoi; ma, se esci da qua dentro, non tacere di quello che ha avuto adesso la lingua così pronta».",
+    "Qui piange i soldi (*argento*) dei Francesi (*Franceschi*): ‘Ho visto’, potrai dire, ‘quello da Duera, là dove i peccatori stanno al fresco (*freschi*)’."
+   ]
   },
   {
    "id": "c32.106",
@@ -1680,7 +1768,14 @@
      "e tratti glien’avea più d’una ciocca,"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "… come quello che c’era lì; se ci fosse caduto sopra il monte Tambura, o la Pania, non avrebbe fatto cric nemmeno sul bordo.",
+    "E come la rana sta a gracidare con il muso fuori dall’acqua, nella stagione in cui la contadina sogna spesso di raccogliere spighe …",
+    "… i loro occhi, che prima erano bagnati soltanto dentro, gocciolarono giù sulle labbra, e il gelo strinse le lacrime fra gli occhi e li richiuse.",
+    "Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello».",
+    "E lui a me: «Anche se mi strappi i capelli, non ti dirò chi sono, e non te lo mostrerò, nemmeno se mi cadi mille volte sulla testa».",
+    "Avevo già i suoi capelli attorcigliati nella mano, e gliene avevo strappata più di una ciocca, mentre lui abbaiava con gli occhi abbassati …"
+   ]
   },
   {
    "id": "c32.107",
@@ -1713,7 +1808,15 @@
      "Una montagna intera non basterebbe a incrinare quel ghiaccio"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Si dice una cosa per farne capire un’altra, di solito opposta.",
+    "Una parola prende il posto di un’altra perché le somiglia in qualcosa. È un paragone senza il «come».",
+    "Un’esagerazione voluta, che ingrandisce o rimpicciolisce una cosa per farla sentire di più."
+   ]
   },
   {
    "id": "c32.108",
@@ -1736,7 +1839,7 @@
     "vv. 97-105",
     "vv. 124-129"
    ],
-   "s": ""
+   "s": "Per descrivere il fondo dell’universo servirebbero rime aspre, e Dante chiede aiuto alle Muse. I traditori sono confitti in un lago ghiacciato, che sembra vetro. Nella Caina, dove stanno i traditori dei parenti, due fratelli hanno le lacrime gelate e si danno testate come montoni. Nell’Antenora, fra i traditori della patria, Dante colpisce con il piede una testa. È Bocca degli Abati, che tradì a Montaperti, e il poeta gli strappa i capelli per farlo parlare. Poi vede due dannati nella stessa buca, e uno morde la nuca dell’altro."
   },
   {
    "id": "c32.109",
@@ -1759,7 +1862,7 @@
     "vv. 106-108",
     "vv. 112-123"
    ],
-   "s": ""
+   "s": "Dante promette la fama, che di solito piace ai dannati. Qui nessuno la vuole, perché essere ricordati vuol dire essere ricordati come traditori."
   },
   {
    "id": "c32.110",
@@ -1784,7 +1887,15 @@
     "v. 124",
     "v. 130"
    ],
-   "s": ""
+   "sp": [
+    "I due fratelli stretti petto contro petto.",
+    "Il dannato che fa i nomi degli altri.",
+    "Il traditore di Montaperti, preso per i capelli.",
+    "Il traditore che tradisce Bocca.",
+    "Il traditore di Orlando.",
+    "L’ombra che morde la testa di un’altra.",
+    "I due nemici del mito che spiegano il morso. «non altrimenti Tidëo si rose»."
+   ]
   },
   {
    "id": "c32.111",
@@ -1807,7 +1918,14 @@
     "v. 94",
     "v. 106"
    ],
-   "s": ""
+   "sp": [
+    "… sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici».",
+    "E uno, che per il gelo aveva perso tutte e due le orecchie, sempre con il viso in giù, disse: «Perché ti specchi tanto in noi?»",
+    "Piangendo mi sgridò: «Perché mi pesti? Se non vieni ad aumentare la vendetta di Montaperti, perché mi dai fastidio?».",
+    "«Vivo sono io, e può farti comodo», fu la mia risposta, «se cerchi la fama, che metta il tuo nome fra gli altri che ho annotato».",
+    "E lui a me: «È il contrario che desidero. Vattene da qui e non darmi più noia, perché in questo avvallamento non sai come lusingarmi!».",
+    "… quando un altro gridò: «Che cos’hai, Bocca? Non ti basta suonare con le mascelle, se non abbai? Che diavolo ti prende?»."
+   ]
   },
   {
    "id": "c32.112",
@@ -1827,7 +1945,7 @@
     "v. 25"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «davante» e «sembiante». Il secondo finisce con «gelo» e prepara la rima della terzina dopo, «velo». Allora mi girai: davanti a me, e anche sotto i piedi, c’era un lago, che per il gelo sembrava di vetro e non d’acqua. Né il Danubio in Austria, né il Don laggiù sotto il cielo freddo, coprono d’inverno la loro corrente con un velo così spesso …"
   },
   {
    "id": "c32.113",
@@ -1851,7 +1969,7 @@
     "v. 117"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «conta» e «pronta». Il secondo finisce con «eschi» e prepara la rima della terzina dopo, «Franceschi» e «freschi’». «Vattene», rispose, «e racconta quello che vuoi; ma, se esci da qua dentro, non tacere di quello che ha avuto adesso la lingua così pronta. Qui piange i soldi dei Francesi: ‘Ho visto’, potrai dire, ‘quello da Duera, là dove i peccatori stanno al fresco’»."
   },
   {
    "id": "c32.114",
@@ -2040,7 +2158,7 @@
     "sovra ’l qual pontan tutte l’altre rocce,"
    ],
    "a": 1,
-   "s": "«chiocce», v. 1."
+   "s": "«Chiocce» (v. 1) è la parola di Dante per «rauche». Se avessi dei versi duri e rauchi, come ci vorrebbero per il triste buco su cui poggiano tutte le altre rocce …"
   },
   {
    "id": "c32.129",
@@ -2053,7 +2171,7 @@
     "non sanza tema a dicer mi conduco;"
    ],
    "a": 4,
-   "s": "«suco», v. 4."
+   "s": "«Suco» (v. 4) è la parola di Dante per «succo». … spremerei il succo del mio pensiero più a fondo; ma poiché non ne ho, mi metto a raccontare non senza paura …"
   },
   {
    "id": "c32.130",
@@ -2066,7 +2184,7 @@
     "né da lingua che chiami mamma o babbo."
    ],
    "a": 7,
-   "s": "«gabbo», v. 7."
+   "s": "«Gabbo» (v. 7) è la parola di Dante per «scherzo». … descrivere il fondo di tutto l’universo, infatti, non è un’impresa da prendere per scherzo, né una cosa per una lingua che dice mamma e babbo."
   },
   {
    "id": "c32.131",
@@ -2079,7 +2197,7 @@
     "né Tanaï là sotto ’l freddo cielo,"
    ],
    "a": 25,
-   "s": "«verno», v. 26."
+   "s": "«Verno» (v. 26) è la parola di Dante per «inverno». Né il Danubio in Austria, né il Don laggiù sotto il cielo freddo, coprono d’inverno la loro corrente con un velo così spesso …"
   },
   {
    "id": "c32.132",
@@ -2092,7 +2210,7 @@
     "mei foste state qui pecore o _zebe!_"
    ],
    "a": 13,
-   "s": "«zebe», v. 15."
+   "s": "«Zebe» (v. 15) è la parola di Dante per «capre». Oh gente creata per il male più di ogni altra, che stai nel luogo di cui è difficile parlare, era meglio che qui nel mondo foste state pecore o capre!"
   },
   {
    "id": "c32.133",
@@ -2105,7 +2223,7 @@
     "e io tremava ne l’etterno _rezzo;_"
    ],
    "a": 73,
-   "s": "«rezzo», v. 75."
+   "s": "«Rezzo» (v. 75) è la parola di Dante per «ombra gelida». E mentre andavamo verso il centro, dove si raccoglie ogni peso, e io tremavo in quel gelo eterno …"
   },
   {
    "id": "c32.134",
@@ -2151,7 +2269,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "L’idea è un frutto da spremere fino in fondo. Dante teme che il suo linguaggio non basti.",
+    "Il ghiaccio è un velo spesso sulla corrente. La parola delicata rende più strana la durezza.",
+    "Lo sguardo di Dante si riflette nel ghiaccio e nei dannati. La domanda lo mette a disagio.",
+    "Le teste fuori dal ghiaccio sono rane in uno stagno, in una sera d’estate. Il paragone tiepido fa risaltare il gelo.",
+    "I due fratelli si prendono a testate come caproni. L’ira è l’unico movimento rimasto.",
+    "Il pane e la fame spiegano un morso mostruoso. Nel canto dopo si capirà quanto siano parole precise.",
+    "Una montagna intera non basterebbe a incrinare quel ghiaccio. I nomi aspri fanno sentire il peso.",
+    "Bocca giura di resistere anche a mille colpi. La sua ostinazione è l’ultima dignità."
+   ]
   },
   {
    "id": "c32.135",
@@ -2180,13 +2307,18 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 79. Piangendo mi sgridò: «Perché mi pesti? Se non vieni ad aumentare la vendetta di Montaperti, perché mi dai fastidio?».",
+    "V. 94. E lui a me: «È il contrario che desidero. Vattene da qui e non darmi più noia, perché in questo avvallamento non sai come lusingarmi!».",
+    "V. 91. «Vivo sono io, e può farti comodo», fu la mia risposta, «se cerchi la fama, che metta il tuo nome fra gli altri che ho annotato».",
+    "Vv. 109-110. «Ormai», dissi, «non voglio più che parli, traditore malvagio; a tua vergogna porterò di te notizie vere»."
+   ]
   },
   {
    "id": "c32.136",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "32-305",
    "z": [
     [
@@ -2211,13 +2343,13 @@
      74
     ]
    ],
-   "s": "Dante afferra Bocca degli Abati per i capelli, vv. 97-99."
+   "s": "Dante afferra Bocca degli Abati per i capelli, vv. 97-99. Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello»."
   },
   {
    "id": "c32.137",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "32-309",
    "z": [
     [
@@ -2242,13 +2374,13 @@
      98
     ]
    ],
-   "s": "Ugolino morde la testa di Ruggieri, vv. 124-129."
+   "s": "Ugolino morde la testa di Ruggieri, vv. 124-129. Ci eravamo già allontanati da lui, quando vidi due dannati congelati in una stessa buca, così che la testa di uno faceva da cappello all’altra; e come si mangia il pane quando si ha fame, così quello di sopra piantò i denti nell’altro, nel punto in cui il cervello si unisce alla nuca …"
   },
   {
    "id": "c32.138",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "32-301",
    "z": [
     [
@@ -2266,7 +2398,7 @@
      98
     ]
    ],
-   "s": "Il lago ghiacciato di Cocito, vv. 19-24."
+   "s": "Il lago ghiacciato di Cocito, vv. 19-24. … sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici». Allora mi girai: davanti a me, e anche sotto i piedi, c’era un lago, che per il gelo sembrava di vetro e non d’acqua."
   },
   {
    "id": "c32.139",
@@ -2282,7 +2414,7 @@
      72
     ]
    ],
-   "s": "«Allor lo presi per la cuticagna», v. 97."
+   "s": "«Allor lo presi per la cuticagna», v. 97. Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello»."
   },
   {
    "id": "c32.140",
@@ -2298,7 +2430,7 @@
      66
     ]
    ],
-   "s": "«L’un capo a l’altro era cappello», v. 126."
+   "s": "«L’un capo a l’altro era cappello», v. 126. Ci eravamo già allontanati da lui, quando vidi due dannati congelati in una stessa buca, così che la testa di uno faceva da cappello all’altra …"
   },
   {
    "id": "c32.141",
@@ -2344,7 +2476,7 @@
      73
     ]
    ],
-   "s": "Dante deve camminare senza calpestarle, vv. 19-21."
+   "s": "Dante deve camminare senza calpestarle, vv. 19-21. … sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici»."
   },
   {
    "id": "c32.142",
@@ -2359,7 +2491,7 @@
     "Nembrot e il suo corno"
    ],
    "a": 0,
-   "s": "Ugolino morde la testa di Ruggieri, vv. 124-129."
+   "s": "Ugolino morde la testa di Ruggieri, vv. 124-129. Ci eravamo già allontanati da lui, quando vidi due dannati congelati in una stessa buca, così che la testa di uno faceva da cappello all’altra; e come si mangia il pane quando si ha fame, così quello di sopra piantò i denti nell’altro, nel punto in cui il cervello si unisce alla nuca …"
   },
   {
    "id": "c32.143",
@@ -2388,7 +2520,13 @@
      "Canto XXXIV"
     ]
    ],
-   "s": "Canto XXIX, dante guarda indietro, cercando un parente. Canto XXX, mirra. Canto XXXI, nembrot e il suo corno. Canto XXXII, il lago ghiacciato di Cocito. Canto XXXIV, l’uscita, sotto le stelle."
+   "sp": [
+    "Dante guarda indietro, cercando un parente, vv. 1-6.",
+    "Mirra, vv. 37-39.",
+    "Nembrot e il suo corno, vv. 70-75.",
+    "Il lago ghiacciato di Cocito, vv. 19-24.",
+    "L’uscita, sotto le stelle, vv. 136-139."
+   ]
   },
   {
    "id": "c32.144",
@@ -2422,7 +2560,13 @@
      "canto XXXIV"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Le tante persone e le terribili ferite avevano ubriacato i miei occhi, a tal punto che avevano voglia di fermarsi a piangere.",
+    "E lui a me: «Quella è l’anima antica di Mirra la scellerata, che divenne amante di suo padre, fuori da ogni amore lecito».",
+    "E la mia guida verso di lui: «Anima sciocca, tieniti il corno, e sfogati con quello, quando ti prende la rabbia o un’altra passione!»",
+    "… sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici».",
+    "… salimmo, lui per primo e io secondo, finché vidi, per un’apertura rotonda, qualcuna delle cose belle che il cielo porta."
+   ]
   },
   {
    "id": "c32.145",
@@ -2443,7 +2587,11 @@
      "«Noi eravam partiti già da ello»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Il lago ghiacciato di Cocito. … sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici».",
+    "Dante afferra Bocca degli Abati per i capelli. Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello».",
+    "Ugolino morde la testa di Ruggieri. Ci eravamo già allontanati da lui, quando vidi due dannati congelati in una stessa buca, così che la testa di uno faceva da cappello all’altra …"
+   ]
   },
   {
    "id": "c32.146",
@@ -2467,7 +2615,11 @@
      "vv. 124-129"
     ]
    ],
-   "s": ""
+   "sp": [
+    "… sentii dirmi: «Attento a come cammini: va’ in modo da non pestare con i piedi le teste dei poveri fratelli infelici».",
+    "Allora lo presi per i capelli della nuca e dissi: «Ti conviene farmi il tuo nome, o quassù resterai senza un capello».",
+    "Ci eravamo già allontanati da lui, quando vidi due dannati congelati in una stessa buca, così che la testa di uno faceva da cappello all’altra …"
+   ]
   }
  ],
  "pers": [

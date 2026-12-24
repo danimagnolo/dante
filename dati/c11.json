@@ -916,7 +916,7 @@
    "l": 1,
    "q": "Gli incontinenti sono puniti fuori dalle mura di Dite.",
    "a": 1,
-   "s": "La loro colpa «men Dio offende e men biasimo accatta» (v. 84)."
+   "s": "La loro colpa «men Dio offende e men biasimo accatta» (v. 84). … l’incontinenza, la malizia e la folle bestialità? E che l’incontinenza è un’offesa minore per Dio e si attira una condanna minore?"
   },
   {
    "id": "c11.16",
@@ -975,7 +975,8 @@
    "a": [
     "Aristotele",
     "aristotele"
-   ]
+   ],
+   "s": "Virgilio dice a Dante «la tua Etica» (v. 80), perché l’allievo l’ha studiata bene. Dall’*Etica Nicomachea* di Aristotele viene la divisione fra incontinenza, malizia e «matta / bestialitade» (vv. 82-83)."
   },
   {
    "id": "c11.20",
@@ -985,7 +986,8 @@
    "a": [
     "l'usura",
     "usura"
-   ]
+   ],
+   "s": "Dante chiede perché l’usura offenda «la divina bontade» (vv. 95-96). Virgilio risponde che l’uomo deve vivere di natura e di lavoro, mentre l’usuraio fa nascere il denaro dal denaro."
   },
   {
    "id": "c11.21",
@@ -995,7 +997,8 @@
    "a": [
     "l'incontinenza",
     "incontinenza"
-   ]
+   ],
+   "s": "Lussuriosi, golosi, avari, prodighi e iracondi hanno perso la misura. «Incontenenza / men Dio offende e men biasimo accatta» (vv. 83-84), e per questo le loro pene stanno fuori dalle mura."
   },
   {
    "id": "c11.22",
@@ -1015,7 +1018,8 @@
     "vv. 52-66",
     "vv. 67-90",
     "vv. 91-115"
-   ]
+   ],
+   "s": "Dal burrone sale un odore insopportabile, e i due si fermano accanto alla tomba di papa Anastasio per abituarsi. Virgilio usa la sosta per spiegare come è fatto l’Inferno. Più in basso ci sono i violenti, divisi in tre gironi, poi i fraudolenti e infine i traditori. La frode è peggiore della forza, perché usa l’intelligenza, che appartiene solo all’uomo. Fuori da Dite stanno gli incontinenti, che offendono meno Dio. Dante chiede anche perché l’usura sia peccato, e Virgilio parla del lavoro come di un’attività vicina a quella di Dio."
   },
   {
    "id": "c11.23",
@@ -1062,7 +1066,8 @@
     "affattura",
     "cerchio",
     "pòne"
-   ]
+   ],
+   "s": "*Parafrasi.* Ogni cattiveria che in cielo suscita odio ha come scopo un’ingiustizia, e ogni scopo di questo genere fa soffrire qualcuno, o con la violenza o con la frode. Ma poiché la frode è un male che appartiene solo all’uomo, a Dio dispiace di più; per questo i fraudolenti stanno più in basso, e un dolore maggiore li colpisce. Il primo cerchio è tutto dei violenti; ma, dato che la violenza si può fare a tre persone diverse, è diviso e costruito in tre gironi."
   },
   {
    "id": "c11.24",
@@ -1109,7 +1114,8 @@
     "guardo",
     "dismonta",
     "orizzonta"
-   ]
+   ],
+   "s": "*Parafrasi.* Mi disse: «La filosofia insegna a chi la capisce, e non in un solo passo, che la natura prende il suo corso dalla mente di Dio e dal suo modo di operare; e se leggi con attenzione la tua Fisica, troverai, dopo non molte pagine, che il vostro lavoro segue la natura per quanto può, come l’allievo segue il maestro; sicché il vostro lavoro è per Dio quasi un nipote»."
   },
   {
    "id": "c11.25",
@@ -1156,7 +1162,8 @@
     "maladetti",
     "siede",
     "fiere"
-   ]
+   ],
+   "s": "*Parafrasi.* Sull’orlo di un alto burrone, formato da un cerchio di grandi massi spaccati, arrivammo sopra un ammasso di dannati punito in modo più crudele; e lì, per l’eccesso insopportabile della puzza che l’abisso profondo manda fuori, ci tirammo indietro, al riparo del coperchio di una grande tomba, su cui vidi una scritta che diceva: ‘Custodisco papa Anastasio, che Fotino allontanò dalla via giusta’."
   },
   {
    "id": "c11.26",
@@ -1200,7 +1207,8 @@
     "cerchietti",
     "orizzonta",
     "gitta"
-   ]
+   ],
+   "s": "*Parafrasi.* «Dobbiamo scendere con lentezza, perché prima il nostro olfatto si abitui un poco a questa brutta esalazione; poi non ci si farà più caso». Così disse il maestro; e io: «Trova qualcosa in cambio, perché il tempo non vada sprecato». E lui: «Vedi, è proprio a questo che penso»."
   },
   {
    "id": "c11.27",
@@ -1243,7 +1251,13 @@
     "fede spezïal"
    ],
    "a": 73,
-   "b": 81
+   "b": 81,
+   "vd": [
+    11,
+    73,
+    81
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c11.28",
@@ -1286,7 +1300,13 @@
     "costretti"
    ],
    "a": 49,
-   "b": 57
+   "b": 57,
+   "vd": [
+    11,
+    49,
+    57
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c11.29",
@@ -1311,7 +1331,14 @@
      "Non ti ricordi le parole con cui l’Etica, il libro che conosci così bene, tratta a fondo le tre inclinazioni che il cielo rifiuta"
     ]
    ],
-   "s": "I versi sono 19-21, 34-36, 70-72, 79-81."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Sono tutti pieni di spiriti maledetti; ma, perché dopo ti basti soltanto (*pur*) vederli, ascolta in che modo e per quale motivo sono ammassati lì (*costretti*).",
+    "Al prossimo si possono dare una morte violenta e ferite (*ferute*) dolorose, e ai suoi beni (*nel suo avere*) si possono portare distruzioni (*ruine*), incendi ed estorsioni (*tollette*) …",
+    "Ma dimmi: quelli della palude grassa di fango (*pingue*), quelli che il vento trascina (*mena*), quelli che la pioggia batte, e quelli che si scontrano con parole (*lingue*) tanto dure …",
+    "Non ti ricordi (*rimembra*) le parole con cui l’Etica, il libro che conosci così bene (*la tua Etica*), tratta a fondo (*pertratta*) le tre inclinazioni (*disposizion*) che il cielo rifiuta …"
+   ]
   },
   {
    "id": "c11.30",
@@ -1332,7 +1359,15 @@
     "vv. 31-33",
     "vv. 34-36"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «cotale». La terzina dopo riprende la rima con «male» e «assale».",
+    "Il verso centrale finisce con «sotto». La terzina dopo riprende la rima con «tutto» e «costrutto».",
+    "Il verso centrale finisce con «persone». La terzina dopo riprende la rima con «pòne» e «ragione».",
+    "Il verso centrale finisce con «cose». La terzina dopo riprende la rima con «dogliose» e «dannose».",
+    "Riprende con «dogliose» e «dannose» la rima lasciata dal verso centrale della terzina prima, «cose»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c11.31",
@@ -1399,6 +1434,13 @@
      "del segno suo e _Soddoma e Caorsa_ (v. 50)",
      "Metonimia"
     ]
+   ],
+   "sp": [
+    "Dieci colpe in due versi e mezzo, buttate insieme come spazzatura.",
+    "Si parla di chi si toglie la vita, e Virgilio lo dice con molta cautela.",
+    "Virgilio è un sole che guarisce gli occhi, cioè toglie i dubbi.",
+    "L’eccesso di puzza va oltre il verso, come l’odore che sale dall’abisso.",
+    "Due città stanno per due colpe."
    ]
   },
   {
@@ -1414,7 +1456,7 @@
    ],
    "a": 2,
    "im": "11-115",
-   "s": "Canto XI, vv. 4-9."
+   "s": "Canto XI, vv. 4-9. … e lì, per l’eccesso insopportabile della puzza che l’abisso profondo manda fuori, ci tirammo indietro, al riparo del coperchio …"
   },
   {
    "id": "c11.101",
@@ -1443,7 +1485,13 @@
      "Chi guadagna senza lavorare"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Dante e Virgilio si riparano dietro il coperchio del suo sepolcro. Lui non si vede e non parla, c’è soltanto la scritta.",
+    "È nominato nell’iscrizione. Avrebbe trascinato Anastasio lontano dalla «via dritta».",
+    "Approfitta di una sosta e fa una lezione. Divide i peccati in gruppi, risponde ai dubbi di Dante e cita Aristotele.",
+    "Virgilio non lo nomina, e cita due suoi libri, «la tua Etica» e «la tua Fisica».",
+    "Dante non capisce perché l’usura offenda Dio, e Virgilio glielo spiega con un ragionamento in più passaggi."
+   ]
   },
   {
    "id": "c11.102",
@@ -1476,7 +1524,14 @@
      "Virgilio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«Dobbiamo scendere con lentezza, perché prima il nostro olfatto si abitui un poco a questa brutta esalazione; poi non ci si farà più caso».",
+    "Così disse il maestro; e io: «Trova qualcosa in cambio, perché il tempo non vada sprecato». E lui: «Vedi, è proprio a questo che penso».",
+    "«Figlio mio, dentro queste rocce», prese poi a spiegare, «ci sono tre cerchi più piccoli, che scendono a gradini come quelli che ti lasci alle spalle».",
+    "«O sole che guarisci ogni vista annebbiata, mi rendi così contento quando sciogli un dubbio che dubitare mi piace quanto sapere».",
+    "Torna ancora un poco indietro, dissi, «al punto in cui dici che l’usura offende la bontà di Dio, e sciogli quel nodo».",
+    "Ma adesso vienimi dietro, perché ho voglia di andare; i Pesci già guizzano sull’orizzonte, il Carro si stende tutto verso Coro, il vento di nord-ovest …"
+   ]
   },
   {
    "id": "c11.103",
@@ -1513,7 +1568,15 @@
      "nodo"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«venimmo sopra più crudele stipa». Sull’orlo di un alto burrone, formato da un cerchio di grandi massi spaccati, arrivammo sopra un ammasso di dannati punito in modo più crudele …",
+    "«intendi come e perché son costretti». Sono tutti pieni di spiriti maledetti; ma, perché dopo ti basti soltanto vederli, ascolta in che modo e per quale motivo sono ammassati lì.",
+    "«In su l’estremità d’un’alta ripa». Sull’orlo di un alto burrone, formato da un cerchio di grandi massi spaccati, arrivammo sopra un ammasso di dannati punito in modo più crudele …",
+    "«ruine, incendi e tollette dannose». Al prossimo si possono dare una morte violenta e ferite dolorose, e ai suoi beni si possono portare distruzioni, incendi ed estorsioni …",
+    "«biscazza e fonde la sua facultade». … chi si toglie da solo dal vostro mondo, e chi gioca d’azzardo e dissipa il suo patrimonio, e piange là dove dovrebbe essere contento.",
+    "«tu vedrai ben perché da questi felli». … vedrai chiaramente perché sono tenuti separati da questi malvagi, e perché la giustizia di Dio li colpisce con meno ira.",
+    "«la divina bontade, e ’l groppo solvi». Torna ancora un poco indietro, dissi, «al punto in cui dici che l’usura offende la bontà di Dio, e sciogli quel nodo»."
+   ]
   },
   {
    "id": "c11.104",
@@ -1542,7 +1605,15 @@
      "Torna ancora un poco indietro», dissi, «al punto in cui dici che l’usura offende la bontà di Dio, e sciogli quel nodo»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "«Figlio mio, dentro queste rocce (*sassi*)», prese poi a spiegare, «ci sono tre cerchi più piccoli (*cerchietti*), che scendono a gradini (*di grado in grado*) come quelli che ti lasci alle spalle».",
+    "… chi si toglie da solo dal vostro mondo, e chi gioca d’azzardo (*biscazza*) e dissipa (*fonde*) il suo patrimonio (*facultade*), e piange là dove dovrebbe essere contento (*giocondo*).",
+    "… perché non sono puniti dentro la città rossa (*roggia*), se Dio è in collera con loro? E se non lo è, perché si trovano in quello stato (*a tal foggia*)?",
+    "… vedrai chiaramente perché sono tenuti separati (*dipartiti*) da questi malvagi (*felli*), e perché la giustizia (*vendetta*) di Dio li colpisce con meno ira (*men crucciata*).",
+    "Torna ancora un poco indietro (*ti rivolvi*), dissi, «al punto in cui dici che l’usura offende la bontà di Dio, e sciogli quel nodo (*groppo*)»."
+   ]
   },
   {
    "id": "c11.105",
@@ -1571,7 +1642,15 @@
      "e siccome l’usuraio percorre un’altra strada, disprezza la natura in sé stessa e nel lavoro che la segue, perché mette altrove la sua speranza."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Il primo cerchio è tutto dei violenti; ma, dato che la violenza si può fare a tre persone diverse, è diviso (*distinto*) e costruito in tre gironi.",
+    "… e quindi il girone più stretto (*minor*) segna (*suggella*) con il suo marchio sodomiti e usurai (*Soddoma e Caorsa*), e chi parla (*favella*) disprezzando Dio nel suo cuore.",
+    "E lui a me: «Perché il tuo ingegno esce così tanto di strada (*delira*) rispetto al solito (*da quel che sòle*)? Oppure la tua mente guarda da un’altra parte (*altrove mira*)?»",
+    "«O sole che guarisci (*sani*) ogni vista annebbiata (*turbata*), mi rendi così contento quando sciogli un dubbio (*solvi*) che dubitare mi piace (*m’aggrata*) quanto sapere».",
+    "… e siccome l’usuraio percorre (*tene*) un’altra strada, disprezza la natura in sé stessa e nel lavoro che la segue (*seguace*), perché mette altrove la sua speranza (*spene*)."
+   ]
   },
   {
    "id": "c11.106",
@@ -1604,7 +1683,14 @@
      "e se tu ben la tua Fisica note,"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "«Dobbiamo scendere con lentezza, perché prima il nostro olfatto si abitui un poco a questa brutta esalazione; poi non ci si farà più caso».",
+    "Così disse il maestro; e io: «Trova qualcosa in cambio, perché il tempo non vada sprecato». E lui: «Vedi, è proprio a questo che penso».",
+    "Ogni cattiveria che in cielo suscita odio ha come scopo un’ingiustizia, e ogni scopo di questo genere fa soffrire qualcuno, o con la violenza o con la frode.",
+    "Ma poiché la frode è un male che appartiene solo all’uomo, a Dio dispiace di più; per questo i fraudolenti stanno più in basso, e un dolore maggiore li colpisce.",
+    "Mi disse: «La filosofia insegna a chi la capisce, e non in un solo passo, che la natura prende il suo corso …»",
+    "… dalla mente di Dio e dal suo modo di operare; e se leggi con attenzione la tua Fisica, troverai, dopo non molte pagine …"
+   ]
   },
   {
    "id": "c11.107",
@@ -1637,7 +1723,15 @@
      "Tre danni alla proprietà, in crescendo"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Un animale, un oggetto o un’idea agiscono, parlano o sentono come una persona.",
+    "Un elenco di parole o di espressioni messe in fila."
+   ]
   },
   {
    "id": "c11.108",
@@ -1658,7 +1752,7 @@
     "vv. 55-60",
     "vv. 61-66"
    ],
-   "s": ""
+   "s": "Virgilio va dal meno grave al più grave. La violenza viene prima della frode, e chi inganna chi si fida sta più in basso di tutti."
   },
   {
    "id": "c11.109",
@@ -1681,7 +1775,7 @@
     "vv. 94-96",
     "vv. 112-115"
    ],
-   "s": ""
+   "s": "La sosta per la puzza serve a non perdere tempo, e Virgilio ne approfitta per spiegare l’ordine dei peccati. Alla fine guarda le stelle e dice che è ora di andare."
   },
   {
    "id": "c11.110",
@@ -1702,7 +1796,13 @@
     "v. 79",
     "v. 94"
    ],
-   "s": ""
+   "sp": [
+    "Il papa di cui si legge il nome sulla tomba.",
+    "Il diacono che avrebbe portato il papa fuori strada.",
+    "Il maestro che spiega l’ordine dei peccati.",
+    "Il filosofo da cui viene la divisione delle colpe.",
+    "Chi guadagna senza lavorare."
+   ]
   },
   {
    "id": "c11.111",
@@ -1725,7 +1825,14 @@
     "v. 96",
     "v. 112"
    ],
-   "s": ""
+   "sp": [
+    "«Dobbiamo scendere con lentezza, perché prima il nostro olfatto si abitui un poco a questa brutta esalazione; poi non ci si farà più caso».",
+    "Così disse il maestro; e io: «Trova qualcosa in cambio, perché il tempo non vada sprecato». E lui: «Vedi, è proprio a questo che penso».",
+    "«Figlio mio, dentro queste rocce», prese poi a spiegare, «ci sono tre cerchi più piccoli, che scendono a gradini come quelli che ti lasci alle spalle».",
+    "«O sole che guarisci ogni vista annebbiata, mi rendi così contento quando sciogli un dubbio che dubitare mi piace quanto sapere».",
+    "Torna ancora un poco indietro, dissi, «al punto in cui dici che l’usura offende la bontà di Dio, e sciogli quel nodo».",
+    "Ma adesso vienimi dietro, perché ho voglia di andare; i Pesci già guizzano sull’orizzonte, il Carro si stende tutto verso Coro, il vento di nord-ovest …"
+   ]
   },
   {
    "id": "c11.112",
@@ -1745,7 +1852,7 @@
     "v. 25"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «acquista» e «contrista». Il secondo finisce con «cotale» e prepara la rima della terzina dopo, «male». Ogni cattiveria che in cielo suscita odio ha come scopo un’ingiustizia, e ogni scopo di questo genere fa soffrire qualcuno, o con la violenza o con la frode. Ma poiché la frode è un male che appartiene solo all’uomo, a Dio dispiace di più; per questo i fraudolenti stanno più in basso, e un dolore maggiore li colpisce."
   },
   {
    "id": "c11.113",
@@ -1769,7 +1876,7 @@
     "v. 15"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «tardo» e «riguardo». Il secondo finisce con «senso» e prepara la rima della terzina dopo, «compenso» e «penso». «Dobbiamo scendere con lentezza, perché prima il nostro olfatto si abitui un poco a questa brutta esalazione; poi non ci si farà più caso». Così disse il maestro; e io: «Trova qualcosa in cambio, perché il tempo non vada sprecato». E lui: «Vedi, è proprio a questo che penso»."
   },
   {
    "id": "c11.114",
@@ -1963,7 +2070,7 @@
     "venimmo sopra più crudele _stipa;_"
    ],
    "a": 1,
-   "s": "«stipa», v. 3."
+   "s": "«Stipa» (v. 3) è la parola di Dante per «ammasso, folla». Sull’orlo di un alto burrone, formato da un cerchio di grandi massi spaccati, arrivammo sopra un ammasso di dannati punito in modo più crudele …"
   },
   {
    "id": "c11.129",
@@ -1976,7 +2083,7 @@
     "intendi come e perché son _costretti._"
    ],
    "a": 19,
-   "s": "«costretti», v. 21."
+   "s": "«Costretti» (v. 21) è la parola di Dante per «rinchiusi». Sono tutti pieni di spiriti maledetti; ma, perché dopo ti basti soltanto vederli, ascolta in che modo e per quale motivo sono ammassati lì."
   },
   {
    "id": "c11.130",
@@ -1989,7 +2096,7 @@
     "venimmo sopra più crudele stipa;"
    ],
    "a": 1,
-   "s": "«ripa», v. 1."
+   "s": "«Ripa» (v. 1) è la parola di Dante per «pendio ripido». Sull’orlo di un alto burrone, formato da un cerchio di grandi massi spaccati, arrivammo sopra un ammasso di dannati punito in modo più crudele …"
   },
   {
    "id": "c11.131",
@@ -2002,7 +2109,7 @@
     "ruine, incendi e _tollette_ dannose;"
    ],
    "a": 34,
-   "s": "«tollette», v. 36."
+   "s": "«Tollette» (v. 36) è la parola di Dante per «furti». Al prossimo si possono dare una morte violenta e ferite dolorose, e ai suoi beni si possono portare distruzioni, incendi ed estorsioni …"
   },
   {
    "id": "c11.132",
@@ -2015,7 +2122,7 @@
     "e piange là dov’esser de’ giocondo."
    ],
    "a": 43,
-   "s": "«biscazza», v. 44."
+   "s": "«Biscazza» (v. 44) è la parola di Dante per «sperpera al gioco». … chi si toglie da solo dal vostro mondo, e chi gioca d’azzardo e dissipa il suo patrimonio, e piange là dove dovrebbe essere contento."
   },
   {
    "id": "c11.133",
@@ -2028,7 +2135,7 @@
     "la divina vendetta li martelli»."
    ],
    "a": 88,
-   "s": "«felli», v. 88."
+   "s": "«Felli» (v. 88) è la parola di Dante per «malvagi». … vedrai chiaramente perché sono tenuti separati da questi malvagi, e perché la giustizia di Dio li colpisce con meno ira."
   },
   {
    "id": "c11.134",
@@ -2074,7 +2181,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "La frode morde la coscienza di chi la usa, come un animale.",
+    "La fiducia è denaro che si mette o non si mette in borsa. Chi inganna un estraneo non la tradisce del tutto.",
+    "L’amore naturale fra gli uomini è un legame che la frode taglia. I peccati, sotto, hanno il loro nido.",
+    "La lapide si presenta da sola, in prima persona, come facevano molte iscrizioni antiche.",
+    "La filosofia insegna come una persona che prende appunti e fa notare le cose.",
+    "Le stelle guizzano e si sdraiano. Nel buio dell’Inferno Virgilio ha in testa il cielo.",
+    "Chi ha sprecato i propri beni piange dove avrebbe potuto essere sereno.",
+    "Dubitare piace quanto sapere, se poi qualcuno risponde così."
+   ]
   },
   {
    "id": "c11.135",
@@ -2111,13 +2227,20 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 10. «Dobbiamo scendere con lentezza, perché prima il nostro olfatto si abitui un poco a questa brutta esalazione; poi non ci si farà più caso».",
+    "V. 16. «Figlio mio, dentro queste rocce», prese poi a spiegare, «ci sono tre cerchi più piccoli, che scendono a gradini come quelli che ti lasci alle spalle».",
+    "V. 112. Ma adesso vienimi dietro, perché ho voglia di andare; i Pesci già guizzano sull’orizzonte, il Carro si stende tutto verso Coro, il vento di nord-ovest …",
+    "V. 13. Così disse il maestro; e io: «Trova qualcosa in cambio, perché il tempo non vada sprecato». E lui: «Vedi, è proprio a questo che penso».",
+    "V. 91. «O sole che guarisci ogni vista annebbiata, mi rendi così contento quando sciogli un dubbio che dubitare mi piace quanto sapere».",
+    "V. 96. Torna ancora un poco indietro, dissi, «al punto in cui dici che l’usura offende la bontà di Dio, e sciogli quel nodo»."
+   ]
   },
   {
    "id": "c11.136",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "11-115",
    "z": [
     [
@@ -2149,7 +2272,7 @@
      96
     ]
    ],
-   "s": "La tomba di papa Anastasio, sull’orlo del burrone, vv. 4-9."
+   "s": "La tomba di papa Anastasio, sull’orlo del burrone, vv. 4-9. … e lì, per l’eccesso insopportabile della puzza che l’abisso profondo manda fuori, ci tirammo indietro, al riparo del coperchio di una grande tomba, su cui vidi una scritta che diceva: ‘Custodisco papa Anastasio, che Fotino allontanò dalla via giusta’."
   },
   {
    "id": "c11.137",
@@ -2165,7 +2288,7 @@
      86
     ]
    ],
-   "s": "Dietro il coperchio i due si riparano dalla puzza, vv. 4-7."
+   "s": "Dietro il coperchio i due si riparano dalla puzza, vv. 4-7. … e lì, per l’eccesso insopportabile della puzza che l’abisso profondo manda fuori, ci tirammo indietro, al riparo del coperchio di una grande tomba, su cui vidi una scritta che diceva: ‘Custodisco papa Anastasio, che Fotino allontanò dalla via giusta’."
   },
   {
    "id": "c11.138",
@@ -2181,7 +2304,7 @@
      51
     ]
    ],
-   "s": "Si nasconde per abituarsi all’odore, vv. 10-12."
+   "s": "Si nasconde per abituarsi all’odore, vv. 10-12. «Dobbiamo scendere con lentezza, perché prima il nostro olfatto si abitui un poco a questa brutta esalazione; poi non ci si farà più caso»."
   },
   {
    "id": "c11.139",
@@ -2228,7 +2351,12 @@
      "I Centauri minacciano i due viaggiatori"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto VIII, vv. 28-30. Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri.",
+    "… e lì, per l’eccesso insopportabile della puzza che l’abisso profondo manda fuori, ci tirammo indietro, al riparo del coperchio …",
+    "Canto XII, vv. 11-15. … così era la discesa di quel burrone; e sull’orlo della parete spaccata stava sdraiata la vergogna di Creta, il Minotauro …",
+    "Canto XII, vv. 58-63. Quando ci videro scendere, ciascuno si fermò, e dal gruppo si staccarono in tre con archi e frecce scelte prima …"
+   ]
   },
   {
    "id": "c11.141",
@@ -2257,7 +2385,13 @@
      "Canto XIII"
     ]
    ],
-   "s": "Canto VIII, la barca di Flegiàs attraversa lo Stige. Canto IX, le tombe infuocate degli eretici. Canto XI, la tomba di papa Anastasio, sull’orlo del burrone. Canto XII, il Minotauro disteso sulla frana. Canto XIII, la caccia agli scialacquatori."
+   "sp": [
+    "La barca di Flegiàs attraversa lo Stige, vv. 28-30.",
+    "Le tombe infuocate degli eretici, vv. 127-129.",
+    "La tomba di papa Anastasio, sull’orlo del burrone, vv. 4-9.",
+    "Il Minotauro disteso sulla frana, vv. 11-15.",
+    "La caccia agli scialacquatori, vv. 115-118."
+   ]
   },
   {
    "id": "c11.142",
@@ -2291,7 +2425,13 @@
      "canto XIII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Appena fummo sul legno tutti e due, l’antica prua partì, tagliando l’acqua più a fondo di quanto fa di solito con gli altri.",
+    "E lui a me: «Qui ci sono i capi delle eresie e i loro discepoli, setta per setta, e le tombe sono assai più affollate di quanto pensi».",
+    "… e lì, per l’eccesso insopportabile della puzza che l’abisso profondo manda fuori, ci tirammo indietro, al riparo del coperchio …",
+    "… così era la discesa di quel burrone; e sull’orlo della parete spaccata stava sdraiata la vergogna di Creta, il Minotauro …",
+    "Ed ecco due, sul lato sinistro, nudi e graffiati, che scappavano così in fretta da spezzare ogni intrico di rami della selva."
+   ]
   }
  ],
  "pers": [

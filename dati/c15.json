@@ -944,7 +944,7 @@
    "l": 1,
    "q": "Dante riconosce Brunetto nonostante il viso bruciato.",
    "a": 1,
-   "s": "«Siete voi qui, ser Brunetto?» (v. 30)."
+   "s": "«Siete voi qui, ser Brunetto?» (v. 30). … alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?»."
   },
   {
    "id": "c15.14",
@@ -952,7 +952,7 @@
    "l": 1,
    "q": "Dante scende sulla sabbia per camminare accanto a Brunetto.",
    "a": 0,
-   "s": "Resta sull’argine, e tiene il capo chino per rispetto (vv. 43-45)."
+   "s": "Resta sull’argine, e tiene il capo chino per rispetto (vv. 43-45). Io non osavo scendere dalla strada per andare al suo stesso livello; ma tenevo la testa bassa, come chi cammina con rispetto."
   },
   {
    "id": "c15.15",
@@ -960,7 +960,7 @@
    "l": 1,
    "q": "Brunetto prevede che i Fiorentini saranno ostili a Dante per il bene che fa.",
    "a": 1,
-   "s": "«Ti si farà, per tuo ben far, nimico» (v. 64)."
+   "s": "«Ti si farà, per tuo ben far, nimico» (v. 64). … ti diventerà nemico proprio perché agisci bene; ed è logico, perché fra i sorbi aspri non è giusto che dia frutti il dolce fico."
   },
   {
    "id": "c15.16",
@@ -1015,7 +1015,8 @@
    "a": [
     "Brunetto Latini",
     "brunetto"
-   ]
+   ],
+   "s": "Dante lo riconosce malgrado il viso bruciato, «Siete voi qui, ser Brunetto?» (v. 30). Gli dà del voi e cammina a testa bassa, in segno di rispetto."
   },
   {
    "id": "c15.20",
@@ -1027,7 +1028,8 @@
     "tesoro",
     "Trésor",
     "Tresor"
-   ]
+   ],
+   "s": "«Sieti raccomandato il mio Tesoro, / nel qual io vivo ancora» (vv. 119-120). È il *Tresor*, un’enciclopedia che Brunetto scrisse in francese durante l’esilio."
   },
   {
    "id": "c15.21",
@@ -1037,7 +1039,8 @@
    "a": [
     "Verona",
     "verona"
-   ]
+   ],
+   "s": "Brunetto si allontana come chi corre «a Verona il drappo verde / per la campagna» (vv. 122-123). Era una gara a piedi, e il premio andava al più veloce. Dante conosceva Verona, dove fu ospite."
   },
   {
    "id": "c15.22",
@@ -1061,7 +1064,8 @@
     "vv. 79-99",
     "vv. 100-114",
     "vv. 115-124"
-   ]
+   ],
+   "s": "Sull’argine del Flegetonte Dante incontra una schiera di anime. Uno gli tira il lembo della veste, e sotto il viso bruciato Dante riconosce Brunetto Latini, che era stato per lui un maestro. Camminano insieme, Dante sull’argine con la testa bassa, Brunetto sulla sabbia. Il maestro gli annuncia l’ostilità dei Fiorentini, e Dante lo ringrazia di avergli insegnato «come l’uom s’etterna». Poi Brunetto deve andare. Raccomanda il suo libro, il Tesoro, e corre via come chi vince la gara di Verona."
   },
   {
    "id": "c15.23",
@@ -1108,7 +1112,8 @@
     "calle",
     "suono",
     "vada"
-   ]
+   ],
+   "s": "*Parafrasi.* E lui a me: «Se segui la tua stella, non puoi mancare un porto pieno di gloria, se ho capito bene quando ero nella vita bella; e se non fossi morto così presto, vedendo che il cielo ti era tanto favorevole, ti avrei dato sostegno nella tua opera. Ma quel popolo ingrato e malvagio, che anticamente scese da Fiesole e sa ancora di montagna e di pietra …»"
   },
   {
    "id": "c15.24",
@@ -1155,7 +1160,8 @@
     "calle",
     "quando",
     "strada"
-   ]
+   ],
+   "s": "*Parafrasi.* «Se la mia preghiera fosse stata esaudita per intero», gli risposi, «voi non sareste ancora stato cacciato dalla vita umana; perché nella memoria ho impressa, e adesso mi stringe il cuore, la cara e buona immagine paterna di voi, quando nel mondo, di tanto in tanto, mi insegnavate come l’uomo si rende eterno; e quanto ve ne sono grato, finché vivo, è giusto che si capisca dalle mie parole»."
   },
   {
    "id": "c15.25",
@@ -1202,7 +1208,8 @@
     "tanta",
     "etterna",
     "santa"
-   ]
+   ],
+   "s": "*Parafrasi.* Ora uno dei due argini di pietra ci porta via di lì; e il fumo del ruscello fa ombra dall’alto, così che mette al riparo dal fuoco l’acqua e le sponde. Come i Fiamminghi fra Wissant e Bruges, per paura della marea che gli si avventa contro, costruiscono la diga che fa indietreggiare il mare; e come fanno i Padovani lungo la Brenta, per proteggere le loro città e i loro castelli, prima che la Carinzia senta il caldo e le nevi si sciolgano …"
   },
   {
    "id": "c15.26",
@@ -1249,7 +1256,8 @@
     "fama",
     "cherci",
     "Bacchiglione"
-   ]
+   ],
+   "s": "*Parafrasi.* Ci eravamo già allontanati dalla selva tanto che non avrei più visto dov’era, nemmeno se mi fossi girato indietro, quando incontrammo una schiera di anime che veniva costeggiando l’argine, e ciascuna ci fissava come di sera si usa guardarsi l’un l’altro quando c’è la luna nuova; e stringevano gli occhi verso di noi, come fa il vecchio sarto per infilare l’ago."
   },
   {
    "id": "c15.27",
@@ -1292,7 +1300,13 @@
     "letame"
    ],
    "a": 10,
-   "b": 18
+   "b": 18,
+   "vd": [
+    15,
+    10,
+    18
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c15.28",
@@ -1335,7 +1349,13 @@
     "macigno"
    ],
    "a": 70,
-   "b": 78
+   "b": 78,
+   "vd": [
+    15,
+    70,
+    78
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c15.29",
@@ -1360,7 +1380,14 @@
      "Osservato così da quella compagnia, fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!»."
     ]
    ],
-   "s": "I versi sono 4-6, 7-9, 13-15, 22-24."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Come i Fiamminghi fra Wissant (*Guizzante*) e Bruges (*Bruggia*), per paura della marea (*fiotto*) che gli si avventa contro, costruiscono la diga (*schermo*) che fa indietreggiare il mare (*si fuggia*) …",
+    "… e come fanno i Padovani lungo la Brenta, per proteggere le loro città (*ville*) e i loro castelli, prima che la Carinzia (*Carentana*) senta il caldo e le nevi si sciolgano …",
+    "Ci eravamo già allontanati (*rimossi*) dalla selva tanto che non avrei più visto dov’era, nemmeno se (*perch’io*) mi fossi girato indietro …",
+    "Osservato così (*adocchiato*) da quella compagnia (*famiglia*), fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!»."
+   ]
   },
   {
    "id": "c15.30",
@@ -1381,7 +1408,15 @@
     "vv. 82-84",
     "vv. 85-87"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «pianta». La terzina dopo riprende la rima con «santa» e «tanta».",
+    "Il verso centrale finisce con «quando». La terzina dopo riprende la rima con «dimando» e «bando».",
+    "Il verso centrale finisce con «ancora». La terzina dopo riprende la rima con «m’accora» e «ora».",
+    "Il verso centrale finisce con «paterna». La terzina dopo riprende la rima con «s’etterna» e «scerna».",
+    "Riprende con «s’etterna» e «scerna» la rima lasciata dal verso centrale della terzina prima, «paterna»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c15.31",
@@ -1446,6 +1481,13 @@
      "_Né per tanto di men parlando_ vommi / con ser Brunetto, e dimando chi sono (v. 100)",
      "Litote"
     ]
+   ],
+   "sp": [
+    "Il corpo dice il rispetto che le parole non riescono a contenere.",
+    "Il *Tesoro* è il libro, e nel libro Brunetto continua a vivere.",
+    "La durezza dei Fiesolani si sente anche nel suono, con la m che ritorna in due parole di pietra.",
+    "La vita è un viaggio per mare. Basta seguire la propria stella per arrivare in porto.",
+    "La frase di Virgilio non basta a interrompere il colloquio, e Dante lo dice con una negazione."
    ]
   },
   {
@@ -1461,13 +1503,13 @@
    ],
    "a": 0,
    "im": "15-155",
-   "s": "Canto XV, vv. 28-30."
+   "s": "Canto XV, vv. 28-30. … alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?»."
   },
   {
    "id": "c15.36",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "15-155",
    "z": [
     [
@@ -1492,7 +1534,7 @@
      66
     ]
    ],
-   "s": "Dante riconosce Brunetto Latini, vv. 28-30."
+   "s": "Dante riconosce Brunetto Latini, vv. 28-30. … alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?»."
   },
   {
    "id": "c15.37",
@@ -1508,7 +1550,7 @@
      72
     ]
    ],
-   "s": "Brunetto Latini. Dante riconosce Brunetto Latini, vv. 28-30."
+   "s": "Brunetto Latini. Dante riconosce Brunetto Latini, vv. 28-30. … alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?»."
   },
   {
    "id": "c15.101",
@@ -1545,7 +1587,15 @@
      "Il vescovo mandato da Firenze a Vicenza"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "È il primo a riconoscere Dante. Lo afferra per il lembo della veste e cammina con lui, mentre il fuoco gli brucia il viso.",
+    "Cammina avanti e parla una volta sola. Dice che ascolta bene chi prende nota.",
+    "Brunetto li descrive come avari, invidiosi e superbi, e consiglia a Dante di tenersi lontano da loro.",
+    "Dante raccoglie le parole di Brunetto e aspetta di capirle davanti a lei.",
+    "È il primo dei compagni di pena nominati da Brunetto.",
+    "È nominato accanto a Prisciano, fra i letterati di gran fama.",
+    "Brunetto lo indica senza nome e con disprezzo. Il papa lo trasferì «d’Arno in Bacchiglione»."
+   ]
   },
   {
    "id": "c15.102",
@@ -1582,7 +1632,15 @@
      "Brunetto Latini"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Osservato così da quella compagnia, fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!».",
+    "… alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?».",
+    "E lui: «Figlio mio, non ti dispiaccia se Brunetto Latino torna un po’ indietro con te e lascia andare avanti la sua fila».",
+    "E lui a me: «Se segui la tua stella, non puoi mancare un porto pieno di gloria, se ho capito bene quando ero nella vita bella …»",
+    "… mi insegnavate come l’uomo si rende eterno; e quanto ve ne sono grato, finché vivo, è giusto che si capisca dalle mie parole.",
+    "Allora il mio maestro si girò indietro dalla parte destra e mi guardò; poi disse: «Ascolta bene chi ne prende nota».",
+    "Arriva gente con cui non devo stare. Ti raccomando il mio Tesoro, nel quale vivo ancora, e non chiedo altro."
+   ]
   },
   {
    "id": "c15.103",
@@ -1623,7 +1681,16 @@
      "spiegare"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«temendo ’l fiotto che ’nver’ lor s’avventa». Come i Fiamminghi fra Wissant e Bruges, per paura della marea che gli si avventa contro, costruiscono la diga che fa indietreggiare il mare …",
+    "«come ’l vecchio sartor fa ne la cruna». … guardarsi l’un l’altro quando c’è la luna nuova; e stringevano gli occhi verso di noi, come fa il vecchio sarto per infilare l’ago.",
+    "«per lo lembo e gridò: ‘Qual maraviglia!’». Osservato così da quella compagnia, fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!».",
+    "«e poi rigiugnerò la mia masnada». Perciò va’ avanti: io ti camminerò accanto, più in basso, e poi raggiungerò la mia compagnia, che piange le sue pene eterne.",
+    "«I’ dissi lui: ‘Quanto posso, ven preco’». Gli dissi: «Ve ne prego con tutte le mie forze; e se volete che mi sieda con voi, lo farò, se piace a costui, visto che sono con lui».",
+    "«e reducemi a ca per questo calle». Soltanto ieri mattina le ho voltato le spalle: lui mi apparve mentre ci stavo ricadendo, e per questa strada mi riconduce a casa.",
+    "«Faccian le bestie fiesolane strame». Le bestie fiesolane facciano lettiera di sé stesse e non tocchino la pianta, se nel loro letame ne spunta ancora qualcuna …",
+    "«e serbolo a chiosar con altro testo». Ciò che raccontate del mio futuro lo scrivo nella memoria, e lo tengo da parte, insieme ad altre parole, perché lo spieghi una donna che saprà farlo, se arrivo fino a lei."
+   ]
   },
   {
    "id": "c15.104",
@@ -1652,7 +1719,15 @@
      "Arriva gente con cui non devo stare. Ti raccomando il mio Tesoro, nel quale vivo ancora, e non chiedo altro»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… guardarsi l’un l’altro quando c’è la luna nuova; e stringevano gli occhi (*aguzzavan le ciglia*) verso di noi, come fa il vecchio sarto per infilare l’ago (*ne la cruna*).",
+    "E lui: «Figlio mio, non ti dispiaccia se Brunetto Latino torna un po’ indietro con te e lascia andare avanti la sua fila (*traccia*)».",
+    "Alle mie orecchie un annuncio (*arra*) di questo tipo non è nuovo; perciò la Fortuna giri la sua ruota come le pare, e il contadino la sua zappa (*marra*).",
+    "E lui a me: «È bene sapere di qualcuno; degli altri sarà meglio tacere, perché il tempo sarebbe corto per un discorso così lungo (*tanto suono*)».",
+    "Arriva gente con cui non devo (*deggio*) stare. Ti raccomando (*Sieti raccomandato*) il mio Tesoro, nel quale vivo ancora, e non chiedo (*non cheggio*) altro."
+   ]
   },
   {
    "id": "c15.105",
@@ -1681,7 +1756,15 @@
      "Voglio però che vi sia chiaro questo: purché la coscienza non mi rimproveri, sono pronto a ciò che la Fortuna vuole."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Gli dissi: «Ve ne prego (*ven preco*) con tutte le mie forze (*Quanto posso*); e se volete che mi sieda (*m’asseggia*) con voi, lo farò, se piace a costui, visto che sono con lui (*vo seco*)».",
+    "«Lassù di sopra, nella vita luminosa (*serena*)», gli risposi, «mi sono perso (*mi smarri’*) in una valle, prima che la mia età fosse compiuta (*piena*)».",
+    "Un vecchio detto nel mondo li chiama ciechi (*orbi*); è gente avara, invidiosa e superba: fa’ in modo di ripulirti (*ti forbi*) dalle loro abitudini.",
+    "Ciò che raccontate del mio futuro (*mio corso*) lo scrivo nella memoria, e lo tengo da parte (*serbolo*), insieme ad altre parole, perché lo spieghi (*chiosar*) una donna che saprà farlo, se arrivo fino a lei.",
+    "Voglio però che vi sia chiaro (*manifesto*) questo: purché la coscienza non mi rimproveri (*non mi garra*), sono pronto (*presto*) a ciò che la Fortuna vuole."
+   ]
   },
   {
    "id": "c15.106",
@@ -1714,7 +1797,14 @@
      "convien che ne la mia lingua si scerna."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "… guardarsi l’un l’altro quando c’è la luna nuova; e stringevano gli occhi verso di noi, come fa il vecchio sarto per infilare l’ago.",
+    "… e se non fossi morto così presto, vedendo che il cielo ti era tanto favorevole, ti avrei dato sostegno nella tua opera.",
+    "Ma quel popolo ingrato e malvagio, che anticamente scese da Fiesole e sa ancora di montagna e di pietra …",
+    "… perché nella memoria ho impressa, e adesso mi stringe il cuore, la cara e buona immagine paterna di voi, quando nel mondo, di tanto in tanto …",
+    "… perché nella memoria ho impressa, e adesso mi stringe il cuore, la cara e buona immagine paterna di voi, quando nel mondo, di tanto in tanto …",
+    "… mi insegnavate come l’uomo si rende eterno; e quanto ve ne sono grato, finché vivo, è giusto che si capisca dalle mie parole."
+   ]
   },
   {
    "id": "c15.107",
@@ -1747,7 +1837,15 @@
      "Beatrice saprà spiegare tutto"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Un’espressione più mite prende il posto di una troppo dura, come «è mancato» per «è morto».",
+    "Si afferma una cosa negando il suo contrario, come «non è sciocco» per dire «è intelligente».",
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento."
+   ]
   },
   {
    "id": "c15.108",
@@ -1770,7 +1868,7 @@
     "vv. 82-87",
     "vv. 121-124"
    ],
-   "s": ""
+   "s": "Sull’argine del Flegetonte Dante incontra una schiera di anime. Uno gli tira il lembo della veste, e sotto il viso bruciato Dante riconosce Brunetto Latini, che era stato per lui un maestro. Camminano insieme, Dante sull’argine con la testa bassa, Brunetto sulla sabbia. Il maestro gli annuncia l’ostilità dei Fiorentini, e Dante lo ringrazia di avergli insegnato «come l’uom s’etterna». Poi Brunetto deve andare. Raccomanda il suo libro, il Tesoro, e corre via come chi vince la gara di Verona."
   },
   {
    "id": "c15.109",
@@ -1791,7 +1889,7 @@
     "vv. 103-114",
     "vv. 119-120"
    ],
-   "s": ""
+   "s": "Brunetto comincia e finisce da maestro. Si interessa al viaggio dell’allievo, lo mette in guardia dai concittadini e pensa alla fama del suo libro."
   },
   {
    "id": "c15.110",
@@ -1814,7 +1912,14 @@
     "v. 109",
     "v. 110"
    ],
-   "s": ""
+   "sp": [
+    "Il maestro che Dante chiama con il «voi».",
+    "Il «popolo maligno» disceso da Fiesole.",
+    "Beatrice, che spiegherà le profezie. «Ciò che narrate di mio corso scrivo».",
+    "Il maestro che ascolta in silenzio.",
+    "Il grammatico latino. «Priscian sen va con quella turba grama».",
+    "Il giurista di Bologna. «e Francesco d’Accorso anche; e vedervi»."
+   ]
   },
   {
    "id": "c15.111",
@@ -1837,7 +1942,14 @@
     "v. 85",
     "v. 99"
    ],
-   "s": ""
+   "sp": [
+    "Osservato così da quella compagnia, fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!».",
+    "… alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?».",
+    "E lui: «Figlio mio, non ti dispiaccia se Brunetto Latino torna un po’ indietro con te e lascia andare avanti la sua fila».",
+    "E lui a me: «Se segui la tua stella, non puoi mancare un porto pieno di gloria, se ho capito bene quando ero nella vita bella …»",
+    "… mi insegnavate come l’uomo si rende eterno; e quanto ve ne sono grato, finché vivo, è giusto che si capisca dalle mie parole.",
+    "Allora il mio maestro si girò indietro dalla parte destra e mi guardò; poi disse: «Ascolta bene chi ne prende nota»."
+   ]
   },
   {
    "id": "c15.112",
@@ -1857,7 +1969,7 @@
     "v. 58"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «stella» e «bella». Il secondo finisce con «porto» e prepara la rima della terzina dopo, «morto». E lui a me: «Se segui la tua stella, non puoi mancare un porto pieno di gloria, se ho capito bene quando ero nella vita bella; e se non fossi morto così presto, vedendo che il cielo ti era tanto favorevole, ti avrei dato sostegno nella tua opera»."
   },
   {
    "id": "c15.113",
@@ -1881,7 +1993,7 @@
     "v. 18"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «rimossi» e «fossi». Il secondo finisce con «dov’era» e prepara la rima della terzina dopo, «schiera» e «sera». Ci eravamo già allontanati dalla selva tanto che non avrei più visto dov’era, nemmeno se mi fossi girato indietro, quando incontrammo una schiera di anime che veniva costeggiando l’argine, e ciascuna ci fissava come di sera si usa …"
   },
   {
    "id": "c15.114",
@@ -2102,7 +2214,7 @@
     "fanno lo schermo perché ’l mar si fuggia;"
    ],
    "a": 4,
-   "s": "«fiotto», v. 5."
+   "s": "«Fiotto» (v. 5) è la parola di Dante per «marea». Come i Fiamminghi fra Wissant e Bruges, per paura della marea che gli si avventa contro, costruiscono la diga che fa indietreggiare il mare …"
   },
   {
    "id": "c15.131",
@@ -2115,7 +2227,7 @@
     "come ’l vecchio _sartor_ fa ne la cruna."
    ],
    "a": 19,
-   "s": "«sartor», v. 21."
+   "s": "«Sartor» (v. 21) è la parola di Dante per «sarto». … guardarsi l’un l’altro quando c’è la luna nuova; e stringevano gli occhi verso di noi, come fa il vecchio sarto per infilare l’ago."
   },
   {
    "id": "c15.132",
@@ -2128,7 +2240,7 @@
     "per lo _lembo_ e gridò: «Qual maraviglia!»."
    ],
    "a": 22,
-   "s": "«lembo», v. 24."
+   "s": "«Lembo» (v. 24) è la parola di Dante per «orlo della veste». Osservato così da quella compagnia, fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!»."
   },
   {
    "id": "c15.133",
@@ -2141,7 +2253,7 @@
     "che va piangendo i suoi etterni danni»."
    ],
    "a": 40,
-   "s": "«masnada», v. 41."
+   "s": "«Masnada» (v. 41) è la parola di Dante per «compagnia, gruppo». Perciò va’ avanti: io ti camminerò accanto, più in basso, e poi raggiungerò la mia compagnia, che piange le sue pene eterne."
   },
   {
    "id": "c15.134",
@@ -2154,7 +2266,7 @@
     "faròl, se piace a costui che vo seco»."
    ],
    "a": 34,
-   "s": "«preco», v. 34."
+   "s": "«Preco» (v. 34) è la parola di Dante per «prego». Gli dissi: «Ve ne prego con tutte le mie forze; e se volete che mi sieda con voi, lo farò, se piace a costui, visto che sono con lui»."
   },
   {
    "id": "c15.135",
@@ -2167,7 +2279,7 @@
     "e reducemi a ca per questo _calle»._"
    ],
    "a": 52,
-   "s": "«calle», v. 54."
+   "s": "«Calle» (v. 54) è la parola di Dante per «strada». Soltanto ieri mattina le ho voltato le spalle: lui mi apparve mentre ci stavo ricadendo, e per questa strada mi riconduce a casa."
   },
   {
    "id": "c15.136",
@@ -2213,7 +2325,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Le dighe dei Fiamminghi e dei Padovani. Dante descrive l’Inferno con opere fatte da mani umane.",
+    "Prima la luna nuova, poi il vecchio sarto che infila l’ago. Lo sguardo si stringe sempre di più.",
+    "Il corpo dice il rispetto che le parole non riescono a contenere.",
+    "La vita è un viaggio per mare. Basta seguire la propria stella per arrivare in porto.",
+    "Dante è un fico dolce fra i sorbi aspri. In mezzo a gente così non può dare frutto.",
+    "Il seme dei Romani è caduto in un nido di malizia. Dante si sente erede dei fondatori.",
+    "«Quali» e «e quali» mettono in fila due popoli abituati a difendersi dall’acqua.",
+    "«E parve» ripetuto corregge l’impressione, da chi corre a chi vince."
+   ]
   },
   {
    "id": "c15.137",
@@ -2246,13 +2367,19 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 24. Osservato così da quella compagnia, fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!».",
+    "V. 31. E lui: «Figlio mio, non ti dispiaccia se Brunetto Latino torna un po’ indietro con te e lascia andare avanti la sua fila».",
+    "V. 55. E lui a me: «Se segui la tua stella, non puoi mancare un porto pieno di gloria, se ho capito bene quando ero nella vita bella …»",
+    "V. 30. … alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?».",
+    "V. 85. … mi insegnavate come l’uomo si rende eterno; e quanto ve ne sono grato, finché vivo, è giusto che si capisca dalle mie parole."
+   ]
   },
   {
    "id": "c15.138",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "15-155",
    "z": [
     [
@@ -2284,7 +2411,7 @@
      100
     ]
    ],
-   "s": "Dante riconosce Brunetto Latini, vv. 28-30.",
+   "s": "Dante riconosce Brunetto Latini, vv. 28-30. … alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?».",
    "p": [
     [
      20.5,
@@ -2318,7 +2445,7 @@
      74
     ]
    ],
-   "s": "Tende le braccia verso il suo allievo, vv. 22-24."
+   "s": "Tende le braccia verso il suo allievo, vv. 22-24. Osservato così da quella compagnia, fui riconosciuto da uno che mi afferrò per il lembo della veste e gridò: «Che meraviglia!»."
   },
   {
    "id": "c15.140",
@@ -2334,7 +2461,7 @@
      67
     ]
    ],
-   "s": "È sull’argine, più in alto del maestro, vv. 43-45."
+   "s": "È sull’argine, più in alto del maestro, vv. 43-45. Io non osavo scendere dalla strada per andare al suo stesso livello; ma tenevo la testa bassa, come chi cammina con rispetto."
   },
   {
    "id": "c15.141",
@@ -2350,7 +2477,7 @@
      100
     ]
    ],
-   "s": "Vv. 37-39, chi si ferma resta a terra cent’anni."
+   "s": "Vv. 37-39, chi si ferma resta a terra cent’anni. «Figlio», disse, «chi di questo gregge si ferma anche un istante, resta poi steso per cento anni senza potersi riparare quando il fuoco lo colpisce»."
   },
   {
    "id": "c15.142",
@@ -2375,7 +2502,12 @@
      "Dante riconosce Brunetto Latini"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XII, vv. 73-76. Girano attorno al fosso a migliaia, colpendo con le frecce ogni anima che esce dal sangue più di quanto la sua colpa le ha assegnato.",
+    "Canto XIII, vv. 31-33. Allora allungai un poco la mano e staccai un ramoscello da un grande cespuglio spinoso; e il suo tronco gridò: «Perché mi rompi?».",
+    "Canto XIII, vv. 115-118. Ed ecco due, sul lato sinistro, nudi e graffiati, che scappavano così in fretta da spezzare ogni intrico di rami della selva.",
+    "… alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?»."
+   ]
   },
   {
    "id": "c15.143",
@@ -2404,7 +2536,13 @@
      "Canto XVIII"
     ]
    ],
-   "s": "Canto XII, i Centauri corrono lungo il fiume di sangue. Canto XIII, la caccia agli scialacquatori. Canto XV, dante riconosce Brunetto Latini. Canto XVII, gerione si posa sull’orlo del burrone. Canto XVIII, virgilio indica Taide."
+   "sp": [
+    "I Centauri corrono lungo il fiume di sangue, vv. 73-76.",
+    "La caccia agli scialacquatori, vv. 115-118.",
+    "Dante riconosce Brunetto Latini, vv. 28-30.",
+    "Gerione si posa sull’orlo del burrone, vv. 7-9.",
+    "Virgilio indica Taide, vv. 130-132."
+   ]
   },
   {
    "id": "c15.144",
@@ -2438,7 +2576,13 @@
      "canto XVIII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Girano attorno al fosso a migliaia, colpendo con le frecce ogni anima che esce dal sangue più di quanto la sua colpa le ha assegnato.",
+    "Ed ecco due, sul lato sinistro, nudi e graffiati, che scappavano così in fretta da spezzare ogni intrico di rami della selva.",
+    "… alla mia mente di riconoscerlo; e, abbassando la mano verso la sua faccia, risposi: «Siete qui voi, ser Brunetto?».",
+    "E quella schifosa immagine della frode si avvicinò e appoggiò a terra la testa e il torace, ma non tirò la coda sulla riva.",
+    "… di quella donnaccia lurida e spettinata, che laggiù si graffia con le unghie merdose, e un momento si accovaccia, un momento sta in piedi."
+   ]
   }
  ],
  "pers": [

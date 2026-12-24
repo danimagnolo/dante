@@ -1030,7 +1030,7 @@
    "l": 1,
    "q": "La fiera che spaventa di più Dante è il leone.",
    "a": 0,
-   "s": "È la lupa a fargli perdere «la speranza de l’altezza» (v. 54)."
+   "s": "È la lupa a fargli perdere «la speranza de l’altezza» (v. 54). … mi diede una tale oppressione, con la paura che usciva dal suo aspetto, che persi la speranza di arrivare in cima."
   },
   {
    "id": "c01.14",
@@ -1085,7 +1085,8 @@
    "a": [
     "la lonza",
     "lonza"
-   ]
+   ],
+   "s": "La lonza è un felino dal pelo macchiato, simile a una lince o a un leopardo, e chiude la strada a Dante ai vv. 31-36. Nella lettura più diffusa rappresenta la lussuria."
   },
   {
    "id": "c01.18",
@@ -1095,7 +1096,8 @@
    "a": [
     "il veltro",
     "veltro"
-   ]
+   ],
+   "s": "Virgilio lo annuncia al v. 101. Il veltro si nutrirà di «sapïenza, amore e virtute» (v. 104) e ricaccerà la lupa nell’Inferno. Dante lascia aperta la sua identità."
   },
   {
    "id": "c01.19",
@@ -1105,7 +1107,8 @@
    "a": [
     "Mantova",
     "mantova"
-   ]
+   ],
+   "s": "Virgilio dice di avere avuto genitori lombardi, «mantoani per patrïa ambedui» (v. 69). La città torna nel canto XX, dove racconta come è nata."
   },
   {
    "id": "c01.20",
@@ -1127,7 +1130,8 @@
     "vv. 61-90",
     "vv. 91-111",
     "vv. 112-136"
-   ]
+   ],
+   "s": "A trentacinque anni Dante si accorge di essersi perso in una selva buia. Vede un colle illuminato dal sole e prova a salire, ma una lonza, un leone e una lupa gli sbarrano la strada, e la lupa lo ricaccia verso il buio. Compare allora Virgilio, il poeta dell’Eneide, che gli propone un’altra via, più lunga, attraverso l’Inferno e il Purgatorio. Per il Paradiso servirà un’anima più degna. Dante accetta e gli va dietro."
   },
   {
    "id": "c01.21",
@@ -1174,7 +1178,8 @@
     "bugiardi",
     "molto",
     "Augusto"
-   ]
+   ],
+   "s": "*Parafrasi.* A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta. Ah, com’è difficile dire com’era quel bosco selvaggio, intricato e impenetrabile, che al solo pensarci fa tornare la paura! È così angoscioso che la morte lo è poco di più; ma per parlare del bene che ci trovai, dirò delle altre cose che ci ho visto."
   },
   {
    "id": "c01.22",
@@ -1221,7 +1226,8 @@
     "diserto",
     "gravezza",
     "Cammilla"
-   ]
+   ],
+   "s": "*Parafrasi.* … perché questa bestia, per la quale chiedi aiuto, non lascia passare nessuno sulla sua via, ma lo ostacola al punto di ucciderlo; per natura è tanto cattiva e crudele da non saziare mai la sua voglia, e dopo mangiato ha più fame di prima. Sono molti gli animali con cui si accoppia, e saranno ancora di più, finché non verrà il Veltro, che la farà morire nel dolore."
   },
   {
    "id": "c01.23",
@@ -1268,7 +1274,8 @@
     "fuggiva",
     "vegna",
     "intrai"
-   ]
+   ],
+   "s": "*Parafrasi.* Perciò, per il tuo bene, penso e giudico che tu debba seguirmi; sarò la tua guida, e ti porterò via da qui attraverso un luogo eterno, dove sentirai le urla disperate, e vedrai gli spiriti di chi soffre da tanto tempo, e ciascuno grida per la sua dannazione; e vedrai quelli che stanno nel fuoco e sono contenti, perché sperano di arrivare, prima o poi, fra le anime beate."
   },
   {
    "id": "c01.24",
@@ -1315,7 +1322,8 @@
     "legge",
     "abbandonai",
     "cammino"
-   ]
+   ],
+   "s": "*Parafrasi.* Poi però giunsi sotto un colle, che chiudeva la valle da cui il mio cuore era stato trafitto di paura; guardai in alto e vidi i suoi fianchi già coperti dai raggi del sole, che guida tutti per la via giusta su ogni sentiero. Allora si calmò un poco la paura che mi era rimasta in fondo al cuore per tutta la notte passata con tanta angoscia."
   },
   {
    "id": "c01.25",
@@ -1358,7 +1366,13 @@
     "calle"
    ],
    "a": 49,
-   "b": 57
+   "b": 57,
+   "vd": [
+    1,
+    49,
+    57
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c01.26",
@@ -1401,7 +1415,13 @@
     "volto"
    ],
    "a": 94,
-   "b": 102
+   "b": 102,
+   "vd": [
+    1,
+    94,
+    102
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c01.27",
@@ -1426,7 +1446,14 @@
      "Comanda dappertutto, ma è lì che governa; lì sono la sua città e il suo alto trono: felice chi viene scelto per starci!»."
     ]
    ],
-   "s": "I versi sono 19-21, 49-51, 58-60, 127-129."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Allora si calmò (*fu... queta*) un poco la paura che mi era rimasta in fondo al cuore (*lago del cor*) per tutta la notte passata con tanta angoscia (*pieta*).",
+    "E una lupa, che nella sua magrezza sembrava (*sembiava*) carica di tutte le voglie (*brame*), e che ha già fatto vivere infelici (*grame*) molte persone …",
+    "… lo stesso fece di me la bestia che non conosce pace (*sanza pace*): mi veniva incontro, e a poco a poco mi ricacciava (*ripigneva*) là dove il sole non si vede (*tace*).",
+    "Comanda dappertutto, ma è lì che governa (*regge*); lì sono la sua città e il suo alto trono (*seggio*): felice chi viene scelto (*elegge*) per starci!"
+   ]
   },
   {
    "id": "c01.28",
@@ -1447,7 +1474,15 @@
     "vv. 85-87",
     "vv. 88-90"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «monte». La terzina dopo riprende la rima con «fonte» e «fronte».",
+    "Il verso centrale finisce con «fiume». La terzina dopo riprende la rima con «lume» e «volume».",
+    "Il verso centrale finisce con «amore». La terzina dopo riprende la rima con «autore» e «onore».",
+    "Il verso centrale finisce con «tolsi». La terzina dopo riprende la rima con «volsi» e «polsi».",
+    "Riprende con «volsi» e «polsi» la rima lasciata dal verso centrale della terzina prima, «tolsi»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c01.29",
@@ -1513,6 +1548,13 @@
      "_Tu se’_ lo mio maestro e ’l mio autore, / _tu se’_ solo colui da cu’ io tolsi (v. 85)",
      "Anafora"
     ]
+   ],
+   "sp": [
+    "«Omo» chiude una frase e apre la successiva. In mezzo c’è il passaggio dalla vita alla morte.",
+    "Perfino l’aria trema. L’esagerazione misura la paura di Dante, più che la forza del leone.",
+    "L’eloquenza come acqua che scorre.",
+    "Il pianeta che guida gli uomini su ogni strada è il sole, immagine della grazia di Dio.",
+    "Le due lodi cominciano allo stesso modo, e il debito di Dante verso Virgilio cresce."
    ]
   },
   {
@@ -1541,6 +1583,13 @@
      "«dopo ’l pasto ha più fame che pria» (v. 99)",
      "la lupa insaziabile"
     ]
+   ],
+   "sp": [
+    "Oggi indica la metà della vita, l’età dei bilanci.",
+    "Oggi indica una situazione confusa da cui non si sa come uscire.",
+    "Oggi diciamo «la retta via», cioè il comportamento giusto.",
+    "Oggi diciamo «far tremare le vene e i polsi» di un compito o di un pericolo che mette paura.",
+    "Oggi si dice di chi non si accontenta mai."
    ]
   },
   {
@@ -1556,7 +1605,7 @@
    ],
    "a": 1,
    "im": "01-002",
-   "s": "Canto I, vv. 1-3."
+   "s": "Canto I, vv. 1-3. A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta."
   },
   {
    "id": "c01.35",
@@ -1571,13 +1620,13 @@
    ],
    "a": 3,
    "im": "01-005",
-   "s": "Canto I, vv. 31-33."
+   "s": "Canto I, vv. 31-33. Ed ecco, quasi dove cominciava la salita, una lonza agile e molto veloce, con la pelle tutta a macchie …"
   },
   {
    "id": "c01.36",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "01-005",
    "z": [
     [
@@ -1595,7 +1644,7 @@
      81
     ]
    ],
-   "s": "La lonza sbarra la strada a Dante, vv. 31-33."
+   "s": "La lonza sbarra la strada a Dante, vv. 31-33. Ed ecco, quasi dove cominciava la salita, una lonza agile e molto veloce, con la pelle tutta a macchie …"
   },
   {
    "id": "c01.37",
@@ -1611,7 +1660,7 @@
      69
     ]
    ],
-   "s": "La lonza. La lonza sbarra la strada a Dante, vv. 31-33."
+   "s": "La lonza. La lonza sbarra la strada a Dante, vv. 31-33. Ed ecco, quasi dove cominciava la salita, una lonza agile e molto veloce, con la pelle tutta a macchie …"
   },
   {
    "id": "c01.38",
@@ -1635,6 +1684,12 @@
      "01-011",
      "Virgilio soccorre Dante davanti alla lupa"
     ]
+   ],
+   "sp": [
+    "A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta.",
+    "Ed ecco, quasi dove cominciava la salita, una lonza agile e molto veloce, con la pelle tutta a macchie …",
+    "… l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti.",
+    "Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie."
    ]
   },
   {
@@ -1672,7 +1727,15 @@
      "L’eroe cantato da Virgilio"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "È insieme chi scrive e chi vive l’avventura. Il viaggiatore ha trentacinque anni, si perde, ha paura e sbaglia strada.",
+    "È l’ombra che compare quando Dante sta tornando verso la selva. Lo salva dalla lupa e gli propone un’altra strada, attraverso il regno dei dannati.",
+    "È la prima fiera. Leggera e veloce, salta davanti a Dante e gli chiude la strada, ma l’ora del mattino e la primavera gli lasciano ancora speranza.",
+    "Arriva subito dopo la lonza e fa paura persino all’aria. Tiene la testa alta e ha una «rabbiosa fame».",
+    "È la più pericolosa. È magra e insaziabile, e dopo aver mangiato «ha più fame che pria». Dante davanti a lei perde la speranza di salire il colle.",
+    "Virgilio annuncia che un giorno arriverà un veltro e farà morire la lupa «con doglia». È una profezia, e Dante non ne spiega il significato.",
+    "Virgilio lo ricorda come «quel giusto figliuol d’Anchise che venne di Troia» dopo l’incendio della città."
+   ]
   },
   {
    "id": "c01.102",
@@ -1705,7 +1768,14 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Quando lo vidi in quel grande deserto, gli gridai: «Abbi pietà di me, chiunque tu sia, ombra o uomo vero!».",
+    "Mi rispose: «Non sono un uomo, lo sono stato; e i miei genitori erano dell’Italia del nord, tutti e due di Mantova».",
+    "Ma tu perché torni a una pena così grande? Perché non sali sul monte felice, che è inizio e causa di ogni gioia?",
+    "Tu sei il mio maestro e il mio modello; sei il solo da cui ho preso il bello stile che mi ha fatto onore.",
+    "«A te conviene prendere un’altra strada», rispose quando mi vide piangere, «se vuoi uscire vivo da questo luogo selvaggio …»",
+    "E io a lui: «Poeta, te lo chiedo in nome di quel Dio che non hai conosciuto, perché io sfugga a questo male e a uno peggiore …»"
+   ]
   },
   {
    "id": "c01.103",
@@ -1746,7 +1816,16 @@
      "denaro"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«che mena dritto altrui per ogne calle». … guardai in alto e vidi i suoi fianchi già coperti dai raggi del sole, che guida tutti per la via giusta su ogni sentiero.",
+    "«uscito fuor del pelago a la riva». E come chi, con il respiro affannato, uscito dal mare e arrivato a riva, si gira verso l’acqua pericolosa e la guarda …",
+    "«si volge a l’acqua perigliosa e guata». E come chi, con il respiro affannato, uscito dal mare e arrivato a riva, si gira verso l’acqua pericolosa e la guarda …",
+    "«E come quei che con lena affannata». E come chi, con il respiro affannato, uscito dal mare e arrivato a riva, si gira verso l’acqua pericolosa e la guarda …",
+    "«si volse a retro a rimirar lo passo». … così il mio animo, che stava ancora scappando, si girò indietro a riguardare il passaggio che nessuno ha mai attraversato restando vivo.",
+    "«e giugne ’l tempo che perder lo face». E come chi è contento finché vince, e quando arriva il momento che lo fa perdere piange e si rattrista in tutti i suoi pensieri …",
+    "«Molti son li animali a cui s’ammoglia». Sono molti gli animali con cui si accoppia, e saranno ancora di più, finché non verrà il Veltro, che la farà morire nel dolore.",
+    "«Questi non ciberà terra né peltro». Lui non si nutrirà di terre né di denaro, ma di sapienza, amore e virtù, e nascerà fra gente umile."
+   ]
   },
   {
    "id": "c01.104",
@@ -1775,7 +1854,15 @@
      "Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti.",
+    "… mi diede una tale oppressione (*gravezza*), con la paura che usciva dal suo aspetto (*vista*), che persi la speranza di arrivare in cima (*altezza*).",
+    "Fui un poeta, e cantai Enea, il giusto che Anchise ebbe per figlio, e che partì da Troia quando l’orgogliosa rocca di Ilio (*Ilïón*) era ormai bruciata (*combusto*).",
+    "Ma tu perché torni a una pena (*noia*) così grande? Perché non sali sul monte felice (*dilettoso*), che è inizio e causa di ogni (*tutta*) gioia?",
+    "Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie (*polsi*)."
+   ]
   },
   {
    "id": "c01.105",
@@ -1804,7 +1891,15 @@
      "Lui non si nutrirà di terre né di denaro, ma di sapienza, amore e virtù, e nascerà fra gente umile."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Non so spiegare bene come ci entrai, tanto ero pieno di sonno nel momento (*punto*) in cui lasciai la strada della verità (*verace via*).",
+    "… guardai in alto e vidi i suoi fianchi (*spalle*) già coperti (*vestite*) dai raggi del sole (*pianeta*), che guida tutti (*altrui*) per la via giusta su ogni sentiero (*calle*).",
+    "Sembrava venire contro di me a testa alta e con una fame furiosa (*rabbiosa*), tanto che l’aria (*aere*) pareva averne paura.",
+    "Nacqui al tempo di Giulio Cesare (*sub Iulio*), anche se (*ancor che*) tardi, e vissi a Roma sotto il buon Augusto, nell’epoca degli dèi falsi e bugiardi.",
+    "Lui non si nutrirà (*ciberà*) di terre né di denaro (*peltro*), ma di sapienza, amore e virtù, e nascerà fra gente umile (*tra feltro e feltro*)."
+   ]
   },
   {
    "id": "c01.106",
@@ -1837,7 +1932,14 @@
      "quando che sia a le beate genti."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "È così angoscioso che la morte lo è poco di più; ma per parlare del bene che ci trovai, dirò delle altre cose che ci ho visto.",
+    "È così angoscioso che la morte lo è poco di più; ma per parlare del bene che ci trovai, dirò delle altre cose che ci ho visto.",
+    "Poi però giunsi sotto un colle, che chiudeva la valle da cui il mio cuore era stato trafitto di paura …",
+    "Allora si calmò un poco la paura che mi era rimasta in fondo al cuore per tutta la notte passata con tanta angoscia.",
+    "… per natura è tanto cattiva e crudele da non saziare mai la sua voglia, e dopo mangiato ha più fame di prima.",
+    "… e vedrai quelli che stanno nel fuoco e sono contenti, perché sperano di arrivare, prima o poi, fra le anime beate."
+   ]
   },
   {
    "id": "c01.107",
@@ -1870,7 +1972,15 @@
      "Il peltro, un metallo povero, sta per il denaro"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "Due parole di suono quasi uguale e di significato diverso stanno vicine.",
+    "Si uniscono parole che appartengono a sensi diversi, come «un colore caldo».",
+    "La parola che chiude un verso o una frase torna all’inizio di quello dopo.",
+    "La parte sta per il tutto, o il tutto per la parte. Vale anche per il singolare al posto del plurale.",
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera."
+   ]
   },
   {
    "id": "c01.108",
@@ -1893,7 +2003,7 @@
     "vv. 61-66",
     "v. 136"
    ],
-   "s": ""
+   "s": "Il canto passa dalla paura alla guida. Ogni volta che Dante prova a salire da solo una fiera lo ferma, e la strada si apre soltanto con Virgilio."
   },
   {
    "id": "c01.109",
@@ -1914,7 +2024,7 @@
     "vv. 73-75",
     "vv. 76-78"
    ],
-   "s": ""
+   "s": "Virgilio si presenta come si faceva nel Medioevo. Prima vengono la famiglia e la patria, poi il tempo, poi l’opera, l’*Eneide*."
   },
   {
    "id": "c01.110",
@@ -1939,7 +2049,15 @@
     "v. 73",
     "v. 100"
    ],
-   "s": ""
+   "sp": [
+    "Il viaggiatore smarrito, voce e protagonista del poema.",
+    "Il felino dal pelo maculato.",
+    "La fiera con la testa alta e la fame rabbiosa.",
+    "La fiera magra, carica di tutte le brame. «Ed una lupa, che di tutte brame».",
+    "Il poeta dell’Eneide, guida di Dante.",
+    "L’eroe cantato da Virgilio.",
+    "Il cane da caccia che ucciderà la lupa."
+   ]
   },
   {
    "id": "c01.111",
@@ -1962,7 +2080,14 @@
     "v. 91",
     "v. 130"
    ],
-   "s": ""
+   "sp": [
+    "Quando lo vidi in quel grande deserto, gli gridai: «Abbi pietà di me, chiunque tu sia, ombra o uomo vero!».",
+    "Mi rispose: «Non sono un uomo, lo sono stato; e i miei genitori erano dell’Italia del nord, tutti e due di Mantova».",
+    "Ma tu perché torni a una pena così grande? Perché non sali sul monte felice, che è inizio e causa di ogni gioia?",
+    "Tu sei il mio maestro e il mio modello; sei il solo da cui ho preso il bello stile che mi ha fatto onore.",
+    "«A te conviene prendere un’altra strada», rispose quando mi vide piangere, «se vuoi uscire vivo da questo luogo selvaggio …»",
+    "E io a lui: «Poeta, te lo chiedo in nome di quel Dio che non hai conosciuto, perché io sfugga a questo male e a uno peggiore …»"
+   ]
   },
   {
    "id": "c01.112",
@@ -1982,7 +2107,7 @@
     "v. 4"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «vita» e «smarrita». Il secondo finisce con «oscura» e prepara la rima della terzina dopo, «dura». A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta. Ah, com’è difficile dire com’era quel bosco selvaggio, intricato e impenetrabile, che al solo pensarci fa tornare la paura!"
   },
   {
    "id": "c01.113",
@@ -2006,7 +2131,7 @@
     "v. 18"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «giunto» e «compunto». Il secondo finisce con «valle» e prepara la rima della terzina dopo, «spalle» e «calle». Poi però giunsi sotto un colle, che chiudeva la valle da cui il mio cuore era stato trafitto di paura; guardai in alto e vidi i suoi fianchi già coperti dai raggi del sole, che guida tutti per la via giusta su ogni sentiero."
   },
   {
    "id": "c01.114",
@@ -2217,7 +2342,7 @@
     "che mena dritto altrui per ogne _calle._"
    ],
    "a": 16,
-   "s": "«calle», v. 18."
+   "s": "«Calle» (v. 18) è la parola di Dante per «strada». … guardai in alto e vidi i suoi fianchi già coperti dai raggi del sole, che guida tutti per la via giusta su ogni sentiero."
   },
   {
    "id": "c01.130",
@@ -2230,7 +2355,7 @@
     "si volge a l’acqua perigliosa e guata,"
    ],
    "a": 22,
-   "s": "«pelago», v. 23."
+   "s": "«Pelago» (v. 23) è la parola di Dante per «mare». E come chi, con il respiro affannato, uscito dal mare e arrivato a riva, si gira verso l’acqua pericolosa e la guarda …"
   },
   {
    "id": "c01.131",
@@ -2243,7 +2368,7 @@
     "si volge a l’acqua perigliosa e _guata,_"
    ],
    "a": 22,
-   "s": "«guata», v. 24."
+   "s": "«Guata» (v. 24) è la parola di Dante per «guarda con attenzione». E come chi, con il respiro affannato, uscito dal mare e arrivato a riva, si gira verso l’acqua pericolosa e la guarda …"
   },
   {
    "id": "c01.132",
@@ -2256,7 +2381,7 @@
     "si volge a l’acqua perigliosa e guata,"
    ],
    "a": 22,
-   "s": "«lena», v. 22."
+   "s": "«Lena» (v. 22) è la parola di Dante per «respiro». E come chi, con il respiro affannato, uscito dal mare e arrivato a riva, si gira verso l’acqua pericolosa e la guarda …"
   },
   {
    "id": "c01.133",
@@ -2269,7 +2394,7 @@
     "che non lasciò già mai persona viva."
    ],
    "a": 25,
-   "s": "«volse», v. 26."
+   "s": "«Volse» (v. 26) è la parola di Dante per «girò». … così il mio animo, che stava ancora scappando, si girò indietro a riguardare il passaggio che nessuno ha mai attraversato restando vivo."
   },
   {
    "id": "c01.134",
@@ -2282,7 +2407,7 @@
     "che ’n tutti suoi pensier piange e s’attrista;"
    ],
    "a": 55,
-   "s": "«face», v. 56."
+   "s": "«Face» (v. 56) è la parola di Dante per «fa». E come chi è contento finché vince, e quando arriva il momento che lo fa perdere piange e si rattrista in tutti i suoi pensieri …"
   },
   {
    "id": "c01.135",
@@ -2324,7 +2449,15 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "Il colle ha le spalle, come una persona, e la luce del mattino le copre come un vestito.",
+    "Il cuore è un lago in cui la paura si raccoglie e resta ferma tutta la notte.",
+    "L’eloquenza come acqua che scorre.",
+    "Il corpo di Dante è salvo, l’animo sta ancora scappando. Il paragone unisce sollievo e paura.",
+    "La lupa lo spinge indietro «a poco a poco». La speranza se ne va lentamente, come un patrimonio.",
+    "Enea indicato attraverso la sua storia.",
+    "L’imperatore che regna lassù è Dio, detto con le parole del potere terreno."
+   ]
   },
   {
    "id": "c01.136",
@@ -2361,13 +2494,20 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 65. Quando lo vidi in quel grande deserto, gli gridai: «Abbi pietà di me, chiunque tu sia, ombra o uomo vero!».",
+    "V. 85. Tu sei il mio maestro e il mio modello; sei il solo da cui ho preso il bello stile che mi ha fatto onore.",
+    "V. 130. E io a lui: «Poeta, te lo chiedo in nome di quel Dio che non hai conosciuto, perché io sfugga a questo male e a uno peggiore …»",
+    "V. 67. Mi rispose: «Non sono un uomo, lo sono stato; e i miei genitori erano dell’Italia del nord, tutti e due di Mantova».",
+    "V. 76. Ma tu perché torni a una pena così grande? Perché non sali sul monte felice, che è inizio e causa di ogni gioia?",
+    "V. 91. «A te conviene prendere un’altra strada», rispose quando mi vide piangere, «se vuoi uscire vivo da questo luogo selvaggio …»"
+   ]
   },
   {
    "id": "c01.137",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "01-002",
    "z": [
     [
@@ -2385,13 +2525,13 @@
      40
     ]
    ],
-   "s": "Dante si ritrova nella selva oscura, vv. 1-3."
+   "s": "Dante si ritrova nella selva oscura, vv. 1-3. A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta."
   },
   {
    "id": "c01.138",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "01-007",
    "z": [
     [
@@ -2416,13 +2556,13 @@
      22
     ]
    ],
-   "s": "Il leone avanza a testa alta, vv. 45-48."
+   "s": "Il leone avanza a testa alta, vv. 45-48. … l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti. Sembrava venire contro di me a testa alta e con una fame furiosa, tanto che l’aria pareva averne paura."
   },
   {
    "id": "c01.139",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "01-011",
    "z": [
     [
@@ -2447,7 +2587,7 @@
      45
     ]
    ],
-   "s": "Virgilio soccorre Dante davanti alla lupa, vv. 88-91."
+   "s": "Virgilio soccorre Dante davanti alla lupa, vv. 88-91. Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie. «A te conviene prendere un’altra strada», rispose quando mi vide piangere, «se vuoi uscire vivo da questo luogo selvaggio …»"
   },
   {
    "id": "c01.140",
@@ -2479,7 +2619,7 @@
      66
     ]
    ],
-   "s": "Vv. 44-48, il leone avanza con la testa alta."
+   "s": "Vv. 44-48, il leone avanza con la testa alta. … l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti. Sembrava venire contro di me a testa alta e con una fame furiosa, tanto che l’aria pareva averne paura."
   },
   {
    "id": "c01.142",
@@ -2495,7 +2635,7 @@
      84
     ]
    ],
-   "s": "Vv. 88-90, Dante chiede a Virgilio di salvarlo dalla bestia."
+   "s": "Vv. 88-90, Dante chiede a Virgilio di salvarlo dalla bestia. Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie."
   },
   {
    "id": "c01.143",
@@ -2511,7 +2651,7 @@
      81
     ]
    ],
-   "s": "«Allor si mosse, e io li tenni dietro», v. 136."
+   "s": "«Allor si mosse, e io li tenni dietro», v. 136. Allora si mosse, e io gli andai dietro."
   },
   {
    "id": "c01.144",
@@ -2526,7 +2666,7 @@
     "Virgilio soccorre Dante davanti alla lupa"
    ],
    "a": 0,
-   "s": "Il leone avanza a testa alta, vv. 45-48."
+   "s": "Il leone avanza a testa alta, vv. 45-48. … l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti. Sembrava venire contro di me a testa alta e con una fame furiosa, tanto che l’aria pareva averne paura."
   },
   {
    "id": "c01.145",
@@ -2541,7 +2681,7 @@
     "Il leone avanza a testa alta"
    ],
    "a": 0,
-   "s": "Virgilio soccorre Dante davanti alla lupa, vv. 88-91."
+   "s": "Virgilio soccorre Dante davanti alla lupa, vv. 88-91. Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie. «A te conviene prendere un’altra strada», rispose quando mi vide piangere, «se vuoi uscire vivo da questo luogo selvaggio …»"
   },
   {
    "id": "c01.146",
@@ -2556,7 +2696,7 @@
     "Il leone avanza a testa alta"
    ],
    "a": 0,
-   "s": "Virgilio si muove, e Dante lo segue, v. 136."
+   "s": "Virgilio si muove, e Dante lo segue, v. 136. Allora si mosse, e io gli andai dietro."
   },
   {
    "id": "c01.147",
@@ -2581,7 +2721,12 @@
      "Canto IV"
     ]
    ],
-   "s": "Canto I, dante si ritrova nella selva oscura. Canto II, scende la sera, prima della partenza. Canto III, caronte arriva gridando sulla barca. Canto IV, la bella scola dei poeti antichi."
+   "sp": [
+    "Dante si ritrova nella selva oscura, vv. 1-3.",
+    "Scende la sera, prima della partenza, vv. 1-3.",
+    "Caronte arriva gridando sulla barca, vv. 82-84.",
+    "La bella scola dei poeti antichi, vv. 94-96."
+   ]
   },
   {
    "id": "c01.148",
@@ -2610,7 +2755,12 @@
      "canto IV"
     ]
    ],
-   "s": ""
+   "sp": [
+    "A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta.",
+    "Il giorno stava finendo, e l’aria scura della sera liberava dalle loro fatiche tutti gli esseri viventi della terra; io, da solo …",
+    "Ed ecco venire verso di noi, su una barca, un vecchio, bianco per i capelli di tanti anni, che gridava: «Guai a voi, anime malvagie!»",
+    "Vidi così riunirsi la bella compagnia di quel maestro della poesia più alta, che vola sopra gli altri come un’aquila."
+   ]
   },
   {
    "id": "c01.149",
@@ -2639,7 +2789,13 @@
      "«Allor si mosse, e io li tenni dietro»"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Dante si ritrova nella selva oscura. A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta.",
+    "La lonza sbarra la strada a Dante. Ed ecco, quasi dove cominciava la salita, una lonza agile e molto veloce, con la pelle tutta a macchie …",
+    "Il leone avanza a testa alta. … l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti.",
+    "Virgilio soccorre Dante davanti alla lupa. Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie.",
+    "Virgilio si muove, e Dante lo segue. Allora si mosse, e io gli andai dietro."
+   ]
   },
   {
    "id": "c01.150",
@@ -2673,7 +2829,13 @@
      "v. 136"
     ]
    ],
-   "s": ""
+   "sp": [
+    "A metà del cammino della vita di noi uomini mi ritrovai in un bosco buio, perché avevo smarrito la strada giusta.",
+    "Ed ecco, quasi dove cominciava la salita, una lonza agile e molto veloce, con la pelle tutta a macchie …",
+    "… l’ora del giorno e la stagione dolce; ma non al punto che non mi spaventasse la vista di un leone, che mi comparve davanti.",
+    "Vedi la bestia per cui mi sono girato; salvami da lei, saggio famoso, perché mi fa tremare le vene e le arterie.",
+    "Allora si mosse, e io gli andai dietro."
+   ]
   }
  ],
  "pers": [

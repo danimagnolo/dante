@@ -1044,7 +1044,7 @@
    "l": 1,
    "q": "Quanti diavoli compongono la scorta guidata da Barbariccia, lui compreso?",
    "a": 10,
-   "s": "«E Barbariccia guidi la decina» (v. 120)."
+   "s": "«E Barbariccia guidi la decina» (v. 120). «Venite avanti, Alichino e Calcabrina», cominciò a dire, «e tu, Cagnazzo; e Barbariccia guidi il gruppo di dieci»."
   },
   {
    "id": "c21.19",
@@ -1054,7 +1054,8 @@
    "a": [
     "la pece",
     "pece"
-   ]
+   ],
+   "s": "Dante la paragona alla pece dell’«arzanà de’ Viniziani» (v. 7), dove si riparano le navi. La pece nasconde i barattieri, come il segreto copriva i loro affari."
   },
   {
    "id": "c21.20",
@@ -1064,7 +1065,8 @@
    "a": [
     "Malacoda",
     "malacoda"
-   ]
+   ],
+   "s": "I diavoli lo mandano a trattare, «Vada Malacoda!» (v. 76). Malacoda mescola una notizia vera, il ponte crollato, e una falsa, un altro ponte ancora intero. Virgilio gli crede."
   },
   {
    "id": "c21.21",
@@ -1074,7 +1076,8 @@
    "a": [
     "Lucca",
     "lucca"
-   ]
+   ],
+   "s": "Il diavolo dice di portare «un de li anzïan di Santa Zita» (v. 38). Santa Zita era venerata a Lucca, e gli anziani erano i magistrati della città."
   },
   {
    "id": "c21.22",
@@ -1098,7 +1101,8 @@
     "vv. 88-105",
     "vv. 106-126",
     "vv. 127-139"
-   ]
+   ],
+   "s": "La quinta bolgia è un lago di pece che bolle, come nell’arsenale di Venezia d’inverno. Dentro ci sono i barattieri, che hanno venduto le cariche pubbliche. Un diavolo nero arriva di corsa con un magistrato di Lucca sulle spalle e lo butta giù. I Malebranche, armati di uncini, lo tengono sotto. Virgilio tratta con il loro capo, Malacoda, che promette una scorta e mente su un ponte intatto. Dante ha paura e non si fida. Partono con dieci diavoli, e Barbariccia dà il segnale a modo suo."
   },
   {
    "id": "c21.23",
@@ -1145,7 +1149,8 @@
     "Viniziani",
     "Draghignazzo",
     "Bonturo"
-   ]
+   ],
+   "s": "*Parafrasi.* Come nell’arsenale dei Veneziani d’inverno bolle la pece appiccicosa, per spalmare di nuovo le loro navi malandate, dato che non possono navigare; e intanto c’è chi si costruisce una barca nuova e chi tura i fianchi a quella che ha fatto molti viaggi; chi ribatte i chiodi a prua e chi a poppa; un altro fa remi e un altro avvolge le corde; chi rammenda la vela piccola e chi quella grande …"
   },
   {
    "id": "c21.24",
@@ -1189,7 +1194,8 @@
     "quando",
     "decina",
     "fermi"
-   ]
+   ],
+   "s": "*Parafrasi.* Dal nostro ponte disse: «O Malebranche, ecco uno degli anziani di Santa Zita! Cacciatelo sotto, perché io torno a prenderne altri in quella città, che ne è ben rifornita: là ognuno è un corrotto, tranne Bonturo; là, per i soldi, il no diventa un sì»."
   },
   {
    "id": "c21.25",
@@ -1233,7 +1239,8 @@
     "caduto",
     "presto",
     "stava"
-   ]
+   ],
+   "s": "*Parafrasi.* Così, di ponte in ponte, parlando d’altro, di cose che la mia commedìa non ha interesse a cantare, arrivammo; ed eravamo in cima al ponte, quando ci fermammo per vedere l’altra spaccatura di Malebolge e gli altri pianti inutili; e la vidi incredibilmente scura."
   },
   {
    "id": "c21.26",
@@ -1280,7 +1287,8 @@
     "vedermi",
     "presto",
     "duro"
-   ]
+   ],
+   "s": "*Parafrasi.* Mentre guardavo fisso laggiù, la mia guida, dicendo «Attento, attento!», mi tirò a sé dal punto in cui stavo. Allora mi girai come chi non vede l’ora di vedere ciò da cui deve scappare, e a cui un’improvvisa paura toglie le forze, ma che, per guardare, non rinvia la partenza; e vidi dietro di noi un diavolo nero venire di corsa su per il ponte."
   },
   {
    "id": "c21.27",
@@ -1323,7 +1331,13 @@
     "gliel’accocchi"
    ],
    "a": 118,
-   "b": 126
+   "b": 126,
+   "vd": [
+    21,
+    118,
+    126
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c21.28",
@@ -1366,7 +1380,13 @@
     "volta dienno"
    ],
    "a": 88,
-   "b": 96
+   "b": 96,
+   "vd": [
+    21,
+    88,
+    96
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c21.29",
@@ -1391,7 +1411,14 @@
      "Vengano anche Libicocco e Draghignazzo, Ciriatto con le sue zanne, e Graffiacane, e Farfarello e Rubicante il pazzo."
     ]
    ],
-   "s": "I versi sono 40-42, 67-69, 94-96, 121-123."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… in quella città (*terra*), che ne è ben rifornita: là ognuno è un corrotto (*barattier*), tranne Bonturo; là, per i soldi, il no diventa un sì (*ita*).",
+    "Con la furia e con il fracasso (*tempesta*) con cui i cani saltano addosso al poveraccio, che subito, dal punto in cui si ferma, chiede l’elemosina …",
+    "… così in passato (*già*) vidi avere paura i soldati (*fanti*) che dopo la resa (*patteggiati*) uscivano da Caprona, vedendosi in mezzo a così tanti nemici.",
+    "Vengano anche Libicocco e Draghignazzo, Ciriatto con le sue zanne (*sannuto*), e Graffiacane, e Farfarello e Rubicante il pazzo."
+   ]
   },
   {
    "id": "c21.30",
@@ -1412,7 +1439,15 @@
     "vv. 19-21",
     "vv. 22-24"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «ristoppa». La terzina dopo riprende la rima con «poppa» e «rintoppa».",
+    "Il verso centrale finisce con «sarte». La terzina dopo riprende la rima con «divin’arte» e «parte».",
+    "Il verso centrale finisce con «spessa». La terzina dopo riprende la rima con «essa» e «compressa».",
+    "Il verso centrale finisce con «levava». La terzina dopo riprende la rima con «mirava» e «stava».",
+    "Riprende con «mirava» e «stava» la rima lasciata dal verso centrale della terzina prima, «levava»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c21.31",
@@ -1476,6 +1511,13 @@
      "da la sembianza lor ch’era _non buona._ (v. 99)",
      "Litote"
     ]
+   ],
+   "sp": [
+    "Il dannato deve ballare al coperto, cioè agitarsi sotto la pece, dove rubava di nascosto.",
+    "«Chi… e chi» fa vedere gli operai uno dopo l’altro, ciascuno al suo posto.",
+    "Un dannato che esce a prendere aria è un panno steso al sole.",
+    "Toccare qui vuol dire infilzare. I diavoli parlano come ragazzi che preparano uno scherzo.",
+    "«Non buona» è poco. I diavoli avevano una faccia terribile."
    ]
   },
   {
@@ -1496,6 +1538,11 @@
      "«avea del cul fatto trombetta» (v. 139)",
      "il segnale di partenza di Barbariccia"
     ]
+   ],
+   "sp": [
+    "Oggi si cita per la corruzione e per chi cambia posizione secondo la convenienza.",
+    "Oggi si dice ancora, di chi si muove in silenzio per non farsi notare.",
+    "Oggi si cita per scherzo, come esempio della libertà di linguaggio di Dante."
    ]
   },
   {
@@ -1511,7 +1558,7 @@
    ],
    "a": 1,
    "im": "21-201",
-   "s": "Canto XXI, vv. 52-54."
+   "s": "Canto XXI, vv. 52-54. Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto»."
   },
   {
    "id": "c21.37",
@@ -1526,7 +1573,7 @@
    ],
    "a": 0,
    "im": "21-205",
-   "s": "Canto XXI, vv. 70-72."
+   "s": "Canto XXI, vv. 70-72. … quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»"
   },
   {
    "id": "c21.101",
@@ -1555,7 +1602,13 @@
      "La guida sicura di sé, che si lascia ingannare"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "Si fa avanti quando Virgilio chiede di parlare con uno solo. Ascolta, lascia cadere l’uncino, poi offre una scorta di dieci diavoli e indica una strada che non esiste.",
+    "Sorvegliano la pece e agganciano chi mette fuori la testa. Hanno le ali, i nomi buffi, i denti in mostra, e fanno gesti osceni.",
+    "Arriva sulla spalla di un diavolo nero, che lo tiene per i piedi e lo getta giù come un sacco.",
+    "Il diavolo dice che a Lucca sono tutti barattieri, eccetto lui.",
+    "Dice a Dante di nascondersi, affronta i diavoli e ottiene il passaggio. Non si accorge però dell’inganno."
+   ]
   },
   {
    "id": "c21.102",
@@ -1592,7 +1645,15 @@
      "Dante"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Mentre guardavo fisso laggiù, la mia guida, dicendo «Attento, attento!», mi tirò a sé dal punto in cui stavo.",
+    "Dal nostro ponte disse: «O Malebranche, ecco uno degli anziani di Santa Zita! Cacciatelo sotto, perché io torno a prenderne altri …»",
+    "… quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»",
+    "Loro abbassavano gli uncini e si dicevano l’un l’altro: «Che dici, lo tocco sul groppone?». E si rispondevano: «Sì, piantaglielo per bene».",
+    "Ma quel demonio che stava discutendo con la mia guida si girò in un lampo e disse: «Fermo, fermo, Scarmiglione!».",
+    "Da quella parte mando alcuni dei miei a controllare se qualcuno prende aria; andate con loro, che non saranno cattivi.",
+    "«Ahimè, maestro, che cos’è quello che vedo?», dissi. «Ah, andiamoci da soli, senza scorta, se sai la strada, perché io per me non la voglio»."
+   ]
   },
   {
    "id": "c21.103",
@@ -1629,7 +1690,15 @@
      "parete rocciosa"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«bollia là giuso una pegola spessa». … così, non per opera del fuoco ma dell’arte di Dio, laggiù bolliva una pece densa, che impiastrava la riva da ogni lato.",
+    "«Poi l’addentar con più di cento raffi». Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto».",
+    "«con tanta fretta a seguitar lo furo». Lo scagliò laggiù, e si girò sul ponte di pietra; e mai un mastino lasciato libero corse così in fretta dietro a un ladro.",
+    "«Non altrimenti i cuoci a’ lor vassalli». I cuochi non fanno altrimenti, quando ai loro sguatteri fanno spingere sotto la carne in mezzo alla pentola con i forconi, perché non galleggi.",
+    "«ma el gridò: ‘Nessun di voi sia fello!’». … quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»",
+    "«Per ch’io mi mossi e a lui venni ratto». Allora mi mossi e andai da lui in fretta; e i diavoli si fecero tutti avanti, tanto che temetti che non rispettassero l’accordo …",
+    "«andatevene su per questa grotta». E se volete comunque proseguire, andate su per questo argine roccioso; qui vicino c’è un altro ponte che fa da strada."
+   ]
   },
   {
    "id": "c21.104",
@@ -1658,7 +1727,15 @@
      "Se sei attento come al solito, non vedi che digrignano i denti, e che con gli occhi ci promettono dolori?»."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… così, non per opera del fuoco ma dell’arte di Dio, laggiù bolliva una pece (*pegola*) densa, che impiastrava (*’nviscava*) la riva da ogni lato.",
+    "Io guardavo quella, ma dentro non vedevo altro che (*mai che*) le bolle sollevate dal bollore, e la pece che si gonfiava tutta e poi si abbassava di nuovo, schiacciata (*compressa*).",
+    "La sua spalla (*omero*), aguzza e alta (*superbo*), la caricava un peccatore con tutte e due le anche, e lui ne stringeva con gli artigli (*ghermito*) il tendine (*nerbo*) dei piedi.",
+    "«Venite avanti (*Tra’ti avante*), Alichino e Calcabrina», cominciò a dire, «e tu, Cagnazzo; e Barbariccia guidi il gruppo di dieci (*decina*)».",
+    "Se sei attento (*accorto*) come al solito, non vedi che digrignano i denti, e che con gli occhi (*ciglia*) ci promettono dolori (*duoli*)?"
+   ]
   },
   {
    "id": "c21.105",
@@ -1687,7 +1764,15 @@
      "«Ahimè, maestro, che cos’è quello che vedo?», dissi. «Ah, andiamoci da soli, senza scorta, se sai la strada, perché io per me non la voglio."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… ma che, per guardare, non rinvia la partenza (*non indugia ’l partire*); e vidi dietro di noi un diavolo nero venire di corsa su per il ponte (*scoglio*).",
+    "… e qualunque offesa mi venga fatta, non avere paura, perché so come vanno queste cose (*ho... conte*), dato che sono già stato in una rissa simile (*baratta*).",
+    "Gridarono tutti: «Vada Malacoda!»; e uno si mosse, mentre gli altri rimasero fermi (*stetter fermi*), e venne da lui dicendo: «A che cosa gli serve (*Che li approda*)?».",
+    "Ieri, cinque ore più tardi di quest’ora (*otta*), si compirono milleduecentosessantasei anni da quando qui la strada si ruppe.",
+    "«Ahimè, maestro, che cos’è quello che vedo?», dissi. «Ah, andiamoci da soli, senza scorta, se sai la strada, perché io per me non la voglio (*cheggio*)»."
+   ]
   },
   {
    "id": "c21.106",
@@ -1720,7 +1805,14 @@
      "ogn’uom v’è barattier, fuor che Bonturo;"
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "… ci fermammo per vedere l’altra spaccatura di Malebolge e gli altri pianti inutili; e la vidi incredibilmente scura.",
+    "Come nell’arsenale dei Veneziani d’inverno bolle la pece appiccicosa, per spalmare di nuovo le loro navi malandate …",
+    "… dato che non possono navigare; e intanto c’è chi si costruisce una barca nuova e chi tura i fianchi a quella che ha fatto molti viaggi …",
+    "… così, non per opera del fuoco ma dell’arte di Dio, laggiù bolliva una pece densa, che impiastrava la riva da ogni lato.",
+    "… ma che, per guardare, non rinvia la partenza; e vidi dietro di noi un diavolo nero venire di corsa su per il ponte.",
+    "… in quella città, che ne è ben rifornita: là ognuno è un corrotto, tranne Bonturo; là, per i soldi, il no diventa un sì."
+   ]
   },
   {
    "id": "c21.107",
@@ -1753,7 +1845,15 @@
      "Il grido ripetuto è un allarme"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "Due parole vicine nascono dalla stessa radice, come in «vivere la vita».",
+    "Una parola ne sostituisce un’altra legata alla prima da un rapporto concreto, come causa ed effetto, contenitore e contenuto, autore e opera.",
+    "Un’espressione più mite prende il posto di una troppo dura, come «è mancato» per «è morto».",
+    "Due parole unite da «e» esprimono una sola idea.",
+    "Si afferma una cosa negando il suo contrario, come «non è sciocco» per dire «è intelligente».",
+    "Una parola torna più volte, in qualunque punto della frase."
+   ]
   },
   {
    "id": "c21.108",
@@ -1776,7 +1876,7 @@
     "vv. 118-126",
     "vv. 136-139"
    ],
-   "s": ""
+   "s": "La quinta bolgia è un lago di pece che bolle, come nell’arsenale di Venezia d’inverno. Dentro ci sono i barattieri, che hanno venduto le cariche pubbliche. Un diavolo nero arriva di corsa con un magistrato di Lucca sulle spalle e lo butta giù. I Malebranche, armati di uncini, lo tengono sotto. Virgilio tratta con il loro capo, Malacoda, che promette una scorta e mente su un ponte intatto. Dante ha paura e non si fida. Partono con dieci diavoli, e Barbariccia dà il segnale a modo suo."
   },
   {
    "id": "c21.109",
@@ -1797,7 +1897,7 @@
     "vv. 43-45",
     "vv. 52-57"
    ],
-   "s": ""
+   "s": "La scena corre veloce, come in una cucina dove si pesca la carne dalla pentola. Il diavolo ha già fretta di tornare a Lucca per prenderne altri."
   },
   {
    "id": "c21.110",
@@ -1818,7 +1918,13 @@
     "v. 58",
     "v. 76"
    ],
-   "s": ""
+   "sp": [
+    "I diavoli armati di uncini.",
+    "Il magistrato di Lucca buttato nella pece.",
+    "L’unico onesto di Lucca, secondo un diavolo. «ogn’uom v’è barattier, fuor che Bonturo».",
+    "La guida sicura di sé, che si lascia ingannare.",
+    "Il capo dei Malebranche, che mente con cortesia. «Tutti gridaron: ‘Vada Malacoda!’»."
+   ]
   },
   {
    "id": "c21.111",
@@ -1841,7 +1947,14 @@
     "v. 105",
     "v. 117"
    ],
-   "s": ""
+   "sp": [
+    "Mentre guardavo fisso laggiù, la mia guida, dicendo «Attento, attento!», mi tirò a sé dal punto in cui stavo.",
+    "Dal nostro ponte disse: «O Malebranche, ecco uno degli anziani di Santa Zita! Cacciatelo sotto, perché io torno a prenderne altri …»",
+    "… quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»",
+    "Loro abbassavano gli uncini e si dicevano l’un l’altro: «Che dici, lo tocco sul groppone?». E si rispondevano: «Sì, piantaglielo per bene».",
+    "Ma quel demonio che stava discutendo con la mia guida si girò in un lampo e disse: «Fermo, fermo, Scarmiglione!».",
+    "Da quella parte mando alcuni dei miei a controllare se qualcuno prende aria; andate con loro, che non saranno cattivi."
+   ]
   },
   {
    "id": "c21.112",
@@ -1861,7 +1974,7 @@
     "v. 10"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «Viniziani» e «sani». Il secondo finisce con «pece» e prepara la rima della terzina dopo, «vece». Come nell’arsenale dei Veneziani d’inverno bolle la pece appiccicosa, per spalmare di nuovo le loro navi malandate, dato che non possono navigare; e intanto c’è chi si costruisce una barca nuova e chi tura i fianchi a quella che ha fatto molti viaggi …"
   },
   {
    "id": "c21.113",
@@ -1885,7 +1998,7 @@
     "v. 27"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «mirava» e «stava». Il secondo finisce con «guarda» e prepara la rima della terzina dopo, «tarda» e «sgagliarda». Mentre guardavo fisso laggiù, la mia guida, dicendo «Attento, attento!», mi tirò a sé dal punto in cui stavo. Allora mi girai come chi non vede l’ora di vedere ciò da cui deve scappare, e a cui un’improvvisa paura toglie le forze …"
   },
   {
    "id": "c21.114",
@@ -2118,7 +2231,7 @@
     "che ’nviscava la ripa d’ogne parte."
    ],
    "a": 16,
-   "s": "«pegola», v. 17."
+   "s": "«Pegola» (v. 17) è la parola di Dante per «pece». … così, non per opera del fuoco ma dell’arte di Dio, laggiù bolliva una pece densa, che impiastrava la riva da ogni lato."
   },
   {
    "id": "c21.133",
@@ -2131,7 +2244,7 @@
     "sì che, se puoi, nascosamente accaffi»."
    ],
    "a": 52,
-   "s": "«raffi», v. 52."
+   "s": "«Raffi» (v. 52) è la parola di Dante per «uncini». Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto»."
   },
   {
    "id": "c21.134",
@@ -2144,7 +2257,7 @@
     "con tanta fretta a seguitar lo _furo._"
    ],
    "a": 43,
-   "s": "«furo», v. 45."
+   "s": "«Furo» (v. 45) è la parola di Dante per «ladro». Lo scagliò laggiù, e si girò sul ponte di pietra; e mai un mastino lasciato libero corse così in fretta dietro a un ladro."
   },
   {
    "id": "c21.135",
@@ -2157,7 +2270,7 @@
     "la carne con li uncin, perché non galli."
    ],
    "a": 55,
-   "s": "«cuoci», v. 55."
+   "s": "«Cuoci» (v. 55) è la parola di Dante per «cuochi». I cuochi non fanno altrimenti, quando ai loro sguatteri fanno spingere sotto la carne in mezzo alla pentola con i forconi, perché non galleggi."
   },
   {
    "id": "c21.136",
@@ -2170,7 +2283,7 @@
     "ma el gridò: «Nessun di voi sia _fello!_"
    ],
    "a": 70,
-   "s": "«fello», v. 72."
+   "s": "«Fello» (v. 72) è la parola di Dante per «malvagio». … quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»"
   },
   {
    "id": "c21.137",
@@ -2183,7 +2296,7 @@
     "sì ch’io temetti ch’ei tenesser patto;"
    ],
    "a": 91,
-   "s": "«ratto», v. 91."
+   "s": "«Ratto» (v. 91) è la parola di Dante per «in fretta». Allora mi mossi e andai da lui in fretta; e i diavoli si fecero tutti avanti, tanto che temetti che non rispettassero l’accordo …"
   },
   {
    "id": "c21.138",
@@ -2229,7 +2342,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "L’arsenale di Venezia, pieno di rumore e di lavoro, serve a descrivere la pece dell’Inferno.",
+    "Il paragone si chiude. A Venezia si lavora, qui la pece bolle senza nessuno scopo.",
+    "I diavoli sono sguatteri che spingono la carne nel brodo. L’Inferno diventa una cucina.",
+    "«Chi… e chi» fa vedere gli operai uno dopo l’altro, ciascuno al suo posto.",
+    "Da prua a poppa, il cantiere si riempie di mani.",
+    "L’elenco dei mestieri continua. Dante conosce i nomi delle vele e delle corde.",
+    "Un dannato che esce a prendere aria è un panno steso al sole.",
+    "I lessi sono i dannati che bollono. La cucina del paragone è entrata nella lingua dei personaggi."
+   ]
   },
   {
    "id": "c21.139",
@@ -2258,13 +2380,18 @@
      1
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 23. Mentre guardavo fisso laggiù, la mia guida, dicendo «Attento, attento!», mi tirò a sé dal punto in cui stavo.",
+    "V. 72. … quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»",
+    "V. 105. Ma quel demonio che stava discutendo con la mia guida si girò in un lampo e disse: «Fermo, fermo, Scarmiglione!».",
+    "V. 117. Da quella parte mando alcuni dei miei a controllare se qualcuno prende aria; andate con loro, che non saranno cattivi."
+   ]
   },
   {
    "id": "c21.140",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "21-201",
    "z": [
     [
@@ -2289,13 +2416,13 @@
      98
     ]
    ],
-   "s": "I Malebranche spingono sotto un barattiere, vv. 52-54."
+   "s": "I Malebranche spingono sotto un barattiere, vv. 52-54. Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto»."
   },
   {
    "id": "c21.141",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto dell’incisione.",
+   "q": "Metti ogni nome accanto al suo numero nell’incisione.",
    "im": "21-205",
    "z": [
     [
@@ -2320,7 +2447,7 @@
      76
     ]
    ],
-   "s": "Virgilio ferma i diavoli, vv. 70-72.",
+   "s": "Virgilio ferma i diavoli, vv. 70-72. … quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»",
    "p": [
     [
      58.1,
@@ -2350,7 +2477,7 @@
      81
     ]
    ],
-   "s": "Vv. 52-57, i diavoli lo trattano come la carne nella caldaia."
+   "s": "Vv. 52-57, i diavoli lo trattano come la carne nella caldaia. Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto». I cuochi non fanno altrimenti, quando ai loro sguatteri fanno spingere sotto la carne in mezzo alla pentola con i forconi, perché non galleggi."
   },
   {
    "id": "c21.143",
@@ -2366,7 +2493,7 @@
      67
     ]
    ],
-   "s": "«Nessun di voi sia fello!», v. 72."
+   "s": "«Nessun di voi sia fello!», v. 72. … quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»"
   },
   {
    "id": "c21.144",
@@ -2400,7 +2527,7 @@
      50
     ]
    ],
-   "s": "I raffi dei Malebranche, vv. 52 e 100."
+   "s": "I raffi dei Malebranche, vv. 52 e 100. Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto»."
   },
   {
    "id": "c21.145",
@@ -2425,7 +2552,12 @@
      "La zuffa fra i due diavoli"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XVIII, vv. 112-117. Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini.",
+    "Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto».",
+    "… quelli uscirono da sotto il ponticello e gli puntarono contro tutti gli uncini; ma lui gridò: «Nessuno di voi faccia il cattivo!»",
+    "Canto XXII, vv. 136-141. … e quando il barattiere fu sparito, girò subito gli artigli contro il suo compagno, e si avvinghiò a lui sopra il fosso."
+   ]
   },
   {
    "id": "c21.146",
@@ -2454,7 +2586,13 @@
      "Canto XXIII"
     ]
    ],
-   "s": "Canto XVIII, la fossa degli adulatori. Canto XIX, dante davanti al papa piantato a testa in giù. Canto XXI, i Malebranche spingono sotto un barattiere. Canto XXII, la zuffa fra i due diavoli. Canto XXIII, i Malebranche arrivano sull’orlo, troppo tardi."
+   "sp": [
+    "La fossa degli adulatori, vv. 112-117.",
+    "Dante davanti al papa piantato a testa in giù, vv. 46-51.",
+    "I Malebranche spingono sotto un barattiere, vv. 52-54.",
+    "La zuffa fra i due diavoli, vv. 136-141.",
+    "I Malebranche arrivano sull’orlo, troppo tardi, vv. 52-54."
+   ]
   },
   {
    "id": "c21.147",
@@ -2488,7 +2626,13 @@
      "canto XXIII"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Salimmo lì; e da quel punto vidi giù nel fosso gente affondata in uno sterco che sembrava venuto dalle latrine degli uomini.",
+    "«Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola».",
+    "Poi lo addentarono con più di cento uncini, e dissero: «Qui ti tocca ballare al coperto, così, se ci riesci, rubi di nascosto».",
+    "… e quando il barattiere fu sparito, girò subito gli artigli contro il suo compagno, e si avvinghiò a lui sopra il fosso.",
+    "I suoi piedi avevano appena toccato il fondo, che loro furono in cima, sopra di noi; ma lì non c’era da temere …"
+   ]
   }
  ],
  "pers": [

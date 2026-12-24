@@ -924,7 +924,7 @@
    "l": 1,
    "q": "È Dante a lanciare la corda nel burrone.",
    "a": 0,
-   "s": "Dante la scioglie e la porge a Virgilio, che la getta (vv. 109-114)."
+   "s": "Dante la scioglie e la porge a Virgilio, che la getta (vv. 109-114). Dopo che me l’ebbi slacciata tutta, come mi aveva ordinato la guida, gliela diedi raccolta a nodo e arrotolata. Allora lui si girò sul lato destro e, un po’ discosto dall’orlo, la gettò giù in quel burrone profondo."
   },
   {
    "id": "c16.16",
@@ -932,7 +932,7 @@
    "l": 1,
    "q": "Per essere creduto, Dante giura sui versi del suo poema.",
    "a": 1,
-   "s": "«Per le note / di questa comedìa, lettor, ti giuro» (vv. 127-128)."
+   "s": "«Per le note / di questa comedìa, lettor, ti giuro» (vv. 127-128). … ma qui non posso tacerla; e ti giuro, lettore, sui versi di questa commedìa, e così possano restare a lungo graditi …"
   },
   {
    "id": "c16.17",
@@ -980,7 +980,8 @@
     "la corda",
     "corda",
     "una corda"
-   ]
+   ],
+   "s": "«Io avea una corda intorno cinta» (v. 106). Virgilio la butta nel burrone per chiamare Gerione. Dante dice di aver pensato, un tempo, di prendere con quella corda la lonza."
   },
   {
    "id": "c16.20",
@@ -991,7 +992,8 @@
     "comedìa",
     "comedia",
     "commedia"
-   ]
+   ],
+   "s": "Dante giura «per le note / di questa comedìa» (vv. 127-128). L’aggettivo «divina» arriva dopo, con Boccaccio, e nelle edizioni a stampa dal 1555."
   },
   {
    "id": "c16.21",
@@ -1002,7 +1004,8 @@
     "Iacopo",
     "iacopo",
     "Jacopo"
-   ]
+   ],
+   "s": "Si presenta al v. 44, «Iacopo Rusticucci fui». È un politico fiorentino del Duecento. Dante aveva già chiesto di lui a Ciacco, nel canto VI."
   },
   {
    "id": "c16.22",
@@ -1024,7 +1027,8 @@
     "vv. 64-90",
     "vv. 91-105",
     "vv. 106-136"
-   ]
+   ],
+   "s": "Mentre si avvicina il rumore di una cascata, tre anime riconoscono Dante dal vestito e si staccano dalla loro schiera. Per non fermarsi girano in cerchio, come lottatori. Sono Guido Guerra, Tegghiaio Aldobrandi e Iacopo Rusticucci, tre grandi fiorentini della generazione precedente. Chiedono se a Firenze ci siano ancora cortesia e valore, e Dante risponde che la gente nuova e i guadagni rapidi l’hanno rovinata. Virgilio getta nel burrone la corda che Dante portava alla vita, e dal buio sale nuotando una figura meravigliosa."
   },
   {
    "id": "c16.23",
@@ -1071,7 +1075,8 @@
     "collo",
     "note",
     "cenno"
-   ]
+   ],
+   "s": "*Parafrasi.* «Possa la tua anima guidare a lungo le tue membra», rispose ancora lui, «e possa la tua fama splendere dopo di te, di’ se cortesia e valore abitano ancora nella nostra città come in passato, o se ne sono andati via del tutto; perché Guglielmo Borsiere, che da poco soffre qui con noi e cammina là con i compagni, ci fa star male con quello che racconta»."
   },
   {
    "id": "c16.24",
@@ -1118,7 +1123,8 @@
     "vïaggio",
     "martiro",
     "luca"
-   ]
+   ],
+   "s": "*Parafrasi.* Davanti a una verità che ha la faccia di una bugia, bisogna chiudere le labbra finché si può, perché senza colpa ci fa fare brutta figura; ma qui non posso tacerla; e ti giuro, lettore, sui versi di questa commedìa, e così possano restare a lungo graditi, che vidi, per quell’aria densa e buia, venire in su nuotando una figura da far stupire anche il cuore più sicuro …"
   },
   {
    "id": "c16.25",
@@ -1165,7 +1171,8 @@
     "sponda",
     "menzogna",
     "spariti"
-   ]
+   ],
+   "s": "*Parafrasi.* Ero già in un punto da cui si sentiva il rimbombo dell’acqua che cadeva nell’altro girone, simile al ronzio che fanno gli alveari, quando tre ombre, tutte insieme, si staccarono di corsa da una folla che passava sotto la pioggia dell’aspro supplizio. Venivano verso di noi, e ciascuna gridava: «Fermati tu, che dal vestito ci sembri uno della nostra città corrotta»."
   },
   {
    "id": "c16.26",
@@ -1209,7 +1216,8 @@
     "rimembri",
     "sciolta",
     "fuggirsi"
-   ]
+   ],
+   "s": "*Parafrasi.* Alle loro grida il mio maestro si fermò ad ascoltare; girò il viso verso di me, e disse: «Adesso aspetta: con questi bisogna essere cortesi. E se questo luogo, per sua natura, non scagliasse giù il fuoco, direi che la fretta starebbe meglio a te che a loro»."
   },
   {
    "id": "c16.27",
@@ -1252,7 +1260,13 @@
     "trita"
    ],
    "a": 61,
-   "b": 69
+   "b": 69,
+   "vd": [
+    16,
+    61,
+    69
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c16.28",
@@ -1295,7 +1309,13 @@
     "ten piagni"
    ],
    "a": 67,
-   "b": 75
+   "b": 75,
+   "vd": [
+    16,
+    67,
+    75
+   ],
+   "s": "Questi sono i versi di Dante, con le stesse parole al loro posto."
   },
   {
    "id": "c16.29",
@@ -1320,7 +1340,14 @@
      "Mi disse: «Fra poco verrà di sopra quello che aspetto e che la tua mente immagina; fra poco dovrà scoprirsi al tuo sguardo»."
     ]
    ],
-   "s": "I versi sono 70-72, 76-78, 115-117, 121-123."
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "… perché Guglielmo Borsiere, che da poco (*per poco*) soffre qui con noi e cammina là con i compagni, ci fa star male (*ne cruccia*) con quello che racconta.",
+    "Così gridai a testa alta (*con la faccia levata*); e i tre, che la presero per una risposta, si guardarono fra loro (*l’un l’altro*) come si fa davanti alla verità (*ver*).",
+    "«Qualcosa di insolito deve pur rispondere», dicevo fra me, «al segnale insolito (*novo cenno*) che il maestro accompagna così con gli occhi (*sì seconda*)».",
+    "Mi disse: «Fra poco verrà di sopra quello che aspetto (*attendo*) e che la tua mente immagina (*sogna*); fra poco dovrà scoprirsi (*si scovra*) al tuo sguardo»."
+   ]
   },
   {
    "id": "c16.30",
@@ -1341,7 +1368,15 @@
     "vv. 25-27",
     "vv. 28-30"
    ],
-   "vs": 1
+   "vs": 1,
+   "sp": [
+    "Il verso centrale finisce con «dicerei». La terzina dopo riprende la rima con «ei» e «trei».",
+    "Il verso centrale finisce con «giunti». La terzina dopo riprende la rima con «unti» e «punti».",
+    "Il verso centrale finisce con «vantaggio». La terzina dopo riprende la rima con «visaggio» e «vïaggio».",
+    "Il verso centrale finisce con «collo». La terzina dopo riprende la rima con «sollo» e «brollo».",
+    "Riprende con «sollo» e «brollo» la rima lasciata dal verso centrale della terzina prima, «collo»."
+   ],
+   "s": "Nelle terzine incatenate il verso centrale passa la sua rima alla terzina dopo."
   },
   {
    "id": "c16.31",
@@ -1406,6 +1441,13 @@
      "«La gente nuova e i sùbiti guadagni / orgoglio e dismisura han generata, / _Fiorenza, in te,_ sì che tu già ten piagni». (v. 73)",
      "Apostrofe"
     ]
+   ],
+   "sp": [
+    "Il giuramento si allunga sul verso dopo, e proprio lì compare il titolo dell’opera.",
+    "Rivedere le stelle vuol dire tornare vivi. Le stelle chiuderanno l’ultimo verso dell’Inferno.",
+    "Il fiele è il peccato, i frutti dolci sono il bene promesso da Virgilio.",
+    "Il paragone si chiude, e l’acqua vera diventa quella rossa di sangue.",
+    "Dante si gira verso la sua città, lontana, e la chiama per nome."
    ]
   },
   {
@@ -1426,6 +1468,11 @@
      "«quel ver c’ha faccia di menzogna» (v. 124)",
      "la verità incredibile che Dante sta per raccontare"
     ]
+   ],
+   "sp": [
+    "Oggi si cita a proposito di chi si arricchisce in fretta e non sa gestire il denaro.",
+    "Oggi «in un amen» vuol dire in un attimo.",
+    "Oggi si cita per un fatto vero che sembra inventato."
    ]
   },
   {
@@ -1459,7 +1506,14 @@
      "Il mostro senza nome che arriva nuotando nell’aria"
     ]
    ],
-   "s": "Se un nome non ti torna, apri la sezione «Personaggi» del canto."
+   "sp": [
+    "È lui a rivolgersi a Dante e a presentare i compagni. Dà la colpa di molte cose alla «fiera moglie».",
+    "Cammina davanti, nudo e pelato dal fuoco. In vita «fece col senno assai e con la spada».",
+    "La sua voce «nel mondo sù dovria esser gradita», cioè si doveva ascoltare.",
+    "Ha portato notizie tristi da Firenze, e i tre ne sono addolorati.",
+    "Dante alza il viso e accusa loro, e i loro «sùbiti guadagni», dell’orgoglio e degli eccessi della città.",
+    "Risponde al segnale della corda. Dante giura di averlo visto davvero, e non dice ancora chi sia."
+   ]
   },
   {
    "id": "c16.102",
@@ -1496,7 +1550,15 @@
      "Virgilio"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Venivano verso di noi, e ciascuna gridava: «Fermati tu, che dal vestito ci sembri uno della nostra città corrotta».",
+    "Alle loro grida il mio maestro si fermò ad ascoltare; girò il viso verso di me, e disse: «Adesso aspetta: con questi bisogna essere cortesi».",
+    "E io, che sto in croce con loro, fui Iacopo Rusticucci; e di sicuro la moglie scontrosa mi rovina più di ogni altra cosa.",
+    "Sono della vostra città, e da sempre ho ascoltato e ripetuto con affetto le vostre azioni e i vostri nomi onorati.",
+    "… di’ se cortesia e valore abitano ancora nella nostra città come in passato, o se ne sono andati via del tutto …",
+    "«I nuovi arrivati e i guadagni rapidi hanno fatto nascere in te, Firenze, superbia ed eccesso, tanto che già ne piangi».",
+    "Mi disse: «Fra poco verrà di sopra quello che aspetto e che la tua mente immagina; fra poco dovrà scoprirsi al tuo sguardo»."
+   ]
   },
   {
    "id": "c16.103",
@@ -1533,7 +1595,15 @@
      "burrone"
     ]
    ],
-   "s": ""
+   "sp": [
+    "«E ‘Se miseria d’esto loco sollo’». E uno cominciò: «Se la miseria di questo terreno sabbioso e il nostro aspetto annerito e spellato portano a disprezzare noi e le nostre preghiere …»",
+    "«correndo, d’una torma che passava». … quando tre ombre, tutte insieme, si staccarono di corsa da una folla che passava sotto la pioggia dell’aspro supplizio.",
+    "«essere alcun di nostra terra prava». Venivano verso di noi, e ciascuna gridava: «Fermati tu, che dal vestito ci sembri uno della nostra città corrotta».",
+    "«così rotando, ciascuno il visaggio». … così, girando, ciascuno teneva il viso rivolto a me, e il collo faceva di continuo un percorso opposto a quello dei piedi.",
+    "«Lascio lo fele e vo per dolci pomi». Lascio l’amaro e vado verso i frutti dolci che mi ha promesso la mia guida sincera; ma prima devo calarmi fino al centro.",
+    "«orgoglio e dismisura han generata». «I nuovi arrivati e i guadagni rapidi hanno fatto nascere in te, Firenze, superbia ed eccesso, tanto che già ne piangi».",
+    "«la gittò giuso in quell’alto burrato». Allora lui si girò sul lato destro e, un po’ discosto dall’orlo, la gettò giù in quel burrone profondo."
+   ]
   },
   {
    "id": "c16.104",
@@ -1562,7 +1632,15 @@
      "Non si sarebbe riusciti a dire un ‘amen’ nel tempo in cui sparirono; e così al maestro sembrò giusto partire."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Venivano verso di noi, e ciascuna gridava: «Fermati (*Sòstati*) tu, che dal vestito (*abito*) ci sembri uno della nostra città corrotta (*terra prava*)».",
+    "E io, che sto in croce con loro, fui Iacopo Rusticucci; e di sicuro la moglie scontrosa (*fiera*) mi rovina (*nuoce*) più di ogni altra cosa.",
+    "Lascio l’amaro (*fele*) e vado verso i frutti dolci (*dolci pomi*) che mi ha promesso la mia guida sincera (*verace*); ma prima devo calarmi (*tomi*) fino al centro.",
+    "«Se le altre volte ti costa così poco», risposero tutti, «accontentare (*satisfare*) gli altri, beato te (*felice te*), che sai parlare con tanta franchezza (*a tua posta*)!»",
+    "Non si sarebbe riusciti a dire un ‘amen’ nel tempo in cui sparirono; e così al maestro sembrò giusto partire."
+   ]
   },
   {
    "id": "c16.105",
@@ -1591,7 +1669,15 @@
      "Dopo che me l’ebbi slacciata tutta, come mi aveva ordinato la guida, gliela diedi raccolta a nodo e arrotolata."
     ]
    ],
-   "s": ""
+   "s": "Fra parentesi, in corsivo, trovi le parole di Dante.",
+   "pa": 1,
+   "sp": [
+    "Alle loro grida il mio maestro (*dottor*) si fermò ad ascoltare (*s’attese*); girò il viso verso di me, e disse: «Adesso aspetta: con questi bisogna (*si vuole*) essere cortesi».",
+    "E se questo luogo, per sua natura, non scagliasse giù (*saetta*) il fuoco, direi che la fretta starebbe meglio a te che a loro.",
+    "… così, girando, ciascuno teneva il viso (*visaggio*) rivolto a me, e il collo faceva di continuo un percorso opposto a quello dei piedi.",
+    "Io gli andavo dietro, e avevamo fatto poca strada (*poco eravam iti*), quando il suono dell’acqua ci fu così vicino che, parlando, ci saremmo sentiti appena (*a pena uditi*).",
+    "Dopo che me l’ebbi slacciata tutta, come mi aveva ordinato la guida, gliela diedi raccolta a nodo (*aggroppata*) e arrotolata (*ravvolta*)."
+   ]
   },
   {
    "id": "c16.106",
@@ -1624,7 +1710,14 @@
      "Fiorenza, in te, sì che tu già ten piagni»."
     ]
    ],
-   "s": "Leggere i versi a coppie aiuta a ricordarli."
+   "sp": [
+    "Venivano verso di noi, e ciascuna gridava: «Fermati tu, che dal vestito ci sembri uno della nostra città corrotta».",
+    "Alle loro grida il mio maestro si fermò ad ascoltare; girò il viso verso di me, e disse: «Adesso aspetta: con questi bisogna essere cortesi».",
+    "E se questo luogo, per sua natura, non scagliasse giù il fuoco, direi che la fretta starebbe meglio a te che a loro.",
+    "… di’ se cortesia e valore abitano ancora nella nostra città come in passato, o se ne sono andati via del tutto …",
+    "… perché Guglielmo Borsiere, che da poco soffre qui con noi e cammina là con i compagni, ci fa star male con quello che racconta.",
+    "«I nuovi arrivati e i guadagni rapidi hanno fatto nascere in te, Firenze, superbia ed eccesso, tanto che già ne piangi»."
+   ]
   },
   {
    "id": "c16.107",
@@ -1657,7 +1750,15 @@
      "Una verità può avere l’aspetto di una bugia"
     ]
    ],
-   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto."
+   "s": "Riconoscere la figura è il primo passo. Il secondo è dire a che cosa serve in quel punto.",
+   "sp": [
+    "La parte sta per il tutto, o il tutto per la parte. Vale anche per il singolare al posto del plurale.",
+    "Due parole legate fra loro stanno in ordine rovesciato rispetto all’uso comune.",
+    "Un giro di parole al posto del nome di una persona, di un luogo, di un momento.",
+    "Chi parla si rivolge direttamente a qualcuno o a qualcosa, spesso all’improvviso.",
+    "La frase continua nel verso dopo e separa parole che starebbero unite.",
+    "Due parole di significato contrario sono unite nella stessa espressione, come «silenzio assordante»."
+   ]
   },
   {
    "id": "c16.108",
@@ -1680,7 +1781,7 @@
     "vv. 106-114",
     "vv. 130-136"
    ],
-   "s": ""
+   "s": "Mentre si avvicina il rumore di una cascata, tre anime riconoscono Dante dal vestito e si staccano dalla loro schiera. Per non fermarsi girano in cerchio, come lottatori. Sono Guido Guerra, Tegghiaio Aldobrandi e Iacopo Rusticucci, tre grandi fiorentini della generazione precedente. Chiedono se a Firenze ci siano ancora cortesia e valore, e Dante risponde che la gente nuova e i guadagni rapidi l’hanno rovinata. Virgilio getta nel burrone la corda che Dante portava alla vita, e dal buio sale nuotando una figura meravigliosa."
   },
   {
    "id": "c16.109",
@@ -1701,7 +1802,7 @@
     "vv. 73-75",
     "vv. 77-78"
    ],
-   "s": ""
+   "s": "La conversazione ha la cortesia che i tre rimpiangono. Dante dà la colpa della decadenza a «la gente nuova e i sùbiti guadagni» (v. 73)."
   },
   {
    "id": "c16.110",
@@ -1724,7 +1825,14 @@
     "v. 73",
     "v. 121"
    ],
-   "s": ""
+   "sp": [
+    "Il fiorentino che parla a nome dei tre.",
+    "Il conte guelfo, nipote di Gualdrada.",
+    "Il cittadino saggio che nessuno ascoltò.",
+    "Il gentiluomo arrivato da poco fra i dannati. «ché Guiglielmo Borsiere, il qual si duole».",
+    "I nuovi ricchi che hanno cambiato Firenze. «La gente nuova e i sùbiti guadagni».",
+    "Il mostro senza nome che arriva nuotando nell’aria."
+   ]
   },
   {
    "id": "c16.111",
@@ -1747,7 +1855,14 @@
     "vv. 67-68",
     "v. 73"
    ],
-   "s": ""
+   "sp": [
+    "Venivano verso di noi, e ciascuna gridava: «Fermati tu, che dal vestito ci sembri uno della nostra città corrotta».",
+    "Alle loro grida il mio maestro si fermò ad ascoltare; girò il viso verso di me, e disse: «Adesso aspetta: con questi bisogna essere cortesi».",
+    "E io, che sto in croce con loro, fui Iacopo Rusticucci; e di sicuro la moglie scontrosa mi rovina più di ogni altra cosa.",
+    "Sono della vostra città, e da sempre ho ascoltato e ripetuto con affetto le vostre azioni e i vostri nomi onorati.",
+    "… di’ se cortesia e valore abitano ancora nella nostra città come in passato, o se ne sono andati via del tutto …",
+    "«I nuovi arrivati e i guadagni rapidi hanno fatto nascere in te, Firenze, superbia ed eccesso, tanto che già ne piangi»."
+   ]
   },
   {
    "id": "c16.112",
@@ -1767,7 +1882,7 @@
     "v. 67"
    ],
    "vs": 1,
-   "s": "Segui il senso e le rime."
+   "s": "Fanno rima il primo e il terzo verso, «conduca» e «luca». Il secondo finisce con «ancora» e prepara la rima della terzina dopo, «dimora». «Possa la tua anima guidare a lungo le tue membra», rispose ancora lui, «e possa la tua fama splendere dopo di te, di’ se cortesia e valore abitano ancora nella nostra città come in passato, o se ne sono andati via del tutto …»"
   },
   {
    "id": "c16.113",
@@ -1791,7 +1906,7 @@
     "v. 18"
    ],
    "vs": 1,
-   "s": "Nella terzina incatenata la rima del secondo verso torna nel primo e nel terzo della terzina dopo."
+   "s": "Fanno rima il primo e il terzo verso, «s’attese» e «cortese». Il secondo finisce con «aspetta» e prepara la rima della terzina dopo, «saetta» e «fretta». Alle loro grida il mio maestro si fermò ad ascoltare; girò il viso verso di me, e disse: «Adesso aspetta: con questi bisogna essere cortesi. E se questo luogo, per sua natura, non scagliasse giù il fuoco, direi che la fretta starebbe meglio a te che a loro»."
   },
   {
    "id": "c16.114",
@@ -2012,7 +2127,7 @@
     "cominciò l’uno, «e ’l tinto aspetto e brollo,"
    ],
    "a": 28,
-   "s": "«sollo», v. 28."
+   "s": "«Sollo» (v. 28) è la parola di Dante per «cedevole, sabbioso». E uno cominciò: «Se la miseria di questo terreno sabbioso e il nostro aspetto annerito e spellato portano a disprezzare noi e le nostre preghiere …»"
   },
   {
    "id": "c16.131",
@@ -2025,7 +2140,7 @@
     "sotto la pioggia de l’aspro martiro."
    ],
    "a": 4,
-   "s": "«torma», v. 5."
+   "s": "«Torma» (v. 5) è la parola di Dante per «gruppo, schiera». … quando tre ombre, tutte insieme, si staccarono di corsa da una folla che passava sotto la pioggia dell’aspro supplizio."
   },
   {
    "id": "c16.132",
@@ -2038,7 +2153,7 @@
     "essere alcun di nostra terra _prava»._"
    ],
    "a": 7,
-   "s": "«prava», v. 9."
+   "s": "«Prava» (v. 9) è la parola di Dante per «malvagia». Venivano verso di noi, e ciascuna gridava: «Fermati tu, che dal vestito ci sembri uno della nostra città corrotta»."
   },
   {
    "id": "c16.133",
@@ -2051,7 +2166,7 @@
     "faceva ai piè continüo vïaggio."
    ],
    "a": 25,
-   "s": "«visaggio», v. 25."
+   "s": "«Visaggio» (v. 25) è la parola di Dante per «viso». … così, girando, ciascuno teneva il viso rivolto a me, e il collo faceva di continuo un percorso opposto a quello dei piedi."
   },
   {
    "id": "c16.134",
@@ -2064,7 +2179,7 @@
     "ma ’nfino al centro pria convien ch’i’ tomi»."
    ],
    "a": 61,
-   "s": "«fele», v. 61."
+   "s": "«Fele» (v. 61) è la parola di Dante per «cosa amara». Lascio l’amaro e vado verso i frutti dolci che mi ha promesso la mia guida sincera; ma prima devo calarmi fino al centro."
   },
   {
    "id": "c16.135",
@@ -2077,7 +2192,7 @@
     "Fiorenza, in te, sì che tu già ten piagni»."
    ],
    "a": 73,
-   "s": "«dismisura», v. 74."
+   "s": "«Dismisura» (v. 74) è la parola di Dante per «eccesso». «I nuovi arrivati e i guadagni rapidi hanno fatto nascere in te, Firenze, superbia ed eccesso, tanto che già ne piangi»."
   },
   {
    "id": "c16.136",
@@ -2123,7 +2238,16 @@
      2
     ]
    ],
-   "s": "Guarda le parole citate nel loro contesto, se hai un dubbio."
+   "sp": [
+    "La cascata si sente prima di vederla, come il ronzio di un alveare. Il suono si avvicina a poco a poco.",
+    "I tre girano in cerchio come lottatori che studiano la presa. Fermarsi è vietato.",
+    "I tre si guardano come chi ascolta una verità che già conosceva.",
+    "La pena è una croce comune. Iacopo la condivide con gli altri due.",
+    "L’affetto è una fame. Dante vorrebbe abbracciarli, e il fuoco lo ferma.",
+    "Il fiele è il peccato, i frutti dolci sono il bene promesso da Virgilio.",
+    "Dante corregge un possibile equivoco. Il suo silenzio era dolore, e nessuno lo prenda per disprezzo.",
+    "Amaro e dolce, in mezzo verso ciascuno. Tutto il viaggio è riassunto così."
+   ]
   },
   {
    "id": "c16.137",
@@ -2161,13 +2285,20 @@
      2
     ]
    ],
-   "s": ""
+   "sp": [
+    "V. 15. Alle loro grida il mio maestro si fermò ad ascoltare; girò il viso verso di me, e disse: «Adesso aspetta: con questi bisogna essere cortesi».",
+    "V. 121. Mi disse: «Fra poco verrà di sopra quello che aspetto e che la tua mente immagina; fra poco dovrà scoprirsi al tuo sguardo».",
+    "Vv. 44-45. E io, che sto in croce con loro, fui Iacopo Rusticucci; e di sicuro la moglie scontrosa mi rovina più di ogni altra cosa.",
+    "Vv. 67-68. … di’ se cortesia e valore abitano ancora nella nostra città come in passato, o se ne sono andati via del tutto …",
+    "V. 58. Sono della vostra città, e da sempre ho ascoltato e ripetuto con affetto le vostre azioni e i vostri nomi onorati.",
+    "V. 73. «I nuovi arrivati e i guadagni rapidi hanno fatto nascere in te, Firenze, superbia ed eccesso, tanto che già ne piangi»."
+   ]
   },
   {
    "id": "c16.138",
    "k": "et",
    "l": 0,
-   "q": "Trascina ogni nome sul punto giusto del disegno.",
+   "q": "Metti ogni nome accanto al suo numero nel disegno.",
    "im": "s16",
    "z": [
     [
@@ -2255,7 +2386,7 @@
      96
     ]
    ],
-   "s": "Il rimbombo della cascata si sente dall’inizio del canto, vv. 1-3."
+   "s": "Il rimbombo della cascata si sente dall’inizio del canto, vv. 1-3. Ero già in un punto da cui si sentiva il rimbombo dell’acqua che cadeva nell’altro girone, simile al ronzio che fanno gli alveari …"
   },
   {
    "id": "c16.140",
@@ -2302,7 +2433,12 @@
      "Dante davanti al papa piantato a testa in giù"
     ]
    ],
-   "s": "Alcune incisioni vengono dai canti vicini."
+   "sp": [
+    "Canto XIII, vv. 10-15. Qui fanno il nido le orrende Arpie, che scacciarono i Troiani dalle Strofadi annunciando loro tristemente la sventura che li attendeva.",
+    "Canto XIII, vv. 31-33. Allora allungai un poco la mano e staccai un ramoscello da un grande cespuglio spinoso; e il suo tronco gridò: «Perché mi rompi?».",
+    "Canto XVII, vv. 115-117. Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto.",
+    "Canto XIX, vv. 46-51. «Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola»."
+   ]
   },
   {
    "id": "c16.142",
@@ -2331,7 +2467,13 @@
      "Canto XIX"
     ]
    ],
-   "s": "Canto XIII, dante spezza un ramo, e il tronco grida. Canto XIV, la pioggia di fuoco sul deserto di sabbia. Canto XVII, il volo in groppa a Gerione. Canto XVIII, i diavoli frustano ruffiani e seduttori. Canto XIX, dante davanti al papa piantato a testa in giù."
+   "sp": [
+    "Dante spezza un ramo, e il tronco grida, vv. 31-33.",
+    "La pioggia di fuoco sul deserto di sabbia, vv. 28-30.",
+    "Il volo in groppa a Gerione, vv. 115-117.",
+    "I diavoli frustano ruffiani e seduttori, vv. 34-39.",
+    "Dante davanti al papa piantato a testa in giù, vv. 46-51."
+   ]
   },
   {
    "id": "c16.143",
@@ -2365,7 +2507,13 @@
      "canto XIX"
     ]
    ],
-   "s": ""
+   "sp": [
+    "Allora allungai un poco la mano e staccai un ramoscello da un grande cespuglio spinoso; e il suo tronco gridò: «Perché mi rompi?».",
+    "Su tutto il sabbione, cadendo lentamente, scendevano larghe falde di fuoco, come quelle della neve in montagna senza vento.",
+    "Lei avanza nuotando piano piano; gira e scende, ma non me ne accorgo se non per l’aria che mi soffia sul viso e da sotto.",
+    "Di qua e di là, su per la roccia scura, vidi diavoli con le corna e grandi fruste, che li colpivano da dietro con crudeltà.",
+    "«Chiunque tu sia, che tieni sotto la parte di sopra, anima infelice piantata come un palo», cominciai a dire, «se puoi, di’ una parola»."
+   ]
   }
  ],
  "pers": [
