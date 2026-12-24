@@ -98,6 +98,12 @@ const Es = (() => {
   /* correzione: la risposta giusta sotto quella data, poi la spiegazione */
   const segna = (x, ok, giusto) => { x.classList.add(ok ? 'ok' : 'ko'); if (!ok && giusto) x.insertAdjacentHTML('afterend', `<span class="giu">Qui va ${giusto}</span>`); };
   const sp = t => t ? `<p class="sp">${fmt(t)}</p>` : '';
+  /* figura retorica a cui appartiene la voce i di un esercizio, con la sua definizione (DEF la riempie app.js) */
+  const DEF = {};
+  const figura = (e, i) => { const c = e.c?.[i]; if (!c || !['ab', 'cat'].includes(e.k)) return ''; const f = e.k === 'cat' ? e.g[c[1]] : c[1]; if (DEF[f]) return f; const p = c[0].split(',')[0]; return e.k === 'ab' && DEF[p] ? p : ''; };
+  const defin = f => DEF[f] ? `<b>${esc(f)}.</b> ${fmt(DEF[f].d)}` : '';
+  /* definizione e spiegazione, insieme, sotto la voce */
+  const nota = (e, i, tag = 'p') => { const f = figura(e, i), t = e.sp?.[i], L = [defin(f), t && !(f && t === DEF[f].d) ? fmt(t) : ''].filter(Boolean); return L.map(x => `<${tag} class="sp">${x}</${tag}>`).join(''); };
 
   /* ---- elenco da riordinare ---- */
   function ordina(ol) {
@@ -146,13 +152,13 @@ const Es = (() => {
       h.innerHTML = `<ol class="cop">${e.c.map((c, i) => `<li><span class="sx">${ver(c[0])}</span><div class="dx">${slot(i, c[0].replace(/_/g, '').slice(0, 60))}</div></li>`).join('')}</ol>${banca(mix(e.c.map(c => c[1])).map((t, i) => chip(fmt(t), i, lun)))}`;
       trascina(h);
       return { controlla() {
-        const s = [...h.querySelectorAll('.slot')]; if (!s.some(detto)) return null; let g = 0; const no = [];
+        const s = [...h.querySelectorAll('.slot')]; if (!s.some(detto)) return null; let g = 0;
         s.forEach((x, i) => {
-          const c = e.c[i], ok = detto(x) === el(`<i>${fmt(c[1])}</i>`).textContent, t = e.sp?.[i]; g += ok; if (!ok) no.push(c[1], detto(x));
+          const c = e.c[i], ok = detto(x) === el(`<i>${fmt(c[1])}</i>`).textContent, t = e.sp?.[i]; g += ok;
           segna(x, ok, e.pa ? '' : `<b>${fmt(c[1])}</b>`);
-          if (e.pa) { if (ok && t) x.querySelector('.tx').innerHTML = fmt(t); else if (!ok) x.insertAdjacentHTML('afterend', `<span class="giu"><b>La parafrasi giusta</b></span>${sp(t || c[1])}`); } else x.closest('li').insertAdjacentHTML('beforeend', sp(t));
+          if (e.pa) { if (ok && t) x.querySelector('.tx').innerHTML = fmt(t); else if (!ok) x.insertAdjacentHTML('afterend', `<span class="giu"><b>La parafrasi giusta</b></span>${sp(t || c[1])}`); } else x.closest('li').insertAdjacentHTML('beforeend', nota(e, i));
         });
-        h.dataset.confusi = JSON.stringify(no.filter(Boolean)); return g / s.length;
+        return g / s.length;
       } };
     },
     ord(e, h) {
@@ -172,13 +178,13 @@ const Es = (() => {
       h.innerHTML = `<div class="grs">${e.g.map((g, i) => `<div class="gr" tabindex="0" role="button" data-g="${i}" aria-label="${esc(g)}"><h3>${esc(g)}</h3><div class="chs"></div></div>`).join('')}</div>${banca(mix(e.c.map((_, i) => i)).map(i => chip(ver(e.c[i][0]), i, lun)))}`;
       trascina(h);
       return { controlla() {
-        if (!h.querySelector('.gr .chip')) return null; let g = 0; const no = [], G = [...h.querySelectorAll('.gr')];
+        if (!h.querySelector('.gr .chip')) return null; let g = 0; const G = [...h.querySelectorAll('.gr')];
         h.querySelectorAll('.chip').forEach(c => {
           const i = +c.dataset.i, v = e.c[i][1], gr = c.closest('.gr'), ok = gr && +gr.dataset.g === v; g += !!ok; c.classList.add(ok ? 'ok' : 'ko');
-          if (!ok) { no.push(e.g[v], gr && e.g[+gr.dataset.g]); c.insertAdjacentHTML('beforeend', `<span class="giu">${gr ? `La risposta è <b>${esc(e.g[v])}</b>` : 'Mancava, e va qui'}</span>`); if (!gr) G[v].querySelector('.chs').append(c); }
-          c.insertAdjacentHTML('beforeend', sp(e.sp?.[i]).replace(/^<p/, '<span').replace(/p>$/, 'span>'));
+          if (!ok) { c.insertAdjacentHTML('beforeend', `<span class="giu">${gr ? `La risposta è <b>${esc(e.g[v])}</b>` : 'Mancava, e va qui'}</span>`); if (!gr) G[v].querySelector('.chs').append(c); }
+          c.insertAdjacentHTML('beforeend', nota(e, i, 'span'));
         });
-        h.dataset.confusi = JSON.stringify(no.filter(Boolean)); return g / e.c.length;
+        return g / e.c.length;
       } };
     },
     imb(e, h) {
@@ -230,5 +236,5 @@ const Es = (() => {
   const MAX = { ab: [0, 4, 5, 9], ord: [0, 4, 6, 9], imm: [0, 3, 4, 6], imo: [0, 4, 5, 9] };
   const riduci = (e, lv) => { const m = MAX[e.k]?.[lv], c = e.c || e.it; if (!m || !c || c.length <= m || e.vs) return e; const s = mix(c.map((_, i) => i)).slice(0, m).sort((a, b) => a - b), p = L => L && s.map(i => L[i]); return { ...e, c: p(e.c), it: p(e.it), y: p(e.y), sp: p(e.sp) }; };
   const monta = (e0, h, lv) => { const e = riduci(e0, lv), r = T[e.k](e, h, lv); return { e, giusta: r.giusta, controlla() { const g = r.controlla(); if (g !== null) ferma(h); return g; } }; };
-  return { POS, monta, TIPI, nomeTipo, esc, fmt, evi, ver, nz, mix, inc };
+  return { DEF, figura, defin, nota, POS, monta, TIPI, nomeTipo, esc, fmt, evi, ver, nz, mix, inc };
 })();

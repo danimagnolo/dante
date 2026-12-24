@@ -152,10 +152,6 @@ figcaption{font-size:16.5px;margin-top:8px;line-height:1.35}.dis{margin:22px 0}.
 .eroe .w{position:relative;z-index:2;padding-block:clamp(36px,7vw,84px)}
 .eroe h1{font-size:clamp(46px,10vw,104px);font-style:italic;font-weight:500;line-height:.95;margin-bottom:18px}
 .eroe p{max-width:29em;font-size:20px}
-.scelta{display:grid;gap:8px;max-width:460px;margin:22px 0 0;border:0;padding:0}
-.scelta legend{font-weight:700;margin-bottom:8px;padding:0;font-size:19px}
-.scelta button{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:center;text-align:left;min-height:56px;padding:8px 18px;border-radius:12px;border:1.5px solid #ffffff99;background:#0b1822d1;color:#fff;cursor:pointer;line-height:1.25}
-.scelta b{font:700 20px var(--ui)}.scelta button[aria-pressed=true]{background:#fff;color:#0b1822;border-color:#fff}
 @media(max-width:640px){.eroe .inc::before{background:linear-gradient(0deg,#0b1822f5 20%,#0b182266 75%)}.eroe .inc img{object-position:60% 40%}}
 /* imbuto: ogni canto è un pulsante con numero, titolo e freccia */
 .imb{padding-block:clamp(32px,5vw,60px) clamp(30px,5vw,60px)}
@@ -266,10 +262,10 @@ input[type=text],input[type=number],select{min-height:48px;padding:0 12px;border
 .op label:hover{border-color:var(--z)}.op label:has(:checked){border-color:var(--z);background:var(--ver)}.op input{width:21px;height:21px;accent-color:var(--z);margin:0}
 .ok{border-color:var(--ok)!important;background:var(--okb)!important}.ko{border-color:var(--ko)!important;background:var(--kob)!important}
 .esm{margin-top:20px;padding:16px 20px;border-radius:14px;line-height:1.45}.esm>b{font:700 21px var(--ui);display:block;margin-bottom:4px}.esm.ok>b{color:var(--ok)}.esm.ko>b{color:var(--ko)}.esm.me{background:var(--ver)}.esm.me>b{color:var(--z)}
-.esm p{margin:0 0 8px;overflow-wrap:break-word}.esm p:last-child{margin:0}.esm p b{font-weight:700}.esm .v{margin:10px 0 0;padding:0;font-size:19px}.esm .dfg{border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent);margin-top:12px;padding-top:12px}
-.esm .dfg+p{margin-top:12px}[data-fermo] select,[data-fermo] input{opacity:1;color:var(--ink);-webkit-text-fill-color:var(--ink)}
+.esm p{margin:0 0 8px;overflow-wrap:break-word}.esm p:last-child{margin:0}.esm p b{font-weight:700}.esm .v{margin:10px 0 0;padding:0;font-size:19px}
+[data-fermo] select,[data-fermo] input{opacity:1;color:var(--ink);-webkit-text-fill-color:var(--ink)}
 .pie{margin-top:22px}
-.sol{margin:0 0 12px;padding-left:1.3em}.sol li{margin:0 0 10px;line-height:1.45}
+.sol{margin:0 0 12px;padding-left:1.3em}.sol li{margin:0 0 10px;line-height:1.45}.sol .sp{display:block}.sv2 .esm{margin:0 0 20px}.sp+.sp{margin-top:-3px}.chip .sp+.sp{margin-top:5px}.sp b{font-weight:700}
 /* le parole da trascinare: il testo sta tutto dentro .tx, così i versi evidenziati vanno a capo come in una frase */
 .chip{display:inline-grid;align-content:center;min-height:46px;max-width:100%;padding:7px 15px;border:2px solid var(--z);border-radius:10px;background:var(--sup);color:var(--ink);cursor:grab;font:700 17.5px/1.28 var(--ui);text-align:left;overflow-wrap:anywhere;touch-action:none;user-select:none;-webkit-user-select:none}
 .chip mark,.sx mark,.scg mark{padding:0 3px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -340,7 +336,7 @@ dialog.inst{width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - 32px);o
 <a class="salta" href="#m">Vai al contenuto</a>
 <header class="top"><div class="w"><a class="logo" href="#">Ripasso su Dante</a>
 <nav class="ge" aria-label="Menu generale"><a href="#dante" data-n="dante">Dante</a><a href="#g-commedia" data-n="commedia">La Commedia</a><a href="#" data-n="home">Inferno</a><a href="#figure" data-n="figure">Figure<span class="rt"> retoriche</span></a><a href="#allenamento" data-n="allenamento">Allenamento</a><a href="#chiedi" data-n="chiedi">Chiedi</a></nav>
-<div class="liv" role="group" aria-label="Livello"><button type="button" data-lv="1">Base</button><button type="button" data-lv="2">Medio</button><button type="button" data-lv="3">Avanzato</button></div></div></header>
+<div class="liv" role="group" aria-label="Livello"><button type="button" data-lv="1" title="L’essenziale, in parole semplici">Base</button><button type="button" data-lv="2" title="Versi, parafrasi e commento">Medio</button><button type="button" data-lv="3" title="Anche fonti, critici e questioni aperte">Avanzato</button></div></div></header>
 <main id="m" tabindex="-1"><div class="w fas"><h1>Ripasso su Dante</h1><p>Apro i materiali…</p></div></main>
 <footer class="fondo"><div class="w"><p class="soloT">Cerchi un verso, un personaggio o un tema? Vai a <a href="#chiedi">Chiedi</a>.</p><p>Testi, parafrasi, commenti ed esercizi vengono dai materiali del corso. Le incisioni sono di Gustave Doré (1861), di pubblico dominio. Le letture di Vittorio Gassman e di Roberto Benigni si aprono sui siti che le ospitano.</p><p>I risultati restano su questo dispositivo. <button type="button" class="lk" data-a="azzera" style="color:#fff;padding:0;min-height:0">Azzera i miei risultati</button></p><p id="rete" hidden></p></div></footer>
 <nav class="barra ge" aria-label="Menu generale">
@@ -350,7 +346,7 @@ dialog.inst{width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - 32px);o
 <a href="#figure" data-n="figure"><svg class="ic" viewBox="0 0 24 24"><path d="M9.500 7C6.500 8 5 10 5 13v4h5v-5H7.500M18.500 7c-3 1-4.500 3-4.500 6v4h5v-5h-2.500"/></svg>Figure</a>
 <a href="#allenamento" data-n="allenamento"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1-4L16.500 4.500l3 3L8 19zM14 7l3 3"/></svg>Esercizi</a></nav>
 <script src="installa.js?h=9d4abdf1"></script>
-<script src="esercizi.js?h=e1e791a6"></script>
-<script src="app.js?h=2033f63f"></script>
+<script src="esercizi.js?h=a13ecf99"></script>
+<script src="app.js?h=ca716a74"></script>
 </body>
 </html>

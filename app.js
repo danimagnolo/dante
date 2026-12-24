@@ -1,16 +1,16 @@
 'use strict';
 (() => {
-const { esc, fmt, evi, nz, mix, inc, monta, TIPI, nomeTipo, POS } = Es;
+const { DEF, figura, defin, nota, esc, fmt, evi, nz, mix, inc, monta, TIPI, nomeTipo, POS } = Es;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const M = $('#m'), KEY = 'dante-ripasso-2';
-let st = { lv: 2, r: {}, e: [], u: '', v: {} }, I = null, DEF = {}, sample = null;
+let st = { lv: 2, r: {}, e: [], u: '', v: {} }, I = null, sample = null;
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { /* memoria non disponibile */ }
 const salva = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { /* memoria non disponibile */ } };
 const memo = {}, dati = f => memo[f] ||= fetch(`dati/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); }).catch(e => { delete memo[f]; throw e; });
 const fc = n => 'c' + String(n).padStart(2, '0');
 const ROM = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII', 'XXXIII', 'XXXIV'];
 const zona = n => n < 4 ? 'selva' : n < 9 ? 'vento' : n < 18 ? 'dite' : n < 31 ? 'ferro' : 'gelo';
-const LV = ['', 'Base', 'Medio', 'Avanzato'], LVD = ['', 'L’essenziale, in parole semplici', 'Versi, parafrasi e commento', 'Anche fonti, critici e questioni aperte'];
+const LV = ['', 'Base', 'Medio', 'Avanzato'];
 const vv = (a, b) => a === b ? `v. ${a}` : `vv. ${a}-${b}`;
 /* il disegno che accompagna i vv. 70-81 dell’ultimo canto */
 const disegno = p => `<figure class="dor dis"><button type="button" data-inc="34-schema" aria-label="Schema del passaggio per il centro della Terra. Apri lo schema intero"><picture><source media="(max-width:700px)" srcset="img/34-schemat.jpg" width="1120" height="2861"><img src="img/34-schema.jpg" alt="" loading="lazy" width="1995" height="1356"></picture>${svg(IC.apri)}</button><figcaption>${fmt(p)}</figcaption></figure>`;
@@ -113,8 +113,7 @@ const GIRI = [['La selva', 'Il prologo, sulla Terra', [1, 2], '01-007'], ['Antin
 const fatti = s => Object.keys(st.r).filter(k => k.startsWith(s + '.')).length;
 function pHome() {
   const tot = Object.keys(st.r).length, giu = Object.values(st.r).filter(x => x === 1).length; NAV = null;
-  return `<section class="eroe">${sfondo('01-002')}<div class="w"><h1>Ripasso su Dante</h1><p>I trentaquattro canti dell’Inferno con versi, parafrasi, commento e ${I.tot.toLocaleString('it-CH')} esercizi. Scegli il livello, poi scendi.</p>
-<fieldset class="scelta"><legend>A che livello vuoi lavorare?</legend>${[1, 2, 3].map(l => `<button type="button" data-lv="${l}"><b>${LV[l]}</b><span>${LVD[l]}</span></button>`).join('')}</fieldset>
+  return `<section class="eroe">${sfondo('01-002')}<div class="w"><h1>Ripasso su Dante</h1><p>I trentaquattro canti dell’Inferno con versi, parafrasi, commento e ${I.tot.toLocaleString('it-CH')} esercizi. Scegli il livello in alto, poi scendi.</p>
 ${st.u && st.u !== '#' ? `<p style="margin:22px 0 0"><a href="${esc(st.u)}" style="color:#fff">Riprendi da dove eri rimasto</a></p>` : ''}</div></section>${window.Inst?.fascia() || ''}
 <section class="imb"><div class="w"><h2>La discesa</h2><p>Tocca un canto per aprirlo. Ogni fascia è una zona dell’Inferno, dalla selva al ghiaccio, e <a href="#g-struttura">com’è fatto l’Inferno</a> lo trovi spiegato a parte.${tot ? ` Finora hai svolto ${tot} esercizi, ${giu} senza errori.` : ''}</p></div>
 <div class="w"><div class="cone">${GIRI.map(([t, s, c, im], i) => `<div class="giro" data-z="${zona(c[0])}" style="--i:${i}">${sfondo(im)}<div class="in"><div><strong>${t}</strong><span>${s}</span></div><div class="cn">${c.map(n => `<a href="#${fc(n)}"${st.v[n] ? ' class="f"' : ''}><b>${ROM[n]}</b><span>${esc(I.canti[n - 1].t)}${st.v[n] ? '<span class="nas">, già visitato</span>' : ''}</span>${svg(st.v[n] ? IC.ok : IC.av)}</a>`).join('')}</div></div></div>`).join('')}</div></div></section>
@@ -292,7 +291,9 @@ function corri(h, L, { prova = false, daccapo, tit = '' } = {}) {
       if (g === null) { fb.innerHTML = '<p class="esm me">Prima completa almeno una parte dell’esercizio.</p>'; return; }
       st.r[e.id] = Math.max(st.r[e.id] ?? 0, g); st.e = st.e.filter(q => q !== e.id); if (g < 1) st.e.push(e.id); salva();
       P.push([x.e, g]); if (prova) { i++; return passo(true); }
-      fb.innerHTML = esito(x.e, g, x, cor.dataset); versiDante(fb); s.remove(); c.textContent = i + 1 < L.length ? 'Avanti' : 'Vedi il risultato'; c.onclick = () => { i++; passo(true); }; c.focus({ preventScroll: true });
+      fb.innerHTML = esito(x.e, g, x, cor.dataset); versiDante(fb); s.remove();
+      /* figure retoriche: definizione e spiegazione stanno subito sotto il verso */
+      const vs = x.e.f && $('.v', cor); if (vs) { vs.after(fb); fb.classList.add('sv2'); const r = fb.getBoundingClientRect(); if (r.top < 90 || r.bottom > innerHeight - 90) scrollBy({ top: vs.getBoundingClientRect().top - 90, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth' }); } c.textContent = i + 1 < L.length ? 'Avanti' : 'Vedi il risultato'; c.onclick = () => { i++; passo(true); }; c.focus({ preventScroll: true });
     };
     s.onclick = () => { if (prova) P.push([x.e, 0]); i++; passo(true); };
     cor.addEventListener('keydown', ev => { if (ev.key === 'Enter' && ev.target.matches('input[type=text]') && !['cru', 'gap'].includes(e.k)) { ev.preventDefault(); c.click(); } });
@@ -305,7 +306,7 @@ function corri(h, L, { prova = false, daccapo, tit = '' } = {}) {
   passo(false);
 }
 const soluzione = e => {
-  const voce = (t, i) => `<li><b>${evi(t)}</b>${e.sp?.[i] ? `<br>${fmt(e.sp[i])}` : ''}</li>`, el = (L, o) => `<${o ? 'ol' : 'ul'} class="sol">${L.map(voce).join('')}</${o ? 'ol' : 'ul'}>`;
+  const voce = (t, i) => { const n = figura(e, i) ? nota(e, i, 'span') : e.sp?.[i] ? `<span class="sp">${fmt(e.sp[i])}</span>` : ''; return `<li><b>${evi(t)}</b>${n}</li>`; }, el = (L, o) => `<${o ? 'ol' : 'ul'} class="sol">${L.map(voce).join('')}</${o ? 'ol' : 'ul'}>`;
   const L = { ab: () => el(e.c.map(c => `${c[0]}, ${c[1]}`)), ord: () => el(e.it, 1), imo: () => el(e.it.map(t => t[1]), 1), cat: () => el(e.c.map(c => `${c[0]}, ${e.g[c[1]]}`)), imb: () => el(e.r.map(r => `${r[0]}, ${r[1]}`)), et: () => el(e.z.map(z => z[0]), 1), imm: () => el(e.c.map(c => c[1])), cru: () => el(e.g.p.map(p => p[1])) };
   if (L[e.k]) return e.pa ? `<ul class="sol">${e.c.map((c, i) => `<li>${evi(c[0])}<br><b>${fmt(e.sp?.[i] || c[1])}</b></li>`).join('')}</ul>` : L[e.k]();
   if (e.k === 'ev') return `<p class="v">${e.v.map(l => `<span class="l">${evi(l)}</span>`).join('')}</p>`;
@@ -313,18 +314,15 @@ const soluzione = e => {
   const t = T[e.k](); return t ? `<p><b>${evi(t).replace(/ \/ /g, '<br>')}</b></p>` : '';
 };
 /* la spiegazione dopo la risposta: il caso, la figura con la sua definizione, i versi di Dante */
-const defFig = (f, riconosci) => DEF[f] ? `<p><b>${esc(f)}.</b> ${fmt(DEF[f].d)}${riconosci ? ' ' + fmt(DEF[f].r) : ''}</p>` : '';
 function spiega(e, g, dati = {}) {
   const sc = e.k === 'mc' && e.f && dati.scelta !== undefined && +dati.scelta !== e.a ? e.o[+dati.scelta] : '';
-  let conf = []; try { conf = [...new Set(JSON.parse(dati.confusi || '[]'))].filter(f => DEF[f]); } catch { /* niente */ }
-  const fig = e.f ? `<div class="dfg">${defFig(e.f, g < 1)}${sc ? `<p>Hai risposto ${esc(sc.toLowerCase())}. ${fmt(DEF[sc]?.d || '')}</p>` : ''}</div>` : conf.length ? `<div class="dfg">${conf.map(f => defFig(f)).join('')}</div>` : '';
-  return `${e.s ? `<p>${fmt(e.s)}</p>` : ''}${e.vd ? `<p class="v" data-vd="${e.vd.join()}"></p>` : ''}${fig}`;
+  return `${e.f && DEF[e.f] ? `<p>${defin(e.f)}${g < 1 ? ' ' + fmt(DEF[e.f].r) : ''}</p>` : ''}${e.s ? `<p>${fmt(e.s)}</p>` : ''}${e.vd ? `<p class="v" data-vd="${e.vd.join()}"></p>` : ''}${sc && DEF[sc] ? `<p>Hai risposto ${esc(sc.toLowerCase())}. ${fmt(DEF[sc].d)}</p>` : ''}`;
 }
 const versiDante = h => $$('[data-vd]', h).forEach(async p => { const [n, a, b] = p.dataset.vd.split(',').map(Number); try { p.outerHTML = versi(await dati(fc(n)), a, b); } catch { p.remove(); } });
 function esito(e, g, x, dati = {}) {
   const r = typeof e.r?.[0] === 'number' ? `<p><a href="#${fc(e.r[0])}-v${e.r[1]}">Rileggi i versi nel canto ${ROM[e.r[0]]}</a></p>` : '';
   const giusta = g === 1 ? '' : e.k === 'mc' ? `<p>La risposta giusta è <b>${fmt(e.o[e.a])}</b>${/[.!?»]$/.test(e.o[e.a]) ? '' : '.'}</p>` : e.k === 'vf' ? `<p>La frase è <b>${e.a ? 'vera' : 'falsa'}</b>.</p>` : e.k === 'ev' ? '<p>Le parole giuste sono sottolineate in verde.</p>' : x.giusta !== undefined ? `<p>La risposta è <b>${esc(x.giusta)}</b>.</p>` : '';
-  const sotto = e.sp?.some(Boolean) ? `<p>${e.pa ? 'Rileggi le parafrasi qui sopra, ora complete.' : 'Sotto ogni risposta trovi la spiegazione.'}</p>` : '';
+  const sotto = e.sp?.some(Boolean) ? `<p>${e.pa ? 'Rileggi le parafrasi qui sopra, ora complete.' : figura(e, 0) ? 'Sotto ogni verso trovi la definizione e la spiegazione.' : 'Sotto ogni risposta trovi la spiegazione.'}</p>` : '';
   return `<div class="esm ${g === 1 ? 'ok' : g >= .5 ? 'me' : 'ko'}"><b>${g === 1 ? 'Giusto' : g >= .5 ? 'In parte giusto' : 'Da rivedere'}</b>${giusta}${sotto}${spiega(e, g, dati)}${r}</div>`;
 }
 
@@ -569,7 +567,7 @@ addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h =
 async function avvia(hot) {
   if (hot?.conv) conv = hot.conv; if (hot?.st && !Object.keys(st.r).length) st = { ...st, ...hot.st };
   sincLiv();
-  try { [I, DEF] = await Promise.all([dati('indice'), dati('def').then(x => x.d, () => ({}))]); await mostra(); } catch { M.innerHTML = '<div class="w fas"><h1>Ripasso su Dante</h1><p>I materiali non si sono caricati. Controlla la connessione e ricarica la pagina.</p></div>'; }
+  try { const [i, d] = await Promise.all([dati('indice'), dati('def').catch(() => null)]); I = i; Object.assign(DEF, d?.d); await mostra(); } catch { M.innerHTML = '<div class="w fas"><h1>Ripasso su Dante</h1><p>I materiali non si sono caricati. Controlla la connessione e ricarica la pagina.</p></div>'; }
   try { sample = await window.claude?.use?.('sample') || null; } catch { sample = null; }
   const k = $('#come'); if (k) k.textContent = come();
   if (sample && /-domande$/.test(location.hash) && !$$('textarea').some(t => t.value)) mostra(true);
