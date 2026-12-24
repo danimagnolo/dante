@@ -41,7 +41,7 @@ let oss = [];
 function sorveglia() {
   oss.forEach(o => o.disconnect()); oss = []; const g = $('.gvo'), s = $('#slim'); if (!g) return;
   const a = new IntersectionObserver(([e]) => s.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0)); a.observe(g); oss.push(a);
-  const P = $$('.lat .sv a[data-v], .lat .sv a').filter(x => /-v\d+$/.test(x.getAttribute('href'))), Z = $$('.pz[data-da], .cor2 details[data-da]'); if (!P.length || !Z.length) return;
+  const P = $$('.lat .sv a[data-v], .lat .sv a').filter(x => /-v\d+$/.test(x.getAttribute('href'))), Z = $$('.pz[data-da], .sg[data-da], .cor2 details[data-da]'); if (!P.length || !Z.length) return;
   const b = new IntersectionObserver(() => { const y = innerHeight * .35; let k = -1; Z.forEach((z, i) => { if (z.getBoundingClientRect().top < y) k = i; }); P.forEach((x, i) => x.classList.toggle('qui', i === k)); }, { threshold: [0, .1, .3, .6, 1], rootMargin: '-60px 0px -30% 0px' }); Z.forEach(z => b.observe(z)); oss.push(b);
 }
 /* finestre */
@@ -128,16 +128,23 @@ function pBasi() {
   return `<section class="cap" data-z="selva">${sfondo('02-017')}<div class="w"><h1>Le basi</h1><p>Cinque percorsi per orientarsi prima di entrare nei canti, ciascuno con testi, domande ed esercizi al livello che scegli.</p></div></section>
 <section class="fas"><div class="w">${I.gen.map(g => `<a class="via" href="#g-${g.id}"><h3>${esc(g.t)}</h3><p>${esc(g.br)}</p><p>${g.es} esercizi, ${g.q} domande aperte</p></a>`).join('')}</div></section>`;
 }
-const blocco = ([k, x]) => k === 'v' ? `<p class="v" style="margin:18px 0">${x.map(l => `<span class="l">${fmt(l)}</span>`).join('')}</p>` : k === 'f' ? `<p class="att">${fmt(x)}</p>` : k === 'q' ? `<p class="v" style="margin:14px 0">${fmt(x)}</p>` : k === 't' ? tabella(x) : `<p>${fmt(x)}</p>`;
-const tabella = t => `<div class="scroll"><table><thead><tr>${t[0].map(c => `<th>${fmt(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-async function pGen(id, tab) {
+/* un pezzo di testo: p paragrafo, v versi, f fonte, q citazione, t tabella, s racconto con la sua fonte, m disegno */
+const lega = x => rifLink(fmt(x));
+const blocco = ([k, x, y, z]) => k === 'v' ? `<p class="v" style="margin:18px 0 6px">${x.map(l => `<span class="l">${fmt(l)}</span>`).join('')}</p>` : k === 'f' ? `<p class="att">${lega(x)}</p>` : k === 'q' ? `<p class="v" style="margin:14px 0">${fmt(x)}</p>` : k === 't' ? tabella(x) : k === 's' ? `<div class="ane"><h3>${esc(x)}</h3><p class="att">${lega(y)}</p><p>${lega(z)}</p></div>` : k === 'm' ? `<figure class="dise">${x}<figcaption>${fmt(y)}</figcaption></figure>` : `<p>${lega(x)}</p>`;
+const pezzi = x => (Array.isArray(x) ? x : x ? [x] : []).map(z => typeof z === 'string' ? ['p', z] : z), blocchi = x => pezzi(x).map(blocco).join('');
+const testoDi = x => pezzi(x).map(z => z[0] === 'm' ? z[2] : z[0] === 's' ? `${z[1]}. ${z[3]}` : Array.isArray(z[1]) ? z[1].flat().join(' / ') : z[1]).join('\n');
+const tabella = t => `<div class="scroll${t[0].length > 3 ? ' lar' : ''}"><table><thead><tr>${t[0].map(c => `<th>${fmt(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-h="${esc(t[0][i]).replace(/\*/g, '')}"${!i && /^(\d+|[IVX]+)\b/.test(c) ? ' class="num"' : ''}>${c ? `<div>${lega(c)}</div>` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const vaiSez = (n, behavior = 'smooth') => $('#s' + (n - 1))?.scrollIntoView({ block: 'start', behavior });
+async function pGen(id, tab, vers) {
   const G = (await dati('gen')).find(g => g.id === id); if (!G) return pBasi();
-  const n = I.gen.findIndex(g => g.id === id), al = m => I.gen[m] && ['#g-' + I.gen[m].id, I.gen[m].t], b = '#g-' + id;
+  const n = I.gen.findIndex(g => g.id === id), al = m => I.gen[m] && ['#g-' + I.gen[m].id, I.gen[m].t], b = '#g-' + id, lun = G.cap.some(c => c.g);
   const testa = `<section class="cap${tab ? ' min' : ''}" data-z="selva">${sfondo(GIM[id])}<div class="w"><h1>${esc(G.t)}</h1><p>${esc(G.sub)}</p></div></section>`;
-  const N = { nome: 'Parti della sezione', tit: G.t, breve: `${G.t}, ${{ '': 'testo', esercizi: 'esercizi', domande: 'domande' }[tab]}`, voci: [[b, 'Testo', !tab], [b + '-esercizi', 'Esercizi', tab === 'esercizi'], [b + '-domande', 'Domande aperte', tab === 'domande']], prec: al(n - 1), succ: al(n + 1) };
+  const indi = G.cap.flatMap((c, i) => [...(c.g ? [[null, c.g]] : []), [`${b}-v${i + 1}`, c.t]]);
+  const N = { nome: 'Parti della sezione', tit: G.t, breve: `${G.t}, ${{ '': 'testo', esercizi: 'esercizi', domande: 'domande' }[tab]}`, voci: [[b, 'Testo', !tab], [b + '-esercizi', 'Esercizi', tab === 'esercizi'], [b + '-domande', 'Domande aperte', tab === 'domande']], parti: tab ? null : indi, titParti: 'Gli argomenti', altri: 'Altre sezioni', prec: al(n - 1), succ: al(n + 1) };
   if (tab === 'esercizi') { dopo = () => sala($('#sala'), G.es, G.t); return pagina(N, testa, '<section class="fas"><div class="w" id="sala"></div></section>'); }
   if (tab === 'domande') { dopo = () => domande($('#dom'), G, G.t); return pagina(N, testa, '<section class="fas"><div class="w" id="dom"></div></section>'); }
-  return pagina(N, testa, `<section class="fas"><div class="w"><p class="br">${fmt(G.br)}</p></div></section>${G.cap.map((c, i) => `<section class="fas${i % 2 ? '' : ' tin'}" id="s${i}"><div class="w"><h2>${esc(c.t)}</h2>${st.lv === 1 ? `<div class="br">${fmt(c.b)}</div>` : `<div class="let">${c.m.map(blocco).join('')}</div>${st.lv === 3 ? `<div class="let" style="margin-top:22px"><h3 style="margin-bottom:8px">Approfondimento</h3><p>${fmt(c.a)}</p></div>` : ''}`}</div></section>`).join('')}
+  if (vers) dopo = () => vaiSez(vers, 'instant');
+  return pagina(N, testa, `<section class="fas"><div class="w"><p class="br">${fmt(G.br)}</p>${lun ? `<details class="ind"><summary>Gli argomenti di questa sezione</summary><div>${indi.map(([h, t]) => h ? `<a href="${h}">${esc(t)}</a>` : `<b>${esc(t)}</b>`).join('')}</div></details>` : ''}</div></section>${G.cap.map((c, i) => `<section class="fas sg${i % 2 ? '' : ' tin'}" id="s${i}" data-da="${i + 1}"><div class="w"><h2>${esc(c.t)}</h2>${st.lv === 1 ? `<div class="br">${blocchi(c.b)}</div>` : `<div class="let">${blocchi(c.m)}</div>${st.lv === 3 && c.a ? `<div class="let" style="margin-top:22px"><h3 style="margin-bottom:8px">Approfondimento</h3>${blocchi(c.a)}</div>` : ''}`}</div></section>`).join('')}
 <section class="fas"><div class="w riga"><a class="b" href="#g-${id}-esercizi">Vai agli esercizi</a><a class="b s" href="#g-${id}-domande">Domande aperte</a></div></section>`);
 }
 
@@ -359,7 +366,7 @@ async function indice(av) {
   let n = 0; const F = [...Array(34)].map((_, i) => fc(i + 1)).concat('gen'), R = await Promise.all(F.map(f => dati(f).then(x => (av?.(++n / F.length), x))));
   const D = [], add = aggiungi(D);
   R.slice(0, 34).forEach(c => docsCanto(c, add));
-  R[34].forEach(g => { g.cap.forEach(k => add(g.id, 'Scheda', k.t, [k.b, ...k.m.map(x => Array.isArray(x[1]) ? x[1].flat().join(' / ') : x[1]), k.a].join('\n'), null, 1.1, { sez: g.t })); add(g.id, 'Risposta', g.gd.q, g.gd.a, null, 1.2, { g: g.gd, sez: g.t }); g.dom.forEach(z => add(g.id, 'Risposta', z.q, z.r, null, 1.1, { z, sez: g.t })); });
+  R[34].forEach(g => { g.cap.forEach((k, i) => add(g.id, 'Scheda', k.t, [k.b, k.m, k.a].map(testoDi).join('\n'), null, 1.1, { sez: g.t, k, i: i + 1, alt: k.kw })); add(g.id, 'Risposta', g.gd.q, g.gd.a, null, 1.2, { g: g.gd, sez: g.t }); g.dom.forEach(z => add(g.id, 'Risposta', z.q, z.r, null, 1.1, { z, sez: g.t })); });
   return IX = pesa(D, R);
 }
 const ORDN = { primo: 1, secondo: 2, terzo: 3, quarto: 4, quinto: 5, sesto: 6, settimo: 7, ottavo: 8, nono: 9, decimo: 10, undicesimo: 11, dodicesimo: 12, tredicesimo: 13, quattordicesimo: 14, quindicesimo: 15, ventunesimo: 21, ventiseiesimo: 26, trentatreesimo: 33, trentaquattresimo: 34, ultimo: 34 };
@@ -431,15 +438,20 @@ async function chiedi(q) {
   c.h = (c.pre || '') + daMateriali(q, R); disegna();
 }
 const CHI = /\b(chi (e|era|sono|erano|fu|furono)|parlami di|dimmi (di|qualcosa)|origine|da dove viene)\b/;
+/* quanta parte della domanda sta già nel titolo di una scheda o di una domanda risolta */
+const VUOTE = new Set(tok('Dante Inferno Commedia'));
+const nelTitolo = (q, d) => { const w = tok(q).filter(x => !VUOTE.has(x)), t = new Set(tok(d.tit + ' ' + (d.k && d.alt || ''))); return w.length ? w.filter(x => t.has(x)).length / w.length : 0; };
 /* schede di tutti i canti che rispondono a un nome, la più ricca per prima */
 const perNome = q => { const n = ` ${nz(q).replace(/'/g, ' ')} `, cn = cantiNominati(q), L = IX.C.flatMap(c => (c.pers || []).map(p => { const k = Math.max(0, ...p.k.filter(k => n.includes(` ${nz(k).replace(/'/g, ' ')} `)).map(k => k.length)); return k && { pg: p, c, s: k * 40 + (p.g === 2 ? 0 : 300) + (p.chi + p.ori + p.dan + (p.av || '')).length * .6 + (cn.includes(c.n) && /cant/.test(n) ? 900 : 0) }; }).filter(Boolean)).sort((a, b) => b.s - a.s); return L.length ? [L[0], ...L.slice(1).filter(x => x.pg.n === L[0].pg.n || x.pg.k.some(k => k === L[0].pg.k[0]))] : []; };
+const passo = (d, lv) => { const c = typeof d.s === 'number' ? IX.C[d.s - 1] : null; return `<h3 style="margin:26px 0 8px">${c ? `<a href="#${fc(d.s)}${d.r ? '-v' + d.r[0] : ''}">Canto ${ROM[d.s]}${d.r ? ', ' + vv(...d.r) : ''}</a>` : `<a href="#g-${d.s}${d.i ? '-v' + d.i : ''}">${esc(d.sez)}</a>`}. ${esc(d.tit)}</h3>${d.b ? `${lv > 1 ? versi(c, d.b.a, d.b.b) : ''}<div class="let" style="margin-top:12px">${lv === 1 ? `<p class="par">${fmt(d.b.p)}</p>` + par(d.b.c.slice(0, 1)) : par(d.b.c)}</div>` : `<div class="let">${d.k ? blocchi(lv === 1 ? d.k.b : pezzi(d.k.m).filter(z => z[0] !== 'm').concat(lv === 3 ? pezzi(d.k.a) : [])) : d.x.split('\n').slice(0, lv + 2).map(p => `<p>${fmt(p)}</p>`).join('')}</div>`}`; };
 function daMateriali(q, R) {
   if (!perNome(q).length && (!R.length || R[0][2] < .3)) return '<p>Nei materiali non trovo un passo che risponda. Prova con il nome di un personaggio, un canto o alcune parole del verso.</p>';
   const lv = st.lv, sol = R.slice(0, 25).filter(x => x[1].t === 'Risposta' && x[2] > .42).sort((a, b) => b[0] * (b[1].g ? 1.35 : 1) - a[0] * (a[1].g ? 1.35 : 1))[0], out = [];
-  if (sol) { const d = sol[1], c = typeof d.s === 'number' ? IX.C[d.s - 1] : {}; out.push(`<div class="ris"><p class="att">Una domanda molto vicina alla tua${typeof d.s === 'number' ? `, dal canto <a href="#${fc(d.s)}">${ROM[d.s]}</a>` : ''}</p><h3>${fmt(d.tit)}</h3>${d.qa ? rispQA(d.c, d.qa, lv) : d.g ? grande(d.g, lv) : risposta(c, d.z, lv)}</div>`); }
+  const cap = !/\bcant[oi]\b/.test(nz(q)) && R.slice(0, 60).filter(x => x[1].k && nelTitolo(q, x[1]) > (sol ? nelTitolo(q, sol[1]) - (x[1].s === 'vita' && /\bdante\b/.test(nz(q)) ? .01 : 0) : 0)).sort((a, b) => nelTitolo(q, b[1]) - nelTitolo(q, a[1]) || b[0] - a[0])[0];
+  if (cap) out.push(passo(cap[1], lv)); if (sol && !(cap && !nelTitolo(q, sol[1]))) { const d = sol[1], c = typeof d.s === 'number' ? IX.C[d.s - 1] : {}; out.push(`<div class="ris"><p class="att">Una domanda molto vicina alla tua${typeof d.s === 'number' ? `, dal canto <a href="#${fc(d.s)}">${ROM[d.s]}</a>` : ''}</p><h3>${fmt(d.tit)}</h3>${d.qa ? rispQA(d.c, d.qa, lv) : d.g ? grande(d.g, lv) : risposta(c, d.z, lv)}</div>`); }
   const pn = perNome(q), pg = pn[0] || R.slice(0, 6).find(x => x[1].pg && x[2] > .5)?.[1]; if (pg) { const p = pg.pg, prima = CHI.test(nz(q)), altri = pn.slice(1).filter(x => x.c !== pg.c), t = `<div${prima ? '' : ' style="margin-top:22px"'}><p class="att">Una scheda, dal canto <a href="#${fc(pg.c.n)}-personaggi">${ROM[pg.c.n]}</a></p><h3>${esc(p.n)}</h3><div class="let"><p>${fmt(p.chi)}</p>${prima && lv > 1 && p.ori ? `<p>${fmt(p.ori)}</p>` : ''}${prima && lv > 1 && p.dan ? `<p>${fmt(p.dan)}</p>` : ''}</div><div class="riga" style="margin:12px 0 22px"><button type="button" class="b s" data-p="${p.id}">Apri la scheda</button>${altri.length ? `<span>Compare anche ${altri.length > 1 ? 'nei canti' : 'nel canto'} ${altri.map(x => `<a href="#${fc(x.c.n)}-personaggi">${ROM[x.c.n]}</a>`).join(', ')}</span>` : ''}</div></div>`; prima ? out.unshift(t) : out.push(t); }
   const P = R.filter(x => x[1].b || x[1].t === 'Scheda' || x[1].t === 'In breve').slice(0, [0, 2, 4, 7][lv]);
-  P.forEach(([, d]) => { const c = typeof d.s === 'number' ? IX.C[d.s - 1] : null; out.push(`<h3 style="margin:26px 0 8px">${c ? `<a href="#${fc(d.s)}${d.r ? '-v' + d.r[0] : ''}">Canto ${ROM[d.s]}${d.r ? ', ' + vv(...d.r) : ''}</a>` : `<a href="#g-${d.s}">${esc(d.sez)}</a>`}. ${esc(d.tit)}</h3>${d.b ? `${lv > 1 ? versi(c, d.b.a, d.b.b) : ''}<div class="let" style="margin-top:12px">${lv === 1 ? `<p class="par">${fmt(d.b.p)}</p>` + par(d.b.c.slice(0, 1)) : par(d.b.c)}</div>` : `<div class="let">${d.x.split('\n').slice(0, lv + 2).map(p => `<p>${fmt(p)}</p>`).join('')}</div>`}`); });
+  P.filter(x => x !== cap).forEach(([, d]) => out.push(passo(d, lv)));
   return out.join('');
 }
 
@@ -512,13 +524,15 @@ async function mostra(tieni) {
       const stessa = ultima === m[1] + tab + st.lv && $('.cor2 [data-da]') && m[3];
       if (stessa) { vaiVerso(+m[3]); return; }
       r = await pCanto(+m[1], tab, m[3] && +m[3]); nav = 'home'; ultima = m[1] + tab + st.lv;
-    } else if ((m = h.match(/^g-(\w+)(?:-(\w+))?$/))) { r = await pGen(m[1], m[2] || ''); nav = 'basi'; ultima = null; }
+    } else if ((m = h.match(/^g-([a-z]+)(?:-(esercizi|domande|v(\d+)))?$/))) {
+      const tab = m[2] && !m[3] ? m[2] : '', k = 'g' + m[1] + tab + st.lv; if (m[3] && ultima === k && $('.sg')) { vaiSez(+m[3]); return; }
+      r = await pGen(m[1], tab, m[3] && +m[3]); nav = 'basi'; ultima = k; }
     else if (h === 'basi') { r = pBasi(); nav = 'basi'; }
     else if ((m = h.match(/^figure(?:-(.+))?$/))) { r = await pFigure(m[1]); nav = 'figure'; }
     else if (h === 'allenamento') { r = pAllena(); nav = 'allenamento'; }
     else if (h === 'chiedi') { r = pChiedi(); nav = 'chiedi'; }
     else r = pHome();
-    if (!/^c\d\d/.test(h)) ultima = null;
+    if (!/^(c\d\d|g-)/.test(h)) ultima = null;
   } catch (e) { console.error(e); r = '<div class="w fas"><h1>Pagina non caricata</h1><p>Controlla la connessione, poi <a href="">riprova</a>.</p></div>'; }
   if (t !== turno) return;
   const y = scrollY; M.innerHTML = r; sincLiv();
