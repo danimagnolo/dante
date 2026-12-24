@@ -28,7 +28,7 @@ Dentro il file di un canto
 | --- | --- |
 | `t` | titolo |
 | `br`, `pt` | riassunto e punti del livello base |
-| `parti` | lettura guidata, con il commento (`c`) |
+| `parti` | lettura guidata, con il commento (`c`), le note (`an`) e, nei canti I-IV, gli approfondimenti del livello avanzato (`ca`) |
 | `ter` | parafrasi, una voce per terzina |
 | `pers` | schede dei personaggi, con chi sono (`chi`), origine (`ori`), scelta di Dante (`dan`), approfondimento (`av`) e fonti (`fo`) |
 | `qa` | domande già risolte della sezione «Chiedi», con risposta base (`b`) e più ampia (`m`) |

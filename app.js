@@ -185,7 +185,7 @@ ${c.noti?.length ? `<section class="fas tin"><div class="w"><h2>I versi da conos
 function guidata(c) {
   const av = st.lv === 3;
   return `<section class="fas"><div class="w">${avviso(c.n)}<p class="br">${nomi(fmt(c.br), c)}</p>${scheda(c)}<div class="let" style="margin-top:26px">${c.contr ? `<p>${fmt(c.contr)}</p>` : ''}${av && c.nodo ? `<h3 style="margin:20px 0 8px">Il nodo del canto</h3><p>${fmt(c.nodo)}</p>` : ''}${av ? par(c.intro) : par((c.intro || []).slice(0, 2))}</div></div></section>
-<div class="w">${c.parti.map(p => { const vis = new Set(); return `<section class="pz" data-da="${p.a}" data-a="${p.a}"><h2>${esc(p.t)}</h2><p class="rf">${vv(p.a, p.b)}</p>${p.bl.map((b, i) => { const f = tav(c, b.a, b.b); return `<div class="bl" data-da="${b.a}" data-a="${b.b}">${tabTer(c, b.a, b.b, b.p, !i)}<div class="com${f ? ' ci' : ''}"><div class="let">${nomi(par(b.c), c, vis)}${(b.an || []).map(x => `<p class="nt">${fmt(x)}</p>`).join('')}</div>${f ? `<div>${f}</div>` : ''}</div></div>`; }).join('')}</section>`; }).join('')}</div>
+<div class="w">${c.parti.map(p => { const vis = new Set(); return `<section class="pz" data-da="${p.a}" data-a="${p.a}"><h2>${esc(p.t)}</h2><p class="rf">${vv(p.a, p.b)}</p>${p.bl.map((b, i) => { const f = tav(c, b.a, b.b); return `<div class="bl" data-da="${b.a}" data-a="${b.b}">${tabTer(c, b.a, b.b, b.p, !i)}<div class="com${f ? ' ci' : ''}"><div class="let">${nomi(par(av && b.ca ? [...b.c, '*Per approfondire.* ' + b.ca[0], ...b.ca.slice(1)] : b.c), c, vis)}${(b.an || []).map(x => `<p class="nt">${fmt(x)}</p>`).join('')}</div>${f ? `<div>${f}</div>` : ''}</div></div>`; }).join('')}</section>`; }).join('')}</div>
 ${av && c.tab ? c.tab.map(t => `<section class="fas"><div class="w">${tabella(t)}</div></section>`).join('') : ''}
 ${c.parole ? `<section class="fas tin"><div class="w"><h2>Le parole di Dante, allora e oggi</h2><table class="stack"><thead><tr><th>Espressione</th><th>Nel canto</th><th>Oggi</th></tr></thead><tbody>${c.parole.map(r => `<tr>${r.map(x => `<td>${fmt(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>` : ''}
 ${av ? avanzate(c) : ''}`;
@@ -215,7 +215,7 @@ const rifVersi = s => [...[...String(s).matchAll(/dal v\. (\d+) al v\. (\d+)/g)]
 function pertinenti(c, z, q) {
   if (!c.parti) return [];
   const t = new Set(tok(z.q + ' ' + z.r)), rf = rifVersi(z.q + ' ' + z.r), P = [];
-  c.parti.forEach((p, i) => p.bl.forEach(b => b.c.forEach((x, j) => { const w = new Set(tok(x)); let s = 0; w.forEach(y => t.has(y) && (s += 1)); s = s / Math.sqrt(w.size + 8); if (z.i === i) s += .5; if (rf.some(([a, e]) => a <= b.b && e >= b.a)) s += .7; P.push([s, i * 100 + b.a, j, x]); })));
+  c.parti.forEach((p, i) => p.bl.forEach(b => (st.lv === 3 && b.ca ? [...b.c, ...b.ca] : b.c).forEach((x, j) => { const w = new Set(tok(x)); let s = 0; w.forEach(y => t.has(y) && (s += 1)); s = s / Math.sqrt(w.size + 8); if (z.i === i) s += .5; if (rf.some(([a, e]) => a <= b.b && e >= b.a)) s += .7; P.push([s, i * 100 + b.a, j, x]); })));
   return P.sort((a, b) => b[0] - a[0]).slice(0, q).sort((a, b) => a[1] - b[1] || a[2] - b[2]).map(x => x[3]);
 }
 function risposta(c, z, lv) {
@@ -340,7 +340,7 @@ const aggiungi = D => (s, t, tit, x, r, p = 1, o = {}) => x && D.push({ s, t, ti
 function docsCanto(c, add) {
     const s = c.n;
     add(s, 'In breve', c.t, [c.br, ...c.pt, c.contr, c.sch.map(x => x.join(', ')).join('. ')].filter(Boolean).join('\n'), null, .95);
-    c.parti.forEach(p => p.bl.forEach(b => add(s, 'Commento', p.t, `Versi: ${c.vv.slice(b.a - 1, b.b).join(' / ')}\nParafrasi: ${b.p}\nCommento: ${[...b.c, ...(b.an || [])].join('\n')}`, [b.a, b.b], 1, { b })));
+    c.parti.forEach(p => p.bl.forEach(b => add(s, 'Commento', p.t, `Versi: ${c.vv.slice(b.a - 1, b.b).join(' / ')}\nParafrasi: ${b.p}\nCommento: ${[...b.c, ...(b.ca || []), ...(b.an || [])].join('\n')}`, [b.a, b.b], 1, { b })));
     add(s, 'Risposta', c.gd.q, c.gd.a, null, 1.2, { g: c.gd }); c.dom.forEach(z => add(s, 'Risposta', z.q, [z.r, ...(z.o || [])].join(' '), null, 1.1, { z }));
     (c.pers || []).forEach(p => add(s, 'Personaggio', p.n, [p.ru, p.chi, p.ori, p.dan, p.av].filter(Boolean).join(' '), p.v?.[0], 1, { pg: p, c }));
     (c.qa || []).forEach(z => add(s, 'Risposta', z.q, `${z.k} ${z.b} ${z.m}`, z.v, 1.3, { qa: z, alt: z.k, c }));
