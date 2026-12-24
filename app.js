@@ -93,7 +93,7 @@ async function lente(k, L = [k]) {
 function nomi(h, c, visti = new Set()) {
   if (!c?.pers) return h;
   const T = c.pers.flatMap(p => p.k.map(k => [k, p.id])).sort((a, b) => b[0].length - a[0].length), M = Object.fromEntries(T);
-  const R = new RegExp(`(?<![\\p{L}’])(?<!san )(?<!Guido )(${T.map(t => t[0]).join('|')})(?![\\p{L}])(?! da Rimini</b)(?![^<]*>)`, 'gu');
+  const R = new RegExp(`(?<![\\p{L}’])(?<!san )(?<!Guido )(${T.map(t => t[0]).join('|')})(?![\\p{L}])(?! da Rimini</b)(?! da Pisa)(?![^<]*>)`, 'gu');
   return h.replace(R, m => { const id = M[m]; if (visti.has(id)) return m; visti.add(id); return `<button type="button" class="pn" data-p="${id}">${m}</button>`; });
 }
 document.addEventListener('click', e => {
