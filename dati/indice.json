@@ -277,10 +277,10 @@
   {
    "id": "struttura",
    "t": "Com’è fatto l’Inferno",
-   "sub": "Cerchi, custodi, fiumi, contrappasso",
-   "br": "L’Inferno è un imbuto che si apre sotto Gerusalemme e arriva al centro della Terra. Ha nove cerchi, e più si scende più la colpa è grave. Nella parte alta ci sono gli incontinenti, oltre le mura di Dite i violenti e i fraudolenti, sul fondo i traditori. Ogni pena corrisponde alla colpa secondo la legge del contrappasso.",
-   "es": 41,
-   "q": 3
+   "sub": "La voragine, i cerchi, i custodi, i fiumi, il contrappasso",
+   "br": "L’Inferno è un imbuto che si apre sotto Gerusalemme e arriva al centro della Terra. Ha nove cerchi, e più si scende più la colpa è grave. Nella parte alta ci sono gli incontinenti, oltre le mura di Dite gli eretici, i violenti e i fraudolenti, sul fondo i traditori. Ogni pena corrisponde alla colpa secondo la legge del contrappasso.",
+   "es": 66,
+   "q": 8
   },
   {
    "id": "commedia",
@@ -293,18 +293,18 @@
   {
    "id": "vita",
    "t": "La vita",
-   "sub": "Firenze, la politica, l’esilio",
-   "br": "Dante nasce a Firenze nel 1265. Da giovane scrive poesie d’amore per Beatrice, poi entra in politica dalla parte dei guelfi bianchi e nel 1300 diventa priore. Nel 1302 i Neri lo condannano all’esilio e poi a morte. Vive quasi vent’anni ospite nelle corti del Nord Italia, scrive la Commedia e muore a Ravenna nel 1321, senza essere mai tornato a casa.",
-   "es": 37,
-   "q": 6
+   "sub": "Dalla Firenze delle torri alla tomba di Ravenna",
+   "br": "Dante nasce a Firenze nel 1265. Da giovane scrive poesie d’amore per Beatrice, combatte a cavallo, studia filosofia, poi entra in politica dalla parte dei guelfi bianchi e nel 1300 diventa priore. Nel 1302 i Neri lo condannano, prima al confino e poi al rogo. Vive quasi vent’anni ospite di signori e di corti, scrive la Commedia e muore a Ravenna nel 1321, senza essere mai tornato a casa.",
+   "es": 65,
+   "q": 14
   },
   {
    "id": "opere",
    "t": "Le opere",
-   "sub": "Dalla Vita nova alla Monarchia",
-   "br": "Prima e accanto alla Commedia Dante scrive altri libri. La Vita nova racconta l’amore per Beatrice. Le Rime raccolgono poesie di stili diversi. Il Convivio porta la filosofia a chi non sa il latino, il De vulgari eloquentia difende la lingua parlata, la Monarchia espone le idee politiche. Le Epistole mostrano l’uomo pubblico.",
-   "es": 14,
-   "q": 1
+   "sub": "Dalla Vita nova alla Commedia, un poeta che cambia strada",
+   "br": "Prima e accanto alla Commedia Dante scrive altri libri. La Vita nova racconta l’amore per Beatrice. Le Rime raccolgono poesie di stili molto diversi. Il Convivio porta la filosofia a chi non sa il latino, il De vulgari eloquentia difende la lingua parlata, la Monarchia espone le idee politiche. Le Epistole mostrano l’uomo pubblico. Quasi tutto quello che prova in queste opere ritorna, trasformato, nella Commedia.",
+   "es": 44,
+   "q": 7
   },
   {
    "id": "prima",
@@ -1323,5 +1323,5 @@
    2
   ]
  ],
- "tot": 3330
+ "tot": 3413
 }
