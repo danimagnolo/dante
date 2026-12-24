@@ -1323,5 +1323,1047 @@
    2
   ]
  ],
- "tot": 3413
+ "tot": 3413,
+ "pec": [
+  {
+   "t": "Prima dei peccati",
+   "z": "selva",
+   "i": "Questi due gruppi restano fuori dalla divisione di Virgilio. Gli ignavi non hanno mai scelto da che parte stare. Le anime del Limbo vissero bene, ma senza il battesimo.",
+   "v": [
+    {
+     "n": "Ignavi",
+     "l": "Antinferno",
+     "p": "Corrono nudi dietro un’insegna che non si ferma mai, punti da mosconi e vespe.",
+     "k": "Per contrasto. Non hanno seguito nessuna bandiera, e adesso ne inseguono una senza significato.",
+     "c": [
+      3
+     ],
+     "ch": [
+      [
+       3,
+       "rifiuto",
+       "Colui che fece il gran rifiuto"
+      ],
+      [
+       3,
+       "angeli",
+       "Gli angeli neutrali"
+      ]
+     ]
+    },
+    {
+     "n": "Non battezzati",
+     "l": "Cerchio I, il Limbo",
+     "p": "Nessuna pena fisica. Desiderano vedere Dio e sanno che non lo vedranno.",
+     "k": "Per analogia. Quello che è mancato in vita manca per sempre.",
+     "c": [
+      4
+     ],
+     "ch": [
+      [
+       4,
+       "virgilio4",
+       "Virgilio"
+      ],
+      [
+       4,
+       "omero",
+       "Omero"
+      ],
+      [
+       4,
+       "aristotele",
+       "Aristotele"
+      ],
+      [
+       4,
+       "saladino",
+       "Il Saladino"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Incontinenza",
+   "z": "vento",
+   "i": "Chi ha ceduto a un desiderio e ha perso la misura. Sono le colpe meno gravi, nei cerchi dal II al V, fuori dalle mura di Dite.",
+   "v": [
+    {
+     "n": "Lussuriosi",
+     "l": "Cerchio II",
+     "p": "Una bufera li trascina nel buio senza mai fermarsi.",
+     "k": "Per analogia. La passione li travolgeva, e adesso li travolge il vento.",
+     "c": [
+      5
+     ],
+     "ch": [
+      [
+       5,
+       "francesca",
+       "Francesca da Rimini"
+      ],
+      [
+       5,
+       "paolo",
+       "Paolo Malatesta"
+      ],
+      [
+       5,
+       "didone",
+       "Didone"
+      ]
+     ]
+    },
+    {
+     "n": "Golosi",
+     "l": "Cerchio III",
+     "p": "Giacciono nel fango sotto una pioggia sporca e gelida, graffiati da Cerbero.",
+     "k": "Per analogia. Hanno vissuto per il cibo come animali, e come animali stanno a terra.",
+     "c": [
+      6
+     ],
+     "ch": [
+      [
+       6,
+       "ciacco",
+       "Ciacco"
+      ]
+     ]
+    },
+    {
+     "n": "Avari e prodighi",
+     "l": "Cerchio IV",
+     "p": "Spingono grandi pesi con il petto, si scontrano e si insultano.",
+     "k": "Per analogia. Il peso è la ricchezza, che gli uni hanno trattenuto e gli altri buttato via.",
+     "c": [
+      7
+     ],
+     "ch": [
+      [
+       7,
+       "avari",
+       "Gli avari e i prodighi"
+      ]
+     ]
+    },
+    {
+     "n": "Iracondi",
+     "l": "Cerchio V, lo Stige",
+     "p": "Si picchiano e si mordono nudi, immersi nel fango.",
+     "k": "Per analogia. La rabbia continua, e non porta da nessuna parte.",
+     "c": [
+      7,
+      8
+     ],
+     "ch": [
+      [
+       8,
+       "argenti",
+       "Filippo Argenti"
+      ]
+     ]
+    },
+    {
+     "n": "Accidiosi",
+     "l": "Cerchio V, sotto la palude",
+     "p": "Stanno sommersi nel fango. Di loro si vedono soltanto le bolle.",
+     "k": "Per analogia. La nebbia che portavano dentro è diventata fango.",
+     "c": [
+      7
+     ],
+     "ch": [
+      [
+       7,
+       "accidiosi",
+       "I tristi nel fango"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Eresia",
+   "z": "dite",
+   "i": "Il cerchio VI è il primo dentro le mura di Dite. Riguarda la fede, e per questo resta fuori dalle tre categorie di Virgilio.",
+   "v": [
+    {
+     "n": "Eretici",
+     "l": "Cerchio VI",
+     "p": "Sono chiusi in tombe roventi, con il coperchio ancora alzato.",
+     "k": "Per analogia. Gli epicurei credevano che tutto finisse nella tomba, e la tomba è la loro casa.",
+     "c": [
+      9,
+      10,
+      11
+     ],
+     "ch": [
+      [
+       10,
+       "farinata",
+       "Farinata degli Uberti"
+      ],
+      [
+       10,
+       "cavalcante",
+       "Cavalcante Cavalcanti"
+      ],
+      [
+       11,
+       "anastasio",
+       "Papa Anastasio II"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Violenza",
+   "z": "dite",
+   "i": "Chi ha usato la forza. Il cerchio VII è diviso in tre gironi, secondo chi ha subìto la violenza.",
+   "v": [
+    {
+     "n": "Contro il prossimo",
+     "l": "Primo girone. Tiranni, omicidi, predoni",
+     "p": "Bollono in un fiume di sangue, più o meno immersi secondo la colpa.",
+     "k": "Per analogia. Hanno versato il sangue degli altri, e ci stanno dentro.",
+     "c": [
+      12
+     ],
+     "ch": [
+      [
+       12,
+       "ezzelino",
+       "Ezzelino da Romano"
+      ],
+      [
+       12,
+       "attila",
+       "Attila"
+      ],
+      [
+       12,
+       "guido12",
+       "Guido di Monfort"
+      ]
+     ]
+    },
+    {
+     "n": "Contro sé stessi",
+     "l": "Secondo girone. Suicidi",
+     "p": "Sono diventati arbusti secchi, feriti dalle Arpie.",
+     "k": "Per contrasto. Hanno rifiutato il corpo umano, e lo hanno perduto.",
+     "c": [
+      13
+     ],
+     "ch": [
+      [
+       13,
+       "piero",
+       "Pier della Vigna"
+      ],
+      [
+       13,
+       "fiorentino",
+       "Il fiorentino senza nome"
+      ]
+     ]
+    },
+    {
+     "n": "Contro i propri beni",
+     "l": "Secondo girone. Scialacquatori",
+     "p": "Fuggono nudi nella selva, inseguiti e sbranati da cagne nere.",
+     "k": "Per analogia. Hanno fatto a pezzi il loro patrimonio, e adesso sono fatti a pezzi loro.",
+     "c": [
+      13
+     ],
+     "ch": [
+      [
+       13,
+       "lano",
+       "Lano da Siena"
+      ],
+      [
+       13,
+       "iacopo",
+       "Iacopo da Sant’Andrea"
+      ]
+     ]
+    },
+    {
+     "n": "Contro Dio",
+     "l": "Terzo girone. Bestemmiatori",
+     "p": "Sono stesi sulla sabbia rovente, sotto una pioggia di fuoco.",
+     "k": "Per analogia. Hanno sfidato il cielo, e dal cielo cade il fuoco.",
+     "c": [
+      14
+     ],
+     "ch": [
+      [
+       14,
+       "capaneo",
+       "Capaneo"
+      ]
+     ]
+    },
+    {
+     "n": "Contro la natura",
+     "l": "Terzo girone. Sodomiti, secondo la morale del tempo",
+     "p": "Camminano senza potersi fermare sotto la pioggia di fuoco.",
+     "k": "Il fuoco ricorda quello che nella Bibbia distrugge la città di Sodoma.",
+     "c": [
+      15,
+      16
+     ],
+     "ch": [
+      [
+       15,
+       "brunetto",
+       "Brunetto Latini"
+      ],
+      [
+       16,
+       "rusticucci",
+       "Iacopo Rusticucci"
+      ],
+      [
+       16,
+       "guerra",
+       "Guido Guerra"
+      ],
+      [
+       16,
+       "tegghiaio",
+       "Tegghiaio Aldobrandi"
+      ]
+     ]
+    },
+    {
+     "n": "Contro il lavoro",
+     "l": "Terzo girone. Usurai",
+     "p": "Siedono sulla sabbia sotto il fuoco, con una borsa al collo.",
+     "k": "Per analogia. Stavano seduti a guardare il denaro, e lo guardano per sempre.",
+     "c": [
+      17
+     ],
+     "ch": [
+      [
+       17,
+       "usurai",
+       "Gli usurai"
+      ],
+      [
+       17,
+       "scrovegni",
+       "L’usuraio padovano"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Frode contro chi non si fida",
+   "z": "ferro",
+   "i": "Chi ha usato l’intelligenza per ingannare gli sconosciuti. Il cerchio VIII si chiama Malebolge e ha dieci fossati di pietra.",
+   "v": [
+    {
+     "n": "Ruffiani e seduttori",
+     "l": "Bolgia 1",
+     "p": "Camminano in due file opposte, frustati dai diavoli.",
+     "k": "Per analogia. Spingevano gli altri dove volevano, e adesso qualcuno spinge loro.",
+     "c": [
+      18
+     ],
+     "ch": [
+      [
+       18,
+       "venedico",
+       "Venedico Caccianemico"
+      ],
+      [
+       18,
+       "giasone",
+       "Giasone"
+      ]
+     ]
+    },
+    {
+     "n": "Adulatori",
+     "l": "Bolgia 2",
+     "p": "Stanno immersi nello sterco.",
+     "k": "Per analogia. Hanno riempito il mondo di parole sporche, e ci stanno dentro.",
+     "c": [
+      18
+     ],
+     "ch": [
+      [
+       18,
+       "interminelli",
+       "Alessio Interminelli"
+      ],
+      [
+       18,
+       "taide",
+       "Taide"
+      ]
+     ]
+    },
+    {
+     "n": "Simoniaci",
+     "l": "Bolgia 3",
+     "p": "Sono piantati a testa in giù nella roccia, con i piedi in fiamme.",
+     "k": "Per contrasto. Dovevano guardare il cielo, e hanno guardato la borsa.",
+     "c": [
+      19
+     ],
+     "ch": [
+      [
+       19,
+       "niccolo",
+       "Papa Niccolò III"
+      ],
+      [
+       19,
+       "bonifacio19",
+       "Papa Bonifacio VIII"
+      ]
+     ]
+    },
+    {
+     "n": "Maghi e indovini",
+     "l": "Bolgia 4",
+     "p": "Camminano all’indietro, con il viso voltato verso la schiena.",
+     "k": "Per contrasto. Volevano vedere troppo avanti.",
+     "c": [
+      20
+     ],
+     "ch": [
+      [
+       20,
+       "manto",
+       "Manto"
+      ],
+      [
+       20,
+       "tiresia",
+       "Tiresia"
+      ],
+      [
+       20,
+       "anfiarao",
+       "Anfiarao"
+      ]
+     ]
+    },
+    {
+     "n": "Barattieri",
+     "l": "Bolgia 5",
+     "p": "Bollono nella pece, sotto gli uncini dei Malebranche.",
+     "k": "Per analogia. Facevano affari di nascosto, e stanno sotto una superficie nera.",
+     "c": [
+      21,
+      22
+     ],
+     "ch": [
+      [
+       22,
+       "ciampolo",
+       "Ciampolo di Navarra"
+      ],
+      [
+       21,
+       "anziano",
+       "L’anziano di Santa Zita"
+      ]
+     ]
+    },
+    {
+     "n": "Ipocriti",
+     "l": "Bolgia 6",
+     "p": "Portano cappe dorate fuori e di piombo dentro.",
+     "k": "Per analogia. Il vestito è fatto come loro.",
+     "c": [
+      23
+     ],
+     "ch": [
+      [
+       23,
+       "catalano",
+       "Catalano dei Malavolti"
+      ],
+      [
+       23,
+       "loderingo",
+       "Loderingo degli Andalò"
+      ],
+      [
+       23,
+       "caifa",
+       "Caifa"
+      ]
+     ]
+    },
+    {
+     "n": "Ladri",
+     "l": "Bolgia 7",
+     "p": "Corrono fra i serpenti, con le mani legate, e perdono anche il proprio corpo.",
+     "k": "Per analogia. Hanno preso le cose degli altri, e non possiedono più nemmeno sé stessi.",
+     "c": [
+      24,
+      25
+     ],
+     "ch": [
+      [
+       24,
+       "vanni",
+       "Vanni Fucci"
+      ],
+      [
+       25,
+       "agnello",
+       "Agnello"
+      ],
+      [
+       25,
+       "cianfa",
+       "Cianfa Donati"
+      ],
+      [
+       25,
+       "buoso",
+       "Buoso"
+      ]
+     ]
+    },
+    {
+     "n": "Consiglieri fraudolenti",
+     "l": "Bolgia 8",
+     "p": "Sono avvolti ciascuno in una fiamma che li nasconde.",
+     "k": "Per analogia. Hanno coperto l’inganno con le parole, e li copre una lingua di fuoco.",
+     "c": [
+      26,
+      27
+     ],
+     "ch": [
+      [
+       26,
+       "ulisse",
+       "Ulisse"
+      ],
+      [
+       26,
+       "diomede",
+       "Diomede"
+      ],
+      [
+       27,
+       "guido27",
+       "Guido da Montefeltro"
+      ]
+     ]
+    },
+    {
+     "n": "Seminatori di discordia",
+     "l": "Bolgia 9",
+     "p": "Un diavolo li divide con la spada a ogni giro.",
+     "k": "Per analogia. Hanno separato persone unite, e adesso è separato il loro corpo.",
+     "c": [
+      28
+     ],
+     "ch": [
+      [
+       28,
+       "bertran",
+       "Bertran de Born"
+      ],
+      [
+       28,
+       "maometto",
+       "Maometto"
+      ],
+      [
+       28,
+       "mosca",
+       "Mosca dei Lamberti"
+      ],
+      [
+       28,
+       "curione",
+       "Curione"
+      ]
+     ]
+    },
+    {
+     "n": "Falsari",
+     "l": "Bolgia 10",
+     "p": "Li sfigurano malattie diverse, la lebbra, la rabbia, l’idropisia, la febbre.",
+     "k": "Per analogia. Hanno alterato metalli, persone, monete e parole, e il loro corpo è alterato.",
+     "c": [
+      29,
+      30
+     ],
+     "ch": [
+      [
+       29,
+       "griffolino",
+       "Griffolino d’Arezzo"
+      ],
+      [
+       29,
+       "capocchio",
+       "Capocchio"
+      ],
+      [
+       30,
+       "adamo",
+       "Maestro Adamo"
+      ],
+      [
+       30,
+       "sinone",
+       "Sinone"
+      ],
+      [
+       30,
+       "schicchi",
+       "Gianni Schicchi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Frode contro chi si fida",
+   "z": "gelo",
+   "i": "I traditori stanno nel punto più lontano da Dio. Il cerchio IX è Cocito, un lago di ghiaccio diviso in quattro zone.",
+   "v": [
+    {
+     "n": "Traditori dei parenti",
+     "l": "Prima zona, la Caina",
+     "p": "Sono nel ghiaccio fino al viso, che tengono abbassato.",
+     "k": "Per analogia. Hanno colpito a freddo, e il gelo che avevano dentro li tiene fermi.",
+     "c": [
+      32
+     ],
+     "ch": [
+      [
+       32,
+       "alberti",
+       "I fratelli Alberti"
+      ],
+      [
+       32,
+       "camicione",
+       "Camicione de’ Pazzi"
+      ]
+     ]
+    },
+    {
+     "n": "Traditori della patria e del partito",
+     "l": "Seconda zona, l’Antenora",
+     "p": "Dal ghiaccio esce soltanto la testa.",
+     "k": "Come nella Caina. Per Ugolino e Ruggieri si aggiunge la fame, che uno ha dato e l’altro ha subìto.",
+     "c": [
+      32,
+      33
+     ],
+     "ch": [
+      [
+       32,
+       "bocca",
+       "Bocca degli Abati"
+      ],
+      [
+       33,
+       "ugolino",
+       "Il conte Ugolino"
+      ],
+      [
+       33,
+       "ruggieri",
+       "L’arcivescovo Ruggieri"
+      ]
+     ]
+    },
+    {
+     "n": "Traditori degli ospiti",
+     "l": "Terza zona, la Tolomea",
+     "p": "Stanno supini, e le lacrime gelano sugli occhi.",
+     "k": "Per analogia. Hanno tolto la fiducia, e a loro è tolto anche il pianto.",
+     "c": [
+      33
+     ],
+     "ch": [
+      [
+       33,
+       "alberigo",
+       "Frate Alberigo"
+      ],
+      [
+       33,
+       "branca",
+       "Branca Doria"
+      ]
+     ]
+    },
+    {
+     "n": "Traditori dei benefattori",
+     "l": "Quarta zona, la Giudecca",
+     "p": "Il ghiaccio li copre per intero. Giuda, Bruto e Cassio sono nelle bocche di Lucifero.",
+     "k": "Per analogia. Restano senza voce e senza movimento, come chi ha spento ogni affetto.",
+     "c": [
+      34
+     ],
+     "ch": [
+      [
+       34,
+       "giuda",
+       "Giuda"
+      ],
+      [
+       34,
+       "bruto",
+       "Bruto"
+      ],
+      [
+       34,
+       "cassio",
+       "Cassio"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "cus": [
+  {
+   "t": "Dall’Acheronte allo Stige",
+   "z": "vento",
+   "i": "Vengono quasi tutti dai miti antichi, e soprattutto dall’*Eneide*. Con Caronte, Minosse e Pluto Virgilio ricorda che il viaggio è voluto da Dio. A Cerbero getta manciate di terra.",
+   "v": [
+    {
+     "c": 3,
+     "id": "caronte",
+     "n": "Caronte",
+     "ru": "Il traghettatore dell’Acheronte",
+     "im": [
+      "03-031",
+      "58% 42%",
+      2.2,
+      1.3
+     ]
+    },
+    {
+     "c": 5,
+     "id": "minosse",
+     "n": "Minosse",
+     "ru": "Giudice delle anime, custode del secondo cerchio",
+     "im": [
+      "05-047",
+      "66% 14%",
+      1.5,
+      1
+     ]
+    },
+    {
+     "c": 6,
+     "id": "cerbero",
+     "n": "Cerbero",
+     "ru": "Il cane a tre teste che tormenta i golosi",
+     "im": [
+      "06-067",
+      "77% 70%",
+      1.9,
+      1.2
+     ]
+    },
+    {
+     "c": 7,
+     "id": "pluto",
+     "n": "Pluto",
+     "ru": "Il custode del quarto cerchio, demone della ricchezza",
+     "im": [
+      "07-075",
+      "37% 60%",
+      1.6,
+      1.1
+     ]
+    },
+    {
+     "c": 8,
+     "id": "flegias",
+     "n": "Flegiàs",
+     "ru": "Il barcaiolo iroso della palude Stigia",
+     "im": [
+      "08-089",
+      "17% 60%",
+      2.4,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Le mura di Dite",
+   "z": "dite",
+   "i": "Qui la formula di Virgilio non basta. I diavoli chiudono la porta, le Furie chiamano Medusa, e serve un messo del cielo.",
+   "v": [
+    {
+     "c": 8,
+     "id": "diavoli8",
+     "n": "I diavoli di Dite",
+     "ru": "Gli angeli ribelli che chiudono le porte"
+    },
+    {
+     "c": 9,
+     "id": "furie",
+     "n": "Le Furie",
+     "ru": "Megera, Aletto e Tesifone, sulla torre di Dite",
+     "im": [
+      "09-097",
+      "42% 28%",
+      1.6,
+      1.1
+     ]
+    },
+    {
+     "c": 9,
+     "id": "medusa",
+     "n": "Medusa",
+     "ru": "La Gorgone che trasforma in pietra chi la guarda"
+    }
+   ]
+  },
+  {
+   "t": "Fra i violenti",
+   "z": "dite",
+   "i": "Sono creature a metà fra l’uomo e la bestia, come la violenza che rappresentano.",
+   "v": [
+    {
+     "c": 12,
+     "id": "minotauro",
+     "n": "Il Minotauro",
+     "ru": "Il mostro metà uomo e metà toro, sdraiato sulla frana",
+     "im": [
+      "12-123",
+      "62% 34%",
+      1.8,
+      1.2
+     ]
+    },
+    {
+     "c": 12,
+     "id": "chirone",
+     "n": "Chirone",
+     "ru": "Il centauro saggio che educò Achille",
+     "im": [
+      "12-127",
+      "37% 45%",
+      3.0,
+      1.5
+     ]
+    },
+    {
+     "c": 12,
+     "id": "nesso",
+     "n": "Nesso",
+     "ru": "Il centauro che porta Dante oltre il fiume"
+    },
+    {
+     "c": 12,
+     "id": "folo",
+     "n": "Folo",
+     "ru": "Il centauro pieno d’ira"
+    },
+    {
+     "c": 13,
+     "id": "arpie",
+     "n": "Le Arpie",
+     "ru": "I mostri con ali di uccello e volto di donna",
+     "im": [
+      "13-135",
+      "100% 26%",
+      2.2,
+      1.5
+     ]
+    },
+    {
+     "c": 17,
+     "id": "gerione",
+     "n": "Gerione",
+     "ru": "L’«imagine di froda», volto onesto e corpo di serpente",
+     "im": [
+      "17-171",
+      "64% 36%",
+      2.4,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "t": "I demoni di Malebolge",
+   "z": "ferro",
+   "i": "Nel cerchio della frode comandano i diavoli. Ingannano, litigano e a volte finiscono ingannati.",
+   "v": [
+    {
+     "c": 18,
+     "id": "diavoli18",
+     "n": "I diavoli con la frusta",
+     "ru": "I guardiani cornuti della prima bolgia",
+     "im": [
+      "18-177",
+      "14% 45%",
+      2.4,
+      1.4
+     ]
+    },
+    {
+     "c": 21,
+     "id": "malebranche",
+     "n": "I Malebranche",
+     "ru": "I diavoli armati di uncini",
+     "im": [
+      "21-201",
+      "66% 42%",
+      1.7,
+      1.1
+     ]
+    },
+    {
+     "c": 21,
+     "id": "malacoda",
+     "n": "Malacoda",
+     "ru": "Il capo dei Malebranche, che mente con cortesia",
+     "im": [
+      "21-205",
+      "31% 45%",
+      1.6,
+      1.1
+     ]
+    },
+    {
+     "c": 22,
+     "id": "barbariccia",
+     "n": "Barbariccia",
+     "ru": "Il capo della squadra dei dieci diavoli"
+    },
+    {
+     "c": 22,
+     "id": "alichino",
+     "n": "Alichino",
+     "ru": "Il diavolo che accetta la sfida e perde",
+     "im": [
+      "22-213",
+      "55% 34%",
+      1.7,
+      1.1
+     ]
+    },
+    {
+     "c": 22,
+     "id": "calcabrina",
+     "n": "Calcabrina",
+     "ru": "Il diavolo che aspettava una scusa per litigare",
+     "im": [
+      "22-215",
+      "58% 45%",
+      2.0,
+      1.2
+     ]
+    },
+    {
+     "c": 22,
+     "id": "cagnazzo",
+     "n": "Cagnazzo",
+     "ru": "L’unico diavolo che capisce il trucco"
+    },
+    {
+     "c": 24,
+     "id": "serpenti",
+     "n": "I serpenti",
+     "ru": "I guardiani striscianti della settima bolgia",
+     "im": [
+      "24-233",
+      "90% 90%",
+      3.0,
+      1.6
+     ]
+    },
+    {
+     "c": 25,
+     "id": "caco",
+     "n": "Caco",
+     "ru": "Il centauro con un drago sulle spalle"
+    },
+    {
+     "c": 27,
+     "id": "cherubino",
+     "n": "Il diavolo logico",
+     "ru": "Il «nero cherubino» che vince san Francesco con un ragionamento"
+    },
+    {
+     "c": 28,
+     "n": "Il diavolo con la spada",
+     "ru": "Ferisce i seminatori di discordia a ogni giro",
+     "v": 37
+    }
+   ]
+  },
+  {
+   "t": "I giganti e Lucifero",
+   "z": "gelo",
+   "i": "I giganti stanno intorno al pozzo che scende al ghiaccio. Nembrot e Fialte hanno sfidato il cielo, come Lucifero, confitto al centro della Terra.",
+   "v": [
+    {
+     "c": 31,
+     "id": "nembrot",
+     "n": "Nembrot",
+     "ru": "Il gigante della torre di Babele, che nessuno capisce",
+     "im": [
+      "31-291",
+      "96% 12%",
+      1.7,
+      1.2
+     ]
+    },
+    {
+     "c": 31,
+     "id": "fialte",
+     "n": "Fialte",
+     "ru": "Il gigante che voleva scalare il cielo, incatenato",
+     "im": [
+      "31-293",
+      "31% 32%",
+      1.6,
+      1.1
+     ]
+    },
+    {
+     "c": 31,
+     "id": "anteo",
+     "n": "Anteo",
+     "ru": "Il gigante senza catene che posa i poeti sul fondo",
+     "im": [
+      "31-297",
+      "60% 48%",
+      1.6,
+      1.1
+     ]
+    },
+    {
+     "c": 34,
+     "id": "lucifero",
+     "n": "Lucifero",
+     "ru": "L’angelo ribelle confitto al centro della Terra",
+     "im": [
+      "34-323",
+      "40% 38%",
+      1.9,
+      1.2
+     ]
+    }
+   ]
+  }
+ ]
 }
