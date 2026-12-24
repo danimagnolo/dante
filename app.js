@@ -34,7 +34,7 @@ function pagina(N, testa, corpo) {
   const lista = N.voci.map(([h, t, q], i) => `<a class="vo" href="${h}"${q ? ' aria-current="page"' : ''}>${esc(t)}</a>${i === on && N.parti?.length ? `<div class="sv">${parti(N)}</div>` : ''}`).join('');
   const pp = [N.prec && [N.prec, 'Precedente'], N.succ && [N.succ, 'Successivo']].filter(Boolean).map(([[h, t], x]) => `<a href="${h}"><small>${x}</small>${esc(t)}</a>`).join('');
   return `<div class="lay"><nav class="lat" aria-label="${esc(N.nome)}"><p class="tt">${esc(N.tit)}</p>${lista}${pp ? `<div class="pp">${pp}</div>` : ''}</nav><div class="cor2">${testa}
-<nav class="gvo${N.voci.length < 4 ? ' g' + N.voci.length : ''}" aria-label="${esc(N.nome)}">${voci(N, '')}</nav>${corpo}</div></div>
+<nav class="gvo g${N.voci.length}" aria-label="${esc(N.nome)}">${voci(N, '')}</nav>${corpo}</div></div>
 <div class="slim" id="slim">${N.prec ? `<a href="${N.prec[0]}" aria-label="${esc(N.prec[1])}">${svg(IC.ind)}</a>` : '<span></span>'}<button type="button" data-foglio aria-haspopup="dialog"><span>${esc(N.breve)}</span>${svg(IC.giu)}</button>${N.succ ? `<a href="${N.succ[0]}" aria-label="${esc(N.succ[1])}">${svg(IC.av)}</a>` : '<span></span>'}</div>`;
 }
 let oss = [];
@@ -58,8 +58,9 @@ function foglio() {
 /* schede dei personaggi */
 const ritaglio = (p, g) => { const z = p.im[g ? 3 : 2]; return `style="object-position:${p.im[1]}${z ? `;transform:scale(${z});transform-origin:${p.im[1]}` : ''}"`; };
 const trovaP = async id => { for (const c of [cur, ...Object.values(await Promise.all(Object.values(memo)))]) { const p = c?.pers?.find(x => x.id === id); if (p) return [p, c]; } return []; };
-async function schedaP(id) {
-  const [p, c] = await trovaP(id); if (!p) return; const lv = st.lv, qui = location.hash.startsWith('#' + fc(c.n));
+async function schedaP(id, n) {
+  if (n) { const x = await dati(fc(n)).catch(() => null); if (!x) return; }
+  const [p, c] = n ? [memo[fc(n)] && (await memo[fc(n)]).pers.find(x => x.id === id), await memo[fc(n)]] : await trovaP(id); if (!p) return; const lv = st.lv, qui = location.hash.startsWith('#' + fc(c.n));
   const vq = p.v?.slice(0, lv === 1 ? 1 : 2).map(([a, b]) => { const f = Math.min(b, a + (b - a > 8 ? 5 : b - a)); return versi(c, a, f); }).join('<p style="margin:6px 0"></p>');
   finestra('sch', `${chiudiB}${p.im ? `<div class="im"><div class="inc"><img src="img/${p.im[0]}.jpg" alt="" ${ritaglio(p, 1)}></div></div>` : ''}<div class="cx"><h2>${esc(p.n)}</h2><p class="ru">${fmt(p.ru)}</p><div class="let"><p>${fmt(p.chi)}</p><h3>Da dove viene</h3><p>${fmt(p.ori)}</p>${p.dan ? `<h3>Che cosa ne fa Dante</h3><p>${fmt(p.dan)}</p>` : ''}${lv > 1 && p.av ? `<h3>Per approfondire</h3><p>${rifLink(fmt(p.av))}</p>` : ''}</div>${vq ? `<div class="vq">${vq}</div>` : ''}<div class="chn">${(p.v || []).map(([a, b]) => `<a class="b s" href="#${fc(c.n)}-v${a}" data-chiudi>Leggi i ${vv(a, b).replace('vv. ', 'versi ').replace('v. ', 'verso ')}</a>`).join('').replace(/i verso/g, 'il verso')}</div>${lv === 3 && p.fo ? `<p class="fo">Fonti. ${fmt(p.fo)}</p>` : ''}</div>`, p.n);
 }
@@ -100,7 +101,7 @@ function nomi(h, c, visti = new Set()) {
 }
 document.addEventListener('click', e => {
   const t = e.target, p = t.closest('[data-p]:not(.def2 [data-p])'), f = t.closest('[data-f]'), k = t.closest('[data-inc]');
-  if (p && !p.closest('.cru')) schedaP(p.dataset.p); else if (f) schedaF(f.dataset.f); else if (k) lente(k.dataset.inc, k.dataset.l ? k.dataset.l.split(',') : undefined); else if (t.closest('[data-foglio]')) foglio();
+  if (p && !p.closest('.cru')) schedaP(p.dataset.p, +p.dataset.n || 0); else if (f) schedaF(f.dataset.f); else if (k) lente(k.dataset.inc, k.dataset.l ? k.dataset.l.split(',') : undefined); else if (t.closest('[data-foglio]')) foglio();
 });
 
 /* ---------- ricerca nei testi ---------- */
@@ -111,13 +112,32 @@ const tok = s => (nz(s).replace(/'/g, ' ').match(/[a-z]+|\d+/g) || []).filter(w 
 /* ---------- inizio: l'imbuto ---------- */
 const GIRI = [['La selva', 'Il prologo, sulla Terra', [1, 2], '01-007'], ['Antinferno', 'Gli ignavi e Caronte', [3], '03-035'], ['Cerchio I', 'Il Limbo', [4], '04-039'], ['Cerchio II', 'Lussuriosi', [5], '05-057'], ['Cerchio III', 'Golosi', [6], '06-069'], ['Cerchio IV', 'Avari e prodighi', [7], '07-079'], ['Cerchio V', 'Iracondi, nello Stige', [8], '08-087'], ['Cerchio VI', 'Le mura di Dite, gli eretici', [9, 10, 11], '09-105'], ['Cerchio VII', 'Violenti, in tre gironi', [12, 13, 14, 15, 16, 17], '14-147'], ['Cerchio VIII, Malebolge', 'Fraudolenti, in dieci bolge', [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], '24-233'], ['Il pozzo', 'I giganti', [31], '31-293'], ['Cerchio IX, Cocito', 'Traditori, nel ghiaccio', [32, 33, 34], '34-323']];
 const fatti = s => Object.keys(st.r).filter(k => k.startsWith(s + '.')).length;
+const menuInf = on => ({ nome: 'Menu dell’Inferno', tit: 'Inferno', breve: 'Inferno, ' + { '': 'i canti', peccati: 'i peccati', custodi: 'demoni e custodi', esercizi: 'esercizi', chiedi: 'chiedi' }[on], voci: [['#', 'I canti', !on], ['#inferno-peccati', 'I peccati', on === 'peccati'], ['#inferno-custodi', 'Demoni e custodi', on === 'custodi'], ['#g-struttura', 'Com’è fatto', false], ['#inferno-esercizi', 'Esercizi', on === 'esercizi'], ['#inferno-chiedi', 'Chiedi', on === 'chiedi']] });
+const testaSez = (t, p, im, z = 'selva') => `<section class="cap min" data-z="${z}">${sfondo(im)}<div class="w"><h1>${t}</h1>${p ? `<p>${p}</p>` : ''}</div></section>`;
 function pHome() {
-  const tot = Object.keys(st.r).length, giu = Object.values(st.r).filter(x => x === 1).length; NAV = null;
-  return `<section class="eroe">${sfondo('01-002')}<div class="w"><h1>Ripasso su Dante</h1><p>I trentaquattro canti dell’Inferno con versi, parafrasi, commento e ${I.tot.toLocaleString('it-CH')} esercizi. Scegli il livello in alto, poi scendi.</p>
-${st.u && st.u !== '#' ? `<p style="margin:22px 0 0"><a href="${esc(st.u)}" style="color:#fff">Riprendi da dove eri rimasto</a></p>` : ''}</div></section>${window.Inst?.fascia() || ''}
-<section class="imb"><div class="w"><h2>La discesa</h2><p>Tocca un canto per aprirlo. Ogni fascia è una zona dell’Inferno, dalla selva al ghiaccio, e <a href="#g-struttura">com’è fatto l’Inferno</a> lo trovi spiegato a parte.${tot ? ` Finora hai svolto ${tot} esercizi, ${giu} senza errori.` : ''}</p></div>
+  const tot = Object.keys(st.r).length, giu = Object.values(st.r).filter(x => x === 1).length;
+  const testa = `<section class="eroe">${sfondo('01-002')}<div class="w"><h1>Inferno</h1><p>I trentaquattro canti con versi, parafrasi, commento e ${I.tot.toLocaleString('it-CH')} esercizi. Scegli il livello in alto, poi scendi.</p>
+${st.u && st.u !== '#' ? `<p style="margin:22px 0 0"><a href="${esc(st.u)}" style="color:#fff">Riprendi da dove eri rimasto</a></p>` : ''}</div></section>`;
+  return pagina(menuInf(''), testa, `${window.Inst?.fascia() || ''}<section class="imb"><div class="w"><h2>La discesa</h2><p>Tocca un canto per aprirlo. Ogni fascia è una zona dell’Inferno, dalla selva al ghiaccio, e <a href="#g-struttura">com’è fatto l’Inferno</a> lo trovi spiegato a parte.${tot ? ` Finora hai svolto ${tot} esercizi, ${giu} senza errori.` : ''}</p></div>
 <div class="w"><div class="cone">${GIRI.map(([t, s, c, im], i) => `<div class="giro" data-z="${zona(c[0])}" style="--i:${i}">${sfondo(im)}<div class="in"><div><strong>${t}</strong><span>${s}</span></div><div class="cn">${c.map(n => `<a href="#${fc(n)}"${st.v[n] ? ' class="f"' : ''}><b>${ROM[n]}</b><span>${esc(I.canti[n - 1].t)}${st.v[n] ? '<span class="nas">, già visitato</span>' : ''}</span>${svg(st.v[n] ? IC.ok : IC.av)}</a>`).join('')}</div></div></div>`).join('')}</div></div></section>
-<section class="fas" style="padding-top:0"><div class="w vie"><a class="via" href="#dante"><h3>Dante</h3><p>La vita, il carattere, le opere e la poesia prima di lui.</p></a><a class="via" href="#g-commedia"><h3>La Commedia</h3><p>Il titolo, i numeri, le guide, l’allegoria. Il poema visto tutto insieme.</p></a><a class="via" href="#g-struttura"><h3>Com’è fatto l’Inferno</h3><p>La voragine, i cerchi, i custodi, i fiumi, il contrappasso.</p></a><a class="via" href="#figure"><h3>Figure retoriche</h3><p>Trentatré figure con la definizione e ${I.fig.reduce((a, f) => a + f[2], 0)} esempi presi dai versi.</p></a><a class="via" href="#allenamento"><h3>Allenamento</h3><p>Esercizi misti sugli argomenti che scegli, oppure una prova con la nota.</p></a><a class="via" href="#chiedi"><h3>Chiedi</h3><p>Fai una domanda su un verso, un personaggio o un tema.</p></a></div></section>`;
+<section class="fas" style="padding-top:0"><div class="w vie"><a class="via" href="#dante"><h3>Dante</h3><p>La vita, il carattere, le opere e la poesia prima di lui.</p></a><a class="via" href="#g-commedia"><h3>La Commedia</h3><p>Il titolo, i numeri, le guide, l’allegoria. Il poema visto tutto insieme.</p></a><a class="via" href="#g-struttura"><h3>Com’è fatto l’Inferno</h3><p>La voragine, i cerchi, i custodi, i fiumi, il contrappasso.</p></a><a class="via" href="#figure"><h3>Figure retoriche</h3><p>Trentatré figure con la definizione e ${I.fig.reduce((a, f) => a + f[2], 0)} esempi presi dai versi.</p></a><a class="via" href="#allenamento"><h3>Allenamento</h3><p>Esercizi misti sugli argomenti che scegli, oppure una prova con la nota.</p></a><a class="via" href="#chiedi"><h3>Chiedi</h3><p>Fai una domanda su un verso, un personaggio o un tema.</p></a></div></section>`);
+}
+/* indice dei peccati, demoni e custodi */
+const canti = c => c.map(n => `<a class="b s" href="#${fc(n)}">Canto ${ROM[n]}</a>`).join('');
+const chiE = (n, id, t) => `<button type="button" class="pn" data-p="${id}" data-n="${n}">${esc(t)}</button>`;
+const gruppo = (g, i, corpo) => `<section class="fas sg" id="s${i}" data-da="${i + 1}" data-z="${g.z}"><div class="w"><h2>${esc(g.t)}</h2><p class="intro">${fmt(g.i)}</p>${corpo}</div></section>`;
+function pInferno(tab, vers) {
+  const N = menuInf(tab), G = { peccati: I.pec, custodi: I.cus }[tab]; if (vers) dopo = () => vaiSez(vers, 'instant');
+  if (G) { N.parti = G.map((g, i) => [`#inferno-${tab}-v${i + 1}`, g.t]); N.titParti = tab === 'peccati' ? 'Le categorie' : 'Le zone'; }
+  if (tab === 'peccati') return pagina(N, testaSez('I peccati', 'L’indice dei canti secondo la colpa, dalla meno grave alla più grave.', '07-079'), `<section class="fas pri"><div class="w"><p class="br">Nel canto XI Virgilio divide i peccati in tre categorie, incontinenza, violenza e frode. Più si scende, più la colpa pesa, perché chi inganna usa la ragione per fare il male.</p><p class="intro" style="margin:0">Fuori da questo indice restano i canti <a href="#c01">I</a> e <a href="#c02">II</a>, che fanno da prologo, e il <a href="#c31">XXXI</a>, dedicato ai giganti.</p></div></section>${I.pec.map((g, i) => gruppo(g, i, `<div class="pec">${g.v.map(v => `<article><h3>${esc(v.n)}</h3><p class="att">${esc(v.l)}</p><p>${fmt(v.p)}</p>${st.lv > 1 ? `<p>${fmt(v.k)}</p>` : ''}${v.ch.length ? `<p>Qui incontri ${v.ch.map(([n, id, t]) => chiE(n, id, t.replace(/^(Il|Lo|La|I|Gli|Le|L’)(?= |[A-ZÀ-Ý])/, x => x.toLowerCase()))).join(', ')}.</p>` : ''}<div class="riga">${canti(v.c)}</div></article>`).join('')}</div>`)).join('')}`);
+  if (tab === 'custodi') return pagina(N, testaSez('Demoni e custodi', 'Chi sorveglia i cerchi e chi tormenta i dannati, dall’Acheronte al ghiaccio.', '05-047', 'vento'), `<section class="fas pri"><div class="w"><p class="br">Tocca un nome per aprire la scheda, con la sua origine e con quello che ne ha fatto Dante.</p></div></section>${I.cus.map((g, i) => gruppo(g, i, `<div class="per">${g.v.map(p => { const im = p.im ? `<span class="inc"><img src="img/${p.im[0]}.jpg" alt="" loading="lazy" ${ritaglio(p)}></span>` : '', x = `${im}<span><b>${esc(p.n)}</b><span>${fmt(p.ru)}, canto ${ROM[p.c]}</span></span>${svg(IC.av)}`; return p.id ? `<button type="button" data-p="${p.id}" data-n="${p.c}"${p.im ? ' class="im"' : ''}>${x}</button>` : `<a href="#${fc(p.c)}-v${p.v}">${x}</a>`; }).join('')}</div>`)).join('')}<section class="fas"><div class="w riga"><a class="b" href="#g-struttura-v12">Da dove vengono i custodi</a></div></section>`);
+  if (tab === 'esercizi') { dopo = () => salaSez('inferno'); return pagina(N, testaSez('Inferno, esercizi', 'Esercizi presi da tutti i canti.', '07-079'), '<section class="fas"><div class="w" id="sala"><p>Preparo gli esercizi…</p></div></section>'); }
+  return pagina(N, testaSez('Chiedi sull’Inferno', '', '15-155'), chiediSez('inferno'));
+}
+/* esercizi di un’intera sezione */
+const FONTI = { inferno: [...Array(34)].map((_, i) => i + 1), dante: ['vita', 'opere', 'prima'], figure: ['fig'] }, TITS = { inferno: 'Inferno', dante: 'Dante', figure: 'Figure retoriche' };
+async function salaSez(k) {
+  const h = $('#sala'); try { const L = (await Promise.all(FONTI[k].map(pool))).flat(); if (h.isConnected) sala(h, k === 'figure' ? L.map(e => ({ ...e, sez: '' })) : L, TITS[k]); } catch { h.innerHTML = '<p>Gli esercizi non si sono caricati. Controlla la connessione e riprova.</p>'; }
 }
 
 /* ---------- Dante, la Commedia, com’è fatto l’Inferno ---------- */
@@ -125,10 +145,15 @@ const GIM = { struttura: '34-329', commedia: '02-017', vita: '10-109', opere: '0
 /* a quale voce del menu appartiene ogni sezione, e l’ordine in cui si leggono */
 const GRU = { vita: 'dante', opere: 'dante', prima: 'dante', commedia: 'commedia', struttura: 'home' }, VIC = [['vita', 'opere', 'prima'], ['commedia', 'struttura']];
 const sez = id => I.gen.find(g => g.id === id);
-function pDante() {
-  NAV = null;
-  return `<section class="cap" data-z="selva">${sfondo('10-109')}<div class="w"><h1>Dante</h1><p>L’uomo, i libri che ha scritto e i poeti che lo hanno preceduto. Ogni sezione ha testi, domande ed esercizi al livello che scegli.</p></div></section>
-<section class="fas"><div class="w">${VIC[0].map(sez).map(g => `<a class="via" href="#g-${g.id}"><h3>${esc(g.t)}</h3><p>${esc(g.br)}</p><p>${g.es} esercizi, ${g.q} domande aperte</p></a>`).join('')}</div></section>`;
+const menuDante = on => ({ nome: 'Menu della sezione Dante', tit: 'Dante', breve: 'Dante, ' + { '': 'indice', esercizi: 'esercizi', chiedi: 'chiedi' }[on], voci: [['#dante', 'Indice', !on], ...VIC[0].map(id => ['#g-' + id, sez(id).t, false]), ['#dante-esercizi', 'Esercizi', on === 'esercizi'], ['#dante-chiedi', 'Chiedi', on === 'chiedi']] });
+/* capitoli di una sezione, divisi nei loro gruppi */
+const indCap = (G, b) => G.cap.map((c, i) => `${c.g ? `<b>${esc(c.g)}</b>` : ''}<a href="${b}-v${i + 1}">${esc(c.t)}</a>`).join('');
+async function pDante(tab = '') {
+  const N = menuDante(tab);
+  if (tab === 'esercizi') { dopo = () => salaSez('dante'); return pagina(N, testaSez('Dante, esercizi', 'Sulla vita, sulle opere e sulla poesia prima di lui.', '10-109'), '<section class="fas"><div class="w" id="sala"><p>Preparo gli esercizi…</p></div></section>'); }
+  if (tab === 'chiedi') return pagina(N, testaSez('Chiedi su Dante', '', '10-109'), chiediSez('dante'));
+  const D = await dati('gen');
+  return pagina(N, `<section class="cap" data-z="selva">${sfondo('10-109')}<div class="w"><h1>Dante</h1><p>L’uomo, i libri che ha scritto e i poeti che lo hanno preceduto.</p></div></section>`, VIC[0].map((id, i) => { const g = sez(id), G = D.find(x => x.id === id); return `<section class="fas${i % 2 ? ' tin' : ''}"><div class="w"><h2><a href="#g-${id}">${esc(g.t)}</a></h2><p class="intro">${esc(g.br)}</p><nav class="idx" aria-label="Capitoli, ${esc(g.t)}">${indCap(G, '#g-' + id)}</nav><div class="riga" style="margin-top:20px"><a class="b" href="#g-${id}">Leggi dall’inizio</a><a class="b s" href="#g-${id}-domande">${g.q} domande aperte</a></div></div></section>`; }).join(''));
 }
 /* un pezzo di testo: p paragrafo, v versi, f fonte, q citazione, t tabella, s racconto con la sua fonte, m disegno */
 const lega = x => rifLink(fmt(x));
@@ -138,13 +163,14 @@ const testoDi = x => pezzi(x).map(z => z[0] === 'm' ? z[2] : z[0] === 's' ? `${z
 const tabella = t => `<div class="scroll${t[0].length > 3 ? ' lar' : ''}"><table><thead><tr>${t[0].map(c => `<th>${fmt(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-h="${esc(t[0][i]).replace(/\*/g, '')}"${!i && /^(\d+|[IVX]+)\b/.test(c) ? ' class="num"' : ''}>${c ? `<div>${lega(c)}</div>` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const vaiSez = (n, behavior = 'smooth') => $('#s' + (n - 1))?.scrollIntoView({ block: 'start', behavior });
 async function pGen(id, tab, vers) {
-  const G = (await dati('gen')).find(g => g.id === id); if (!G) return pDante();
+  const G = (await dati('gen')).find(g => g.id === id); if (!G) return pDante('');
   const F = VIC.find(x => x.includes(id)), n = F.indexOf(id), al = m => F[m] && ['#g-' + F[m], sez(F[m]).t], b = '#g-' + id, lun = G.cap.some(c => c.g);
   const testa = `<section class="cap${tab ? ' min' : ''}" data-z="selva">${sfondo(GIM[id])}<div class="w"><h1>${esc(G.t)}</h1><p>${esc(G.sub)}</p></div></section>`;
   const indi = G.cap.flatMap((c, i) => [...(c.g ? [[null, c.g]] : []), [`${b}-v${i + 1}`, c.t]]);
-  const N = { nome: 'Parti della sezione', tit: G.t, breve: `${G.t}, ${{ '': 'testo', esercizi: 'esercizi', domande: 'domande' }[tab]}`, voci: [[b, 'Testo', !tab], [b + '-esercizi', 'Esercizi', tab === 'esercizi'], [b + '-domande', 'Domande aperte', tab === 'domande']], parti: tab ? null : indi, titParti: 'Gli argomenti', altri: 'Altre sezioni', prec: al(n - 1), succ: al(n + 1) };
+  const N = { nome: 'Parti della sezione', tit: G.t, breve: `${G.t}, ${{ '': 'testo', esercizi: 'esercizi', domande: 'domande', chiedi: 'chiedi' }[tab]}`, voci: [[b, 'Testo', !tab], [b + '-esercizi', 'Esercizi', tab === 'esercizi'], [b + '-domande', 'Domande aperte', tab === 'domande'], [b + '-chiedi', 'Chiedi', tab === 'chiedi']], parti: tab ? null : indi, titParti: 'Gli argomenti', altri: 'Altre sezioni', prec: al(n - 1), succ: al(n + 1) };
   if (tab === 'esercizi') { dopo = () => sala($('#sala'), G.es, G.t); return pagina(N, testa, '<section class="fas"><div class="w" id="sala"></div></section>'); }
   if (tab === 'domande') { dopo = () => domande($('#dom'), G, G.t); return pagina(N, testa, '<section class="fas"><div class="w" id="dom"></div></section>'); }
+  if (tab === 'chiedi') return pagina(N, testa, chiediSez(id));
   if (vers) dopo = () => vaiSez(vers, 'instant');
   return pagina(N, testa, `<section class="fas"><div class="w"><p class="br">${fmt(G.br)}</p>${lun ? `<details class="ind"><summary>Gli argomenti di questa sezione</summary><div>${indi.map(([h, t]) => h ? `<a href="${h}">${esc(t)}</a>` : `<b>${esc(t)}</b>`).join('')}</div></details>` : ''}</div></section>${G.cap.map((c, i) => `<section class="fas sg${i % 2 ? '' : ' tin'}" id="s${i}" data-da="${i + 1}"><div class="w"><h2>${esc(c.t)}</h2>${st.lv === 1 ? `<div class="br">${blocchi(c.b)}</div>` : `<div class="let">${blocchi(c.m)}</div>${st.lv === 3 && c.a ? `<div class="let" style="margin-top:22px"><h3 style="margin-bottom:8px">Approfondimento</h3>${blocchi(c.a)}</div>` : ''}`}</div></section>`).join('')}
 <section class="fas"><div class="w riga"><a class="b" href="#g-${id}-esercizi">Vai agli esercizi</a><a class="b s" href="#g-${id}-domande">Domande aperte</a></div></section>`);
@@ -177,7 +203,7 @@ async function pCanto(n, tab, vers) {
   return pagina(N, testa, x + giro);
 }
 const avviso = n => n === 13 ? '<p class="nt">Questo canto parla di suicidio. Se l’argomento ti tocca da vicino, in Svizzera rispondono a ogni ora il 143 (Telefono Amico) e il 147 (consulenza per i giovani).</p>' : '';
-const scheda = c => `<dl class="scd">${c.sch.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${nomi(fmt(b), c).replace(/<\/button>, /g, '</button> ')}</dd></div>`).join('')}</dl>`;
+const scheda = c => `<dl class="scd">${c.sch.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${nomi(fmt(b), c)}</dd></div>`).join('')}</dl>`;
 const tav = (c, a, b) => (c.img || []).filter(x => x[1] >= a && x[1] <= b).map(([k, x, y, t]) => `<figure class="dor">${foto(k, t, c.img.map(z => z[0]).join())}<figcaption>${esc(t)}, ${vv(x, y)}</figcaption></figure>`).join('');
 /* versi e parafrasi affiancati, terzina per terzina */
 const pulita = s => s.replace(/\(\*([^)]*)\*\)/g, '(*$1*)');
@@ -332,10 +358,16 @@ async function pFigure(s) {
   const [D, X] = await Promise.all([dati('fig'), dati('def')]), F = D.f, f = F.find(x => slug(x.n) === s), Q0 = F.filter(x => x.l <= st.lv);
   document.body.dataset.z = 'dite';
   const elenco = Object.entries(X.g).map(([g, t]) => { const L = Q0.filter(x => X.d[x.n].g === g && x !== f); return L.length ? `<h3>${esc(t)}</h3><div class="elf">${L.map(x => `<a href="#figure-${slug(x.n)}"><b>${esc(x.n)}<small>${x.x.length} esempi</small></b><span>${fmt(X.d[x.n].d)}</span></a>`).join('')}</div>` : ''; }).join('') + (st.lv < 3 ? `<p>Al livello ${LV[st.lv].toLowerCase()} trovi ${Q0.length} figure su ${F.length}. Passa al livello ${st.lv === 1 ? 'medio o avanzato' : 'avanzato'} per vedere le altre.</p>` : '');
-  if (s === 'esercizi' || !f) { NAV = null; dopo = () => { sala($('#sala'), D.es, 'Figure retoriche'); }; return `<section class="cap" data-z="dite">${sfondo('08-093')}<div class="w"><h1>Figure retoriche</h1><p>Ogni figura ha la sua definizione, gli esempi presi dall’Inferno e gli esercizi. Scegline una, oppure mettiti subito alla prova.</p></div></section><section class="fas"><div class="w">${elenco}</div></section><section class="fas tin"><div class="w"><h2>Esercizi su tutte le figure</h2></div><div class="w" id="sala"></div></section>`; }
+  const vocF = on => [['#figure', 'Tutte le figure', !on], ...(f ? [[`#figure-${s}`, f.n, on === 'f']] : []), ['#figure-esercizi', 'Esercizi', on === 'esercizi'], ['#figure-chiedi', 'Chiedi', on === 'chiedi']];
+  if (!f) {
+    const tab = s === 'esercizi' || s === 'chiedi' ? s : '', M = { nome: 'Menu delle figure retoriche', tit: 'Figure retoriche', breve: 'Figure retoriche, ' + (tab || 'elenco'), voci: vocF(tab) };
+    if (tab === 'esercizi') { dopo = () => sala($('#sala'), D.es, 'Figure retoriche'); return pagina(M, testaSez('Figure retoriche, esercizi', 'Esercizi su tutte le figure. Quelli su una figura sola stanno nella sua pagina.', '08-093', 'dite'), '<section class="fas"><div class="w" id="sala"></div></section>'); }
+    if (tab === 'chiedi') return pagina(M, testaSez('Chiedi sulle figure retoriche', '', '08-093', 'dite'), chiediSez('figure'));
+    return pagina(M, `<section class="cap" data-z="dite">${sfondo('08-093')}<div class="w"><h1>Figure retoriche</h1><p>Ogni figura ha la sua definizione, gli esempi presi dall’Inferno e gli esercizi. Tocca un nome per aprirla.</p></div></section>`, `<section class="fas"><div class="w">${elenco}</div></section>`);
+  }
   const d = X.d[f.n], miei = D.es.filter(e => e.f === f.n), Q = st.lv === 1 ? 8 : st.lv === 2 ? 16 : 40; let vis = Q;
   const L = mixSeme(f.x, f.n), lato = Object.entries(X.g).flatMap(([g, t]) => { const G = F.filter(x => X.d[x.n].g === g && (x.l <= st.lv || x === f)).sort((a, b) => a.n.localeCompare(b.n)); return G.length ? [[null, t], ...G.map(x => [`#figure-${slug(x.n)}`, x.n, x === f])] : []; });
-  const N = { nome: 'Le figure retoriche', tit: 'Figure retoriche', breve: f.n, titParti: 'Le altre figure', voci: [['#figure', 'Tutte le figure', false], [`#figure-${s}`, f.n, true]], parti: lato, altri: 'La figura prima e quella dopo' }, G = lato.filter(x => x[0]), io = G.findIndex(x => x[2]);
+  const N = { nome: 'Le figure retoriche', tit: 'Figure retoriche', breve: f.n, titParti: 'Le altre figure', voci: vocF('f'), parti: lato, altri: 'La figura prima e quella dopo' }, G = lato.filter(x => x[0]), io = G.findIndex(x => x[2]);
   if (G[io - 1]) N.prec = G[io - 1]; if (G[io + 1]) N.succ = G[io + 1];
   const testa = `<section class="cap min" data-z="dite">${sfondo('08-093')}<div class="w"><h1>${esc(f.n)}</h1></div></section>`;
   dopo = () => { const el = $('#ex'), dis = () => { el.innerHTML = L.slice(0, vis).map(([n, a, b, v, e]) => esempio(v, `<a href="#${fc(n)}-v${a}"><b>Canto ${ROM[n]}</b></a>`, vv(a, b), e)).join('') + (vis < L.length ? `<button type="button" class="b s" id="piu">Altri ${Math.min(Q, L.length - vis)} esempi</button>` : ''); $('#piu')?.addEventListener('click', () => { vis += Q; dis(); }); }; dis(); if (miei.length) corri($('#sf'), mix(miei), { tit: f.n, daccapo: () => corri($('#sf'), mix(miei), { tit: f.n }) }); };
@@ -463,12 +495,13 @@ const nelTitolo = (q, d) => { const w = tok(q).filter(x => !VUOTE.has(x)), t = n
 /* schede di tutti i canti che rispondono a un nome, la più ricca per prima */
 const perNome = q => { const n = ` ${nz(q).replace(/'/g, ' ')} `, cn = cantiNominati(q), L = IX.C.flatMap(c => (c.pers || []).map(p => { const k = Math.max(0, ...p.k.filter(k => n.includes(` ${nz(k).replace(/'/g, ' ')} `)).map(k => k.length)); return k && { pg: p, c, s: k * 40 + (p.g === 2 ? 0 : 300) + (p.chi + p.ori + p.dan + (p.av || '')).length * .6 + (cn.includes(c.n) && /cant/.test(n) ? 900 : 0) }; }).filter(Boolean)).sort((a, b) => b.s - a.s); return L.length ? [L[0], ...L.slice(1).filter(x => x.pg.n === L[0].pg.n || x.pg.k.some(k => k === L[0].pg.k[0]))] : []; };
 const passo = (d, lv) => { const c = typeof d.s === 'number' ? IX.C[d.s - 1] : null; return `<h3 style="margin:26px 0 8px">${c ? `<a href="#${fc(d.s)}${d.r ? '-v' + d.r[0] : ''}">Canto ${ROM[d.s]}${d.r ? ', ' + vv(...d.r) : ''}</a>` : `<a href="#g-${d.s}${d.i ? '-v' + d.i : ''}">${esc(d.sez)}</a>`}. ${esc(d.tit)}</h3>${d.b ? `${lv > 1 ? versi(c, d.b.a, d.b.b) : ''}<div class="let" style="margin-top:12px">${lv === 1 ? `<p class="par">${fmt(d.b.p)}</p>` + par(d.b.c.slice(0, 1)) : par(d.b.c)}</div>` : `<div class="let">${d.k ? blocchi(lv === 1 ? d.k.b : pezzi(d.k.m).filter(z => z[0] !== 'm').concat(lv === 3 ? pezzi(d.k.a) : [])) : d.x.split('\n').slice(0, lv + 2).map(p => `<p>${fmt(p)}</p>`).join('')}</div>`}`; };
-function daMateriali(q, R) {
-  if (!perNome(q).length && (!R.length || R[0][2] < .3)) return '<p>Nei materiali non trovo un passo che risponda. Prova con il nome di un personaggio, un canto o alcune parole del verso.</p>';
+function daMateriali(q, R, amb = '') {
+  const nomiSi = !amb || amb === 'inferno';
+  if (!(nomiSi && perNome(q).length) && (!R.length || R[0][2] < .3)) return '<p>Nei materiali non trovo un passo che risponda. Prova con il nome di un personaggio, un canto o alcune parole del verso.</p>';
   const lv = st.lv, sol = R.slice(0, 25).filter(x => x[1].t === 'Risposta' && x[2] > .42).sort((a, b) => b[0] * (b[1].g ? 1.35 : 1) - a[0] * (a[1].g ? 1.35 : 1))[0], out = [];
-  const cap = !/\bcant[oi]\b/.test(nz(q)) && R.slice(0, 60).filter(x => x[1].k && nelTitolo(q, x[1]) > (sol ? nelTitolo(q, sol[1]) - (x[1].s === 'vita' && /\bdante\b/.test(nz(q)) ? .01 : 0) : 0)).sort((a, b) => nelTitolo(q, b[1]) - nelTitolo(q, a[1]) || b[0] - a[0])[0];
+  const cap = !/\bcant[oi]\b/.test(nz(q)) && R.slice(0, 60).filter(x => x[1].k && nelTitolo(q, x[1]) > (sol ? nelTitolo(q, sol[1]) - (!nomiSi || x[1].s === 'vita' && /\bdante\b/.test(nz(q)) ? .01 : 0) : 0)).sort((a, b) => nelTitolo(q, b[1]) - nelTitolo(q, a[1]) || b[0] - a[0])[0];
   if (cap) out.push(passo(cap[1], lv)); if (sol && !(cap && !nelTitolo(q, sol[1]))) { const d = sol[1], c = typeof d.s === 'number' ? IX.C[d.s - 1] : {}; out.push(`<div class="ris"><p class="att">Una domanda molto vicina alla tua${typeof d.s === 'number' ? `, dal canto <a href="#${fc(d.s)}">${ROM[d.s]}</a>` : ''}</p><h3>${fmt(d.tit)}</h3>${d.qa ? rispQA(d.c, d.qa, lv) : d.g ? grande(d.g, lv) : risposta(c, d.z, lv)}</div>`); }
-  const pn = perNome(q), pg = pn[0] || R.slice(0, 6).find(x => x[1].pg && x[2] > .5)?.[1]; if (pg) { const p = pg.pg, prima = CHI.test(nz(q)), altri = pn.slice(1).filter(x => x.c !== pg.c), t = `<div${prima ? '' : ' style="margin-top:22px"'}><p class="att">Una scheda, dal canto <a href="#${fc(pg.c.n)}-personaggi">${ROM[pg.c.n]}</a></p><h3>${esc(p.n)}</h3><div class="let"><p>${fmt(p.chi)}</p>${prima && lv > 1 && p.ori ? `<p>${fmt(p.ori)}</p>` : ''}${prima && lv > 1 && p.dan ? `<p>${fmt(p.dan)}</p>` : ''}</div><div class="riga" style="margin:12px 0 22px"><button type="button" class="b s" data-p="${p.id}">Apri la scheda</button>${altri.length ? `<span>Compare anche ${altri.length > 1 ? 'nei canti' : 'nel canto'} ${altri.map(x => `<a href="#${fc(x.c.n)}-personaggi">${ROM[x.c.n]}</a>`).join(', ')}</span>` : ''}</div></div>`; prima ? out.unshift(t) : out.push(t); }
+  const pn = nomiSi ? perNome(q) : [], pg = pn[0] || R.slice(0, 6).find(x => x[1].pg && x[2] > .5)?.[1]; if (pg) { const p = pg.pg, prima = CHI.test(nz(q)), altri = pn.slice(1).filter(x => x.c !== pg.c), t = `<div${prima ? '' : ' style="margin-top:22px"'}><p class="att">Una scheda, dal canto <a href="#${fc(pg.c.n)}-personaggi">${ROM[pg.c.n]}</a></p><h3>${esc(p.n)}</h3><div class="let"><p>${fmt(p.chi)}</p>${prima && lv > 1 && p.ori ? `<p>${fmt(p.ori)}</p>` : ''}${prima && lv > 1 && p.dan ? `<p>${fmt(p.dan)}</p>` : ''}</div><div class="riga" style="margin:12px 0 22px"><button type="button" class="b s" data-p="${p.id}">Apri la scheda</button>${altri.length ? `<span>Compare anche ${altri.length > 1 ? 'nei canti' : 'nel canto'} ${altri.map(x => `<a href="#${fc(x.c.n)}-personaggi">${ROM[x.c.n]}</a>`).join(', ')}</span>` : ''}</div></div>`; prima ? out.unshift(t) : out.push(t); }
   const P = R.filter(x => x[1].b || x[1].t === 'Scheda' || x[1].t === 'In breve').slice(0, [0, 2, 4, 7][lv]);
   P.filter(x => x !== cap).forEach(([, d]) => out.push(passo(d, lv)));
   return out.join('');
@@ -530,6 +563,61 @@ function chiediCanto(c) {
 <div class="idee" style="margin:22px 0 26px">${idee.map(i => `<button type="button" data-q>${esc(i)}</button>`).join('')}</div><div id="conv" aria-live="polite"></div></div></section>`;
 }
 
+/* ---- domande su una sezione intera ---- */
+const AMB = { inferno: d => typeof d.s === 'number' || d.s === 'struttura', dante: d => VIC[0].includes(d.s), vita: d => d.s === 'vita', opere: d => d.s === 'opere', prima: d => d.s === 'prima', commedia: d => d.s === 'commedia', struttura: d => d.s === 'struttura' };
+const CHIS = {
+  inferno: ['I canti', 'dal commento, dalle schede e dalle domande già risolte dei trentaquattro canti', 'Per esempio, perché la frode è peggiore della violenza?'],
+  dante: ['Dante', 'dalle sezioni sulla vita, sulle opere e sulla poesia prima di Dante', 'Per esempio, perché Dante fu esiliato?'],
+  vita: ['La vita', 'dai capitoli e dalle domande di questa sezione', 'Per esempio, perché Dante fu esiliato?'],
+  opere: ['Le opere', 'dai capitoli e dalle domande di questa sezione', 'Per esempio, di che cosa parla il Convivio?'],
+  prima: ['Prima di Dante', 'dai capitoli e dalle domande di questa sezione', 'Per esempio, che cos’è il dolce stil novo?'],
+  commedia: ['La Commedia', 'dai capitoli e dalle domande di questa sezione', 'Per esempio, perché si chiama Commedia?'],
+  struttura: ['Com’è fatto l’Inferno', 'dai capitoli e dalle domande di questa sezione', 'Per esempio, che cos’è il contrappasso?'],
+  figure: ['Le figure retoriche', 'dalle definizioni e dagli esempi dell’Inferno', 'Per esempio, che differenza c’è fra metafora e similitudine?'],
+};
+const IDES = {
+  dante: ['Perché Dante fu esiliato?', 'Chi era Beatrice?', 'Che carattere aveva Dante?', 'Di che cosa parla il Convivio?', 'Che cos’è il dolce stil novo?', 'Chi erano i Bianchi e i Neri?'],
+  vita: ['Perché Dante fu esiliato?', 'Chi era Beatrice?', 'Chi erano i Bianchi e i Neri?', 'Che cosa fece Dante a Campaldino?', 'Perché Dante rifiutò di tornare a Firenze?', 'Dove è sepolto Dante?'],
+  opere: ['Che cos’è la Vita nova?', 'Di che cosa parla il Convivio?', 'Che cosa sono le rime petrose?', 'Che cosa sostiene la Monarchia?', 'Perché Dante scrive in volgare?', 'Chi era Forese Donati?'],
+  prima: ['Che cos’è l’amor cortese?', 'Che cos’è il dolce stil novo?', 'Chi erano i poeti della Scuola siciliana?', 'Che cos’è la donna angelo?'],
+  commedia: ['Perché si chiama Commedia?', 'Quanto dura il viaggio?', 'Chi sono le guide di Dante?', 'Che cos’è la terzina incatenata?', 'Che cosa vuol dire allegoria?', 'Perché leggere ancora la Commedia?'],
+  struttura: ['Come sono ordinati i peccati?', 'Che cos’è il contrappasso?', 'Chi sono i custodi?', 'Quali sono i fiumi dell’Inferno?', 'Com’è fatta Malebolge?', 'In quale direzione camminano?'],
+};
+const IDEF = ['Che differenza c’è fra metafora e similitudine?', 'Che cos’è una sineddoche?', 'Come riconosco un enjambement?', 'Quali anafore ci sono nel canto V?', 'Metonimia o sineddoche?', 'Quali figure ci sono nel canto XXVI?'];
+/* figure nominate nella domanda, anche al plurale */
+const figNom = q => { const w = ` ${nz(q)} `; return Object.keys(DEF).map(f => [f, w.search(new RegExp(` ${nz(f).split(' ').map(x => x.length > 4 ? x.slice(0, -1) + '\\w{1,2}' : x).join(' ')} `))]).filter(x => x[1] >= 0).sort((a, b) => a[1] - b[1]).map(x => x[0]); };
+async function rispFig(q) {
+  const F = (await dati('fig')).f, N = figNom(q), cn = cantiNominati(q), lv = st.lv, qn = nz(q), es = (n, a, b, v, e, f) => esempio(v, `<a href="#${fc(n)}-v${a}"><b>${f ? esc(f) + ', c' : 'C'}anto ${ROM[n]}</b></a>`, vv(a, b), e);
+  const inCanto = /\bcant[oi]\b/.test(qn) ? cn : [];
+  if (N.length) return N.slice(0, 3).map(f => { const d = DEF[f], x = F.find(z => z.n === f), T = mixSeme(x?.x || [], f), L = T.filter(z => !inCanto.length || inCanto.includes(z[0])), n = inCanto.length ? 12 : N.length > 1 ? 1 : [0, 2, 3, 5][lv];
+    return `<h3><a href="#figure-${slug(f)}">${esc(f)}</a></h3><div class="let"><p>${fmt(d.d)} ${fmt(d.r)}</p><p>${fmt(d.c)}</p></div>${L.length ? L.slice(0, n).map(z => es(...z)).join('') : `<p>Nel canto ${inCanto.map(n => ROM[n]).join(', ')} non ho registrato esempi di questa figura.</p>`}<p><a class="b s" href="#figure-${slug(f)}">Tutti gli esempi</a></p>`; }).join('');
+  if (inCanto.length) return inCanto.slice(0, 1).map(n => { const L = F.flatMap(f => f.x.filter(z => z[0] === n).map(z => [f.n, z])).sort((a, b) => a[1][1] - b[1][1]); return `<h3>Le figure del canto ${ROM[n]}</h3>${L.slice(0, [0, 6, 12, 40][lv]).map(([f, z]) => es(...z, f)).join('')}<p><a class="b s" href="#${fc(n)}-figure">Tutte le figure del canto</a></p>`; }).join('');
+  /* un pezzo di verso, oppure una parola che sta negli esempi */
+  const W = parole(q).filter(w => w.length > 2 && !COMUNI.has(w) && !/^(figur|retoric)/.test(w)), T = F.flatMap(f => f.x.map(z => { const t = new Set(parole(z[3].join(' ').replace(/_/g, ''))), k = W.filter(w => t.has(w)).length; return [k / (W.length || 1), f.n, z]; })).filter(x => x[0] >= .6).sort((a, b) => b[0] - a[0]);
+  if (T.length) return `<h3>Gli esempi che contengono queste parole</h3>${T.slice(0, [0, 2, 4, 8][lv]).map(([, f, z]) => es(...z, f)).join('')}`;
+  return `<p>Scrivi il nome di una figura, un canto o le parole di un verso. Queste sono le figure che trovi nell’app.</p><p>${Object.keys(DEF).sort((a, b) => a.localeCompare(b)).map(f => `<a href="#figure-${slug(f)}">${esc(f)}</a>`).join(', ')}.</p>`;
+}
+const convS = {};
+function chiediSez(k) {
+  const [nome, fonte, es] = CHIS[k], L = convS[k] ||= [];
+  const idee = k === 'inferno' ? [...IDEE[st.lv].filter(x => !/^Interrogami/.test(x)), 'Che cos’è il contrappasso?', 'Chi sono gli ignavi?', 'Perché Ulisse è all’Inferno?'] : k === 'figure' ? IDEF : IDES[k];
+  dopo = () => {
+    const f = $('#fc'), d = $('#dm'), h = $('#conv'), dis = () => { h.innerHTML = [...L].reverse().map(x => `<article class="msg"><h2>${esc(x.q)}</h2>${x.h || '<p>Cerco nei materiali…</p>'}</article>`).join(''); };
+    const vai = async q => {
+      const c = { q }; L.push(c); dis(); h.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      if (CRISI.test(nz(q))) c.h = AIUTO; else try { if (k === 'figure') c.h = await rispFig(q); else { await indice(); c.h = daMateriali(q, cerca(q).filter(x => AMB[k](x[1])), k); } } catch (e) { console.error(e); c.h = '<p>Non riesco a caricare i materiali. Controlla la connessione e riprova.</p>'; }
+      if (h.isConnected) dis();
+    };
+    f.addEventListener('submit', e => { e.preventDefault(); const q = d.value.trim(); if (q) { d.value = ''; vai(q); } });
+    d.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); f.requestSubmit(); } });
+    f.parentElement.addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) vai(b.textContent); }); dis();
+    if (k !== 'figure') indice().catch(() => {});
+  };
+  return `<section class="fas"><div class="w"><p style="max-width:42em">La risposta viene ${fonte}, al livello ${LV[st.lv].toLowerCase()}.</p>
+<form id="fc"><label for="dm"><b>La tua domanda</b></label><textarea id="dm" maxlength="600" style="min-height:92px;margin:6px 0 12px" placeholder="${esc(es)}"></textarea><div class="riga"><button class="b" type="submit">Chiedi</button><a class="lk" href="#chiedi">Cerca in tutta l’app</a></div></form>
+<div class="idee" style="margin:22px 0 26px">${idee.map(i => `<button type="button" data-q>${esc(i)}</button>`).join('')}</div><div id="conv" aria-live="polite"></div></div></section>`;
+}
+
 /* ---------- percorso delle pagine ---------- */
 let turno = 0, ultima = null;
 const chiudiTutto = () => $$('dialog[open]').forEach(d => d.close());
@@ -543,21 +631,22 @@ async function mostra(tieni) {
       const stessa = ultima === m[1] + tab + st.lv && $('.cor2 [data-da]') && m[3];
       if (stessa) { vaiVerso(+m[3]); return; }
       r = await pCanto(+m[1], tab, m[3] && +m[3]); nav = 'home'; ultima = m[1] + tab + st.lv;
-    } else if ((m = h.match(/^g-([a-z]+)(?:-(esercizi|domande|v(\d+)))?$/))) {
+    } else if ((m = h.match(/^g-([a-z]+)(?:-(esercizi|domande|chiedi|v(\d+)))?$/))) {
       const tab = m[2] && !m[3] ? m[2] : '', k = 'g' + m[1] + tab + st.lv; if (m[3] && ultima === k && $('.sg')) { vaiSez(+m[3]); return; }
       r = await pGen(m[1], tab, m[3] && +m[3]); nav = GRU[m[1]] || 'dante'; ultima = k; }
-    else if (h === 'dante' || h === 'basi') { r = pDante(); nav = 'dante'; }
+    else if ((m = h.match(/^(?:dante|basi)(?:-(esercizi|chiedi))?$/))) { r = await pDante(m[1] || ''); nav = 'dante'; }
+    else if ((m = h.match(/^inferno-(peccati|custodi|esercizi|chiedi)(?:-v(\d+))?$/))) { const k = m[1] + st.lv; if (m[2] && ultima === k && $('.sg')) { vaiSez(+m[2]); return; } r = pInferno(m[1], m[2] && +m[2]); ultima = k; }
     else if ((m = h.match(/^figure(?:-(.+))?$/))) { r = await pFigure(m[1]); nav = 'figure'; }
     else if (h === 'allenamento') { r = pAllena(); nav = 'allenamento'; }
     else if (h === 'chiedi') { r = pChiedi(); nav = 'chiedi'; }
     else r = pHome();
-    if (!/^(c\d\d|g-)/.test(h)) ultima = null;
+    if (!/^(c\d\d|g-|inferno-)/.test(h)) ultima = null;
   } catch (e) { console.error(e); r = '<div class="w fas"><h1>Pagina non caricata</h1><p>Controlla la connessione, poi <a href="">riprova</a>.</p></div>'; }
   if (t !== turno) return;
   const y = scrollY; M.innerHTML = r; sincLiv();
   $$('nav.ge a').forEach(a => a.dataset.n === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo({ top: tieni ? y : 0, behavior: 'instant' }); dopo?.(); sorveglia();
-  if (h && h !== 'chiedi') { st.u = '#' + h; salva(); }
+  if (h && !/chiedi$/.test(h)) { st.u = '#' + h; salva(); }
 }
 document.addEventListener('click', e => {
   const l = e.target.closest('[data-lv]'); if (l) { st.lv = +l.dataset.lv; salva(); mostra(true); return; }
@@ -567,7 +656,7 @@ addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h =
 async function avvia(hot) {
   if (hot?.conv) conv = hot.conv; if (hot?.st && !Object.keys(st.r).length) st = { ...st, ...hot.st };
   sincLiv();
-  try { const [i, d] = await Promise.all([dati('indice'), dati('def').catch(() => null)]); I = i; Object.assign(DEF, d?.d); await mostra(); } catch { M.innerHTML = '<div class="w fas"><h1>Ripasso su Dante</h1><p>I materiali non si sono caricati. Controlla la connessione e ricarica la pagina.</p></div>'; }
+  try { const [i, d] = await Promise.all([dati('indice'), dati('def').catch(() => null)]); I = i; Object.assign(DEF, d?.d); await mostra(); } catch { M.innerHTML = '<div class="w fas"><h1>Dante</h1><p>I materiali non si sono caricati. Controlla la connessione e ricarica la pagina.</p></div>'; }
   try { sample = await window.claude?.use?.('sample') || null; } catch { sample = null; }
   const k = $('#come'); if (k) k.textContent = come();
   if (sample && /-domande$/.test(location.hash) && !$$('textarea').some(t => t.value)) mostra(true);

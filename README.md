@@ -1,4 +1,4 @@
-# Ripasso su Dante
+# Dante
 
 App di ripasso sull’Inferno per classi di maturità professionale. Si apre dal link di GitHub Pages e si può installare su iPhone, Android, Windows e Mac.
 
@@ -19,7 +19,7 @@ Dopo qualche minuto la modifica è in rete. Le app già installate la scaricano 
 | `dati/gen.json` | le cinque sezioni su Dante (vita, opere, prima di lui), la Commedia e la struttura dell’Inferno |
 | `dati/def.json` | le definizioni delle figure retoriche |
 | `dati/fig.json` | la raccolta degli esempi per ogni figura |
-| `dati/indice.json` | titoli dei canti e conteggi della pagina iniziale |
+| `dati/indice.json` | titoli dei canti, conteggi della pagina iniziale, pagina dei peccati (`pec`) e dei custodi (`cus`) |
 | `img` | incisioni di Gustave Doré, più tre disegni (`s16`, `s20`, `s27`) |
 
 Dentro il file di un canto

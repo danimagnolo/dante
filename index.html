@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<title>Ripasso su Dante</title>
+<title>Dante</title>
 <meta name="description" content="I trentaquattro canti dell’Inferno con versi, parafrasi, commento, schede sui personaggi ed esercizi a tre livelli.">
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest">
@@ -53,7 +53,7 @@ svg.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;str
 /* ---- menu generale: barra scura, sempre uguale ---- */
 .top{position:sticky;top:0;z-index:40;background:var(--notte);color:#fff}
 .top .w{max-width:none;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:0 26px;min-height:60px}
-.logo{font:italic 500 24px/1 var(--tit);color:#fff;text-decoration:none;padding-block:10px;white-space:nowrap}
+.logo{font:italic 500 28px/1 var(--tit);color:#fff;text-decoration:none;padding-block:10px;white-space:nowrap}
 .top nav{display:flex;gap:4px}
 .top nav a{white-space:nowrap;padding:9px 13px;border-radius:8px;text-decoration:none;color:#dbe4eb;font-weight:700}
 .top nav a:hover{background:#ffffff1f}.top nav a[aria-current=page]{background:#fff;color:var(--notte)}
@@ -61,7 +61,7 @@ svg.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;str
 .liv button{border:0;background:none;color:#fff;padding:0 14px;min-height:38px;border-radius:999px;cursor:pointer;font-weight:700}
 .liv button[aria-pressed=true]{background:#fff;color:var(--notte)}
 .top :focus-visible,.barra :focus-visible,.lat :focus-visible{outline-color:#fff}
-.barra,.soloT{display:none}
+.barra{display:none}
 @media(min-width:1000px) and (max-width:1180px){.top .w{gap:0 14px}.top nav{gap:2px}.top nav a{padding:9px 9px;font-size:17px}.top .rt{display:none}.liv button{padding:0 11px}}
 
 /* ---- menu della pagina: colonna a lato sul computer ---- */
@@ -81,16 +81,16 @@ svg.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;str
 
 /* ---- telefono: menu generale in basso, menu del canto in alto ---- */
 @media(max-width:999px){
-html{scroll-padding-top:62px}.soloT{display:block}
+html{scroll-padding-top:62px}
 body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
-.top{position:static}.top .w{grid-template-columns:1fr auto;min-height:54px}.top nav{display:none}.logo{font-size:20px}.liv button{padding:0 11px;min-height:36px}
+.top{position:static}.top .w{grid-template-columns:1fr auto;min-height:54px}.top nav{display:none}.logo{font-size:25px}.liv button{padding:0 11px;min-height:36px}
 .barra{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;z-index:45;left:0;right:0;bottom:0;background:var(--notte);padding:0 max(4px,env(safe-area-inset-left,0px)) env(safe-area-inset-bottom,0px);box-shadow:0 -1px 0 #ffffff29}
 .barra a{display:grid;justify-items:center;align-content:center;gap:3px;height:64px;color:#c6d2dc;text-decoration:none;font-weight:700;font-size:13px;line-height:1;position:relative}
 .barra a[aria-current=page]{color:#fff}.barra a[aria-current=page]::before{content:"";position:absolute;top:0;width:44px;height:4px;border-radius:0 0 4px 4px;background:#fff}
 .lay{display:block}.lat{display:none}
 .gvo{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:color-mix(in srgb,#fff 26%,var(--zd));border-block:1px solid color-mix(in srgb,#fff 26%,var(--zd))}
 .gvo a{display:grid;place-items:center;text-align:center;min-height:52px;padding:6px 4px;background:var(--zd);color:#fff;text-decoration:none;font-weight:700;font-size:16px;line-height:1.1}
-.gvo a:last-child:nth-child(4n+3){grid-column:span 2}.gvo.g2{grid-template-columns:1fr 1fr}.gvo.g3{grid-template-columns:repeat(3,1fr)}.gvo.g3 a:last-child{grid-column:auto}
+.gvo.g2{grid-template-columns:1fr 1fr}.gvo.g3,.gvo.g6{grid-template-columns:repeat(3,1fr)}.gvo.g7 a:last-child{grid-column:span 2}
 .gvo a[aria-current=page]{background:var(--sup);color:var(--z)}
 .slim{position:fixed;z-index:44;top:0;left:0;right:0;display:grid;grid-template-columns:48px 1fr 48px;align-items:stretch;background:var(--zd);color:#fff;padding-top:env(safe-area-inset-top,0px);translate:0 -110%;visibility:hidden}
 .slim.on{translate:0 0;visibility:visible}
@@ -98,7 +98,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
 .slim button{border-inline:1px solid #ffffff3d}.slim button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .slim svg.ic{width:20px;height:20px}
 }
-@media(max-width:400px){.logo{font-size:17px}.liv button{padding:0 9px;font-size:16.5px}}
+
 @media(prefers-reduced-motion:no-preference){.slim{transition:translate .18s,visibility .18s}}
 
 /* ---- finestre ---- */
@@ -133,8 +133,7 @@ dialog.len[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .b.s{background:var(--sup);color:var(--z)}.b.s:hover{background:var(--z);color:var(--sup)}.b:disabled{opacity:.45;cursor:default}.riga{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .lk{background:none;border:0;padding:10px 0;min-height:44px;color:var(--z);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-weight:700;text-align:left}
 /* nome che apre una scheda */
-.pn{display:inline;border:0;background:none;padding:0;color:var(--z);font:inherit;font-weight:700;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-style:dotted;text-decoration-thickness:2px;text-underline-offset:4px}.pn:hover{text-decoration-style:solid}
-dd .pn{display:inline-flex;align-items:center;gap:7px;background:var(--z);color:var(--sup);text-decoration:none;border-radius:999px;padding:4px 14px;min-height:38px}dd .pn::after{content:"?";font:700 14px/20px var(--ui);width:20px;text-align:center;border-radius:50%;background:var(--sup);color:var(--z)}
+.pn{display:inline;border:0;background:none;padding:0;color:var(--z);font:inherit;font-weight:700;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}.pn:hover{text-decoration-thickness:3px}
 
 /* ---- incisioni a due inchiostri ---- */
 .inc{position:relative;overflow:hidden;background:var(--zd);isolation:isolate}
@@ -233,9 +232,9 @@ input[type=text],input[type=number],select{min-height:48px;padding:0 12px;border
 .ris{background:var(--bg);border-radius:14px;padding:18px clamp(16px,3vw,24px);margin-top:14px}.ris h3{margin:0 0 8px;color:var(--z)}.ris .let+h3,.ris ul+h3,.ris .v+h3{margin-top:20px}
 /* personaggi */
 .per{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-bottom:34px}
-.per button{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;text-align:left;border:0;border-radius:14px;overflow:hidden;background:var(--sup);padding:16px 18px;cursor:pointer;min-height:84px}
+.per button,.per a{color:inherit;text-decoration:none}.per button,.per a{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;text-align:left;border:0;border-radius:14px;overflow:hidden;background:var(--sup);padding:16px 18px;cursor:pointer;min-height:84px}
 .per button.im{grid-template-columns:104px 1fr auto;padding:0 18px 0 0}.per .im .inc{height:100%;min-height:128px}
-.per b{font:600 24px/1.1 var(--tit);display:block}.per span span{display:block;font-size:17px;line-height:1.3;margin-top:4px}.per svg{color:var(--z);width:22px;height:22px}.per button:hover{background:var(--z);color:var(--sup)}.per button:hover svg{color:inherit}
+.per b{font:600 24px/1.1 var(--tit);display:block}.per span span{display:block;font-size:17px;line-height:1.3;margin-top:4px}.per svg{color:var(--z);width:22px;height:22px}.per button:hover,.per a:hover{background:var(--z);color:var(--sup)}.per button:hover svg,.per a:hover svg{color:inherit}
 /* figure retoriche: un riquadro per esempio, il nome in testa */
 .fx{background:var(--sup);border-radius:14px;overflow:hidden;margin-bottom:18px}
 .fx header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;background:var(--z);color:var(--sup);padding:8px 10px 8px 18px;min-height:52px}
@@ -244,10 +243,14 @@ input[type=text],input[type=number],select{min-height:48px;padding:0 12px;border
 @media(max-width:760px){.fx .cg{grid-template-columns:minmax(0,1fr)}.fx .v{padding:16px 12px}.fx .ef{padding:15px 18px 18px}.fx{margin-bottom:22px}}
 .def{background:var(--sup);border-radius:16px;padding:clamp(18px,3vw,28px);display:grid;gap:18px 34px;grid-template-columns:minmax(0,1fr)}.def .dd{font:500 clamp(22px,2.6vw,27px)/1.36 var(--let);margin:0;max-width:32em}.def h3{color:var(--z);margin-bottom:3px}.def p{margin:0}
 .def .du{display:grid;gap:18px 34px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.fas.pri{padding-bottom:0}.intro{max-width:42em;font-size:20px;margin:0 0 20px}
+.pec{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:12px}.pec article{background:var(--sup);border-radius:14px;padding:18px 20px 20px;display:flex;flex-direction:column}.pec h3{font:600 25px/1.12 var(--tit);color:var(--z)}.pec p{margin:8px 0 0;line-height:1.42}.pec .att{margin-top:4px}.pec .riga{margin-top:auto;padding-top:16px}.pec .b{min-height:44px;padding:4px 18px}
+.idx{columns:2;column-gap:36px}.idx b{display:block;margin:0 0 2px;padding-top:12px;color:var(--z);break-after:avoid}.idx a{display:block;break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;font-size:18.5px;line-height:1.3}.idx a:hover{color:var(--z);text-decoration:underline}
+@media(max-width:700px){.idx{columns:1}}
 .elf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:10px;margin:12px 0 34px}
 .elf a{display:block;background:var(--sup);color:var(--ink);text-decoration:none;border-radius:12px;padding:14px 18px 15px}.elf a:hover{background:var(--z);color:var(--sup)}
 .elf b{display:flex;justify-content:space-between;gap:12px;font:700 21px/1.2 var(--ui);color:var(--z)}.elf a:hover b{color:inherit}.elf small{font:500 16px/1.5 var(--ui);white-space:nowrap}.elf span{display:block;margin-top:4px;line-height:1.36;font-size:17.5px}
-@media(max-width:379px){.top .logo{font-size:16.5px}}@media(max-width:345px){.top .logo{font-size:14px}.top .liv button{padding:0 6px;font-size:15px}}
+@media(max-width:345px){.top .liv button{padding:0 8px;font-size:16px}}
 /* ---- esercizi ---- */
 .tipi{margin-bottom:20px}.tipi>summary{font-size:18.5px}.tipi .fil{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,228px),1fr));gap:8px}
 .fil button{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:46px;padding:4px 14px;border-radius:9px;border:0;background:var(--ver);cursor:pointer;font-weight:700;text-align:left;line-height:1.15}.fil button[aria-pressed=true]{background:var(--z);color:var(--sup)}
@@ -334,11 +337,11 @@ dialog.inst{width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - 32px);o
 </head>
 <body data-z="selva">
 <a class="salta" href="#m">Vai al contenuto</a>
-<header class="top"><div class="w"><a class="logo" href="#">Ripasso su Dante</a>
+<header class="top"><div class="w"><a class="logo" href="#">Dante</a>
 <nav class="ge" aria-label="Menu generale"><a href="#dante" data-n="dante">Dante</a><a href="#g-commedia" data-n="commedia">La Commedia</a><a href="#" data-n="home">Inferno</a><a href="#figure" data-n="figure">Figure<span class="rt"> retoriche</span></a><a href="#allenamento" data-n="allenamento">Allenamento</a><a href="#chiedi" data-n="chiedi">Chiedi</a></nav>
 <div class="liv" role="group" aria-label="Livello"><button type="button" data-lv="1" title="L’essenziale, in parole semplici">Base</button><button type="button" data-lv="2" title="Versi, parafrasi e commento">Medio</button><button type="button" data-lv="3" title="Anche fonti, critici e questioni aperte">Avanzato</button></div></div></header>
-<main id="m" tabindex="-1"><div class="w fas"><h1>Ripasso su Dante</h1><p>Apro i materiali…</p></div></main>
-<footer class="fondo"><div class="w"><p class="soloT">Cerchi un verso, un personaggio o un tema? Vai a <a href="#chiedi">Chiedi</a>.</p><p>Testi, parafrasi, commenti ed esercizi vengono dai materiali del corso. Le incisioni sono di Gustave Doré (1861), di pubblico dominio. Le letture di Vittorio Gassman e di Roberto Benigni si aprono sui siti che le ospitano.</p><p>I risultati restano su questo dispositivo. <button type="button" class="lk" data-a="azzera" style="color:#fff;padding:0;min-height:0">Azzera i miei risultati</button></p><p id="rete" hidden></p></div></footer>
+<main id="m" tabindex="-1"><div class="w fas"><h1>Dante</h1><p>Apro i materiali…</p></div></main>
+<footer class="fondo"><div class="w"><p>Testi, parafrasi, commenti ed esercizi vengono dai materiali del corso. Le incisioni sono di Gustave Doré (1861), di pubblico dominio. Le letture di Vittorio Gassman e di Roberto Benigni si aprono sui siti che le ospitano.</p><p>I risultati restano su questo dispositivo. <button type="button" class="lk" data-a="azzera" style="color:#fff;padding:0;min-height:0">Azzera i miei risultati</button></p><p id="rete" hidden></p></div></footer>
 <nav class="barra ge" aria-label="Menu generale">
 <a href="#dante" data-n="dante"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3.500a4.200 4.200 0 100 8.400 4.200 4.200 0 000-8.400zM4 20.500c.500-3.900 3.700-5.700 8-5.700s7.500 1.800 8 5.700"/></svg>Dante</a>
 <a href="#g-commedia" data-n="commedia"><svg class="ic" viewBox="0 0 24 24"><path d="M12 6.500C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg>Commedia</a>
@@ -347,6 +350,6 @@ dialog.inst{width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - 32px);o
 <a href="#allenamento" data-n="allenamento"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1-4L16.500 4.500l3 3L8 19zM14 7l3 3"/></svg>Esercizi</a></nav>
 <script src="installa.js?h=9d4abdf1"></script>
 <script src="esercizi.js?h=a13ecf99"></script>
-<script src="app.js?h=ca716a74"></script>
+<script src="app.js?h=08363b37"></script>
 </body>
 </html>
