@@ -16,7 +16,7 @@ Dopo qualche minuto la modifica è in rete. Le app già installate la scaricano 
 | File | Contenuto |
 | --- | --- |
 | `dati/c01.json` … `dati/c34.json` | un canto per file |
-| `dati/gen.json` | le cinque sezioni «Le basi» |
+| `dati/gen.json` | le cinque sezioni su Dante (vita, opere, prima di lui), la Commedia e la struttura dell’Inferno |
 | `dati/def.json` | le definizioni delle figure retoriche |
 | `dati/fig.json` | la raccolta degli esempi per ogni figura |
 | `dati/indice.json` | titoli dei canti e conteggi della pagina iniziale |

@@ -3,7 +3,7 @@
 const { esc, fmt, evi, nz, mix, inc, monta, TIPI, nomeTipo, POS } = Es;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const M = $('#m'), KEY = 'dante-ripasso-2';
-let st = { lv: 2, r: {}, e: [], u: '', v: {} }, I = null, sample = null;
+let st = { lv: 2, r: {}, e: [], u: '', v: {} }, I = null, DEF = {}, sample = null;
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { /* memoria non disponibile */ }
 const salva = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { /* memoria non disponibile */ } };
 const memo = {}, dati = f => memo[f] ||= fetch(`dati/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); }).catch(e => { delete memo[f]; throw e; });
@@ -116,17 +116,20 @@ function pHome() {
   return `<section class="eroe">${sfondo('01-002')}<div class="w"><h1>Ripasso su Dante</h1><p>I trentaquattro canti dell’Inferno con versi, parafrasi, commento e ${I.tot.toLocaleString('it-CH')} esercizi. Scegli il livello, poi scendi.</p>
 <fieldset class="scelta"><legend>A che livello vuoi lavorare?</legend>${[1, 2, 3].map(l => `<button type="button" data-lv="${l}"><b>${LV[l]}</b><span>${LVD[l]}</span></button>`).join('')}</fieldset>
 ${st.u && st.u !== '#' ? `<p style="margin:22px 0 0"><a href="${esc(st.u)}" style="color:#fff">Riprendi da dove eri rimasto</a></p>` : ''}</div></section>${window.Inst?.fascia() || ''}
-<section class="imb"><div class="w"><h2>La discesa</h2><p>Tocca un canto per aprirlo. Ogni fascia è una zona dell’Inferno, dalla selva al ghiaccio.${tot ? ` Finora hai svolto ${tot} esercizi, ${giu} senza errori.` : ''}</p></div>
+<section class="imb"><div class="w"><h2>La discesa</h2><p>Tocca un canto per aprirlo. Ogni fascia è una zona dell’Inferno, dalla selva al ghiaccio, e <a href="#g-struttura">com’è fatto l’Inferno</a> lo trovi spiegato a parte.${tot ? ` Finora hai svolto ${tot} esercizi, ${giu} senza errori.` : ''}</p></div>
 <div class="w"><div class="cone">${GIRI.map(([t, s, c, im], i) => `<div class="giro" data-z="${zona(c[0])}" style="--i:${i}">${sfondo(im)}<div class="in"><div><strong>${t}</strong><span>${s}</span></div><div class="cn">${c.map(n => `<a href="#${fc(n)}"${st.v[n] ? ' class="f"' : ''}><b>${ROM[n]}</b><span>${esc(I.canti[n - 1].t)}${st.v[n] ? '<span class="nas">, già visitato</span>' : ''}</span>${svg(st.v[n] ? IC.ok : IC.av)}</a>`).join('')}</div></div></div>`).join('')}</div></div></section>
-<section class="fas" style="padding-top:0"><div class="w vie"><a class="via" href="#basi"><h3>Le basi</h3><p>Com’è fatto l’Inferno, la Commedia, la vita e le opere di Dante, la poesia prima di lui.</p></a><a class="via" href="#figure"><h3>Figure retoriche</h3><p>Trentatré figure con la definizione e ${I.fig.reduce((a, f) => a + f[2], 0)} esempi presi dai versi.</p></a><a class="via" href="#allenamento"><h3>Allenamento</h3><p>Esercizi misti sugli argomenti che scegli, oppure una prova con la nota.</p></a><a class="via" href="#chiedi"><h3>Chiedi</h3><p>Fai una domanda su un verso, un personaggio o un tema.</p></a></div></section>`;
+<section class="fas" style="padding-top:0"><div class="w vie"><a class="via" href="#dante"><h3>Dante</h3><p>La vita, il carattere, le opere e la poesia prima di lui.</p></a><a class="via" href="#g-commedia"><h3>La Commedia</h3><p>Il titolo, i numeri, le guide, l’allegoria. Il poema visto tutto insieme.</p></a><a class="via" href="#g-struttura"><h3>Com’è fatto l’Inferno</h3><p>La voragine, i cerchi, i custodi, i fiumi, il contrappasso.</p></a><a class="via" href="#figure"><h3>Figure retoriche</h3><p>Trentatré figure con la definizione e ${I.fig.reduce((a, f) => a + f[2], 0)} esempi presi dai versi.</p></a><a class="via" href="#allenamento"><h3>Allenamento</h3><p>Esercizi misti sugli argomenti che scegli, oppure una prova con la nota.</p></a><a class="via" href="#chiedi"><h3>Chiedi</h3><p>Fai una domanda su un verso, un personaggio o un tema.</p></a></div></section>`;
 }
 
-/* ---------- le basi ---------- */
+/* ---------- Dante, la Commedia, com’è fatto l’Inferno ---------- */
 const GIM = { struttura: '34-329', commedia: '02-017', vita: '10-109', opere: '05-061', prima: '05-053' };
-function pBasi() {
+/* a quale voce del menu appartiene ogni sezione, e l’ordine in cui si leggono */
+const GRU = { vita: 'dante', opere: 'dante', prima: 'dante', commedia: 'commedia', struttura: 'home' }, VIC = [['vita', 'opere', 'prima'], ['commedia', 'struttura']];
+const sez = id => I.gen.find(g => g.id === id);
+function pDante() {
   NAV = null;
-  return `<section class="cap" data-z="selva">${sfondo('02-017')}<div class="w"><h1>Le basi</h1><p>Cinque percorsi per orientarsi prima di entrare nei canti, ciascuno con testi, domande ed esercizi al livello che scegli.</p></div></section>
-<section class="fas"><div class="w">${I.gen.map(g => `<a class="via" href="#g-${g.id}"><h3>${esc(g.t)}</h3><p>${esc(g.br)}</p><p>${g.es} esercizi, ${g.q} domande aperte</p></a>`).join('')}</div></section>`;
+  return `<section class="cap" data-z="selva">${sfondo('10-109')}<div class="w"><h1>Dante</h1><p>L’uomo, i libri che ha scritto e i poeti che lo hanno preceduto. Ogni sezione ha testi, domande ed esercizi al livello che scegli.</p></div></section>
+<section class="fas"><div class="w">${VIC[0].map(sez).map(g => `<a class="via" href="#g-${g.id}"><h3>${esc(g.t)}</h3><p>${esc(g.br)}</p><p>${g.es} esercizi, ${g.q} domande aperte</p></a>`).join('')}</div></section>`;
 }
 /* un pezzo di testo: p paragrafo, v versi, f fonte, q citazione, t tabella, s racconto con la sua fonte, m disegno */
 const lega = x => rifLink(fmt(x));
@@ -136,8 +139,8 @@ const testoDi = x => pezzi(x).map(z => z[0] === 'm' ? z[2] : z[0] === 's' ? `${z
 const tabella = t => `<div class="scroll${t[0].length > 3 ? ' lar' : ''}"><table><thead><tr>${t[0].map(c => `<th>${fmt(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-h="${esc(t[0][i]).replace(/\*/g, '')}"${!i && /^(\d+|[IVX]+)\b/.test(c) ? ' class="num"' : ''}>${c ? `<div>${lega(c)}</div>` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const vaiSez = (n, behavior = 'smooth') => $('#s' + (n - 1))?.scrollIntoView({ block: 'start', behavior });
 async function pGen(id, tab, vers) {
-  const G = (await dati('gen')).find(g => g.id === id); if (!G) return pBasi();
-  const n = I.gen.findIndex(g => g.id === id), al = m => I.gen[m] && ['#g-' + I.gen[m].id, I.gen[m].t], b = '#g-' + id, lun = G.cap.some(c => c.g);
+  const G = (await dati('gen')).find(g => g.id === id); if (!G) return pDante();
+  const F = VIC.find(x => x.includes(id)), n = F.indexOf(id), al = m => F[m] && ['#g-' + F[m], sez(F[m]).t], b = '#g-' + id, lun = G.cap.some(c => c.g);
   const testa = `<section class="cap${tab ? ' min' : ''}" data-z="selva">${sfondo(GIM[id])}<div class="w"><h1>${esc(G.t)}</h1><p>${esc(G.sub)}</p></div></section>`;
   const indi = G.cap.flatMap((c, i) => [...(c.g ? [[null, c.g]] : []), [`${b}-v${i + 1}`, c.t]]);
   const N = { nome: 'Parti della sezione', tit: G.t, breve: `${G.t}, ${{ '': 'testo', esercizi: 'esercizi', domande: 'domande' }[tab]}`, voci: [[b, 'Testo', !tab], [b + '-esercizi', 'Esercizi', tab === 'esercizi'], [b + '-domande', 'Domande aperte', tab === 'domande']], parti: tab ? null : indi, titParti: 'Gli argomenti', altri: 'Altre sezioni', prec: al(n - 1), succ: al(n + 1) };
@@ -288,23 +291,41 @@ function corri(h, L, { prova = false, daccapo, tit = '' } = {}) {
       const g = x.controlla();
       if (g === null) { fb.innerHTML = '<p class="esm me">Prima completa almeno una parte dell’esercizio.</p>'; return; }
       st.r[e.id] = Math.max(st.r[e.id] ?? 0, g); st.e = st.e.filter(q => q !== e.id); if (g < 1) st.e.push(e.id); salva();
-      P.push([e, g]); if (prova) { i++; return passo(true); }
-      fb.innerHTML = esito(e, g, x, cor.dataset.nota); s.remove(); c.textContent = i + 1 < L.length ? 'Avanti' : 'Vedi il risultato'; c.onclick = () => { i++; passo(true); }; c.focus({ preventScroll: true });
+      P.push([x.e, g]); if (prova) { i++; return passo(true); }
+      fb.innerHTML = esito(x.e, g, x, cor.dataset); versiDante(fb); s.remove(); c.textContent = i + 1 < L.length ? 'Avanti' : 'Vedi il risultato'; c.onclick = () => { i++; passo(true); }; c.focus({ preventScroll: true });
     };
-    s.onclick = () => { if (prova) P.push([e, 0]); i++; passo(true); };
+    s.onclick = () => { if (prova) P.push([x.e, 0]); i++; passo(true); };
     cor.addEventListener('keydown', ev => { if (ev.key === 'Enter' && ev.target.matches('input[type=text]') && !['cru', 'gap'].includes(e.k)) { ev.preventDefault(); c.click(); } });
   };
   const fine = () => {
     const n = P.length, p = P.reduce((a, x) => a + x[1], 0), q = n ? p / n : 0, voto = Math.round((q * 5 + 1) * 2) / 2, sb = P.filter(x => x[1] < 1);
-    h.innerHTML = `<h2 tabindex="-1">${n ? prova ? 'La tua prova' : 'Hai finito' : 'Nessun esercizio svolto'}</h2>${n ? `${prova ? `<p class="voto">${voto.toLocaleString('it-CH')}</p>` : ''}<p class="br">${n - sb.length} ${n - sb.length === 1 ? 'esercizio' : 'esercizi'} su ${n} senza errori, ${Math.round(q * 100)} punti su 100.${prova ? ' La nota segue la scala da 1 a 6.' : ''}</p>` : ''}<div class="riga" style="margin:22px 0">${sb.length ? '<button type="button" class="b" data-e>Rifai quelli sbagliati</button>' : ''}${daccapo ? '<button type="button" class="b s" data-r>Nuova serie</button>' : ''}</div>${prova && n ? `<h3 style="margin-bottom:8px">Le risposte</h3>${P.map(([e, g]) => `<details><summary>${g === 1 ? 'Giusto' : g >= .5 ? 'In parte' : 'Da rivedere'}. ${e.k === 'mc' && e.v ? esc(e.v.join(' ').replace(/_/g, '')) : fmt(e.q)}</summary><div>${soluzione(e)}${e.s ? `<p>${fmt(e.s)}</p>` : ''}</div></details>`).join('')}` : ''}`;
+    h.innerHTML = `<h2 tabindex="-1">${n ? prova ? 'La tua prova' : 'Hai finito' : 'Nessun esercizio svolto'}</h2>${n ? `${prova ? `<p class="voto">${voto.toLocaleString('it-CH')}</p>` : ''}<p class="br">${n - sb.length} ${n - sb.length === 1 ? 'esercizio' : 'esercizi'} su ${n} senza errori, ${Math.round(q * 100)} punti su 100.${prova ? ' La nota segue la scala da 1 a 6.' : ''}</p>` : ''}<div class="riga" style="margin:22px 0">${sb.length ? '<button type="button" class="b" data-e>Rifai quelli sbagliati</button>' : ''}${daccapo ? '<button type="button" class="b s" data-r>Nuova serie</button>' : ''}</div>${prova && n ? `<h3 style="margin-bottom:8px">Le risposte</h3>${P.map(([e, g]) => `<details><summary>${g === 1 ? 'Giusto' : g >= .5 ? 'In parte' : 'Da rivedere'}. ${e.k === 'mc' && e.v ? esc(e.v.join(' ').replace(/_/g, '')) : fmt(e.q)}</summary><div>${soluzione(e)}${spiega(e, g)}</div></details>`).join('')}` : ''}`; versiDante(h);
     $('h2', h).focus({ preventScroll: true }); $('[data-e]', h)?.addEventListener('click', () => corri(h, sb.map(x => x[0]), { daccapo, tit })); $('[data-r]', h)?.addEventListener('click', daccapo);
   };
   passo(false);
 }
-const soluzione = e => { const L = { mc: () => e.o[e.a], vf: () => e.a ? 'Vero' : 'Falso', mr: () => e.o.filter(o => o[1]).map(o => o[0]).join('; '), br: () => e.a[0], nu: () => String(e.a), gap: () => e.v.join(' / ').replace(/\{\{(.+?)\}\}/g, '*$1*'), ab: () => e.c.map(c => `${c[0]} → ${c[1]}`).join('\n'), ord: () => e.it.map((t, i) => `${i + 1}. ${t}`).join('\n'), imo: () => e.it.map((t, i) => `${i + 1}. ${t[1]}`).join('\n'), cat: () => e.g.map((g, i) => `${g}: ${e.c.filter(c => c[1] === i).map(c => c[0]).join('; ')}`).join('\n'), imb: () => e.r.map(r => `${r[0]}, ${r[1]}`).join('\n'), et: () => e.z.map((z, i) => `Punto ${i + 1}, ${z[0]}`).join('\n'), seg: () => e.s, imm: () => e.c.map(c => c[1]).join('\n'), cru: () => e.g.p.map(p => `${p[1]}, ${p[2]}`).join('\n') }; if (e.k === 'ev') return `<p class="v">${e.v.map(l => `<span class="l">${evi(l)}</span>`).join('')}</p>`; return `<p><b>${evi(L[e.k]()).replace(/\n/g, '<br>')}</b></p>`; };
-function esito(e, g, x, nota) {
-  const r = typeof e.r?.[0] === 'number' ? `<p style="margin:8px 0 0"><a href="#${fc(e.r[0])}-v${e.r[1]}">Rileggi i versi nel canto ${ROM[e.r[0]]}</a></p>` : '';
-  return `<div class="esm ${g === 1 ? 'ok' : g >= .5 ? 'me' : 'ko'}"><b>${g === 1 ? 'Giusto' : g >= .5 ? 'In parte giusto' : 'Da rivedere'}</b>${g < 1 && x.giusta !== undefined ? `<p style="margin:0 0 6px">La risposta è ${esc(x.giusta)}.</p>` : ''}${nota ? `<p style="margin:0 0 6px">${esc(nota)}</p>` : ''}${e.s ? `<p style="margin:0">${fmt(e.s)}</p>` : ''}${r}</div>`;
+const soluzione = e => {
+  const voce = (t, i) => `<li><b>${evi(t)}</b>${e.sp?.[i] ? `<br>${fmt(e.sp[i])}` : ''}</li>`, el = (L, o) => `<${o ? 'ol' : 'ul'} class="sol">${L.map(voce).join('')}</${o ? 'ol' : 'ul'}>`;
+  const L = { ab: () => el(e.c.map(c => `${c[0]}, ${c[1]}`)), ord: () => el(e.it, 1), imo: () => el(e.it.map(t => t[1]), 1), cat: () => el(e.c.map(c => `${c[0]}, ${e.g[c[1]]}`)), imb: () => el(e.r.map(r => `${r[0]}, ${r[1]}`)), et: () => el(e.z.map(z => z[0]), 1), imm: () => el(e.c.map(c => c[1])), cru: () => el(e.g.p.map(p => p[1])) };
+  if (L[e.k]) return e.pa ? `<ul class="sol">${e.c.map((c, i) => `<li>${evi(c[0])}<br><b>${fmt(e.sp?.[i] || c[1])}</b></li>`).join('')}</ul>` : L[e.k]();
+  if (e.k === 'ev') return `<p class="v">${e.v.map(l => `<span class="l">${evi(l)}</span>`).join('')}</p>`;
+  const T = { mc: () => e.o[e.a], vf: () => e.a ? 'Vero' : 'Falso', mr: () => e.o.filter(o => o[1]).map(o => o[0]).join('; '), br: () => e.a[0], nu: () => String(e.a), gap: () => e.v.join(' / ').replace(/\{\{(.+?)\}\}/g, '*$1*'), seg: () => '' };
+  const t = T[e.k](); return t ? `<p><b>${evi(t).replace(/ \/ /g, '<br>')}</b></p>` : '';
+};
+/* la spiegazione dopo la risposta: il caso, la figura con la sua definizione, i versi di Dante */
+const defFig = (f, riconosci) => DEF[f] ? `<p><b>${esc(f)}.</b> ${fmt(DEF[f].d)}${riconosci ? ' ' + fmt(DEF[f].r) : ''}</p>` : '';
+function spiega(e, g, dati = {}) {
+  const sc = e.k === 'mc' && e.f && dati.scelta !== undefined && +dati.scelta !== e.a ? e.o[+dati.scelta] : '';
+  let conf = []; try { conf = [...new Set(JSON.parse(dati.confusi || '[]'))].filter(f => DEF[f]); } catch { /* niente */ }
+  const fig = e.f ? `<div class="dfg">${defFig(e.f, g < 1)}${sc ? `<p>Hai risposto ${esc(sc.toLowerCase())}. ${fmt(DEF[sc]?.d || '')}</p>` : ''}</div>` : conf.length ? `<div class="dfg">${conf.map(f => defFig(f)).join('')}</div>` : '';
+  return `${e.s ? `<p>${fmt(e.s)}</p>` : ''}${e.vd ? `<p class="v" data-vd="${e.vd.join()}"></p>` : ''}${fig}`;
+}
+const versiDante = h => $$('[data-vd]', h).forEach(async p => { const [n, a, b] = p.dataset.vd.split(',').map(Number); try { p.outerHTML = versi(await dati(fc(n)), a, b); } catch { p.remove(); } });
+function esito(e, g, x, dati = {}) {
+  const r = typeof e.r?.[0] === 'number' ? `<p><a href="#${fc(e.r[0])}-v${e.r[1]}">Rileggi i versi nel canto ${ROM[e.r[0]]}</a></p>` : '';
+  const giusta = g === 1 ? '' : e.k === 'mc' ? `<p>La risposta giusta è <b>${fmt(e.o[e.a])}</b>${/[.!?»]$/.test(e.o[e.a]) ? '' : '.'}</p>` : e.k === 'vf' ? `<p>La frase è <b>${e.a ? 'vera' : 'falsa'}</b>.</p>` : e.k === 'ev' ? '<p>Le parole giuste sono sottolineate in verde.</p>' : x.giusta !== undefined ? `<p>La risposta è <b>${esc(x.giusta)}</b>.</p>` : '';
+  const sotto = e.sp?.some(Boolean) ? `<p>${e.pa ? 'Rileggi le parafrasi qui sopra, ora complete.' : 'Sotto ogni risposta trovi la spiegazione.'}</p>` : '';
+  return `<div class="esm ${g === 1 ? 'ok' : g >= .5 ? 'me' : 'ko'}"><b>${g === 1 ? 'Giusto' : g >= .5 ? 'In parte giusto' : 'Da rivedere'}</b>${giusta}${sotto}${spiega(e, g, dati)}${r}</div>`;
 }
 
 /* ---------- figure retoriche ---------- */
@@ -325,8 +346,8 @@ async function pFigure(s) {
 const mixSeme = (L, s) => { const h = x => { let a = [...(s + x[0] + '-' + x[1])].reduce((a, c) => Math.imul(a ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261); a = Math.imul(a ^ a >>> 15, 2246822519) >>> 0; return (a ^ a >>> 13) >>> 0; }; return [...L].sort((a, b) => h(a) - h(b)); };
 
 /* ---------- allenamento ---------- */
-const ZONE = [['b', 'Le basi', ['gen']], ['f', 'Figure retoriche', ['fig']], ['1', 'Canti I-III', [1, 2, 3]], ['2', 'Canti IV-VIII', [4, 5, 6, 7, 8]], ['3', 'Canti IX-XVII', [9, 10, 11, 12, 13, 14, 15, 16, 17]], ['4', 'Canti XVIII-XXX', [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]], ['5', 'Canti XXXI-XXXIV', [31, 32, 33, 34]]];
-const pool = async k => { if (k === 'gen') return (await dati('gen')).flatMap(g => g.es.map(e => ({ ...e, sez: g.t }))); if (k === 'fig') return (await dati('fig')).es.map(e => ({ ...e, sez: 'figure' })); return (await dati(fc(k))).es.map(e => ({ ...e, sez: 'canto ' + ROM[k] })); };
+const ZONE = [['d', 'Dante', ['vita', 'opere', 'prima']], ['m', 'La Commedia', ['commedia']], ['s', 'Com’è fatto l’Inferno', ['struttura']], ['f', 'Figure retoriche', ['fig']], ['1', 'Canti I-III', [1, 2, 3]], ['2', 'Canti IV-VIII', [4, 5, 6, 7, 8]], ['3', 'Canti IX-XVII', [9, 10, 11, 12, 13, 14, 15, 16, 17]], ['4', 'Canti XVIII-XXX', [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]], ['5', 'Canti XXXI-XXXIV', [31, 32, 33, 34]]];
+const pool = async k => { if (k === 'gen') return (await dati('gen')).flatMap(g => g.es.map(e => ({ ...e, sez: g.t }))); if (GRU[k]) return (await dati('gen')).find(g => g.id === k).es.map(e => ({ ...e, sez: sez(k).t })); if (k === 'fig') return (await dati('fig')).es.map(e => ({ ...e, sez: 'figure' })); return (await dati(fc(k))).es.map(e => ({ ...e, sez: 'canto ' + ROM[k] })); };
 function pAllena() {
   NAV = null; dopo = () => { const f = $('#cfg');
     f.addEventListener('submit', async e => { e.preventDefault(); const d = new FormData(f), z = [...d.getAll('z').flatMap(k => ZONE.find(x => x[0] === k)[2]), ...d.getAll('c').map(Number)], h = $('#all'); if (!z.length) { $('#ave').textContent = 'Scegli almeno un argomento.'; return; }
@@ -335,7 +356,7 @@ function pAllena() {
     $('#err')?.addEventListener('click', async () => { const F = [...new Set(st.e.map(i => i.split('.')[0]))].map(k => /^c\d\d$/.test(k) ? +k.slice(1) : k === 'fig' ? 'fig' : 'gen'), L = (await Promise.all([...new Set(F)].map(pool))).flat().filter(e => st.e.includes(e.id)); const h = $('#all'); h.innerHTML = '<div class="ese"></div>'; corri(h.firstChild, mix(L).slice(0, 30), {}); h.scrollIntoView({ block: 'start', behavior: 'instant' }); }); };
   const opt = (n, v, t, c) => `<label><input type="radio" name="${n}" value="${v}"${c ? ' checked' : ''}>${t}</label>`;
   return `<section class="cap" data-z="ferro">${sfondo('07-079')}<div class="w"><h1>Allenamento e prova</h1><p>Mescola gli argomenti che vuoi ripassare. Gli esercizi seguono il livello ${LV[st.lv].toLowerCase()}, che puoi cambiare in alto.</p></div></section>
-<section class="fas"><div class="w">${st.e.length ? `<p style="margin-bottom:28px"><button type="button" class="b s" id="err">Riprendi i ${Math.min(30, st.e.length)} esercizi sbagliati</button></p>` : ''}<form id="cfg" class="cfg"><fieldset><legend>Che cosa ripassi?</legend><div class="scn">${ZONE.map(([k, t], i) => `<label><input type="checkbox" name="z" value="${k}"${i > 1 && i < 4 ? ' checked' : ''}>${t}</label>`).join('')}</div><details style="margin-top:14px"><summary>Scegli canti singoli</summary><div class="scn">${I.canti.map(c => `<label><input type="checkbox" name="c" value="${c.n}">${c.r}</label>`).join('')}</div></details></fieldset>
+<section class="fas"><div class="w">${st.e.length ? `<p style="margin-bottom:28px"><button type="button" class="b s" id="err">Riprendi i ${Math.min(30, st.e.length)} esercizi sbagliati</button></p>` : ''}<form id="cfg" class="cfg"><fieldset><legend>Che cosa ripassi?</legend><div class="scn">${ZONE.map(([k, t], i) => `<label><input type="checkbox" name="z" value="${k}"${k === '1' || k === '2' ? ' checked' : ''}>${t}</label>`).join('')}</div><details style="margin-top:14px"><summary>Scegli canti singoli</summary><div class="scn">${I.canti.map(c => `<label><input type="checkbox" name="c" value="${c.n}">${c.r}</label>`).join('')}</div></details></fieldset>
 <fieldset><legend>Quali esercizi?</legend><div class="scn">${opt('t', '', 'Tutti i tipi', 1)}${opt('t', 'ti', 'Da trascinare e con immagini')}${opt('t', 'gse', 'Da scrivere ed evidenziare')}${opt('t', 'c', 'A scelta')}</div></fieldset>
 <fieldset><legend>Quanti?</legend><div class="scn">${opt('n', 10, '10', 1)}${opt('n', 20, '20')}${opt('n', 30, '30')}</div></fieldset>
 <fieldset><legend>In che modo?</legend><div class="scn">${opt('m', 'a', 'Con la correzione dopo ogni esercizio', 1)}${opt('m', 'p', 'Come una prova, con la nota alla fine')}</div></fieldset>
@@ -526,8 +547,8 @@ async function mostra(tieni) {
       r = await pCanto(+m[1], tab, m[3] && +m[3]); nav = 'home'; ultima = m[1] + tab + st.lv;
     } else if ((m = h.match(/^g-([a-z]+)(?:-(esercizi|domande|v(\d+)))?$/))) {
       const tab = m[2] && !m[3] ? m[2] : '', k = 'g' + m[1] + tab + st.lv; if (m[3] && ultima === k && $('.sg')) { vaiSez(+m[3]); return; }
-      r = await pGen(m[1], tab, m[3] && +m[3]); nav = 'basi'; ultima = k; }
-    else if (h === 'basi') { r = pBasi(); nav = 'basi'; }
+      r = await pGen(m[1], tab, m[3] && +m[3]); nav = GRU[m[1]] || 'dante'; ultima = k; }
+    else if (h === 'dante' || h === 'basi') { r = pDante(); nav = 'dante'; }
     else if ((m = h.match(/^figure(?:-(.+))?$/))) { r = await pFigure(m[1]); nav = 'figure'; }
     else if (h === 'allenamento') { r = pAllena(); nav = 'allenamento'; }
     else if (h === 'chiedi') { r = pChiedi(); nav = 'chiedi'; }
@@ -548,7 +569,7 @@ addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h =
 async function avvia(hot) {
   if (hot?.conv) conv = hot.conv; if (hot?.st && !Object.keys(st.r).length) st = { ...st, ...hot.st };
   sincLiv();
-  try { I = await dati('indice'); await mostra(); } catch { M.innerHTML = '<div class="w fas"><h1>Ripasso su Dante</h1><p>I materiali non si sono caricati. Controlla la connessione e ricarica la pagina.</p></div>'; }
+  try { [I, DEF] = await Promise.all([dati('indice'), dati('def').then(x => x.d, () => ({}))]); await mostra(); } catch { M.innerHTML = '<div class="w fas"><h1>Ripasso su Dante</h1><p>I materiali non si sono caricati. Controlla la connessione e ricarica la pagina.</p></div>'; }
   try { sample = await window.claude?.use?.('sample') || null; } catch { sample = null; }
   const k = $('#come'); if (k) k.textContent = come();
   if (sample && /-domande$/.test(location.hash) && !$$('textarea').some(t => t.value)) mostra(true);
